@@ -1,0 +1,197 @@
+{
+ "F1": {
+  "pass_": true,
+  "root_speed_max_dev": 1.2967404927621828e-13
+ },
+ "F2": {
+  "pass_": true,
+  "first_vs_carpose_cm": 0.0,
+  "last_vs_fallpose_cm": 0.0,
+  "fall_pose": {
+   "path": "~/RobotJetWorld/SourceArt/car/p12_retarget/r8B/clips/A_FallPose.json",
+   "key": 0,
+   "sha256": "f2dc9a3fa2e8b285f6da120df5a398f1059220e91ee7f5a764e454ca7c5306ae",
+   "clip": "A_FallPose",
+   "version": "r8B",
+   "derived_from": "jet A_FallPose (SourceArt/character/clips/A_FallPose.fbx) via p12_retarget/retarget_groups.py (r8B), s_r 0.59177, k' 0.76667",
+   "its_centroid_sample_mean_cm": [
+    0.0,
+    2.13,
+    2.8,
+    258.36
+   ]
+  },
+  "what": "starts on A_CarPose (1 cm), ends on A_FallPose key 0 (0 cm): shape, centroid aligned"
+ },
+ "AIR": {
+  "pass_": true,
+  "stored_rel_dev_mm": 0.0,
+  "airz_cm": 244.55,
+  "visible_rel_first_cm": [
+   -0.0,
+   -0.0,
+   244.55
+  ],
+  "visible_rel_last_cm": [
+   -0.0,
+   0.0,
+   244.55
+  ],
+  "what": "one air phase: the stored (D46 bridged, robot-end offset spread over the fall-pose blend) centroid over the root = (0, 0, AIRZ) exactly; the root never rotates (no nose-up from RIG_WORLD, rule 32)"
+ },
+ "F11": {
+  "pass_": true,
+  "rot_worst": {
+   "ratio": 0.95,
+   "k": 42,
+   "group": "SHOULDER_L"
+  },
+  "vert_worst": {
+   "ratio": 0.845,
+   "k": 19,
+   "group": "FOREARM_R"
+  },
+  "n_over": 0,
+  "over": [],
+  "over_all": []
+ },
+ "SWAP": {
+  "pass_": true,
+  "overlaps_keys": [
+   5,
+   5
+  ],
+  "bad_keys": []
+ },
+ "SWAPC": {
+  "pass_": true,
+  "swaps": [
+   {
+    "swap": "32>34",
+    "k_meet": 10,
+    "centroid_step_cm": 9.7,
+    "sil_p95_cm": 20.2,
+    "old_to_new_max_cm": 38.1,
+    "new_to_old_max_cm": 39.4,
+    "pass_": true
+   },
+   {
+    "swap": "34>43",
+    "k_meet": 29,
+    "centroid_step_cm": 8.1,
+    "sil_p95_cm": 21.7,
+    "old_to_new_max_cm": 48.6,
+    "new_to_old_max_cm": 39.2,
+    "pass_": true
+   }
+  ],
+  "limits": {
+   "step_cm": 15.0,
+   "sil_p95_cm": 25.0,
+   "status": "proposed, lead to confirm"
+  }
+ },
+ "COMP": {
+  "pass_": true,
+  "judged": "literal (fix10)",
+  "n_fail": 0,
+  "worst": null,
+  "n_clusters": 0,
+  "clusters": [],
+  "n_added_over_chain": 0,
+  "worst_added": {
+   "excess_cm": -1
+  },
+  "chain_own_fails": 34,
+  "chain_own_worst_cm": 3.0,
+  "limit_cm": 2.0,
+  "keys": 60,
+  "fall_pose_own": {
+   "n_fail": 2,
+   "worst": {
+    "k": 68,
+    "stage": 43,
+    "groups": [
+     "FWHEEL_R",
+     "SHOULDER_R"
+    ],
+    "parts": [
+     "CR_016",
+     "CR_025"
+    ],
+    "gap_cm": 2.7,
+    "key_gap_cm": 0.0,
+    "excess_cm": 2.7,
+    "chain_excess_cm": null,
+    "added_cm": 2.7
+   },
+   "keys_judged_until": 59,
+   "note": "A_FallPose key 0 itself (the last key, exact): reported for P12, not judged here"
+  }
+ },
+ "QUICK": {
+  "pass_": true,
+  "unfold_end_after_start_s": 0.55,
+  "robot_alone_after_start_s": 0.2667,
+  "fall_pose_reached_s": 0.55,
+  "window_s": [
+   0.45,
+   0.65
+  ],
+  "what": "D57 quick: the reversed chain complete (lab 11, the robot alone) 0.45-0.65 s after unfold_start"
+ },
+ "LEGMOVE": {
+  "pass_": true,
+  "move_turnback_deg": {
+   "THIGH_L": 0.0,
+   "SHIN_L": 0.0,
+   "FOOT_L": 0.0,
+   "THIGH_R": 0.0,
+   "SHIN_R": 0.0,
+   "FOOT_R": 0.0
+  },
+  "knee_turnback_deg": {
+   "L": 0.0,
+   "R": 0.0
+  },
+  "knee_start_end_deg": {
+   "L": [
+    49.5,
+    78.0
+   ],
+   "R": [
+    48.8,
+    19.8
+   ]
+  },
+  "what": "the legs leave the car in ONE monotone move per joint into the fall pose (no knee turn-back > 2 deg)"
+ },
+ "NUMBERS": {
+  "duration_s": 0.5667,
+  "unfold_start_t": 0.0,
+  "switch_t": 0.2667,
+  "unfold_end_after_start_s": 0.55,
+  "reach_t": 0.55,
+  "robot_offset_cm": [
+   2.73,
+   0.48,
+   6.53
+  ]
+ },
+ "swap_steps_cm": [
+  [
+   0.2,
+   8.11,
+   5.31
+  ],
+  [
+   2.54,
+   -7.63,
+   1.23
+  ]
+ ],
+ "summary": {
+  "failed": [],
+  "pass": true
+ }
+}

@@ -1,0 +1,7 @@
+memgate: granted 6 GB (budget was 14.5 GB, available 83.2, reserve 25.6)
+00:00.439  blend            | Read blend: "~/MiamiBlueTransformer/07_chain/car/fix9C/alt_g/plan_final/TransformerChain_car_lab_p3.blend"
+Info: Saved as "car_preview_p10.blend"
+WROTE ~/RobotJetWorld/SourceArt/car/master/fix9C/try_g1/car_preview_p10.blend frames 1232 markers [('RUN', 0), ('FOLD_L', 92), ('LANDING', 213), ('ROLL', 406), ('UNFOLD_R', 448), ('RUN_AFTER', 776), ('ROLL2', 816), ('UNFOLD_L', 864), ('RUN_AFTER_L', 1192)]
+Blender 5.2.2 LTS (hash d13f752e3b9c built 2026-09-15 01:49:19)
+
+Blender quit

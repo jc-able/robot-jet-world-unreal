@@ -1,0 +1,136 @@
+{
+ "space": "UE bone space of the named bone (Blender bone space with Y negated), cm; rotation = UE FRotator (pitch, yaw, roll) deg; CarGun +X = the firing direction (car forward in A_CarPose, from the HOOD pose at the hold), +Z = up; WheelHub_* = debug sockets at each hub (check: component location in A_CarPose = wheels hub_cm within 1 mm)",
+ "frame": 0,
+ "sockets": {
+  "CarGun_L": {
+   "bone": "HOOD",
+   "location_cm": [
+    -27.3318,
+    78.2486,
+    169.5777
+   ],
+   "rotation_deg": {
+    "pitch": 67.8315,
+    "yaw": 152.4503,
+    "roll": 47.8612
+   },
+   "component_cm": [
+    44.019,
+    245.6515,
+    29.6884
+   ],
+   "forward_ue_bone": [
+    -0.334546,
+    0.174523,
+    0.926078
+   ],
+   "up_ue_bone": [
+    0.207912,
+    -0.944818,
+    0.253163
+   ],
+   "check": "A_CarPose: socket +X = UE component +Y (car forward), socket +Z = component +Z (up), each within 0.1 deg (clipcheck_ue_car)"
+  },
+  "CarGun_R": {
+   "bone": "HOOD",
+   "location_cm": [
+    -108.2526,
+    53.8412,
+    144.9446
+   ],
+   "rotation_deg": {
+    "pitch": 67.8315,
+    "yaw": 152.4503,
+    "roll": 47.8612
+   },
+   "component_cm": [
+    -44.019,
+    245.6515,
+    29.6884
+   ],
+   "forward_ue_bone": [
+    -0.334546,
+    0.174523,
+    0.926078
+   ],
+   "up_ue_bone": [
+    0.207912,
+    -0.944818,
+    0.253163
+   ],
+   "check": "A_CarPose: socket +X = UE component +Y (car forward), socket +Z = component +Z (up), each within 0.1 deg (clipcheck_ue_car)"
+  },
+  "WheelHub_FWHEEL_L": {
+   "bone": "FWHEEL_L",
+   "location_cm": [
+    -22.011,
+    19.0194,
+    1.7329
+   ],
+   "rotation_deg": {
+    "pitch": 0.0,
+    "yaw": 0.0,
+    "roll": 0.0
+   },
+   "component_cm": [
+    86.9277,
+    129.8473,
+    37.1324
+   ]
+  },
+  "WheelHub_FWHEEL_R": {
+   "bone": "FWHEEL_R",
+   "location_cm": [
+    19.105,
+    7.4357,
+    -20.7108
+   ],
+   "rotation_deg": {
+    "pitch": 0.0,
+    "yaw": 0.0,
+    "roll": 0.0
+   },
+   "component_cm": [
+    -86.9277,
+    129.8473,
+    37.1324
+   ]
+  },
+  "WheelHub_RWHEEL_L": {
+   "bone": "RWHEEL_L",
+   "location_cm": [
+    -7.4482,
+    14.0078,
+    -22.7988
+   ],
+   "rotation_deg": {
+    "pitch": 0.0,
+    "yaw": 0.0,
+    "roll": 0.0
+   },
+   "component_cm": [
+    86.6636,
+    -142.3686,
+    38.0422
+   ]
+  },
+  "WheelHub_RWHEEL_R": {
+   "bone": "RWHEEL_R",
+   "location_cm": [
+    3.1568,
+    -27.5837,
+    -0.8076
+   ],
+   "rotation_deg": {
+    "pitch": 0.0,
+    "yaw": 0.0,
+    "roll": 0.0
+   },
+   "component_cm": [
+    -86.6636,
+    -142.3686,
+    38.0422
+   ]
+  }
+ }
+}

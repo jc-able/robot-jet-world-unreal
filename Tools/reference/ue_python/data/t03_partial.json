@@ -1,0 +1,302 @@
+{
+ "import_textures": {
+  "ok": true,
+  "sec": 0.038,
+  "result": {
+   "T_Probe_Checker": {
+    "sec": 0.03,
+    "paths": [
+     "/Game/Probe/Textures/T_Probe_Checker.T_Probe_Checker"
+    ],
+    "class": "Texture2D",
+    "size": [
+     512,
+     512
+    ],
+    "srgb": true,
+    "compression": "<TextureCompressionSettings.TC_DEFAULT: 0>"
+   },
+   "T_Probe_Red": {
+    "sec": 0.01,
+    "paths": [
+     "/Game/Probe/Textures/T_Probe_Red.T_Probe_Red"
+    ],
+    "class": "Texture2D",
+    "size": [
+     512,
+     512
+    ],
+    "srgb": true,
+    "compression": "<TextureCompressionSettings.TC_DEFAULT: 0>"
+   }
+  }
+ },
+ "material_with_params_and_usage": {
+  "ok": true,
+  "sec": 3.103,
+  "result": {
+   "connects": [
+    true,
+    true,
+    true
+   ],
+   "set_material_usage_nanite": true,
+   "sec_compile": 2.73,
+   "has_usage_skel": true,
+   "has_usage_ism": true,
+   "flag_skel": true,
+   "scalar_params": [
+    "Metallic",
+    "Fade_Stage41"
+   ],
+   "vector_params": [
+    "Tint"
+   ],
+   "texture_params": [
+    "BaseColorTex"
+   ],
+   "recompile_errors": [],
+   "dither_pins": [
+    [
+     "Alpha Threshold",
+     "Random"
+    ],
+    [
+     "Result"
+    ]
+   ],
+   "stats": "<Struct 'MaterialStatistics' (0x6333be0f800) {num_vertex_shader_instructions: 314, num_pixel_shader_instructions: 203, num_samplers: 0, num_vertex_texture_samples: 3, num_pixel_texture_samples: 2, num_virtual_texture_samples: 0, num_uv_scalars: 2, num_interpolator_scalars: 0}>"
+  }
+ },
+ "material_instance": {
+  "ok": true,
+  "sec": 0.19,
+  "result": {
+   "set_returns": [
+    true,
+    true,
+    true
+   ],
+   "set_unknown_param_returns": true,
+   "read_tex": "T_Probe_Red",
+   "read_tint": "<Struct 'LinearColor' (0x3f7728108) {r: 1.000000, g: 0.800000, b: 0.800000, a: 1.000000}>",
+   "read_metallic": 0.8999999761581421,
+   "parent": "M_RobotPart"
+  }
+ },
+ "assign_to_skeletal_mesh": {
+  "ok": true,
+  "sec": 0.001,
+  "result": {
+   "before": [
+    "MI_RobotPart_Red",
+    "M_RobotPart",
+    "MI_RobotPart_Red",
+    "M_RobotPart",
+    "MI_RobotPart_Red",
+    "M_RobotPart"
+   ],
+   "after": [
+    "MI_RobotPart_Red",
+    "M_RobotPart",
+    "MI_RobotPart_Red",
+    "M_RobotPart",
+    "MI_RobotPart_Red",
+    "M_RobotPart"
+   ]
+  }
+ },
+ "enhanced_input_assets": {
+  "ok": true,
+  "sec": 0.76,
+  "result": {
+   "key_W": "W",
+   "map_key_returns": "EnhancedActionKeyMapping",
+   "mappings": [
+    [
+     "IA_Transform",
+     "F",
+     []
+    ],
+    [
+     "IA_Transform",
+     "Gamepad_FaceButton_Top",
+     []
+    ],
+    [
+     "IA_Move",
+     "W",
+     [
+      "InputModifierSwizzleAxis"
+     ]
+    ],
+    [
+     "IA_Move",
+     "S",
+     [
+      "InputModifierSwizzleAxis",
+      "InputModifierNegate"
+     ]
+    ],
+    [
+     "IA_Move",
+     "A",
+     [
+      "InputModifierNegate"
+     ]
+    ],
+    [
+     "IA_Move",
+     "D",
+     []
+    ],
+    [
+     "IA_Move",
+     "Gamepad_Left2D",
+     [
+      "InputModifierDeadZone"
+     ]
+    ],
+    [
+     "IA_Look",
+     "Mouse2D",
+     []
+    ],
+    [
+     "IA_Look",
+     "Gamepad_Right2D",
+     []
+    ],
+    [
+     "IA_Throttle",
+     "Gamepad_RightTriggerAxis",
+     []
+    ]
+   ],
+   "deprecated_mappings_prop": 0,
+   "ia_transform_triggers": [
+    "InputTriggerPressed"
+   ],
+   "deletes": [
+    [
+     "/Game/Probe/Input/IMC_Robot",
+     true
+    ],
+    [
+     "/Game/Probe/Input/IA_Move",
+     true
+    ],
+    [
+     "/Game/Probe/Input/IA_Look",
+     true
+    ],
+    [
+     "/Game/Probe/Input/IA_Transform",
+     true
+    ],
+    [
+     "/Game/Probe/Input/IA_Throttle",
+     true
+    ]
+   ]
+  }
+ },
+ "niagara_toolset_create": {
+  "ok": true,
+  "sec": 0.652,
+  "result": {
+   "calls": [
+    {
+     "tool": "CreateNiagaraSystem",
+     "complete": true,
+     "error": "",
+     "value": "{\"returnValue\":{\"refPath\":\"/Game/Probe/FX/NS_Burner2.NS_Burner2\"}}",
+     "sec": 0.185
+    },
+    {
+     "tool": "GetSystemSummary",
+     "complete": true,
+     "error": "",
+     "value": "{\"returnValue\":{\"systemName\":\"NS_Burner2\",\"userVariables\":[],\"emitters\":[{\"emitterName\":\"Fountain\",\"bEnabled\":true,\"simTarget\":\"CPUSim\",\"rendererClasses\":[{\"refPath\":\"/Script/Niagara.NiagaraSpriteRendererProperties\"}]}]}}",
+     "sec": 0.021
+    },
+    {
+     "tool": "RemoveEmitter",
+     "complete": true,
+     "error": "",
+     "value": "{\"returnValue\":null}",
+     "sec": 0.019
+    },
+    {
+     "tool": "AddEmitter",
+     "complete": true,
+     "error": "",
+     "value": "{\"returnValue\":{\"emitterName\":\"Flame\",\"bEnabled\":true,\"simTarget\":\"CPUSim\",\"rendererClasses\":[{\"refPath\":\"/Script/Niagara.NiagaraSpriteRendererProperties\"}],\"emitterSpawnScript\":{\"scriptName\":\"EmitterSpawnScript\",\"modules\":[]},\"emitterUpdateScript\":{\"scriptName\":\"EmitterUpdateScript\",\"modules\":[{\"mo",
+     "sec": 0.018
+    },
+    {
+     "tool": "AddModule",
+     "complete": true,
+     "error": "",
+     "value": "{\"returnValue\":{\"moduleName\":\"SpawnRate\",\"enabled\":true,\"moduleScript\":{\"refPath\":\"/Niagara/Modules/Emitter/SpawnRate.SpawnRate\"},\"bIsSetParametersModule\":false,\"inputs\":[{\"bIsVisible\":true,\"bIsEditable\":true,\"bIsDynamic\":false,\"bIsStaticSwitch\":false,\"name\":\"SpawnRate\",\"type\":{\"classStructOrEnum\":{",
+     "sec": 0.012
+    },
+    {
+     "tool": "SetStackInputData",
+     "complete": true,
+     "error": "",
+     "value": "{\"returnValue\":{\"struct\":{\"refPath\":\"/Script/Niagara.NiagaraFloat\"},\"value\":{\"value\":200}}}",
+     "sec": 0.006
+    },
+    {
+     "tool": "AddUserVariables",
+     "complete": true,
+     "error": "",
+     "value": "{\"returnValue\":null}",
+     "sec": 0.009
+    },
+    {
+     "tool": "GetSystemCompileState",
+     "complete": false,
+     "error": "",
+     "value": "",
+     "sec": 0.0
+    },
+    {
+     "tool": "GetSystemCompileState",
+     "complete": true,
+     "error": "",
+     "value": "{\"returnValue\":{\"aggregateStatus\":\"UpToDate\",\"bIsCompiling\":false,\"bIsStale\":false,\"bHasErrors\":false,\"bHasWarnings\":false,\"scripts\":[{\"emitterName\":\"None\",\"scriptName\":\"ENiagaraScriptUsage::SystemSpawnScript\",\"lastCompileStatus\":\"UpToDate\",\"errorSummary\":\"\",\"compileEvents\":[]},{\"emitterName\":\"None\"",
+     "sec": 0.006
+    }
+   ],
+   "asset": "/Game/Probe/FX/NS_Burner2.NS_Burner2",
+   "saved": true,
+   "emitters": [
+    "Flame"
+   ]
+  }
+ },
+ "niagara_duplicate_template": {
+  "ok": true,
+  "sec": 0.424,
+  "result": {
+   "dup": "/Game/Probe/FX/NS_Sparks.NS_Sparks",
+   "class": "NiagaraSystem",
+   "saved": true,
+   "emitters": [
+    "LocationBasedRibbon",
+    "DirectionalBurst"
+   ]
+  }
+ },
+ "niagara_delete_gc_recreate_same_name_then_save": {
+  "ok": true,
+  "sec": 0.352,
+  "result": {
+   "deleted": true,
+   "create_error": "",
+   "saved": true
+  }
+ }
+}

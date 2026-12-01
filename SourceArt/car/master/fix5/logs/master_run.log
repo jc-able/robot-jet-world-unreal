@@ -1,0 +1,12 @@
+[2] build clips
+[3] rules
+  A_FoldDrive_L FAIL ['TUCKMOVE', 'SWAPC', 'COMP']
+  A_FoldDrive_R FAIL ['TUCKMOVE', 'SWAPC', 'COMP']
+  A_CarPose PASS []
+  A_UnfoldRun_R FAIL ['F3', 'F11', 'SWAPC', 'COMP']
+  A_UnfoldRun_L FAIL ['F3', 'SOLE', 'F11', 'SWAPC', 'COMP']
+[4] blends
+[5] render fold 62 276
+[5] render landing 226 479
+[5] render unfold 481 856
+DONE 867.2 s FAIL (see clips/*_rules.json)

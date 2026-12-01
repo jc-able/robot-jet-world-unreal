@@ -1,0 +1,1085 @@
+{
+ "segments": [
+  {
+   "csv": "Saved/RJTest/p48a_fm.csv",
+   "t0": 5.0,
+   "video_from": 0.0,
+   "video_to": 10.0
+  }
+ ],
+ "out": "SourceArt/audio/demo_p48_ingame.wav",
+ "dur": 10.0,
+ "integrated_lufs": -16.3,
+ "true_peak_dbtp": -2.6,
+ "lra": 3.5,
+ "master_gain_db": -0.3,
+ "momentary_max_at": [
+  5.9,
+  -11.7
+ ],
+ "loop_peak_gain_db": {
+  "walk_servo": -24.6,
+  "robot_idle_hum": -33.2,
+  "city_street": -21.2
+ },
+ "events": [
+  [
+   0.55,
+   "footstep_hard",
+   -5.2,
+   1.0,
+   "player"
+  ],
+  [
+   0.633,
+   "afterburner_ignite",
+   -60.0,
+   1.0,
+   "RJEnemy_1"
+  ],
+  [
+   0.633,
+   "blaster_deploy",
+   0.0,
+   1.0,
+   "player"
+  ],
+  [
+   1.0,
+   "footstep_hard",
+   -5.2,
+   1.0,
+   "player"
+  ],
+  [
+   1.533,
+   "footstep_hard",
+   -5.2,
+   1.0,
+   "player"
+  ],
+  [
+   1.733,
+   "bullet_hit_metal",
+   -4.8,
+   0.9674,
+   "player"
+  ],
+  [
+   1.733,
+   "blaster_fire",
+   0.0,
+   1.0053,
+   "player"
+  ],
+  [
+   1.733,
+   "hitmarker",
+   -4.4,
+   1.0,
+   "player"
+  ],
+  [
+   1.883,
+   "bullet_hit_metal",
+   -4.8,
+   1.0134,
+   "player"
+  ],
+  [
+   1.883,
+   "blaster_fire",
+   0.0,
+   1.0112,
+   "player"
+  ],
+  [
+   1.883,
+   "hitmarker",
+   -4.4,
+   1.0,
+   "player"
+  ],
+  [
+   2.033,
+   "footstep_hard",
+   -5.2,
+   1.0,
+   "player"
+  ],
+  [
+   2.05,
+   "blaster_fire",
+   0.0,
+   1.0039,
+   "player"
+  ],
+  [
+   2.05,
+   "hitmarker",
+   -4.4,
+   1.0,
+   "player"
+  ],
+  [
+   2.05,
+   "bullet_hit_metal",
+   -4.8,
+   0.9728,
+   "player"
+  ],
+  [
+   2.133,
+   "blaster_deploy",
+   -5.1,
+   1.0,
+   "RJEnemy_2"
+  ],
+  [
+   2.217,
+   "bullet_hit_metal",
+   -4.8,
+   0.9934,
+   "player"
+  ],
+  [
+   2.217,
+   "blaster_fire",
+   0.0,
+   1.0135,
+   "player"
+  ],
+  [
+   2.217,
+   "hitmarker",
+   -4.4,
+   1.0,
+   "player"
+  ],
+  [
+   2.267,
+   "blaster_fire",
+   -8.1,
+   1.0003,
+   "RJEnemy_2"
+  ],
+  [
+   2.267,
+   "bullet_hit_metal",
+   -3.0,
+   1.0227,
+   "RJEnemy_2"
+  ],
+  [
+   2.267,
+   "hit_taken",
+   -1.9,
+   1.0,
+   "player"
+  ],
+  [
+   2.583,
+   "blaster_fire",
+   -8.1,
+   1.0092,
+   "RJEnemy_2"
+  ],
+  [
+   2.583,
+   "bullet_hit_metal",
+   -3.0,
+   1.0215,
+   "RJEnemy_2"
+  ],
+  [
+   2.583,
+   "hit_taken",
+   -1.9,
+   1.0,
+   "player"
+  ],
+  [
+   2.917,
+   "blaster_fire",
+   -8.1,
+   0.9731,
+   "RJEnemy_2"
+  ],
+  [
+   2.917,
+   "bullet_hit_metal",
+   -3.0,
+   0.9842,
+   "RJEnemy_2"
+  ],
+  [
+   2.917,
+   "hit_taken",
+   -1.9,
+   1.0,
+   "player"
+  ],
+  [
+   3.25,
+   "blaster_fire",
+   -8.1,
+   1.0064,
+   "RJEnemy_2"
+  ],
+  [
+   3.25,
+   "bullet_hit_metal",
+   -3.0,
+   0.9506,
+   "RJEnemy_2"
+  ],
+  [
+   3.25,
+   "hit_taken",
+   -1.9,
+   1.0,
+   "player"
+  ],
+  [
+   3.75,
+   "footstep_hard",
+   0.0,
+   1.0,
+   "player"
+  ],
+  [
+   3.767,
+   "flyby",
+   -60.0,
+   1.0,
+   "RJEnemy_0"
+  ],
+  [
+   4.267,
+   "footstep_hard",
+   0.0,
+   1.0,
+   "player"
+  ],
+  [
+   4.7,
+   "footstep_hard",
+   0.0,
+   1.0,
+   "player"
+  ],
+  [
+   5.133,
+   "footstep_hard",
+   0.0,
+   1.0,
+   "player"
+  ],
+  [
+   5.333,
+   "punch_whoosh",
+   0.0,
+   1.0,
+   "player"
+  ],
+  [
+   5.45,
+   "flyby",
+   -60.0,
+   1.0,
+   "RJEnemy_1"
+  ],
+  [
+   5.567,
+   "punch_hit",
+   -1.9,
+   1.0,
+   "player"
+  ],
+  [
+   5.567,
+   "wall_hit",
+   0.0,
+   1.0,
+   "RJEnemy_2"
+  ],
+  [
+   5.567,
+   "hitmarker",
+   -4.4,
+   1.0,
+   "player"
+  ],
+  [
+   5.917,
+   "punch_whoosh",
+   0.0,
+   1.0,
+   "player"
+  ],
+  [
+   6.067,
+   "footstep_hard",
+   -65.2,
+   1.0,
+   "RJEnemy_3"
+  ],
+  [
+   6.183,
+   "hitmarker",
+   -4.4,
+   1.0,
+   "player"
+  ],
+  [
+   6.183,
+   "punch_hit",
+   -1.9,
+   1.0,
+   "player"
+  ],
+  [
+   6.267,
+   "punch_whoosh",
+   0.0,
+   1.0,
+   "RJEnemy_2"
+  ],
+  [
+   6.483,
+   "footstep_hard",
+   -65.2,
+   1.0,
+   "RJEnemy_3"
+  ],
+  [
+   6.5,
+   "hit_taken",
+   -1.9,
+   1.0,
+   "player"
+  ],
+  [
+   6.5,
+   "punch_hit",
+   -1.9,
+   1.0,
+   "RJEnemy_2"
+  ],
+  [
+   6.533,
+   "footstep_hard",
+   -5.2,
+   1.0,
+   "player"
+  ],
+  [
+   6.533,
+   "punch_whoosh",
+   0.0,
+   1.0,
+   "player"
+  ],
+  [
+   6.867,
+   "punch_hit",
+   0.0,
+   1.0,
+   "player"
+  ],
+  [
+   6.867,
+   "hitmarker",
+   -4.4,
+   1.0,
+   "player"
+  ],
+  [
+   6.9,
+   "jet_guns_tail",
+   -60.0,
+   1.0,
+   "RJEnemy_0"
+  ],
+  [
+   7.233,
+   "footstep_hard",
+   -5.2,
+   1.0,
+   "player"
+  ],
+  [
+   7.283,
+   "bullet_hit_metal",
+   -7.4,
+   1.0261,
+   "RJEnemy_0"
+  ],
+  [
+   7.333,
+   "gun_impact",
+   -66.0,
+   1.0,
+   "RJEnemy_0"
+  ],
+  [
+   7.433,
+   "gun_impact",
+   -7.9,
+   1.0,
+   "RJEnemy_0"
+  ],
+  [
+   7.483,
+   "bullet_hit_metal",
+   -7.4,
+   0.9504,
+   "RJEnemy_0"
+  ],
+  [
+   7.483,
+   "hit_taken",
+   -1.9,
+   1.0,
+   "player"
+  ],
+  [
+   7.533,
+   "gun_impact",
+   -6.0,
+   1.0,
+   "RJEnemy_0"
+  ],
+  [
+   7.583,
+   "bullet_hit_metal",
+   -7.4,
+   1.0005,
+   "RJEnemy_0"
+  ],
+  [
+   7.683,
+   "footstep_hard",
+   -5.2,
+   1.0,
+   "player"
+  ],
+  [
+   7.733,
+   "gun_impact",
+   -10.9,
+   1.0,
+   "RJEnemy_0"
+  ],
+  [
+   7.933,
+   "gun_impact",
+   -11.4,
+   1.0,
+   "RJEnemy_0"
+  ],
+  [
+   8.033,
+   "gun_impact",
+   -7.2,
+   1.0,
+   "RJEnemy_0"
+  ],
+  [
+   8.05,
+   "jet_guns_tail",
+   -60.0,
+   1.0,
+   "RJEnemy_0"
+  ],
+  [
+   8.1,
+   "crash_land",
+   -4.0,
+   1.0,
+   "RJEnemy_2"
+  ],
+  [
+   8.267,
+   "footstep_hard",
+   -5.2,
+   1.0,
+   "player"
+  ],
+  [
+   8.433,
+   "bullet_hit_metal",
+   -7.4,
+   1.041,
+   "RJEnemy_0"
+  ],
+  [
+   8.433,
+   "hit_taken",
+   -1.9,
+   1.0,
+   "player"
+  ],
+  [
+   8.483,
+   "gun_impact",
+   -66.0,
+   1.0,
+   "RJEnemy_0"
+  ],
+  [
+   8.583,
+   "gun_impact",
+   -9.3,
+   1.0,
+   "RJEnemy_0"
+  ],
+  [
+   8.583,
+   "jet_guns_tail",
+   -60.0,
+   1.0,
+   "RJEnemy_1"
+  ],
+  [
+   8.683,
+   "gun_impact",
+   -6.0,
+   1.0,
+   "RJEnemy_0"
+  ],
+  [
+   8.783,
+   "gun_impact",
+   -6.0,
+   1.0,
+   "RJEnemy_0"
+  ],
+  [
+   8.883,
+   "bullet_hit_metal",
+   -7.4,
+   0.9478,
+   "RJEnemy_0"
+  ],
+  [
+   8.983,
+   "gun_impact",
+   -66.0,
+   1.0,
+   "RJEnemy_0"
+  ],
+  [
+   9.067,
+   "bullet_hit_metal",
+   -7.4,
+   1.0108,
+   "RJEnemy_1"
+  ],
+  [
+   9.067,
+   "hit_taken",
+   -1.9,
+   1.0,
+   "player"
+  ],
+  [
+   9.083,
+   "gun_impact",
+   -6.9,
+   1.0,
+   "RJEnemy_0"
+  ],
+  [
+   9.167,
+   "bullet_hit_metal",
+   -7.4,
+   1.0051,
+   "RJEnemy_1"
+  ],
+  [
+   9.183,
+   "gun_impact",
+   -6.0,
+   1.0,
+   "RJEnemy_0"
+  ],
+  [
+   9.2,
+   "jet_guns_tail",
+   -60.0,
+   1.0,
+   "RJEnemy_0"
+  ],
+  [
+   9.217,
+   "gun_impact",
+   -6.0,
+   1.0,
+   "RJEnemy_1"
+  ],
+  [
+   9.417,
+   "gun_impact",
+   -6.7,
+   1.0,
+   "RJEnemy_1"
+  ],
+  [
+   9.417,
+   "getup_back",
+   0.0,
+   1.0,
+   "RJEnemy_2"
+  ],
+  [
+   9.517,
+   "bullet_hit_metal",
+   -7.4,
+   1.0112,
+   "RJEnemy_1"
+  ],
+  [
+   9.583,
+   "bullet_hit_metal",
+   -7.4,
+   0.9698,
+   "RJEnemy_0"
+  ],
+  [
+   9.583,
+   "hit_taken",
+   -1.9,
+   1.0,
+   "player"
+  ],
+  [
+   9.633,
+   "gun_impact",
+   -66.0,
+   1.0,
+   "RJEnemy_0"
+  ],
+  [
+   9.667,
+   "bullet_hit_metal",
+   -7.4,
+   1.0306,
+   "RJEnemy_1"
+  ],
+  [
+   9.667,
+   "hit_taken",
+   -1.9,
+   1.0,
+   "player"
+  ],
+  [
+   9.717,
+   "gun_impact",
+   -6.5,
+   1.0,
+   "RJEnemy_1"
+  ],
+  [
+   9.733,
+   "gun_impact",
+   -7.6,
+   1.0,
+   "RJEnemy_0"
+  ],
+  [
+   9.733,
+   "jet_guns_tail",
+   -60.0,
+   1.0,
+   "RJEnemy_1"
+  ],
+  [
+   9.833,
+   "gun_impact",
+   -6.0,
+   1.0,
+   "RJEnemy_0"
+  ],
+  [
+   9.883,
+   "bullet_hit_metal",
+   -7.4,
+   0.9504,
+   "RJEnemy_0"
+  ],
+  [
+   9.883,
+   "hit_taken",
+   -1.9,
+   1.0,
+   "player"
+  ],
+  [
+   9.9,
+   "flyby",
+   -45.2,
+   1.0,
+   "RJEnemy_0"
+  ],
+  [
+   9.933,
+   "bullet_hit_metal",
+   -7.4,
+   1.0411,
+   "RJEnemy_0"
+  ],
+  [
+   9.933,
+   "hit_taken",
+   -1.9,
+   1.0,
+   "player"
+  ]
+ ],
+ "unknown_cue_keys": [],
+ "injected": [],
+ "dropped_layers": [],
+ "cue_logs": [
+  {
+   "seg": 0,
+   "cue_log": "Saved/RJTest/p48a_fm_cues.csv",
+   "rows": 27893,
+   "clock_offset_s": -0.0167,
+   "clock_pairs": 46,
+   "csv_at_events_dropped": 7,
+   "enemy": 56,
+   "player_at": 7,
+   "player_missed": 12,
+   "pitched": 23,
+   "enemy_loops": {
+    "RJEnemy_0:jet_roar": 100,
+    "RJEnemy_0:jet_roar_bright": 100,
+    "RJEnemy_0:turbine_whine": 100,
+    "RJEnemy_0:air_rush": 100,
+    "RJEnemy_0:whistle_high": 100,
+    "RJEnemy_0:engine_sub": 100,
+    "RJEnemy_0:jetbed_original": 100,
+    "RJEnemy_0:wind_gusts_high": 100,
+    "RJEnemy_0:jet_afterburner": 32,
+    "RJEnemy_1:jet_roar": 100,
+    "RJEnemy_1:jet_idle": 69,
+    "RJEnemy_1:turbine_whine": 100,
+    "RJEnemy_1:air_rush": 100,
+    "RJEnemy_1:whistle_high": 100,
+    "RJEnemy_1:engine_sub": 100,
+    "RJEnemy_1:jetbed_original": 100,
+    "RJEnemy_1:wind_gusts_high": 100,
+    "RJEnemy_2:robot_idle_hum": 100,
+    "RJEnemy_2:city_street": 100,
+    "RJEnemy_3:robot_idle_hum": 100,
+    "RJEnemy_3:city_street": 100,
+    "RJEnemy_1:jet_roar_bright": 96,
+    "RJEnemy_1:jet_afterburner": 43,
+    "RJEnemy_0:jet_idle": 73,
+    "RJEnemy_2:walk_servo": 8,
+    "RJEnemy_0:jet_guns": 25,
+    "RJEnemy_1:jet_guns": 12
+   }
+  }
+ ],
+ "enemy_loops": [
+  {
+   "owner": "RJEnemy_0",
+   "key": "jet_roar",
+   "from": 0.07,
+   "to": 10.07,
+   "median_dist_m": 1088.3,
+   "peak_gain_db": -58.3
+  },
+  {
+   "owner": "RJEnemy_0",
+   "key": "jet_roar_bright",
+   "from": 0.07,
+   "to": 10.07,
+   "median_dist_m": 1088.3,
+   "peak_gain_db": -60.5
+  },
+  {
+   "owner": "RJEnemy_0",
+   "key": "turbine_whine",
+   "from": 0.07,
+   "to": 10.07,
+   "median_dist_m": 1088.3,
+   "peak_gain_db": -76.7
+  },
+  {
+   "owner": "RJEnemy_0",
+   "key": "air_rush",
+   "from": 0.07,
+   "to": 10.07,
+   "median_dist_m": 1088.3,
+   "peak_gain_db": -63.1
+  },
+  {
+   "owner": "RJEnemy_0",
+   "key": "whistle_high",
+   "from": 0.07,
+   "to": 10.07,
+   "median_dist_m": 1088.3,
+   "peak_gain_db": -68.3
+  },
+  {
+   "owner": "RJEnemy_0",
+   "key": "engine_sub",
+   "from": 0.07,
+   "to": 10.07,
+   "median_dist_m": 1088.3,
+   "peak_gain_db": -78.3
+  },
+  {
+   "owner": "RJEnemy_0",
+   "key": "jetbed_original",
+   "from": 0.07,
+   "to": 10.07,
+   "median_dist_m": 1088.3,
+   "peak_gain_db": -82.9
+  },
+  {
+   "owner": "RJEnemy_0",
+   "key": "wind_gusts_high",
+   "from": 0.07,
+   "to": 10.07,
+   "median_dist_m": 1088.3,
+   "peak_gain_db": -96.1
+  },
+  {
+   "owner": "RJEnemy_0",
+   "key": "jet_afterburner",
+   "from": 0.07,
+   "to": 3.27,
+   "median_dist_m": 1680.0,
+   "peak_gain_db": -66.0
+  },
+  {
+   "owner": "RJEnemy_1",
+   "key": "jet_roar",
+   "from": 0.07,
+   "to": 10.07,
+   "median_dist_m": 1382.6,
+   "peak_gain_db": -73.6
+  },
+  {
+   "owner": "RJEnemy_1",
+   "key": "jet_idle",
+   "from": 0.07,
+   "to": 1.37,
+   "median_dist_m": 1970.0,
+   "peak_gain_db": -88.2
+  },
+  {
+   "owner": "RJEnemy_1",
+   "key": "jet_idle",
+   "from": 4.47,
+   "to": 10.07,
+   "median_dist_m": 986.9,
+   "peak_gain_db": -95.3
+  },
+  {
+   "owner": "RJEnemy_1",
+   "key": "turbine_whine",
+   "from": 0.07,
+   "to": 10.07,
+   "median_dist_m": 1382.6,
+   "peak_gain_db": -93.0
+  },
+  {
+   "owner": "RJEnemy_1",
+   "key": "air_rush",
+   "from": 0.07,
+   "to": 10.07,
+   "median_dist_m": 1382.6,
+   "peak_gain_db": -77.4
+  },
+  {
+   "owner": "RJEnemy_1",
+   "key": "whistle_high",
+   "from": 0.07,
+   "to": 10.07,
+   "median_dist_m": 1382.6,
+   "peak_gain_db": -83.5
+  },
+  {
+   "owner": "RJEnemy_1",
+   "key": "engine_sub",
+   "from": 0.07,
+   "to": 10.07,
+   "median_dist_m": 1382.6,
+   "peak_gain_db": -89.1
+  },
+  {
+   "owner": "RJEnemy_1",
+   "key": "jetbed_original",
+   "from": 0.07,
+   "to": 10.07,
+   "median_dist_m": 1382.6,
+   "peak_gain_db": -99.2
+  },
+  {
+   "owner": "RJEnemy_1",
+   "key": "wind_gusts_high",
+   "from": 0.07,
+   "to": 10.07,
+   "median_dist_m": 1382.6,
+   "peak_gain_db": -96.0
+  },
+  {
+   "owner": "RJEnemy_2",
+   "key": "robot_idle_hum",
+   "from": 0.07,
+   "to": 10.1,
+   "median_dist_m": 37.2,
+   "peak_gain_db": -33.2
+  },
+  {
+   "owner": "RJEnemy_2",
+   "key": "city_street",
+   "from": 0.07,
+   "to": 10.1,
+   "median_dist_m": 37.2,
+   "peak_gain_db": -21.2
+  },
+  {
+   "owner": "RJEnemy_3",
+   "key": "robot_idle_hum",
+   "from": 0.07,
+   "to": 10.07,
+   "median_dist_m": 1503.0,
+   "peak_gain_db": -93.2
+  },
+  {
+   "owner": "RJEnemy_3",
+   "key": "city_street",
+   "from": 0.07,
+   "to": 10.07,
+   "median_dist_m": 1503.0,
+   "peak_gain_db": -81.2
+  },
+  {
+   "owner": "RJEnemy_1",
+   "key": "jet_roar_bright",
+   "from": 0.47,
+   "to": 10.07,
+   "median_dist_m": 1346.5,
+   "peak_gain_db": -74.0
+  },
+  {
+   "owner": "RJEnemy_1",
+   "key": "jet_afterburner",
+   "from": 0.67,
+   "to": 4.97,
+   "median_dist_m": 1756.4,
+   "peak_gain_db": -66.0
+  },
+  {
+   "owner": "RJEnemy_0",
+   "key": "jet_idle",
+   "from": 2.77,
+   "to": 10.07,
+   "median_dist_m": 878.6,
+   "peak_gain_db": -78.2
+  },
+  {
+   "owner": "RJEnemy_2",
+   "key": "walk_servo",
+   "from": 4.27,
+   "to": 5.07,
+   "median_dist_m": 46.5,
+   "peak_gain_db": -26.7
+  },
+  {
+   "owner": "RJEnemy_0",
+   "key": "jet_guns",
+   "from": 6.87,
+   "to": 6.97,
+   "median_dist_m": 797.2,
+   "peak_gain_db": -61.1
+  },
+  {
+   "owner": "RJEnemy_0",
+   "key": "jet_guns",
+   "from": 7.17,
+   "to": 8.07,
+   "median_dist_m": 685.2,
+   "peak_gain_db": -61.1
+  },
+  {
+   "owner": "RJEnemy_0",
+   "key": "jet_guns",
+   "from": 8.37,
+   "to": 9.27,
+   "median_dist_m": 497.8,
+   "peak_gain_db": -61.1
+  },
+  {
+   "owner": "RJEnemy_0",
+   "key": "jet_guns",
+   "from": 9.47,
+   "to": 10.07,
+   "median_dist_m": 353.6,
+   "peak_gain_db": -44.8
+  },
+  {
+   "owner": "RJEnemy_1",
+   "key": "jet_guns",
+   "from": 8.47,
+   "to": 8.67,
+   "median_dist_m": 772.9,
+   "peak_gain_db": -61.1
+  },
+  {
+   "owner": "RJEnemy_1",
+   "key": "jet_guns",
+   "from": 8.87,
+   "to": 9.77,
+   "median_dist_m": 652.8,
+   "peak_gain_db": -61.1
+  },
+  {
+   "owner": "RJEnemy_1",
+   "key": "jet_guns",
+   "from": 9.97,
+   "to": 10.07,
+   "median_dist_m": 542.8,
+   "peak_gain_db": -61.1
+  }
+ ],
+ "event_counts": {
+  "afterburner_ignite": 1,
+  "blaster_deploy": 2,
+  "blaster_fire": 8,
+  "bullet_hit_metal": 20,
+  "crash_land": 1,
+  "flyby": 3,
+  "footstep_hard": 14,
+  "getup_back": 1,
+  "gun_impact": 19,
+  "hit_taken": 12,
+  "hitmarker": 7,
+  "jet_guns_tail": 5,
+  "punch_hit": 4,
+  "punch_whoosh": 4,
+  "wall_hit": 1
+ },
+ "enemy_event_counts": {
+  "afterburner_ignite": 1,
+  "blaster_deploy": 1,
+  "blaster_fire": 4,
+  "bullet_hit_metal": 16,
+  "crash_land": 1,
+  "flyby": 3,
+  "footstep_hard": 2,
+  "getup_back": 1,
+  "gun_impact": 19,
+  "jet_guns_tail": 5,
+  "punch_hit": 1,
+  "punch_whoosh": 1,
+  "wall_hit": 1
+ }
+}

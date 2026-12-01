@@ -1,0 +1,5612 @@
+{
+ "cues": {
+  "footstep_hard": [
+   {
+    "source": "vid:step_1",
+    "variants_src": [
+     "vid:step_1",
+     "vid:step_3",
+     "vid:step_4",
+     "vid:step_5"
+    ],
+    "trim_s": 0,
+    "rate": 1.0,
+    "film_db": -6,
+    "tag": "step (original, 4 rotating)",
+    "window": "F_d2_s1c_4k.mp4 1.146-1.596 s | r2a_s2f.mp4 9.622-9.980 s | seedance25_v10_stride_startframe_720p.mp4 7.922-8.372 s | F_c1_s3f_4k.mp4 0.878-1.320 s",
+    "match": null,
+    "match_db": 0.0,
+    "target_m_max": null,
+    "wav": [
+     "footstep_hard_01_step_v1.wav",
+     "footstep_hard_01_step_v2.wav",
+     "footstep_hard_01_step_v3.wav",
+     "footstep_hard_01_step_v4.wav"
+    ],
+    "delay": -0.005,
+    "gain_db": -6.51,
+    "dur_s": 0.405
+   },
+   {
+    "source": "vid:step_1",
+    "variants_src": [
+     "vid:step_1",
+     "vid:step_3",
+     "vid:step_4",
+     "vid:step_5"
+    ],
+    "trim_s": 0,
+    "rate": 0.8,
+    "film_db": -10,
+    "tag": "step weight (original step at 0.8, low-passed)",
+    "window": "F_d2_s1c_4k.mp4 1.146-1.546 s | r2a_s2f.mp4 9.622-9.980 s | seedance25_v10_stride_startframe_720p.mp4 7.922-8.322 s | F_c1_s3f_4k.mp4 0.878-1.278 s",
+    "match": "footstep_hard/step sub (crackle at 0.8)",
+    "match_db": 1.0,
+    "target_m_max": -29.6,
+    "wav": [
+     "footstep_hard_02_step_weight_v1.wav",
+     "footstep_hard_02_step_weight_v2.wav",
+     "footstep_hard_02_step_weight_v3.wav",
+     "footstep_hard_02_step_weight_v4.wav"
+    ],
+    "delay": -0.005,
+    "gain_db": -14.0,
+    "dur_s": 0.44
+   },
+   {
+    "source": "vid:impact_3",
+    "variants_src": null,
+    "trim_s": 0.3,
+    "rate": 1.0,
+    "film_db": -22,
+    "tag": "ground rattle (original landing debris)",
+    "window": "F_d1_s2c_4k.mp4 4.582-5.032 s",
+    "match": "footstep_hard/ground rattle",
+    "match_db": 0.0,
+    "target_m_max": -34.4,
+    "wav": [
+     "footstep_hard_03_ground_rattle.wav"
+    ],
+    "delay": 0.0,
+    "gain_db": -16.4,
+    "dur_s": 0.45
+   },
+   {
+    "source": "vid:servo_run",
+    "variants_src": [
+     "vid:servo_run",
+     "vid:servo_run",
+     "vid:servo_run",
+     "vid:servo_run"
+    ],
+    "trim_s": 0.0,
+    "rate": 1.0,
+    "film_db": -20,
+    "tag": "body servo (original run whine, +3 frames)",
+    "window": "F_r2b_s3f_4k.mp4 3.020-3.190 s | F_r2b_s3f_4k.mp4 3.190-3.360 s | F_r2b_s3f_4k.mp4 3.360-3.530 s | F_r2b_s3f_4k.mp4 3.530-3.700 s",
+    "match": "footstep_hard/body servo (+3 frames)",
+    "match_db": 2.0,
+    "target_m_max": -45.9,
+    "wav": [
+     "footstep_hard_04_body_servo_v1.wav",
+     "footstep_hard_04_body_servo_v2.wav",
+     "footstep_hard_04_body_servo_v3.wav",
+     "footstep_hard_04_body_servo_v4.wav"
+    ],
+    "delay": 0.125,
+    "gain_db": -29.7,
+    "dur_s": 0.17
+   },
+   {
+    "source": "vid:impact_2",
+    "variants_src": null,
+    "trim_s": 0.55,
+    "rate": 1.0,
+    "film_db": -24,
+    "tag": "armour rattle (original debris, +3 frames)",
+    "window": "F_r2a_s2f_4k.mp4 6.806-7.106 s",
+    "match": "footstep_hard/armour rattle (+3 frames)",
+    "match_db": 0.0,
+    "target_m_max": -38.2,
+    "wav": [
+     "footstep_hard_05_armour_rattle.wav"
+    ],
+    "delay": 0.125,
+    "gain_db": -23.3,
+    "dur_s": 0.3
+   }
+  ],
+  "footstep_soft": [
+   {
+    "source": "vid:step_1",
+    "variants_src": [
+     "vid:step_1",
+     "vid:step_3",
+     "vid:step_4",
+     "vid:step_5"
+    ],
+    "trim_s": 0,
+    "rate": 1.0,
+    "film_db": -7,
+    "tag": "step (original, low-passed 1.6 kHz)",
+    "window": "F_d2_s1c_4k.mp4 1.146-1.596 s | r2a_s2f.mp4 9.622-9.980 s | seedance25_v10_stride_startframe_720p.mp4 7.922-8.372 s | F_c1_s3f_4k.mp4 0.878-1.320 s",
+    "match": null,
+    "match_db": 0.0,
+    "target_m_max": null,
+    "wav": [
+     "footstep_soft_01_step_v1.wav",
+     "footstep_soft_01_step_v2.wav",
+     "footstep_soft_01_step_v3.wav",
+     "footstep_soft_01_step_v4.wav"
+    ],
+    "delay": -0.005,
+    "gain_db": -7.65,
+    "dur_s": 0.405
+   },
+   {
+    "source": "vid:step_1",
+    "variants_src": [
+     "vid:step_1",
+     "vid:step_3",
+     "vid:step_4",
+     "vid:step_5"
+    ],
+    "trim_s": 0,
+    "rate": 0.8,
+    "film_db": -10,
+    "tag": "step weight (original step at 0.8, low-passed)",
+    "window": "F_d2_s1c_4k.mp4 1.146-1.546 s | r2a_s2f.mp4 9.622-9.980 s | seedance25_v10_stride_startframe_720p.mp4 7.922-8.322 s | F_c1_s3f_4k.mp4 0.878-1.278 s",
+    "match": "footstep_hard/step sub (crackle at 0.8)",
+    "match_db": 1.0,
+    "target_m_max": -29.6,
+    "wav": [
+     "footstep_soft_02_step_weight_v1.wav",
+     "footstep_soft_02_step_weight_v2.wav",
+     "footstep_soft_02_step_weight_v3.wav",
+     "footstep_soft_02_step_weight_v4.wav"
+    ],
+    "delay": -0.005,
+    "gain_db": -14.0,
+    "dur_s": 0.44
+   },
+   {
+    "source": "syn:dirt",
+    "variants_src": [
+     "syn:dirt",
+     "syn:dirt",
+     "syn:dirt",
+     "syn:dirt"
+    ],
+    "trim_s": 0,
+    "rate": 1.0,
+    "film_db": -15,
+    "tag": "soil crunch (synthesised)",
+    "window": "syn:dirt",
+    "match": null,
+    "match_db": 0.0,
+    "target_m_max": null,
+    "wav": [
+     "footstep_soft_03_soil_crunch_v1.wav",
+     "footstep_soft_03_soil_crunch_v2.wav",
+     "footstep_soft_03_soil_crunch_v3.wav",
+     "footstep_soft_03_soil_crunch_v4.wav"
+    ],
+    "delay": 0.0,
+    "gain_db": -13.83,
+    "dur_s": 0.317
+   },
+   {
+    "source": "vid:servo_run",
+    "variants_src": [
+     "vid:servo_run",
+     "vid:servo_run",
+     "vid:servo_run",
+     "vid:servo_run"
+    ],
+    "trim_s": 0.0,
+    "rate": 1.0,
+    "film_db": -20,
+    "tag": "body servo (original run whine, +3 frames)",
+    "window": "F_r2b_s3f_4k.mp4 3.020-3.190 s | F_r2b_s3f_4k.mp4 3.190-3.360 s | F_r2b_s3f_4k.mp4 3.360-3.530 s | F_r2b_s3f_4k.mp4 3.530-3.700 s",
+    "match": "footstep_hard/body servo (+3 frames)",
+    "match_db": 2.0,
+    "target_m_max": -45.9,
+    "wav": [
+     "footstep_soft_04_body_servo_v1.wav",
+     "footstep_soft_04_body_servo_v2.wav",
+     "footstep_soft_04_body_servo_v3.wav",
+     "footstep_soft_04_body_servo_v4.wav"
+    ],
+    "delay": 0.125,
+    "gain_db": -29.7,
+    "dur_s": 0.17
+   },
+   {
+    "source": "vid:impact_2",
+    "variants_src": null,
+    "trim_s": 0.55,
+    "rate": 1.0,
+    "film_db": -24,
+    "tag": "armour rattle (original debris, +3 frames)",
+    "window": "F_r2a_s2f_4k.mp4 6.806-7.106 s",
+    "match": "footstep_hard/armour rattle (+3 frames)",
+    "match_db": 0.0,
+    "target_m_max": -38.2,
+    "wav": [
+     "footstep_soft_05_armour_rattle.wav"
+    ],
+    "delay": 0.125,
+    "gain_db": -23.3,
+    "dur_s": 0.3
+   }
+  ],
+  "footstep_snow": [
+   {
+    "source": "vid:step_1",
+    "variants_src": [
+     "vid:step_1",
+     "vid:step_3",
+     "vid:step_4",
+     "vid:step_5"
+    ],
+    "trim_s": 0,
+    "rate": 1.0,
+    "film_db": -9,
+    "tag": "step (original, low-passed 1.1 kHz)",
+    "window": "F_d2_s1c_4k.mp4 1.146-1.596 s | r2a_s2f.mp4 9.622-9.980 s | seedance25_v10_stride_startframe_720p.mp4 7.922-8.372 s | F_c1_s3f_4k.mp4 0.878-1.320 s",
+    "match": null,
+    "match_db": 0.0,
+    "target_m_max": null,
+    "wav": [
+     "footstep_snow_01_step_v1.wav",
+     "footstep_snow_01_step_v2.wav",
+     "footstep_snow_01_step_v3.wav",
+     "footstep_snow_01_step_v4.wav"
+    ],
+    "delay": -0.005,
+    "gain_db": -9.9,
+    "dur_s": 0.405
+   },
+   {
+    "source": "vid:step_1",
+    "variants_src": [
+     "vid:step_1",
+     "vid:step_3",
+     "vid:step_4",
+     "vid:step_5"
+    ],
+    "trim_s": 0,
+    "rate": 0.8,
+    "film_db": -10,
+    "tag": "step weight (original step at 0.8, low-passed)",
+    "window": "F_d2_s1c_4k.mp4 1.146-1.546 s | r2a_s2f.mp4 9.622-9.980 s | seedance25_v10_stride_startframe_720p.mp4 7.922-8.322 s | F_c1_s3f_4k.mp4 0.878-1.278 s",
+    "match": "footstep_hard/step sub (crackle at 0.8)",
+    "match_db": 1.0,
+    "target_m_max": -29.6,
+    "wav": [
+     "footstep_snow_02_step_weight_v1.wav",
+     "footstep_snow_02_step_weight_v2.wav",
+     "footstep_snow_02_step_weight_v3.wav",
+     "footstep_snow_02_step_weight_v4.wav"
+    ],
+    "delay": -0.005,
+    "gain_db": -14.0,
+    "dur_s": 0.44
+   },
+   {
+    "source": "syn:snow",
+    "variants_src": [
+     "syn:snow",
+     "syn:snow",
+     "syn:snow",
+     "syn:snow"
+    ],
+    "trim_s": 0,
+    "rate": 1.0,
+    "film_db": -13,
+    "tag": "snow crunch (synthesised)",
+    "window": "syn:snow",
+    "match": null,
+    "match_db": 0.0,
+    "target_m_max": null,
+    "wav": [
+     "footstep_snow_03_snow_crunch_v1.wav",
+     "footstep_snow_03_snow_crunch_v2.wav",
+     "footstep_snow_03_snow_crunch_v3.wav",
+     "footstep_snow_03_snow_crunch_v4.wav"
+    ],
+    "delay": 0.0,
+    "gain_db": -11.36,
+    "dur_s": 0.414
+   },
+   {
+    "source": "vid:servo_run",
+    "variants_src": [
+     "vid:servo_run",
+     "vid:servo_run",
+     "vid:servo_run",
+     "vid:servo_run"
+    ],
+    "trim_s": 0.0,
+    "rate": 1.0,
+    "film_db": -20,
+    "tag": "body servo (original run whine, +3 frames)",
+    "window": "F_r2b_s3f_4k.mp4 3.020-3.190 s | F_r2b_s3f_4k.mp4 3.190-3.360 s | F_r2b_s3f_4k.mp4 3.360-3.530 s | F_r2b_s3f_4k.mp4 3.530-3.700 s",
+    "match": "footstep_hard/body servo (+3 frames)",
+    "match_db": 2.0,
+    "target_m_max": -45.9,
+    "wav": [
+     "footstep_snow_04_body_servo_v1.wav",
+     "footstep_snow_04_body_servo_v2.wav",
+     "footstep_snow_04_body_servo_v3.wav",
+     "footstep_snow_04_body_servo_v4.wav"
+    ],
+    "delay": 0.125,
+    "gain_db": -29.7,
+    "dur_s": 0.17
+   },
+   {
+    "source": "vid:impact_2",
+    "variants_src": null,
+    "trim_s": 0.55,
+    "rate": 1.0,
+    "film_db": -24,
+    "tag": "armour rattle (original debris, +3 frames)",
+    "window": "F_r2a_s2f_4k.mp4 6.806-7.106 s",
+    "match": "footstep_hard/armour rattle (+3 frames)",
+    "match_db": 0.0,
+    "target_m_max": -38.2,
+    "wav": [
+     "footstep_snow_05_armour_rattle.wav"
+    ],
+    "delay": 0.125,
+    "gain_db": -23.3,
+    "dur_s": 0.3
+   }
+  ],
+  "footstep_water": [
+   {
+    "source": "vid:step_1",
+    "variants_src": [
+     "vid:step_1",
+     "vid:step_3",
+     "vid:step_4",
+     "vid:step_5"
+    ],
+    "trim_s": 0,
+    "rate": 1.0,
+    "film_db": -11,
+    "tag": "step (original, low-passed 700 Hz)",
+    "window": "F_d2_s1c_4k.mp4 1.146-1.596 s | r2a_s2f.mp4 9.622-9.980 s | seedance25_v10_stride_startframe_720p.mp4 7.922-8.372 s | F_c1_s3f_4k.mp4 0.878-1.320 s",
+    "match": null,
+    "match_db": 0.0,
+    "target_m_max": null,
+    "wav": [
+     "footstep_water_01_step_v1.wav",
+     "footstep_water_01_step_v2.wav",
+     "footstep_water_01_step_v3.wav",
+     "footstep_water_01_step_v4.wav"
+    ],
+    "delay": -0.005,
+    "gain_db": -12.34,
+    "dur_s": 0.405
+   },
+   {
+    "source": "syn:water_step",
+    "variants_src": [
+     "syn:water_step",
+     "syn:water_step",
+     "syn:water_step",
+     "syn:water_step"
+    ],
+    "trim_s": 0,
+    "rate": 1.0,
+    "film_db": -9,
+    "tag": "wading splash (synthesised)",
+    "window": "syn:water_step",
+    "match": null,
+    "match_db": 0.0,
+    "target_m_max": null,
+    "wav": [
+     "footstep_water_02_wading_splash_v1.wav",
+     "footstep_water_02_wading_splash_v2.wav",
+     "footstep_water_02_wading_splash_v3.wav",
+     "footstep_water_02_wading_splash_v4.wav"
+    ],
+    "delay": 0.0,
+    "gain_db": -7.85,
+    "dur_s": 0.648
+   },
+   {
+    "source": "vid:servo_run",
+    "variants_src": [
+     "vid:servo_run",
+     "vid:servo_run",
+     "vid:servo_run",
+     "vid:servo_run"
+    ],
+    "trim_s": 0.0,
+    "rate": 1.0,
+    "film_db": -20,
+    "tag": "body servo (original run whine, +3 frames)",
+    "window": "F_r2b_s3f_4k.mp4 3.020-3.190 s | F_r2b_s3f_4k.mp4 3.190-3.360 s | F_r2b_s3f_4k.mp4 3.360-3.530 s | F_r2b_s3f_4k.mp4 3.530-3.700 s",
+    "match": "footstep_hard/body servo (+3 frames)",
+    "match_db": 2.0,
+    "target_m_max": -45.9,
+    "wav": [
+     "footstep_water_03_body_servo_v1.wav",
+     "footstep_water_03_body_servo_v2.wav",
+     "footstep_water_03_body_servo_v3.wav",
+     "footstep_water_03_body_servo_v4.wav"
+    ],
+    "delay": 0.125,
+    "gain_db": -29.7,
+    "dur_s": 0.17
+   },
+   {
+    "source": "vid:impact_2",
+    "variants_src": null,
+    "trim_s": 0.55,
+    "rate": 1.0,
+    "film_db": -24,
+    "tag": "armour rattle (original debris, +3 frames)",
+    "window": "F_r2a_s2f_4k.mp4 6.806-7.106 s",
+    "match": "footstep_hard/armour rattle (+3 frames)",
+    "match_db": 0.0,
+    "target_m_max": -38.2,
+    "wav": [
+     "footstep_water_04_armour_rattle.wav"
+    ],
+    "delay": 0.125,
+    "gain_db": -23.3,
+    "dur_s": 0.3
+   }
+  ],
+  "pushoff_ground": [
+   {
+    "source": "vid:pushoff_1",
+    "variants_src": null,
+    "trim_s": 0,
+    "rate": 1.0,
+    "film_db": -8,
+    "tag": "push-off street (original pushoff_1)",
+    "window": "seedance25_v3_ground_takeoff_720p.mp4 3.326-4.190 s",
+    "match": null,
+    "match_db": 0.0,
+    "target_m_max": null,
+    "wav": [
+     "pushoff_ground_01_push_off_street.wav"
+    ],
+    "delay": -0.0884,
+    "gain_db": -6.29,
+    "dur_s": 0.779
+   },
+   {
+    "source": "vid:lock_5",
+    "variants_src": null,
+    "trim_s": 0,
+    "rate": 1.0,
+    "film_db": -16,
+    "tag": "metal snap (original lock_5, high-passed)",
+    "window": "seedance25_v12_dive_SE_720p.mp4 4.986-5.486 s",
+    "match": "pushoff_ground/push stinger",
+    "match_db": 0.0,
+    "target_m_max": -32.8,
+    "wav": [
+     "pushoff_ground_02_metal_snap.wav"
+    ],
+    "delay": -0.0833,
+    "gain_db": -18.3,
+    "dur_s": 0.5
+   },
+   {
+    "source": "vid:wind_4",
+    "variants_src": null,
+    "trim_s": 0,
+    "rate": 1.0,
+    "film_db": -13,
+    "tag": "push-off whoosh (original dive whoosh, +4 frames)",
+    "window": "seedance25_v2_drone_720p.mp4 3.250-3.900 s",
+    "match": "pushoff_ground/push-off whoosh (+4 frames)",
+    "match_db": 0.0,
+    "target_m_max": -27.4,
+    "wav": [
+     "pushoff_ground_03_push_off_whoosh.wav"
+    ],
+    "delay": 0.1766,
+    "gain_db": -11.5,
+    "dur_s": 0.64
+   }
+  ],
+  "pushoff_roof": [
+   {
+    "source": "vid:pushoff_2",
+    "variants_src": null,
+    "trim_s": 0,
+    "rate": 1.0,
+    "film_db": -6,
+    "tag": "push-off roof (original pushoff_2)",
+    "window": "F_d2_s1c_4k.mp4 1.996-2.896 s",
+    "match": null,
+    "match_db": 0.0,
+    "target_m_max": null,
+    "wav": [
+     "pushoff_roof_01_push_off_roof.wav"
+    ],
+    "delay": -0.0883,
+    "gain_db": -5.35,
+    "dur_s": 0.82
+   },
+   {
+    "source": "vid:lock_5",
+    "variants_src": null,
+    "trim_s": 0,
+    "rate": 1.0,
+    "film_db": -16,
+    "tag": "metal snap (original lock_5, high-passed)",
+    "window": "seedance25_v12_dive_SE_720p.mp4 4.986-5.486 s",
+    "match": "pushoff_roof/push stinger",
+    "match_db": 0.0,
+    "target_m_max": -32.8,
+    "wav": [
+     "pushoff_roof_02_metal_snap.wav"
+    ],
+    "delay": -0.0833,
+    "gain_db": -18.3,
+    "dur_s": 0.5
+   },
+   {
+    "source": "vid:wind_4",
+    "variants_src": null,
+    "trim_s": 0,
+    "rate": 1.0,
+    "film_db": -13,
+    "tag": "push-off whoosh (original dive whoosh, +4 frames)",
+    "window": "seedance25_v2_drone_720p.mp4 3.250-3.900 s",
+    "match": "pushoff_roof/push-off whoosh (+4 frames)",
+    "match_db": 0.0,
+    "target_m_max": -27.4,
+    "wav": [
+     "pushoff_roof_03_push_off_whoosh.wav"
+    ],
+    "delay": 0.1766,
+    "gain_db": -11.5,
+    "dur_s": 0.64
+   }
+  ],
+  "jump": [
+   {
+    "source": "vid:pushoff_3",
+    "variants_src": null,
+    "trim_s": 0,
+    "rate": 1.0,
+    "film_db": -9,
+    "tag": "jump thrust (original pushoff_3)",
+    "window": "F_r3a_s3f_4k.mp4 2.964-3.820 s",
+    "match": null,
+    "match_db": 0.0,
+    "target_m_max": null,
+    "wav": [
+     "jump_01_jump_thrust.wav"
+    ],
+    "delay": -0.005,
+    "gain_db": -8.15,
+    "dur_s": 0.771
+   },
+   {
+    "source": "vid:lock_3",
+    "variants_src": null,
+    "trim_s": 0,
+    "rate": 1.0,
+    "film_db": -17,
+    "tag": "metal snap (original lock_3, high-passed)",
+    "window": "F_r2b_s3f_4k.mp4 5.678-6.008 s",
+    "match": "jump/stinger",
+    "match_db": 0.0,
+    "target_m_max": -36.8,
+    "wav": [
+     "jump_02_metal_snap.wav"
+    ],
+    "delay": -0.005,
+    "gain_db": -15.2,
+    "dur_s": 0.275
+   },
+   {
+    "source": "vid:wind_4",
+    "variants_src": null,
+    "trim_s": 0,
+    "rate": 1.0,
+    "film_db": -17,
+    "tag": "whoosh (original dive whoosh, +4 frames)",
+    "window": "seedance25_v2_drone_720p.mp4 3.250-3.900 s",
+    "match": "jump/whoosh (+4 frames)",
+    "match_db": 0.0,
+    "target_m_max": -33.4,
+    "wav": [
+     "jump_03_whoosh.wav"
+    ],
+    "delay": 0.1766,
+    "gain_db": -17.5,
+    "dur_s": 0.64
+   }
+  ],
+  "ack_fold": [
+   {
+    "source": "vid:lock_5",
+    "variants_src": null,
+    "trim_s": 0,
+    "rate": 1.0,
+    "film_db": 6,
+    "tag": "servo tick (original lock_5 first hit, high-passed)",
+    "window": "seedance25_v12_dive_SE_720p.mp4 4.986-5.146 s",
+    "match": null,
+    "match_db": 0.0,
+    "target_m_max": null,
+    "wav": [
+     "ack_fold_01_servo_tick.wav"
+    ],
+    "delay": 0.0,
+    "gain_db": -10.26,
+    "dur_s": 0.16
+   },
+   {
+    "source": "vid:servo_run",
+    "variants_src": null,
+    "trim_s": 0.1,
+    "rate": [
+     1.0,
+     1.2
+    ],
+    "film_db": -16,
+    "tag": "servo whir up (original run whine)",
+    "window": "F_r2b_s3f_4k.mp4 3.120-3.432 s",
+    "match": "ack_fold/servo whir up",
+    "match_db": 0.0,
+    "target_m_max": -35.9,
+    "wav": [
+     "ack_fold_02_servo_whir_up.wav"
+    ],
+    "delay": 0.01,
+    "gain_db": -23.1,
+    "dur_s": 0.26
+   }
+  ],
+  "fold_ground": [
+   {
+    "source": "vid:transform_2",
+    "variants_src": null,
+    "trim_s": 0,
+    "rate": 1.0,
+    "film_db": 1,
+    "tag": "fold while running (original transform_2, clarity)",
+    "window": "d1_s3c.mp4 2.268-3.280 s",
+    "match": "fold_ground/fold while running (original transform_2)",
+    "match_db": 2.0,
+    "target_m_max": -16.6,
+    "wav": [
+     "fold_ground_01_fold_while_running.wav"
+    ],
+    "delay": -0.0417,
+    "gain_db": -5.9,
+    "dur_s": 1.011
+   },
+   {
+    "source": "vid:transform_6",
+    "variants_src": null,
+    "trim_s": 0,
+    "rate": 1.0,
+    "film_db": -6,
+    "tag": "fold body that builds (original transform_6, the street fold)",
+    "window": "F_r3a_s3f_4k.mp4 3.828-4.988 s",
+    "match": "fold_ground/fold while running (original transform_2)",
+    "match_db": -4.0,
+    "target_m_max": -22.6,
+    "wav": [
+     "fold_ground_02_fold_body_that_builds.wav"
+    ],
+    "delay": -0.0467,
+    "gain_db": -8.3,
+    "dur_s": 1.079
+   },
+   {
+    "source": "vid:transform_4",
+    "variants_src": null,
+    "trim_s": 0,
+    "rate": 1.0,
+    "film_db": -8,
+    "tag": "ka-chunk-chunk detail (original transform_4, high-passed, +1 frame)",
+    "window": "seedance25_v10_stride_startframe_720p.mp4 5.038-5.688 s",
+    "match": "fold_ground/fold while running (original transform_2)",
+    "match_db": -5.0,
+    "target_m_max": -23.6,
+    "wav": [
+     "fold_ground_03_ka_chunk_chunk_detail.wav"
+    ],
+    "delay": 0.0417,
+    "gain_db": -5.8,
+    "dur_s": 0.65
+   }
+  ],
+  "fold_air": [
+   {
+    "source": "vid:transform_5",
+    "variants_src": null,
+    "trim_s": 0,
+    "rate": 1.0,
+    "film_db": 4,
+    "tag": "fold in the air (original transform_5, clarity)",
+    "window": "seedance25_v2_drone_720p.mp4 4.630-5.280 s",
+    "match": "fold_air/fold in the air (original transform_5)",
+    "match_db": 2.0,
+    "target_m_max": -17.1,
+    "wav": [
+     "fold_air_01_fold_in_the_air.wav"
+    ],
+    "delay": -0.0467,
+    "gain_db": -3.0,
+    "dur_s": 0.65
+   },
+   {
+    "source": "vid:transform_3",
+    "variants_src": null,
+    "trim_s": 0,
+    "rate": 1.0,
+    "film_db": -6,
+    "tag": "heavy fold body (original transform_3)",
+    "window": "seedance25_v10_stride_startframe_720p.mp4 3.702-4.690 s",
+    "match": "fold_air/fold in the air (original transform_5)",
+    "match_db": -4.0,
+    "target_m_max": -23.1,
+    "wav": [
+     "fold_air_02_heavy_fold_body.wav"
+    ],
+    "delay": -0.0467,
+    "gain_db": -8.9,
+    "dur_s": 0.908
+   },
+   {
+    "source": "vid:transform_4",
+    "variants_src": null,
+    "trim_s": 0,
+    "rate": 1.0,
+    "film_db": -8,
+    "tag": "ka-chunk-chunk detail (original transform_4, high-passed, +1 frame)",
+    "window": "seedance25_v10_stride_startframe_720p.mp4 5.038-5.688 s",
+    "match": "fold_air/fold in the air (original transform_5)",
+    "match_db": -5.0,
+    "target_m_max": -24.1,
+    "wav": [
+     "fold_air_03_ka_chunk_chunk_detail.wav"
+    ],
+    "delay": 0.0417,
+    "gain_db": -6.3,
+    "dur_s": 0.65
+   }
+  ],
+  "lock_ground": [
+   {
+    "source": "vid:lock_3",
+    "variants_src": null,
+    "trim_s": 0,
+    "rate": 1.0,
+    "film_db": -4,
+    "tag": "parts lock (original lock_3, clarity)",
+    "window": "F_r2b_s3f_4k.mp4 5.678-6.010 s",
+    "match": "lock_ground/parts lock (original lock_3)",
+    "match_db": 2.0,
+    "target_m_max": -25.1,
+    "wav": [
+     "lock_ground_01_parts_lock.wav"
+    ],
+    "delay": -0.005,
+    "gain_db": -7.2,
+    "dur_s": 0.292
+   },
+   {
+    "source": "vid:lock_5",
+    "variants_src": null,
+    "trim_s": 0,
+    "rate": 1.0,
+    "film_db": -17,
+    "tag": "metal ring (original lock_5, high-passed)",
+    "window": "seedance25_v12_dive_SE_720p.mp4 4.986-5.486 s",
+    "match": "lock_ground/stinger (metal on top)",
+    "match_db": 0.0,
+    "target_m_max": -37.1,
+    "wav": [
+     "lock_ground_02_metal_ring.wav"
+    ],
+    "delay": 0.0,
+    "gain_db": -23.3,
+    "dur_s": 0.5
+   }
+  ],
+  "lock_air": [
+   {
+    "source": "vid:lock_1",
+    "variants_src": null,
+    "trim_s": 0,
+    "rate": 1.0,
+    "film_db": -4,
+    "tag": "parts lock (original lock_1, clarity)",
+    "window": "F_d2_s1c_4k.mp4 6.596-7.200 s",
+    "match": "lock_air/parts lock (original lock_1)",
+    "match_db": 2.0,
+    "target_m_max": -25.4,
+    "wav": [
+     "lock_air_01_parts_lock.wav"
+    ],
+    "delay": -0.005,
+    "gain_db": -7.7,
+    "dur_s": 0.502
+   },
+   {
+    "source": "vid:lock_5",
+    "variants_src": null,
+    "trim_s": 0,
+    "rate": 1.0,
+    "film_db": -17,
+    "tag": "metal ring (original lock_5, high-passed)",
+    "window": "seedance25_v12_dive_SE_720p.mp4 4.986-5.486 s",
+    "match": "lock_air/stinger (metal on top)",
+    "match_db": 0.0,
+    "target_m_max": -37.4,
+    "wav": [
+     "lock_air_02_metal_ring.wav"
+    ],
+    "delay": 0.0,
+    "gain_db": -22.6,
+    "dur_s": 0.5
+   }
+  ],
+  "ignite_air": [
+   {
+    "source": "vid:ignition_1",
+    "variants_src": null,
+    "trim_s": 0,
+    "rate": 1.0,
+    "film_db": -6.5,
+    "tag": "ignition (original ignition_1)",
+    "window": "F_d2_s1c_4k.mp4 7.154-9.554 s",
+    "match": null,
+    "match_db": 0.0,
+    "target_m_max": null,
+    "wav": [
+     "ignite_air_01_ignition.wav"
+    ],
+    "delay": -0.005,
+    "gain_db": -4.95,
+    "dur_s": 2.315
+   },
+   {
+    "source": "vid:ignition_1",
+    "variants_src": null,
+    "trim_s": 0,
+    "rate": 0.8,
+    "film_db": -7.5,
+    "tag": "sub boom (original ignition_1 at 0.8, low-passed)",
+    "window": "F_d2_s1c_4k.mp4 7.154-7.794 s",
+    "match": "ignite_air/sub boom",
+    "match_db": 0.0,
+    "target_m_max": -25.0,
+    "wav": [
+     "ignite_air_02_sub_boom.wav"
+    ],
+    "delay": -0.005,
+    "gain_db": -12.5,
+    "dur_s": 0.685
+   },
+   {
+    "source": "vid:climb_2",
+    "variants_src": null,
+    "trim_s": 0,
+    "rate": 1.0,
+    "film_db": -9,
+    "tag": "roar under (original climb-away, +0.25 s)",
+    "window": "F_c1_s3f_4k.mp4 6.900-9.500 s",
+    "match": "ignite_air/roar under",
+    "match_db": 0.0,
+    "target_m_max": -29.9,
+    "wav": [
+     "ignite_air_03_roar_under.wav"
+    ],
+    "delay": 0.25,
+    "gain_db": -15.1,
+    "dur_s": 2.6
+   },
+   {
+    "source": "gen:el_cruise_b.flac",
+    "variants_src": null,
+    "trim_s": 6.0,
+    "rate": 1.0,
+    "film_db": -7,
+    "tag": "turbine (generated cruise loop)",
+    "window": "el_cruise_b.flac (generated) from 6.00 s",
+    "match": "ignite_air/turbine",
+    "match_db": 0.0,
+    "target_m_max": -27.5,
+    "wav": [
+     "ignite_air_04_turbine.wav"
+    ],
+    "delay": 0.0,
+    "gain_db": -13.6,
+    "dur_s": 2.5
+   },
+   {
+    "source": "gen:el_idle_a.flac",
+    "variants_src": null,
+    "trim_s": 2.0,
+    "rate": [
+     0.7,
+     1.0
+    ],
+    "film_db": -11,
+    "tag": "spool-up whistle (generated idle whine, 8 frames early)",
+    "window": "el_idle_a.flac (generated) from 2.00 s",
+    "match": "ignite_air/spool-up whistle (8 frames early)",
+    "match_db": 0.0,
+    "target_m_max": -33.8,
+    "wav": [
+     "ignite_air_05_spool_up_whistle.wav"
+    ],
+    "delay": -0.3333,
+    "gain_db": -22.1,
+    "dur_s": 0.6
+   }
+  ],
+  "ignite_ground": [
+   {
+    "source": "vid:ignition_4",
+    "variants_src": null,
+    "trim_s": 0,
+    "rate": 1.0,
+    "film_db": -6.5,
+    "tag": "ignition (original ignition_4)",
+    "window": "F_r3a_s3f_4k.mp4 6.208-8.608 s",
+    "match": null,
+    "match_db": 0.0,
+    "target_m_max": null,
+    "wav": [
+     "ignite_ground_01_ignition.wav"
+    ],
+    "delay": -0.005,
+    "gain_db": -5.02,
+    "dur_s": 2.32
+   },
+   {
+    "source": "vid:ignition_4",
+    "variants_src": null,
+    "trim_s": 0,
+    "rate": 0.8,
+    "film_db": -7.5,
+    "tag": "sub boom (original ignition_4 at 0.8, low-passed)",
+    "window": "F_r3a_s3f_4k.mp4 6.208-6.848 s",
+    "match": "ignite_ground/sub boom",
+    "match_db": 0.0,
+    "target_m_max": -25.0,
+    "wav": [
+     "ignite_ground_02_sub_boom.wav"
+    ],
+    "delay": -0.005,
+    "gain_db": -10.8,
+    "dur_s": 0.69
+   },
+   {
+    "source": "vid:climb_1",
+    "variants_src": null,
+    "trim_s": 0,
+    "rate": 1.0,
+    "film_db": -9,
+    "tag": "roar under (original climb-away, +0.25 s)",
+    "window": "seedance25_v9_takeoff_startframe_720p.mp4 6.800-9.400 s",
+    "match": "ignite_ground/roar under",
+    "match_db": 0.0,
+    "target_m_max": -29.9,
+    "wav": [
+     "ignite_ground_03_roar_under.wav"
+    ],
+    "delay": 0.25,
+    "gain_db": -16.3,
+    "dur_s": 2.6
+   },
+   {
+    "source": "gen:el_cruise_b.flac",
+    "variants_src": null,
+    "trim_s": 6.0,
+    "rate": 1.0,
+    "film_db": -7,
+    "tag": "turbine (generated cruise loop)",
+    "window": "el_cruise_b.flac (generated) from 6.00 s",
+    "match": "ignite_ground/turbine",
+    "match_db": 0.0,
+    "target_m_max": -27.5,
+    "wav": [
+     "ignite_ground_04_turbine.wav"
+    ],
+    "delay": 0.0,
+    "gain_db": -13.6,
+    "dur_s": 2.5
+   },
+   {
+    "source": "gen:el_idle_a.flac",
+    "variants_src": null,
+    "trim_s": 2.0,
+    "rate": [
+     0.7,
+     1.0
+    ],
+    "film_db": -11,
+    "tag": "spool-up whistle (generated idle whine, 8 frames early)",
+    "window": "el_idle_a.flac (generated) from 2.00 s",
+    "match": "ignite_ground/spool-up whistle (8 frames early)",
+    "match_db": 0.0,
+    "target_m_max": -33.8,
+    "wav": [
+     "ignite_ground_05_spool_up_whistle.wav"
+    ],
+    "delay": -0.3333,
+    "gain_db": -22.1,
+    "dur_s": 0.6
+   }
+  ],
+  "ack_unfold": [
+   {
+    "source": "vid:lock_2",
+    "variants_src": null,
+    "trim_s": 0,
+    "rate": 1.0,
+    "film_db": 9,
+    "tag": "hydraulic tick (original lock_2 first hit, high-passed)",
+    "window": "seedance25_v3_ground_takeoff_720p.mp4 4.956-5.136 s",
+    "match": null,
+    "match_db": 0.0,
+    "target_m_max": null,
+    "wav": [
+     "ack_unfold_01_hydraulic_tick.wav"
+    ],
+    "delay": -0.005,
+    "gain_db": -3.69,
+    "dur_s": 0.125
+   },
+   {
+    "source": "vid:servo_dive",
+    "variants_src": null,
+    "trim_s": 0.2,
+    "rate": [
+     1.1,
+     0.9
+    ],
+    "film_db": -16,
+    "tag": "servo whir down (original dive whine)",
+    "window": "seedance25_v8_dive_startframe_720p.mp4 1.300-1.586 s",
+    "match": "ack_unfold/servo whir down",
+    "match_db": 0.0,
+    "target_m_max": -35.0,
+    "wav": [
+     "ack_unfold_02_servo_whir_down.wav"
+    ],
+    "delay": 0.01,
+    "gain_db": -17.9,
+    "dur_s": 0.26
+   }
+  ],
+  "airbrake": [
+   {
+    "source": "gen:el_cruise_b.flac",
+    "variants_src": null,
+    "trim_s": 9.0,
+    "rate": [
+     1.0,
+     0.75
+    ],
+    "film_db": -12,
+    "tag": "engine spool-down to idle (generated cruise loop)",
+    "window": "el_cruise_b.flac (generated) from 9.00 s",
+    "match": "airbrake/engine spool-down to idle",
+    "match_db": 0.0,
+    "target_m_max": -26.5,
+    "wav": [
+     "airbrake_01_engine_spool_down_to_idle.wav"
+    ],
+    "delay": 0.0,
+    "gain_db": -12.9,
+    "dur_s": 1.0
+   },
+   {
+    "source": "vid:wind_4",
+    "variants_src": null,
+    "trim_s": 0,
+    "rate": 1.0,
+    "film_db": -16,
+    "tag": "air on the flaps (original dive whoosh, +4 frames)",
+    "window": "seedance25_v2_drone_720p.mp4 3.250-3.900 s",
+    "match": "airbrake/air on the flaps (+4 frames)",
+    "match_db": 0.0,
+    "target_m_max": -30.1,
+    "wav": [
+     "airbrake_02_air_on_the_flaps.wav"
+    ],
+    "delay": 0.1667,
+    "gain_db": -14.0,
+    "dur_s": 0.65
+   },
+   {
+    "source": "vid:wind_2",
+    "variants_src": null,
+    "trim_s": 0,
+    "rate": 1.0,
+    "film_db": -10,
+    "tag": "air-brake roar (original wind_2)",
+    "window": "seedance25_v12_dive_SE_720p.mp4 2.200-3.800 s",
+    "match": "airbrake/air-brake roar (gusts)",
+    "match_db": 0.0,
+    "target_m_max": -35.3,
+    "wav": [
+     "airbrake_03_air_brake_roar.wav"
+    ],
+    "delay": 0.0,
+    "gain_db": -20.9,
+    "dur_s": 1.6
+   },
+   {
+    "source": "vid:wind_1",
+    "variants_src": null,
+    "trim_s": 0,
+    "rate": 1.0,
+    "film_db": -2,
+    "tag": "air rush (original wind_1)",
+    "window": "r2b_s1f.mp4 2.750-4.150 s",
+    "match": null,
+    "match_db": 0.0,
+    "target_m_max": null,
+    "wav": [
+     "airbrake_04_air_rush.wav"
+    ],
+    "delay": 0.05,
+    "gain_db": -10.63,
+    "dur_s": 1.4
+   }
+  ],
+  "unfold": [
+   {
+    "source": "vid:transform_1",
+    "variants_src": null,
+    "trim_s": 0,
+    "rate": 1.0,
+    "film_db": 1,
+    "tag": "unfold (original transform_1, clarity)",
+    "window": "seedance25_v14_stride_SE_720p.mp4 1.352-2.400 s",
+    "match": "unfold/unfold (original transform_1)",
+    "match_db": 2.0,
+    "target_m_max": -15.8,
+    "wav": [
+     "unfold_01_unfold.wav"
+    ],
+    "delay": -0.0467,
+    "gain_db": -3.8,
+    "dur_s": 0.965
+   },
+   {
+    "source": "vid:transform_7",
+    "variants_src": null,
+    "trim_s": 0,
+    "rate": 1.0,
+    "film_db": -6,
+    "tag": "whoosh-clank body (original transform_7)",
+    "window": "d1_s2c.mp4 2.296-3.376 s",
+    "match": "unfold/unfold (original transform_1)",
+    "match_db": -4.0,
+    "target_m_max": -21.8,
+    "wav": [
+     "unfold_02_whoosh_clank_body.wav"
+    ],
+    "delay": -0.0467,
+    "gain_db": -10.2,
+    "dur_s": 1.005
+   },
+   {
+    "source": "vid:transform_3",
+    "variants_src": null,
+    "trim_s": 0,
+    "rate": 1.0,
+    "film_db": -9,
+    "tag": "mechanical plateau (original transform_3, high-passed, +1 frame)",
+    "window": "seedance25_v10_stride_startframe_720p.mp4 3.702-4.690 s",
+    "match": "unfold/unfold (original transform_1)",
+    "match_db": -6.0,
+    "target_m_max": -23.8,
+    "wav": [
+     "unfold_03_mechanical_plateau.wav"
+    ],
+    "delay": 0.0367,
+    "gain_db": -6.6,
+    "dur_s": 0.913
+   },
+   {
+    "source": "vid:lock_5",
+    "variants_src": null,
+    "trim_s": 0.38,
+    "rate": 1.0,
+    "film_db": -12,
+    "tag": "tuck clank (original lock_5 second hit, +13 frames)",
+    "window": "seedance25_v12_dive_SE_720p.mp4 5.366-5.566 s",
+    "match": "unfold/tuck servo (+13 frames)",
+    "match_db": 3.0,
+    "target_m_max": -38.4,
+    "wav": [
+     "unfold_04_tuck_clank.wav"
+    ],
+    "delay": 0.5417,
+    "gain_db": -23.3,
+    "dur_s": 0.2
+   }
+  ],
+  "unfold_lock": [
+   {
+    "source": "vid:lock_4",
+    "variants_src": null,
+    "trim_s": 0,
+    "rate": 1.0,
+    "film_db": -4,
+    "tag": "settle lock (original lock_4, clarity)",
+    "window": "F_d1_s3c_4k.mp4 4.936-5.380 s",
+    "match": "unfold_lock/settle lock (original lock_4)",
+    "match_db": 2.0,
+    "target_m_max": -26.4,
+    "wav": [
+     "unfold_lock_01_settle_lock.wav"
+    ],
+    "delay": -0.005,
+    "gain_db": -9.7,
+    "dur_s": 0.436
+   },
+   {
+    "source": "vid:lock_2",
+    "variants_src": null,
+    "trim_s": 0,
+    "rate": 1.0,
+    "film_db": -17,
+    "tag": "metal ring (original lock_2, high-passed)",
+    "window": "seedance25_v3_ground_takeoff_720p.mp4 4.956-5.556 s",
+    "match": "unfold_lock/stinger (metal on top)",
+    "match_db": 0.0,
+    "target_m_max": -37.4,
+    "wav": [
+     "unfold_lock_02_metal_ring.wav"
+    ],
+    "delay": -0.005,
+    "gain_db": -17.0,
+    "dur_s": 0.535
+   },
+   {
+    "source": "vid:servo_run",
+    "variants_src": null,
+    "trim_s": 0.3,
+    "rate": 1.0,
+    "film_db": -18,
+    "tag": "reach servo (original run whine)",
+    "window": "F_r2b_s3f_4k.mp4 3.320-3.620 s",
+    "match": "unfold_lock/reach servo",
+    "match_db": 0.0,
+    "target_m_max": -41.6,
+    "wav": [
+     "unfold_lock_03_reach_servo.wav"
+    ],
+    "delay": 0.0,
+    "gain_db": -27.7,
+    "dur_s": 0.3
+   }
+  ],
+  "engine_cut": [
+   {
+    "source": "gen:el_cruise_b.flac",
+    "variants_src": null,
+    "trim_s": 9.0,
+    "rate": [
+     1.0,
+     0.6
+    ],
+    "film_db": -10,
+    "tag": "engine spool-down (generated cruise loop, 1.0 -> 0.6)",
+    "window": "el_cruise_b.flac (generated) from 9.00 s",
+    "match": "engine_cut/engine spool-down (1.0 -> 0.6)",
+    "match_db": 0.0,
+    "target_m_max": -24.6,
+    "wav": [
+     "engine_cut_01_engine_spool_down.wav"
+    ],
+    "delay": -0.0417,
+    "gain_db": -10.0,
+    "dur_s": 0.6
+   }
+  ],
+  "landing": [
+   {
+    "source": "mix:landing",
+    "variants_src": null,
+    "trim_s": 0.0,
+    "rate": 1.0,
+    "film_db": 0.0,
+    "tag": "landing stack, glued (impact_1 + impact_3 + impact_2 sub/debris + push-off settle, all original)",
+    "window": "stack: F_c1_s2f_4k.mp4 5.210-5.840 s; F_d1_s2c_4k.mp4 4.282-5.440 s; F_r2a_s2f_4k.mp4 6.256-7.376 s; F_c1_s2f_4k.mp4 5.210-5.840 s; F_r2a_s2f_4k.mp4 6.256-7.656 s; F_d2_s1c_4k.mp4 2.346-3.246 s",
+    "match": null,
+    "match_db": 0.0,
+    "target_m_max": -13.6,
+    "wav": [
+     "landing_01_landing_stack_glued.wav"
+    ],
+    "delay": -0.005,
+    "gain_db": -3.5,
+    "dur_s": 1.314
+   }
+  ],
+  "landing_heavy": [
+   {
+    "source": "mix:landing_heavy",
+    "variants_src": null,
+    "trim_s": 0.0,
+    "rate": 1.0,
+    "film_db": 0.0,
+    "tag": "heavy stack, glued (landing stack + impact_2, deeper sub, long settle, all original)",
+    "window": "stack: F_c1_s2f_4k.mp4 5.210-5.840 s; F_d1_s2c_4k.mp4 4.282-5.440 s; F_r2a_s2f_4k.mp4 6.256-7.376 s; F_c1_s2f_4k.mp4 5.210-5.840 s; F_r2a_s2f_4k.mp4 6.256-7.656 s; F_d2_s1c_4k.mp4 2.346-3.246 s; F_r2a_s2f_4k.mp4 6.256-7.816 s; F_d1_s2c_4k.mp4 4.282-5.002 s; F_r2a_s2f_4k.mp4 6.756-7.756 s",
+    "match": null,
+    "match_db": 0.0,
+    "target_m_max": -10.5,
+    "wav": [
+     "landing_heavy_01_heavy_stack_glued.wav"
+    ],
+    "delay": -0.005,
+    "gain_db": -2.1,
+    "dur_s": 1.588
+   }
+  ],
+  "landing_light": [
+   {
+    "source": "vid:step_2",
+    "variants_src": null,
+    "trim_s": 0,
+    "rate": 1.0,
+    "film_db": -5,
+    "tag": "heavy plant (original step_2)",
+    "window": "d1_s1c.mp4 1.020-1.770 s",
+    "match": null,
+    "match_db": 0.0,
+    "target_m_max": null,
+    "wav": [
+     "landing_light_01_heavy_plant.wav"
+    ],
+    "delay": -0.005,
+    "gain_db": -7.81,
+    "dur_s": 0.69
+   },
+   {
+    "source": "vid:impact_5",
+    "variants_src": null,
+    "trim_s": 0,
+    "rate": 1.0,
+    "film_db": -12,
+    "tag": "light impact (original impact_5)",
+    "window": "seedance25_v5_landing_stride_720p.mp4 4.618-5.328 s",
+    "match": null,
+    "match_db": 0.0,
+    "target_m_max": null,
+    "wav": [
+     "landing_light_02_light_impact.wav"
+    ],
+    "delay": -0.005,
+    "gain_db": -9.65,
+    "dur_s": 0.635
+   },
+   {
+    "source": "vid:impact_5",
+    "variants_src": null,
+    "trim_s": 0,
+    "rate": 0.8,
+    "film_db": -12,
+    "tag": "sub (original impact_5 at 0.8, low-passed)",
+    "window": "seedance25_v5_landing_stride_720p.mp4 4.618-5.098 s",
+    "match": "landing_light/sub (crackle at 0.8)",
+    "match_db": 0.0,
+    "target_m_max": -30.5,
+    "wav": [
+     "landing_light_03_sub.wav"
+    ],
+    "delay": -0.005,
+    "gain_db": -17.2,
+    "dur_s": 0.5
+   }
+  ],
+  "splash": [
+   {
+    "source": "syn:splash",
+    "variants_src": [
+     "syn:splash"
+    ],
+    "trim_s": 0,
+    "rate": 1.0,
+    "film_db": -4,
+    "tag": "water splash (synthesised)",
+    "window": "syn:splash",
+    "match": null,
+    "match_db": 0.0,
+    "target_m_max": null,
+    "wav": [
+     "splash_01_water_splash.wav"
+    ],
+    "delay": -0.005,
+    "gain_db": -3.0,
+    "dur_s": 2.078
+   },
+   {
+    "source": "vid:impact_1",
+    "variants_src": null,
+    "trim_s": 0,
+    "rate": 1.0,
+    "film_db": -6,
+    "tag": "impact under water (original impact_1, low-passed)",
+    "window": "F_c1_s2f_4k.mp4 5.210-5.840 s",
+    "match": null,
+    "match_db": 0.0,
+    "target_m_max": null,
+    "wav": [
+     "splash_02_impact_under_water.wav"
+    ],
+    "delay": -0.005,
+    "gain_db": -6.65,
+    "dur_s": 0.54
+   },
+   {
+    "source": "vid:wind_4",
+    "variants_src": null,
+    "trim_s": 0,
+    "rate": 1.0,
+    "film_db": -16,
+    "tag": "spray whoosh (original dive whoosh)",
+    "window": "seedance25_v2_drone_720p.mp4 3.250-3.900 s",
+    "match": "splash/spray whoosh",
+    "match_db": 0.0,
+    "target_m_max": -30.9,
+    "wav": [
+     "splash_03_spray_whoosh.wav"
+    ],
+    "delay": 0.0933,
+    "gain_db": -15.0,
+    "dur_s": 0.64
+   }
+  ],
+  "roll": [
+   {
+    "source": "vid:roll_1",
+    "variants_src": [
+     "vid:roll_1",
+     "vid:roll_3",
+     "vid:roll_4",
+     "vid:roll_2"
+    ],
+    "trim_s": 0,
+    "rate": 1.0,
+    "film_db": -4,
+    "tag": "roll tumble (original roll_1 / roll_3 / roll_4 / roll_2, one per roll of a chain)",
+    "window": "F_d1_s2c_4k.mp4 5.700-7.200 s | F_r2a_s2f_4k.mp4 8.250-9.150 s | ref_jumproll.mp4 6.260-7.920 s | F_c1_s2f_4k.mp4 5.820-7.000 s",
+    "match": null,
+    "match_db": 0.0,
+    "target_m_max": null,
+    "wav": [
+     "roll_01_roll_tumble_v1.wav",
+     "roll_01_roll_tumble_v2.wav",
+     "roll_01_roll_tumble_v3.wav",
+     "roll_01_roll_tumble_v4.wav"
+    ],
+    "delay": 0.245,
+    "gain_db": -1.94,
+    "dur_s": 1.625
+   },
+   {
+    "source": "vid:scrape_slide",
+    "variants_src": null,
+    "trim_s": 0,
+    "rate": 1.0,
+    "film_db": -12,
+    "tag": "roll scrape (original landing slide, gated to contacts)",
+    "window": "seedance25_v11_roll_startframe_720p.mp4 3.900-4.800 s",
+    "match": "roll/roll scrape (gated to contacts)",
+    "match_db": 2.0,
+    "target_m_max": -33.3,
+    "wav": [
+     "roll_02_roll_scrape.wav"
+    ],
+    "delay": 0.25,
+    "gain_db": -18.2,
+    "dur_s": 0.9
+   },
+   {
+    "source": "vid:roll_3",
+    "variants_src": null,
+    "trim_s": 0.25,
+    "rate": 1.0,
+    "film_db": -10,
+    "tag": "spark drag (original roll_3 sparks, gated to contacts)",
+    "window": "F_r2a_s2f_4k.mp4 8.500-9.150 s",
+    "match": "roll/roll drag (gated to contacts)",
+    "match_db": -2.0,
+    "target_m_max": -26.8,
+    "wav": [
+     "roll_03_spark_drag.wav"
+    ],
+    "delay": 0.2917,
+    "gain_db": -9.6,
+    "dur_s": 0.65
+   },
+   {
+    "source": "vid:impact_5",
+    "variants_src": null,
+    "trim_s": 0,
+    "rate": 1.0,
+    "film_db": -10,
+    "tag": "shoulder hit (original impact_5, low-passed, peak on contact)",
+    "window": "seedance25_v5_landing_stride_720p.mp4 4.618-5.318 s",
+    "match": "roll/shoulder hit (peak on contact)",
+    "match_db": 0.0,
+    "target_m_max": -27.4,
+    "wav": [
+     "roll_04_shoulder_hit.wav"
+    ],
+    "delay": 0.3383,
+    "gain_db": -14.5,
+    "dur_s": 0.62
+   },
+   {
+    "source": "vid:impact_3",
+    "variants_src": null,
+    "trim_s": 0.25,
+    "rate": 1.0,
+    "film_db": -15,
+    "tag": "shoulder debris (original impact_3 tail)",
+    "window": "F_d1_s2c_4k.mp4 4.532-5.332 s",
+    "match": "roll/shoulder debris",
+    "match_db": 0.0,
+    "target_m_max": -21.8,
+    "wav": [
+     "roll_05_shoulder_debris.wav"
+    ],
+    "delay": 0.5833,
+    "gain_db": -4.7,
+    "dur_s": 0.8
+   },
+   {
+    "source": "vid:step_3",
+    "variants_src": null,
+    "trim_s": 0,
+    "rate": 1.0,
+    "film_db": -14,
+    "tag": "hand down (original step_3)",
+    "window": "r2a_s2f.mp4 9.622-9.980 s",
+    "match": "roll/hand down",
+    "match_db": 0.0,
+    "target_m_max": -33.8,
+    "wav": [
+     "roll_06_hand_down.wav"
+    ],
+    "delay": 0.3283,
+    "gain_db": -18.2,
+    "dur_s": 0.303
+   },
+   {
+    "source": "vid:scrape_slide",
+    "variants_src": null,
+    "trim_s": 0.45,
+    "rate": 1.0,
+    "film_db": -11,
+    "tag": "hand scrape (original landing slide)",
+    "window": "seedance25_v11_roll_startframe_720p.mp4 4.350-4.650 s",
+    "match": "roll/hand scrape",
+    "match_db": 0.0,
+    "target_m_max": -37.4,
+    "wav": [
+     "roll_07_hand_scrape.wav"
+    ],
+    "delay": 0.3333,
+    "gain_db": -21.6,
+    "dur_s": 0.3
+   }
+  ],
+  "roll_repeat": [
+   {
+    "source": "vid:roll_1",
+    "variants_src": [
+     "vid:roll_1",
+     "vid:roll_3",
+     "vid:roll_4",
+     "vid:roll_2"
+    ],
+    "trim_s": 0,
+    "rate": 1.0,
+    "film_db": -5.0,
+    "tag": "roll tumble, short (first 0.36 s of original roll_1 / roll_3 / roll_4 / roll_2, one per repeat)",
+    "window": "F_d1_s2c_4k.mp4 5.700-6.060 s | F_r2a_s2f_4k.mp4 8.250-8.610 s | ref_jumproll.mp4 6.260-6.620 s | F_c1_s2f_4k.mp4 5.820-6.180 s",
+    "match": null,
+    "match_db": 0.0,
+    "target_m_max": null,
+    "wav": [
+     "roll_repeat_01_roll_tumble_short_v1.wav",
+     "roll_repeat_01_roll_tumble_short_v2.wav",
+     "roll_repeat_01_roll_tumble_short_v3.wav",
+     "roll_repeat_01_roll_tumble_short_v4.wav"
+    ],
+    "delay": 0.245,
+    "gain_db": -4.33,
+    "dur_s": 0.365
+   },
+   {
+    "source": "vid:scrape_slide",
+    "variants_src": null,
+    "trim_s": 0.1,
+    "rate": 1.0,
+    "film_db": -12,
+    "tag": "roll scrape, short (original landing slide, on the hand-plant contact)",
+    "window": "seedance25_v11_roll_startframe_720p.mp4 4.000-4.300 s",
+    "match": "roll/roll scrape (gated to contacts)",
+    "match_db": 2.0,
+    "target_m_max": -33.3,
+    "wav": [
+     "roll_repeat_02_roll_scrape_short.wav"
+    ],
+    "delay": 0.367,
+    "gain_db": -17.5,
+    "dur_s": 0.3
+   }
+  ],
+  "roll_contact": [
+   {
+    "source": "vid:roll_4",
+    "variants_src": [
+     "vid:roll_4",
+     "vid:roll_4",
+     "vid:roll_4",
+     "vid:roll_4"
+    ],
+    "trim_s": 0.0,
+    "rate": 1.0,
+    "film_db": -16,
+    "tag": "roll contact (original roll_4 rattle hits)",
+    "window": "ref_jumproll.mp4 6.290-6.540 s | ref_jumproll.mp4 6.510-6.760 s | ref_jumproll.mp4 7.030-7.280 s | ref_jumproll.mp4 7.430-7.680 s",
+    "match": "roll_contact/roll contact (stinger slices)",
+    "match_db": 5.0,
+    "target_m_max": -30.799999999999997,
+    "wav": [
+     "roll_contact_01_roll_contact_v1.wav",
+     "roll_contact_01_roll_contact_v2.wav",
+     "roll_contact_01_roll_contact_v3.wav",
+     "roll_contact_01_roll_contact_v4.wav"
+    ],
+    "delay": -0.005,
+    "gain_db": -14.3,
+    "dur_s": 0.255
+   }
+  ],
+  "skid_scrape": [
+   {
+    "source": "vid:scrape_slide",
+    "variants_src": null,
+    "trim_s": 0,
+    "rate": 1.0,
+    "film_db": -11,
+    "tag": "metal drag (original landing slide)",
+    "window": "seedance25_v11_roll_startframe_720p.mp4 3.900-4.800 s",
+    "match": "skid_scrape/metal drag",
+    "match_db": 0.0,
+    "target_m_max": -28.1,
+    "wav": [
+     "skid_scrape_01_metal_drag.wav"
+    ],
+    "delay": 0.0,
+    "gain_db": -13.3,
+    "dur_s": 0.9
+   },
+   {
+    "source": "vid:roll_3",
+    "variants_src": null,
+    "trim_s": 0.25,
+    "rate": 1.0,
+    "film_db": -16,
+    "tag": "spark scrape (original roll_3 sparks)",
+    "window": "F_r2a_s2f_4k.mp4 8.500-9.150 s",
+    "match": "skid_scrape/scrape",
+    "match_db": 0.0,
+    "target_m_max": -37.4,
+    "wav": [
+     "skid_scrape_02_spark_scrape.wav"
+    ],
+    "delay": 0.0,
+    "gain_db": -20.8,
+    "dur_s": 0.65
+   }
+  ],
+  "getup": [
+   {
+    "source": "vid:step_2",
+    "variants_src": null,
+    "trim_s": 0,
+    "rate": 1.0,
+    "film_db": -9,
+    "tag": "get-up plant (original step_2)",
+    "window": "d1_s1c.mp4 1.020-1.770 s",
+    "match": null,
+    "match_db": 0.0,
+    "target_m_max": null,
+    "wav": [
+     "getup_01_get_up_plant.wav"
+    ],
+    "delay": -0.005,
+    "gain_db": -11.81,
+    "dur_s": 0.69
+   },
+   {
+    "source": "vid:servo_run",
+    "variants_src": null,
+    "trim_s": 0.0,
+    "rate": 1.0,
+    "film_db": -14,
+    "tag": "get-up servo (original run whine, 1 frame early)",
+    "window": "F_r2b_s3f_4k.mp4 3.020-3.620 s",
+    "match": "getup/get-up servo (1 frame early)",
+    "match_db": 0.0,
+    "target_m_max": -35.0,
+    "wav": [
+     "getup_02_get_up_servo.wav"
+    ],
+    "delay": -0.0417,
+    "gain_db": -24.2,
+    "dur_s": 0.6
+   },
+   {
+    "source": "vid:step_2",
+    "variants_src": null,
+    "trim_s": 0,
+    "rate": 0.8,
+    "film_db": -13,
+    "tag": "plant sub (original step_2 at 0.8, low-passed)",
+    "window": "d1_s1c.mp4 1.020-1.500 s",
+    "match": "getup/plant sub",
+    "match_db": 0.0,
+    "target_m_max": -30.5,
+    "wav": [
+     "getup_03_plant_sub.wav"
+    ],
+    "delay": -0.005,
+    "gain_db": -16.8,
+    "dur_s": 0.52
+   }
+  ],
+  "wall_hit": [
+   {
+    "source": "vid:impact_5",
+    "variants_src": null,
+    "trim_s": 0,
+    "rate": 1.0,
+    "film_db": -6,
+    "tag": "hit (original impact_5)",
+    "window": "seedance25_v5_landing_stride_720p.mp4 4.618-5.328 s",
+    "match": null,
+    "match_db": 0.0,
+    "target_m_max": null,
+    "wav": [
+     "wall_hit_01_hit.wav"
+    ],
+    "delay": -0.005,
+    "gain_db": -3.65,
+    "dur_s": 0.635
+   },
+   {
+    "source": "vid:lock_2",
+    "variants_src": null,
+    "trim_s": 0,
+    "rate": 1.0,
+    "film_db": -12,
+    "tag": "metal clang (original lock_2, high-passed)",
+    "window": "seedance25_v3_ground_takeoff_720p.mp4 4.956-5.556 s",
+    "match": "wall_hit/metal stinger",
+    "match_db": 0.0,
+    "target_m_max": -31.8,
+    "wav": [
+     "wall_hit_02_metal_clang.wav"
+    ],
+    "delay": -0.005,
+    "gain_db": -13.4,
+    "dur_s": 0.54
+   },
+   {
+    "source": "vid:impact_2",
+    "variants_src": null,
+    "trim_s": 0.1,
+    "rate": 1.0,
+    "film_db": -12,
+    "tag": "debris (original impact_2)",
+    "window": "F_r2a_s2f_4k.mp4 6.356-7.156 s",
+    "match": "wall_hit/debris",
+    "match_db": 0.0,
+    "target_m_max": -22.1,
+    "wav": [
+     "wall_hit_03_debris.wav"
+    ],
+    "delay": 0.0,
+    "gain_db": -2.0,
+    "dur_s": 0.8
+   },
+   {
+    "source": "vid:impact_3",
+    "variants_src": null,
+    "trim_s": 0,
+    "rate": 0.8,
+    "film_db": -12,
+    "tag": "sub (original impact_3 at 0.8, low-passed)",
+    "window": "F_d1_s2c_4k.mp4 4.282-4.762 s",
+    "match": "wall_hit/sub",
+    "match_db": 0.0,
+    "target_m_max": -29.4,
+    "wav": [
+     "wall_hit_04_sub.wav"
+    ],
+    "delay": -0.005,
+    "gain_db": -15.5,
+    "dur_s": 0.49
+   }
+  ],
+  "flyby": [
+   {
+    "source": "vid:jetpass_1",
+    "variants_src": null,
+    "trim_s": 0,
+    "rate": 1.0,
+    "film_db": -4,
+    "tag": "departure swell (original jetpass_1), peak on closest approach",
+    "window": "F_d1_s3c_4k.mp4 8.316-9.716 s",
+    "match": null,
+    "match_db": 0.0,
+    "target_m_max": null,
+    "wav": [
+     "flyby_01_departure_swell.wav"
+    ],
+    "delay": -0.125,
+    "gain_db": -3.3,
+    "dur_s": 1.35
+   },
+   {
+    "source": "gen:el_flyby_a.flac",
+    "variants_src": null,
+    "trim_s": 0,
+    "rate": 1.0,
+    "film_db": -6,
+    "tag": "close pass-by with doppler (generated), peak on closest approach",
+    "window": "el_flyby_a.flac (generated) from 0.00 s",
+    "match": "flyby/turbine flyover, peak on closest approach",
+    "match_db": 0.0,
+    "target_m_max": -26.5,
+    "wav": [
+     "flyby_02_close_pass_by_with_doppler.wav"
+    ],
+    "delay": -0.815,
+    "gain_db": -18.7,
+    "dur_s": 2.994
+   },
+   {
+    "source": "vid:wind_4",
+    "variants_src": null,
+    "trim_s": 0,
+    "rate": 1.0,
+    "film_db": -9,
+    "tag": "flyby whoosh (original dive whoosh)",
+    "window": "seedance25_v2_drone_720p.mp4 3.250-3.900 s",
+    "match": "flyby/flyby whoosh",
+    "match_db": 0.0,
+    "target_m_max": -22.4,
+    "wav": [
+     "flyby_03_flyby_whoosh.wav"
+    ],
+    "delay": -0.0317,
+    "gain_db": -6.5,
+    "dur_s": 0.64
+   }
+  ],
+  "afterburner_ignite": [
+   {
+    "source": "vid:ignition_5",
+    "variants_src": null,
+    "trim_s": 0,
+    "rate": 1.0,
+    "film_db": -5,
+    "tag": "afterburner light-off (original ignition_5)",
+    "window": "F_d1_s3c_4k.mp4 6.198-8.098 s",
+    "match": -17.5,
+    "match_db": 0.0,
+    "target_m_max": -17.5,
+    "wav": [
+     "afterburner_ignite_01_afterburner_light_off.wav"
+    ],
+    "delay": -0.005,
+    "gain_db": -1.9,
+    "dur_s": 1.82
+   },
+   {
+    "source": "gen:el_ign_a.flac",
+    "variants_src": null,
+    "trim_s": 0.05,
+    "rate": 1.0,
+    "film_db": -6,
+    "tag": "afterburner bloom into the roar (generated)",
+    "window": "el_ign_a.flac (generated) from 0.05 s",
+    "match": -19.0,
+    "match_db": 0.0,
+    "target_m_max": -19.0,
+    "wav": [
+     "afterburner_ignite_02_afterburner_bloom_into_the_r.wav"
+    ],
+    "delay": 0.0,
+    "gain_db": -12.7,
+    "dur_s": 3.296
+   },
+   {
+    "source": "vid:ignition_5",
+    "variants_src": null,
+    "trim_s": 0,
+    "rate": 0.8,
+    "film_db": -7,
+    "tag": "sub kick (original ignition_5 at 0.8, low-passed)",
+    "window": "F_d1_s3c_4k.mp4 6.198-6.838 s",
+    "match": -24.0,
+    "match_db": 0.0,
+    "target_m_max": -24.0,
+    "wav": [
+     "afterburner_ignite_03_sub_kick.wav"
+    ],
+    "delay": -0.005,
+    "gain_db": -11.1,
+    "dur_s": 0.69
+   }
+  ],
+  "sonic_boom": [
+   {
+    "source": "mix:boom_crack",
+    "variants_src": null,
+    "trim_s": 0.0,
+    "rate": 1.0,
+    "film_db": 0.0,
+    "tag": "double crack, glued: sharp 250 Hz-6 kHz cracks (original impact_5 / impact_1 strikes + generated strikes + snap) over the synthesised double N-wave, 0.38 s apart",
+    "window": "stack: composite: original impact_5 4.618 s+ / impact_1 5.210 s+ strikes, generated el_boomcrack_3 / el_boomcrack_1 strikes, owned noise snap; syn:boom",
+    "match": null,
+    "match_db": 0.0,
+    "target_m_max": -12.0,
+    "wav": [
+     "sonic_boom_01_double_crack_glued_sharp_250.wav"
+    ],
+    "delay": 0.0,
+    "gain_db": -0.4,
+    "dur_s": 0.763
+   },
+   {
+    "source": "gen:el_boom_b.flac",
+    "variants_src": null,
+    "trim_s": 0,
+    "rate": 1.0,
+    "film_db": -6,
+    "tag": "boom body + rolling echo (generated)",
+    "window": "el_boom_b.flac (generated) from 0.00 s",
+    "match": -19.0,
+    "match_db": 0.0,
+    "target_m_max": -19.0,
+    "wav": [
+     "sonic_boom_02_boom_body_rolling_echo.wav"
+    ],
+    "delay": 0.012,
+    "gain_db": -11.0,
+    "dur_s": 3.684
+   },
+   {
+    "source": "gen:el_boom_b.flac",
+    "variants_src": null,
+    "trim_s": 0.1,
+    "rate": 1.0,
+    "film_db": -8,
+    "tag": "second-boom rumble (generated, low-passed, on the 2nd crack)",
+    "window": "el_boom_b.flac (generated) from 0.10 s",
+    "match": -22.0,
+    "match_db": 0.0,
+    "target_m_max": -22.0,
+    "wav": [
+     "sonic_boom_03_second_boom_rumble.wav"
+    ],
+    "delay": 0.392,
+    "gain_db": -13.3,
+    "dur_s": 2.917
+   }
+  ],
+  "crash_impact": [
+   {
+    "source": "mix:crash_impact",
+    "variants_src": null,
+    "trim_s": 0.0,
+    "rate": 1.0,
+    "film_db": 0.0,
+    "tag": "crash stack, glued (impact_4 + impact_5/lock_2 wall hit + impact_2 debris + impact_1 sub, all original; generated glass/facade crunch)",
+    "window": "stack: seedance25_v11_roll_startframe_720p.mp4 3.682-5.170 s; el_p44_crash_glass_b.flac (generated) from 0.00 s; el_p44_crash_glass_a.flac (generated) from 0.72 s; seedance25_v5_landing_stride_720p.mp4 4.618-5.328 s; seedance25_v3_ground_takeoff_720p.mp4 4.956-5.556 s; F_r2a_s2f_4k.mp4 6.256-7.816 s; F_c1_s2f_4k.mp4 5.210-5.840 s",
+    "match": null,
+    "match_db": 0.0,
+    "target_m_max": -15.8,
+    "wav": [
+     "crash_impact_01_crash_stack_glued.wav"
+    ],
+    "delay": -0.005,
+    "gain_db": -8.8,
+    "dur_s": 2.086
+   }
+  ],
+  "crash_unfold": [
+   {
+    "source": "vid:transform_7",
+    "variants_src": null,
+    "trim_s": 0,
+    "rate": 1.15,
+    "film_db": 1,
+    "tag": "emergency unfold (original transform_7 at 1.15, clarity)",
+    "window": "d1_s2c.mp4 2.296-3.380 s",
+    "match": -18.3,
+    "match_db": 0.0,
+    "target_m_max": -18.3,
+    "wav": [
+     "crash_unfold_01_emergency_unfold.wav"
+    ],
+    "delay": -0.0467,
+    "gain_db": -6.6,
+    "dur_s": 0.878
+   },
+   {
+    "source": "vid:servo_dive",
+    "variants_src": null,
+    "trim_s": 0.2,
+    "rate": [
+     1.3,
+     1.0
+    ],
+    "film_db": -16,
+    "tag": "servo whir, rushed (original dive whine)",
+    "window": "seedance25_v8_dive_startframe_720p.mp4 1.300-1.690 s",
+    "match": -29.3,
+    "match_db": 0.0,
+    "target_m_max": -29.3,
+    "wav": [
+     "crash_unfold_02_servo_whir_rushed.wav"
+    ],
+    "delay": 0.0,
+    "gain_db": -13.8,
+    "dur_s": 0.3
+   },
+   {
+    "source": "vid:lock_4",
+    "variants_src": null,
+    "trim_s": 0,
+    "rate": 1.0,
+    "film_db": -4,
+    "tag": "hurried lock (original lock_4, faster placement: robot solo +0.19 s)",
+    "window": "F_d1_s3c_4k.mp4 4.936-5.380 s",
+    "match": -20.8,
+    "match_db": 0.0,
+    "target_m_max": -20.8,
+    "wav": [
+     "crash_unfold_03_hurried_lock.wav"
+    ],
+    "delay": 0.185,
+    "gain_db": -6.0,
+    "dur_s": 0.444
+   }
+  ],
+  "crash_land": [
+   {
+    "source": "mix:crash_land",
+    "variants_src": null,
+    "trim_s": 0.0,
+    "rate": 1.0,
+    "film_db": 0.0,
+    "tag": "back landing stack, glued (the heavy landing stack + impact_1 body + impact_3 debris, all original; generated body scrape)",
+    "window": "stack: stack: F_c1_s2f_4k.mp4 5.210-5.840 s; F_d1_s2c_4k.mp4 4.282-5.440 s; F_r2a_s2f_4k.mp4 6.256-7.376 s; F_c1_s2f_4k.mp4 5.210-5.840 s; F_r2a_s2f_4k.mp4 6.256-7.656 s; F_d2_s1c_4k.mp4 2.346-3.246 s; F_r2a_s2f_4k.mp4 6.256-7.816 s; F_d1_s2c_4k.mp4 4.282-5.002 s; F_r2a_s2f_4k.mp4 6.756-7.756 s; F_c1_s2f_4k.mp4 5.210-5.840 s; F_d1_s2c_4k.mp4 4.382-5.440 s; el_p44_crash_scrape_a.flac (generated) from 0.00 s",
+    "match": null,
+    "match_db": 0.0,
+    "target_m_max": -12.8,
+    "wav": [
+     "crash_land_01_back_landing_stack_glued.wav"
+    ],
+    "delay": -0.005,
+    "gain_db": -5.8,
+    "dur_s": 1.547
+   }
+  ],
+  "getup_back": [
+   {
+    "source": "vid:servo_run",
+    "variants_src": null,
+    "trim_s": 0.0,
+    "rate": [
+     0.9,
+     1.05
+    ],
+    "film_db": -14,
+    "tag": "roll-over servo (original run whine)",
+    "window": "F_r2b_s3f_4k.mp4 3.020-3.650 s",
+    "match": -28.0,
+    "match_db": 0.0,
+    "target_m_max": -28.0,
+    "wav": [
+     "getup_back_01_roll_over_servo.wav"
+    ],
+    "delay": 0.0,
+    "gain_db": -17.0,
+    "dur_s": 0.6
+   },
+   {
+    "source": "vid:roll_4",
+    "variants_src": null,
+    "trim_s": 0.25,
+    "rate": 1.0,
+    "film_db": -16,
+    "tag": "armour rattle on the roll (original roll_4)",
+    "window": "ref_jumproll.mp4 6.510-6.810 s",
+    "match": -29.0,
+    "match_db": 0.0,
+    "target_m_max": -29.0,
+    "wav": [
+     "getup_back_02_armour_rattle_on_the_roll.wav"
+    ],
+    "delay": 0.15,
+    "gain_db": -12.3,
+    "dur_s": 0.3
+   },
+   {
+    "source": "vid:step_2",
+    "variants_src": null,
+    "trim_s": 0,
+    "rate": 1.0,
+    "film_db": -9,
+    "tag": "hand plant (original step_2, +0.55 s)",
+    "window": "d1_s1c.mp4 1.020-1.770 s",
+    "match": -22.0,
+    "match_db": 0.0,
+    "target_m_max": -22.0,
+    "wav": [
+     "getup_back_03_hand_plant.wav"
+    ],
+    "delay": 0.545,
+    "gain_db": -7.0,
+    "dur_s": 0.69
+   },
+   {
+    "source": "vid:step_1",
+    "variants_src": null,
+    "trim_s": 0,
+    "rate": 1.0,
+    "film_db": -9,
+    "tag": "knee plant (original step_1, low-passed, +1.0 s)",
+    "window": "F_d2_s1c_4k.mp4 1.146-1.596 s",
+    "match": -24.0,
+    "match_db": 0.0,
+    "target_m_max": -24.0,
+    "wav": [
+     "getup_back_04_knee_plant.wav"
+    ],
+    "delay": 0.995,
+    "gain_db": -8.0,
+    "dur_s": 0.39
+   },
+   {
+    "source": "vid:servo_run",
+    "variants_src": null,
+    "trim_s": 0.3,
+    "rate": [
+     1.0,
+     1.25
+    ],
+    "film_db": -14,
+    "tag": "stand-up servo (original run whine, rising, +1.15 s)",
+    "window": "F_r2b_s3f_4k.mp4 3.320-3.710 s",
+    "match": -27.0,
+    "match_db": 0.0,
+    "target_m_max": -27.0,
+    "wav": [
+     "getup_back_05_stand_up_servo.wav"
+    ],
+    "delay": 1.15,
+    "gain_db": -13.3,
+    "dur_s": 0.363
+   },
+   {
+    "source": "vid:step_2",
+    "variants_src": null,
+    "trim_s": 0,
+    "rate": 0.8,
+    "film_db": -13,
+    "tag": "weight on the feet (original step_2 at 0.8, low-passed, +1.5 s)",
+    "window": "d1_s1c.mp4 1.020-1.500 s",
+    "match": -23.0,
+    "match_db": 0.0,
+    "target_m_max": -23.0,
+    "wav": [
+     "getup_back_06_weight_on_the_feet.wav"
+    ],
+    "delay": 1.495,
+    "gain_db": -9.3,
+    "dur_s": 0.52
+   },
+   {
+    "source": "vid:step_3",
+    "variants_src": null,
+    "trim_s": 0,
+    "rate": 1.0,
+    "film_db": -9,
+    "tag": "foot plant (original step_3, +1.5 s)",
+    "window": "r2a_s2f.mp4 9.622-9.980 s",
+    "match": -23.5,
+    "match_db": 0.0,
+    "target_m_max": -23.5,
+    "wav": [
+     "getup_back_07_foot_plant.wav"
+    ],
+    "delay": 1.495,
+    "gain_db": -8.1,
+    "dur_s": 0.303
+   }
+  ],
+  "roll_tuck": [
+   {
+    "source": "vid:roll_2",
+    "variants_src": null,
+    "trim_s": 0,
+    "rate": 1.0,
+    "film_db": -4,
+    "tag": "tuck tumble, back contact (original roll_2, first split)",
+    "window": "F_c1_s2f_4k.mp4 5.820-6.160 s",
+    "match": -26.0,
+    "match_db": 0.0,
+    "target_m_max": -26.0,
+    "wav": [
+     "roll_tuck_01_tuck_tumble_back_contact.wav"
+    ],
+    "delay": 0.245,
+    "gain_db": -10.4,
+    "dur_s": 0.34
+   },
+   {
+    "source": "vid:roll_2",
+    "variants_src": null,
+    "trim_s": 0.56,
+    "rate": 1.0,
+    "film_db": -4,
+    "tag": "feet over (original roll_2, second split: its plants, +0.17 s)",
+    "window": "F_c1_s2f_4k.mp4 6.380-6.680 s",
+    "match": -28.5,
+    "match_db": 0.0,
+    "target_m_max": -28.5,
+    "wav": [
+     "roll_tuck_02_feet_over.wav"
+    ],
+    "delay": 0.42,
+    "gain_db": -12.2,
+    "dur_s": 0.3
+   },
+   {
+    "source": "vid:roll_4",
+    "variants_src": null,
+    "trim_s": 0.03,
+    "rate": 1.0,
+    "film_db": -16,
+    "tag": "armour rattle (original roll_4)",
+    "window": "ref_jumproll.mp4 6.290-6.540 s",
+    "match": -30.0,
+    "match_db": 0.0,
+    "target_m_max": -30.0,
+    "wav": [
+     "roll_tuck_03_armour_rattle.wav"
+    ],
+    "delay": 0.31,
+    "gain_db": -14.9,
+    "dur_s": 0.25
+   }
+  ],
+  "punch_whoosh": [
+   {
+    "source": "vid:wind_2",
+    "variants_src": null,
+    "trim_s": 0,
+    "rate": 1.0,
+    "film_db": -10,
+    "tag": "swing air (original wind_2, short), peak 40 ms before the hit",
+    "window": "seedance25_v12_dive_SE_720p.mp4 2.200-2.700 s",
+    "match": -25.0,
+    "match_db": 0.0,
+    "target_m_max": -25.0,
+    "wav": [
+     "punch_whoosh_01_swing_air.wav"
+    ],
+    "delay": -0.11,
+    "gain_db": -11.0,
+    "dur_s": 0.495
+   },
+   {
+    "source": "gen:el_p44_punch_whoosh_a.flac",
+    "variants_src": null,
+    "trim_s": 0,
+    "rate": 1.0,
+    "film_db": -6,
+    "tag": "servo whoosh (generated), peak 40 ms before the hit",
+    "window": "el_p44_punch_whoosh_a.flac (generated) from 0.00 s",
+    "match": -24.0,
+    "match_db": 0.0,
+    "target_m_max": -24.0,
+    "wav": [
+     "punch_whoosh_02_servo_whoosh.wav"
+    ],
+    "delay": -0.165,
+    "gain_db": -12.9,
+    "dur_s": 0.557
+   },
+   {
+    "source": "vid:servo_run",
+    "variants_src": null,
+    "trim_s": 0.1,
+    "rate": [
+     1.0,
+     1.3
+    ],
+    "film_db": -16,
+    "tag": "arm servo (original run whine, rising)",
+    "window": "F_r2b_s3f_4k.mp4 3.120-3.328 s",
+    "match": -30.0,
+    "match_db": 0.0,
+    "target_m_max": -30.0,
+    "wav": [
+     "punch_whoosh_03_arm_servo.wav"
+    ],
+    "delay": -0.16,
+    "gain_db": -14.8,
+    "dur_s": 0.16
+   }
+  ],
+  "punch_hit": [
+   {
+    "source": "gen:el_p44_punch_hit_b.flac",
+    "variants_src": [
+     "gen:el_p44_punch_hit_b.flac",
+     "gen:el_p44_punch_hit_a.flac",
+     "gen:el_p44_punch_hit_b.flac"
+    ],
+    "trim_s": 0,
+    "rate": 1.0,
+    "film_db": -6,
+    "tag": "heavy metal punch (generated; variants jab / cross / hook)",
+    "window": "el_p44_punch_hit_b.flac (generated) from 0.00 s | el_p44_punch_hit_a.flac (generated) from 0.00 s",
+    "match": -20.5,
+    "match_db": 0.0,
+    "target_m_max": -20.5,
+    "wav": [
+     "punch_hit_01_heavy_metal_punch_v1.wav",
+     "punch_hit_01_heavy_metal_punch_v2.wav",
+     "punch_hit_01_heavy_metal_punch_v3.wav"
+    ],
+    "delay": -0.005,
+    "gain_db": -5.1,
+    "dur_s": 0.892
+   },
+   {
+    "source": "vid:impact_5",
+    "variants_src": [
+     "vid:impact_5",
+     "vid:impact_5",
+     "vid:impact_5"
+    ],
+    "trim_s": 0,
+    "rate": 1.0,
+    "film_db": -10,
+    "tag": "body impact (original impact_5)",
+    "window": "seedance25_v5_landing_stride_720p.mp4 4.618-5.218 s | seedance25_v5_landing_stride_720p.mp4 4.618-5.170 s | seedance25_v5_landing_stride_720p.mp4 4.618-5.110 s",
+    "match": -22.0,
+    "match_db": 0.0,
+    "target_m_max": -22.0,
+    "wav": [
+     "punch_hit_02_body_impact_v1.wav",
+     "punch_hit_02_body_impact_v2.wav",
+     "punch_hit_02_body_impact_v3.wav"
+    ],
+    "delay": -0.005,
+    "gain_db": -8.2,
+    "dur_s": 0.525
+   },
+   {
+    "source": "vid:lock_2",
+    "variants_src": [
+     "vid:lock_2",
+     "vid:lock_2",
+     "vid:lock_2"
+    ],
+    "trim_s": 0,
+    "rate": 1.0,
+    "film_db": -12,
+    "tag": "armour clank (original lock_2, high-passed)",
+    "window": "seedance25_v3_ground_takeoff_720p.mp4 4.956-5.456 s | seedance25_v3_ground_takeoff_720p.mp4 4.956-5.486 s | seedance25_v3_ground_takeoff_720p.mp4 4.956-5.426 s",
+    "match": -24.5,
+    "match_db": 0.0,
+    "target_m_max": -24.5,
+    "wav": [
+     "punch_hit_03_armour_clank_v1.wav",
+     "punch_hit_03_armour_clank_v2.wav",
+     "punch_hit_03_armour_clank_v3.wav"
+    ],
+    "delay": -0.0,
+    "gain_db": -5.4,
+    "dur_s": 0.445
+   }
+  ],
+  "blaster_deploy": [
+   {
+    "source": "vid:lock_3",
+    "variants_src": null,
+    "trim_s": 0,
+    "rate": 1.0,
+    "film_db": -17,
+    "tag": "blaster snap (original lock_3)",
+    "window": "F_r2b_s3f_4k.mp4 5.678-6.008 s",
+    "match": -24.5,
+    "match_db": 0.0,
+    "target_m_max": -24.5,
+    "wav": [
+     "blaster_deploy_01_blaster_snap.wav"
+    ],
+    "delay": -0.005,
+    "gain_db": -7.4,
+    "dur_s": 0.29
+   },
+   {
+    "source": "vid:servo_run",
+    "variants_src": null,
+    "trim_s": 0.2,
+    "rate": [
+     1.0,
+     1.35
+    ],
+    "film_db": -16,
+    "tag": "deploy servo (original run whine, rising)",
+    "window": "F_r2b_s3f_4k.mp4 3.220-3.490 s",
+    "match": -30.0,
+    "match_db": 0.0,
+    "target_m_max": -30.0,
+    "wav": [
+     "blaster_deploy_02_deploy_servo.wav"
+    ],
+    "delay": -0.06,
+    "gain_db": -16.1,
+    "dur_s": 0.2
+   },
+   {
+    "source": "vid:lock_5",
+    "variants_src": null,
+    "trim_s": 0.38,
+    "rate": 1.0,
+    "film_db": -16,
+    "tag": "lock ring (original lock_5 second hit)",
+    "window": "seedance25_v12_dive_SE_720p.mp4 5.366-5.566 s",
+    "match": -30.0,
+    "match_db": 0.0,
+    "target_m_max": -30.0,
+    "wav": [
+     "blaster_deploy_03_lock_ring.wav"
+    ],
+    "delay": 0.08,
+    "gain_db": -10.2,
+    "dur_s": 0.2
+   }
+  ],
+  "blaster_fire": [
+   {
+    "source": "syn:p48_shot",
+    "variants_src": [
+     "syn:p48_shot",
+     "syn:p48_shot",
+     "syn:p48_shot",
+     "syn:p48_shot",
+     "syn:p48_shot",
+     "syn:p48_shot"
+    ],
+    "trim_s": 0,
+    "rate": 1.0,
+    "film_db": -6,
+    "tag": "P48 high-caliber shot: crack + blast + low body + action (generated blast, owned crack/body, 6 rotating)",
+    "window": "syn:p48_shot",
+    "match": -20.8,
+    "match_db": 0.0,
+    "target_m_max": -20.8,
+    "wav": [
+     "blaster_fire_01_p48_high_caliber_shot_crack_v1.wav",
+     "blaster_fire_01_p48_high_caliber_shot_crack_v2.wav",
+     "blaster_fire_01_p48_high_caliber_shot_crack_v3.wav",
+     "blaster_fire_01_p48_high_caliber_shot_crack_v4.wav",
+     "blaster_fire_01_p48_high_caliber_shot_crack_v5.wav",
+     "blaster_fire_01_p48_high_caliber_shot_crack_v6.wav"
+    ],
+    "delay": 0.0,
+    "gain_db": 0.7,
+    "dur_s": 0.31
+   },
+   {
+    "source": "syn:p48_shot_echo",
+    "variants_src": [
+     "syn:p48_shot_echo",
+     "syn:p48_shot_echo",
+     "syn:p48_shot_echo",
+     "syn:p48_shot_echo",
+     "syn:p48_shot_echo",
+     "syn:p48_shot_echo"
+    ],
+    "trim_s": 0.07,
+    "rate": 1.0,
+    "film_db": -6,
+    "tag": "P48 outdoor slap-back + echo tail (owned outdoor IR on the shot, 6 rotating; rules.p48 echo_duck)",
+    "window": "syn:p48_shot_echo",
+    "match": -28.5,
+    "match_db": 0.0,
+    "target_m_max": -28.5,
+    "wav": [
+     "blaster_fire_02_p48_outdoor_slap_back_echo_t_v1.wav",
+     "blaster_fire_02_p48_outdoor_slap_back_echo_t_v2.wav",
+     "blaster_fire_02_p48_outdoor_slap_back_echo_t_v3.wav",
+     "blaster_fire_02_p48_outdoor_slap_back_echo_t_v4.wav",
+     "blaster_fire_02_p48_outdoor_slap_back_echo_t_v5.wav",
+     "blaster_fire_02_p48_outdoor_slap_back_echo_t_v6.wav"
+    ],
+    "delay": 0.07,
+    "gain_db": -9.6,
+    "dur_s": 1.096
+   }
+  ],
+  "blaster_impact": [
+   {
+    "source": "syn:p48_concrete",
+    "variants_src": [
+     "syn:p48_concrete",
+     "syn:p48_concrete",
+     "syn:p48_concrete",
+     "syn:p48_concrete"
+    ],
+    "trim_s": 0,
+    "rate": 1.0,
+    "film_db": -6,
+    "tag": "P48 heavy bullet on concrete / ground: crack + debris (generated hit, owned crack/thud/debris, 4 rotating)",
+    "window": "syn:p48_concrete",
+    "match": -23.0,
+    "match_db": 0.0,
+    "target_m_max": -23.0,
+    "wav": [
+     "blaster_impact_01_p48_heavy_bullet_on_concrete_v1.wav",
+     "blaster_impact_01_p48_heavy_bullet_on_concrete_v2.wav",
+     "blaster_impact_01_p48_heavy_bullet_on_concrete_v3.wav",
+     "blaster_impact_01_p48_heavy_bullet_on_concrete_v4.wav"
+    ],
+    "delay": 0.0,
+    "gain_db": 0.7,
+    "dur_s": 0.641
+   },
+   {
+    "source": "vid:impact_3",
+    "variants_src": null,
+    "trim_s": 0.25,
+    "rate": 1.0,
+    "film_db": -18,
+    "tag": "debris crumble (original impact_3 tail)",
+    "window": "F_d1_s2c_4k.mp4 4.532-4.982 s",
+    "match": -30.0,
+    "match_db": 0.0,
+    "target_m_max": -30.0,
+    "wav": [
+     "blaster_impact_02_debris_crumble.wav"
+    ],
+    "delay": 0.01,
+    "gain_db": -12.5,
+    "dur_s": 0.45
+   }
+  ],
+  "blaster_overheat": [
+   {
+    "source": "vid:lock_4",
+    "variants_src": null,
+    "trim_s": 0,
+    "rate": 1.0,
+    "film_db": -10,
+    "tag": "lock-out clank (original lock_4)",
+    "window": "F_d1_s3c_4k.mp4 4.936-5.336 s",
+    "match": -24.0,
+    "match_db": 0.0,
+    "target_m_max": -24.0,
+    "wav": [
+     "blaster_overheat_01_lock_out_clank.wav"
+    ],
+    "delay": -0.005,
+    "gain_db": -9.3,
+    "dur_s": 0.4
+   },
+   {
+    "source": "gen:el_p44_blaster_overheat_a.flac",
+    "variants_src": null,
+    "trim_s": 0,
+    "rate": 1.0,
+    "film_db": -6,
+    "tag": "steam vent hiss + cool-down ticks (generated)",
+    "window": "el_p44_blaster_overheat_a.flac (generated) from 0.00 s",
+    "match": -22.5,
+    "match_db": 0.0,
+    "target_m_max": -22.5,
+    "wav": [
+     "blaster_overheat_02_steam_vent_hiss_cool_down_ti.wav"
+    ],
+    "delay": 0.03,
+    "gain_db": -12.4,
+    "dur_s": 1.803
+   }
+  ],
+  "jet_guns_tail": [
+   {
+    "source": "syn:p48_guns_tail",
+    "variants_src": null,
+    "trim_s": 0,
+    "rate": 1.0,
+    "film_db": -6,
+    "tag": "P48 last two 30 mm rounds + the burst's echo rolling away + barrel drive winding down (owned on generated rounds)",
+    "window": "syn:p48_guns_tail",
+    "match": -20.5,
+    "match_db": 0.0,
+    "target_m_max": -20.5,
+    "wav": [
+     "jet_guns_tail_01_p48_last_two_30_mm_rounds_th.wav"
+    ],
+    "delay": 0.0,
+    "gain_db": -5.4,
+    "dur_s": 1.568
+   }
+  ],
+  "gun_impact": [
+   {
+    "source": "syn:p48_cannon_hit",
+    "variants_src": [
+     "syn:p48_cannon_hit",
+     "syn:p48_cannon_hit",
+     "syn:p48_cannon_hit",
+     "syn:p48_cannon_hit"
+    ],
+    "trim_s": 0,
+    "rate": 1.0,
+    "film_db": -6,
+    "tag": "P48 two 30 mm rounds 0.05 s apart into concrete / ground (generated hits, owned thuds, 4 rotating)",
+    "window": "syn:p48_cannon_hit",
+    "match": -24.0,
+    "match_db": 0.0,
+    "target_m_max": -24.0,
+    "wav": [
+     "gun_impact_01_p48_two_30_mm_rounds_0_05_s_v1.wav",
+     "gun_impact_01_p48_two_30_mm_rounds_0_05_s_v2.wav",
+     "gun_impact_01_p48_two_30_mm_rounds_0_05_s_v3.wav",
+     "gun_impact_01_p48_two_30_mm_rounds_0_05_s_v4.wav"
+    ],
+    "delay": 0.0,
+    "gain_db": -4.1,
+    "dur_s": 0.593
+   }
+  ],
+  "missile_launch": [
+   {
+    "source": "vid:ignition_3",
+    "variants_src": null,
+    "trim_s": 0,
+    "rate": 1.0,
+    "film_db": -6,
+    "tag": "launch ignition (original ignition_3)",
+    "window": "d1_s1c.mp4 7.828-9.720 s",
+    "match": -19.0,
+    "match_db": 0.0,
+    "target_m_max": -19.0,
+    "wav": [
+     "missile_launch_01_launch_ignition.wav"
+    ],
+    "delay": -0.005,
+    "gain_db": -5.3,
+    "dur_s": 1.812
+   },
+   {
+    "source": "gen:el_p44_missile_launch_a.flac",
+    "variants_src": null,
+    "trim_s": 0,
+    "rate": 1.0,
+    "film_db": -6,
+    "tag": "rocket motor whoosh away (generated)",
+    "window": "el_p44_missile_launch_a.flac (generated) from 0.00 s",
+    "match": -17.5,
+    "match_db": 0.0,
+    "target_m_max": -17.5,
+    "wav": [
+     "missile_launch_02_rocket_motor_whoosh_away.wav"
+    ],
+    "delay": 0.0,
+    "gain_db": -10.5,
+    "dur_s": 2.435
+   }
+  ],
+  "missile_lock": [
+   {
+    "source": "syn:lock_tone",
+    "variants_src": null,
+    "trim_s": 0,
+    "rate": 1.0,
+    "film_db": -6,
+    "tag": "solid lock tone (synthesised)",
+    "window": "syn:lock_tone",
+    "match": -27.0,
+    "match_db": 0.0,
+    "target_m_max": -27.0,
+    "wav": [
+     "missile_lock_01_solid_lock_tone.wav"
+    ],
+    "delay": 0.0,
+    "gain_db": -25.1,
+    "dur_s": 0.7
+   }
+  ],
+  "missile_hit": [
+   {
+    "source": "mix:missile_hit",
+    "variants_src": null,
+    "trim_s": 0.0,
+    "rate": 1.0,
+    "film_db": 0.0,
+    "tag": "missile hit stack, glued (generated blast + impact_1 / impact_2 originals)",
+    "window": "stack: el_p44_explosion_big_a.flac (generated) from 0.00 s; F_c1_s2f_4k.mp4 5.210-5.840 s; F_r2a_s2f_4k.mp4 6.256-7.456 s",
+    "match": null,
+    "match_db": 0.0,
+    "target_m_max": -14.0,
+    "wav": [
+     "missile_hit_01_missile_hit_stack_glued.wav"
+    ],
+    "delay": -0.005,
+    "gain_db": -6.7,
+    "dur_s": 2.002
+   }
+  ],
+  "explosion_big": [
+   {
+    "source": "mix:explosion_big",
+    "variants_src": null,
+    "trim_s": 0.0,
+    "rate": 1.0,
+    "film_db": 0.0,
+    "tag": "explosion stack, glued (generated blast + fireball/debris rain, original ignition_2 roar + impact_2/impact_3 debris)",
+    "window": "stack: el_p44_explosion_big_b.flac (generated) from 0.00 s; el_p44_explosion_big_a.flac (generated) from 0.00 s; seedance25_v2_drone_720p.mp4 6.306-8.386 s; F_r2a_s2f_4k.mp4 6.256-7.816 s; F_d1_s2c_4k.mp4 4.482-5.440 s",
+    "match": null,
+    "match_db": 0.0,
+    "target_m_max": -11.0,
+    "wav": [
+     "explosion_big_01_explosion_stack_glued.wav"
+    ],
+    "delay": -0.005,
+    "gain_db": -4.9,
+    "dur_s": 4.032
+   }
+  ],
+  "enemy_down": [
+   {
+    "source": "gen:el_p44_explosion_big_b.flac",
+    "variants_src": null,
+    "trim_s": 0,
+    "rate": 1.0,
+    "film_db": -6,
+    "tag": "distant blast thump (generated explosion, low-passed)",
+    "window": "el_p44_explosion_big_b.flac (generated) from 0.00 s",
+    "match": -24.0,
+    "match_db": 0.0,
+    "target_m_max": -24.0,
+    "wav": [
+     "enemy_down_01_distant_blast_thump.wav"
+    ],
+    "delay": -0.005,
+    "gain_db": -15.8,
+    "dur_s": 1.51
+   },
+   {
+    "source": "syn:hitmarker",
+    "variants_src": [
+     "syn:hitmarker"
+    ],
+    "trim_s": 0,
+    "rate": 1.0,
+    "film_db": -6,
+    "tag": "kill tick (synthesised)",
+    "window": "syn:hitmarker",
+    "match": -26.0,
+    "match_db": 0.0,
+    "target_m_max": -26.0,
+    "wav": [
+     "enemy_down_02_kill_tick.wav"
+    ],
+    "delay": 0.0,
+    "gain_db": -9.8,
+    "dur_s": 0.07
+   },
+   {
+    "source": "syn:hitmarker",
+    "variants_src": [
+     "syn:hitmarker"
+    ],
+    "trim_s": 0,
+    "rate": 0.8,
+    "film_db": -6,
+    "tag": "kill tick 2, lower (synthesised, +0.09 s)",
+    "window": "syn:hitmarker",
+    "match": -27.0,
+    "match_db": 0.0,
+    "target_m_max": -27.0,
+    "wav": [
+     "enemy_down_03_kill_tick_2_lower.wav"
+    ],
+    "delay": 0.09,
+    "gain_db": -10.5,
+    "dur_s": 0.087
+   }
+  ],
+  "hit_taken": [
+   {
+    "source": "vid:impact_2",
+    "variants_src": [
+     "vid:impact_2",
+     "vid:impact_2",
+     "vid:impact_2"
+    ],
+    "trim_s": 0,
+    "rate": 1.0,
+    "film_db": -8,
+    "tag": "armour hit (original impact_2, short)",
+    "window": "F_r2a_s2f_4k.mp4 6.256-6.556 s | F_r2a_s2f_4k.mp4 6.256-6.526 s | F_r2a_s2f_4k.mp4 6.256-6.586 s",
+    "match": -22.0,
+    "match_db": 0.0,
+    "target_m_max": -22.0,
+    "wav": [
+     "hit_taken_01_armour_hit_v1.wav",
+     "hit_taken_01_armour_hit_v2.wav",
+     "hit_taken_01_armour_hit_v3.wav"
+    ],
+    "delay": -0.005,
+    "gain_db": -5.7,
+    "dur_s": 0.23
+   },
+   {
+    "source": "vid:lock_2",
+    "variants_src": null,
+    "trim_s": 0,
+    "rate": 1.0,
+    "film_db": -12,
+    "tag": "armour ring (original lock_2, high-passed)",
+    "window": "seedance25_v3_ground_takeoff_720p.mp4 4.956-5.306 s",
+    "match": -26.0,
+    "match_db": 0.0,
+    "target_m_max": -26.0,
+    "wav": [
+     "hit_taken_02_armour_ring.wav"
+    ],
+    "delay": -0.005,
+    "gain_db": -6.5,
+    "dur_s": 0.29
+   }
+  ],
+  "hitmarker": [
+   {
+    "source": "syn:hitmarker",
+    "variants_src": [
+     "syn:hitmarker"
+    ],
+    "trim_s": 0,
+    "rate": 1.0,
+    "film_db": -6,
+    "tag": "hit tick (synthesised)",
+    "window": "syn:hitmarker",
+    "match": -27.0,
+    "match_db": 0.0,
+    "target_m_max": -27.0,
+    "wav": [
+     "hitmarker_01_hit_tick.wav"
+    ],
+    "delay": 0.0,
+    "gain_db": -10.7,
+    "dur_s": 0.07
+   }
+  ],
+  "bullet_hit_metal": [
+   {
+    "source": "syn:p48_metal",
+    "variants_src": [
+     "syn:p48_metal",
+     "syn:p48_metal",
+     "syn:p48_metal",
+     "syn:p48_metal",
+     "syn:p48_metal",
+     "syn:p48_metal",
+     "syn:p48_metal",
+     "syn:p48_metal"
+    ],
+    "trim_s": 0,
+    "rate": 1.0,
+    "film_db": -6,
+    "tag": "P48 heavy round on thick armour: tang + inharmonic ring + low thud, odd variants ricochet (generated hits, owned plate ring/thud/whine, 8 rotating)",
+    "window": "syn:p48_metal",
+    "match": -22.5,
+    "match_db": 0.0,
+    "target_m_max": -22.5,
+    "play_peak_cap_dbfs": -1.0,
+    "glued_variants_db": {
+     "7": 2.37
+    },
+    "play_true_peak_dbfs": [
+     -5.08,
+     -7.06,
+     -3.53,
+     -9.1,
+     -2.09,
+     -8.0,
+     -1.8,
+     -3.93
+    ],
+    "wav": [
+     "bullet_hit_metal_01_p48_heavy_round_on_thick_arm_v1.wav",
+     "bullet_hit_metal_01_p48_heavy_round_on_thick_arm_v2.wav",
+     "bullet_hit_metal_01_p48_heavy_round_on_thick_arm_v3.wav",
+     "bullet_hit_metal_01_p48_heavy_round_on_thick_arm_v4.wav",
+     "bullet_hit_metal_01_p48_heavy_round_on_thick_arm_v5.wav",
+     "bullet_hit_metal_01_p48_heavy_round_on_thick_arm_v6.wav",
+     "bullet_hit_metal_01_p48_heavy_round_on_thick_arm_v7.wav",
+     "bullet_hit_metal_01_p48_heavy_round_on_thick_arm_v8.wav"
+    ],
+    "delay": 0.0,
+    "gain_db": -0.8,
+    "dur_s": 0.835
+   }
+  ]
+ },
+ "cue_loudness": {
+  "footstep_hard": {
+   "dur_s": 0.455,
+   "starts_s": -0.005,
+   "M_max_lufs": -21.0,
+   "true_peak_dbtp": -6.1,
+   "sample_peak_dbfs": -6.14
+  },
+  "footstep_soft": {
+   "dur_s": 0.43,
+   "starts_s": -0.005,
+   "M_max_lufs": -22.1,
+   "true_peak_dbtp": -6.5,
+   "sample_peak_dbfs": -6.46
+  },
+  "footstep_snow": {
+   "dur_s": 0.43,
+   "starts_s": -0.005,
+   "M_max_lufs": -23.2,
+   "true_peak_dbtp": -6.7,
+   "sample_peak_dbfs": -6.76
+  },
+  "footstep_water": {
+   "dur_s": 0.644,
+   "starts_s": -0.005,
+   "M_max_lufs": -23.6,
+   "true_peak_dbtp": -7.9,
+   "sample_peak_dbfs": -8.03
+  },
+  "pushoff_ground": {
+   "dur_s": 0.905,
+   "starts_s": -0.088,
+   "M_max_lufs": -19.5,
+   "true_peak_dbtp": -5.4,
+   "sample_peak_dbfs": -5.38
+  },
+  "pushoff_roof": {
+   "dur_s": 0.905,
+   "starts_s": -0.088,
+   "M_max_lufs": -19.5,
+   "true_peak_dbtp": -7.0,
+   "sample_peak_dbfs": -7.06
+  },
+  "jump": {
+   "dur_s": 0.822,
+   "starts_s": -0.005,
+   "M_max_lufs": -21.9,
+   "true_peak_dbtp": -9.2,
+   "sample_peak_dbfs": -9.22
+  },
+  "ack_fold": {
+   "dur_s": 0.27,
+   "starts_s": 0.0,
+   "M_max_lufs": -23.1,
+   "true_peak_dbtp": -9.8,
+   "sample_peak_dbfs": -9.83
+  },
+  "fold_ground": {
+   "dur_s": 1.079,
+   "starts_s": -0.047,
+   "M_max_lufs": -15.4,
+   "true_peak_dbtp": -3.7,
+   "sample_peak_dbfs": -3.73
+  },
+  "fold_air": {
+   "dur_s": 0.908,
+   "starts_s": -0.047,
+   "M_max_lufs": -15.8,
+   "true_peak_dbtp": -3.3,
+   "sample_peak_dbfs": -3.28
+  },
+  "lock_ground": {
+   "dur_s": 0.505,
+   "starts_s": -0.005,
+   "M_max_lufs": -24.9,
+   "true_peak_dbtp": -8.3,
+   "sample_peak_dbfs": -8.38
+  },
+  "lock_air": {
+   "dur_s": 0.505,
+   "starts_s": -0.005,
+   "M_max_lufs": -25.1,
+   "true_peak_dbtp": -8.1,
+   "sample_peak_dbfs": -8.14
+  },
+  "ignite_air": {
+   "dur_s": 3.183,
+   "starts_s": -0.333,
+   "M_max_lufs": -16.7,
+   "true_peak_dbtp": -4.1,
+   "sample_peak_dbfs": -4.1
+  },
+  "ignite_ground": {
+   "dur_s": 3.183,
+   "starts_s": -0.333,
+   "M_max_lufs": -17.6,
+   "true_peak_dbtp": -3.4,
+   "sample_peak_dbfs": -3.42
+  },
+  "ack_unfold": {
+   "dur_s": 0.275,
+   "starts_s": -0.005,
+   "M_max_lufs": -19.0,
+   "true_peak_dbtp": -4.7,
+   "sample_peak_dbfs": -4.72
+  },
+  "airbrake": {
+   "dur_s": 1.6,
+   "starts_s": 0.0,
+   "M_max_lufs": -21.7,
+   "true_peak_dbtp": -7.9,
+   "sample_peak_dbfs": -7.97
+  },
+  "unfold": {
+   "dur_s": 1.005,
+   "starts_s": -0.047,
+   "M_max_lufs": -14.2,
+   "true_peak_dbtp": -1.7,
+   "sample_peak_dbfs": -1.71
+  },
+  "unfold_lock": {
+   "dur_s": 0.535,
+   "starts_s": -0.005,
+   "M_max_lufs": -26.0,
+   "true_peak_dbtp": -10.4,
+   "sample_peak_dbfs": -10.39
+  },
+  "engine_cut": {
+   "dur_s": 0.6,
+   "starts_s": -0.042,
+   "M_max_lufs": -24.7,
+   "true_peak_dbtp": -11.0,
+   "sample_peak_dbfs": -11.34
+  },
+  "landing": {
+   "dur_s": 1.314,
+   "starts_s": -0.005,
+   "M_max_lufs": -13.6,
+   "true_peak_dbtp": -4.5,
+   "sample_peak_dbfs": -4.5
+  },
+  "landing_heavy": {
+   "dur_s": 1.588,
+   "starts_s": -0.005,
+   "M_max_lufs": -10.5,
+   "true_peak_dbtp": -3.1,
+   "sample_peak_dbfs": -3.1
+  },
+  "landing_light": {
+   "dur_s": 0.69,
+   "starts_s": -0.005,
+   "M_max_lufs": -19.8,
+   "true_peak_dbtp": -6.9,
+   "sample_peak_dbfs": -6.89
+  },
+  "splash": {
+   "dur_s": 2.078,
+   "starts_s": -0.005,
+   "M_max_lufs": -16.2,
+   "true_peak_dbtp": -2.9,
+   "sample_peak_dbfs": -2.94
+  },
+  "roll": {
+   "dur_s": 1.39,
+   "starts_s": 0.245,
+   "M_max_lufs": -14.4,
+   "true_peak_dbtp": -3.5,
+   "sample_peak_dbfs": -3.48
+  },
+  "roll_repeat": {
+   "dur_s": 0.422,
+   "starts_s": 0.245,
+   "M_max_lufs": -23.1,
+   "true_peak_dbtp": -8.3,
+   "sample_peak_dbfs": -8.4
+  },
+  "roll_contact": {
+   "dur_s": 0.25,
+   "starts_s": -0.005,
+   "M_max_lufs": -36.6,
+   "true_peak_dbtp": -22.5,
+   "sample_peak_dbfs": -22.68
+  },
+  "skid_scrape": {
+   "dur_s": 0.9,
+   "starts_s": 0.0,
+   "M_max_lufs": -27.5,
+   "true_peak_dbtp": -13.2,
+   "sample_peak_dbfs": -13.22
+  },
+  "getup": {
+   "dur_s": 0.727,
+   "starts_s": -0.042,
+   "M_max_lufs": -24.8,
+   "true_peak_dbtp": -10.0,
+   "sample_peak_dbfs": -10.03
+  },
+  "wall_hit": {
+   "dur_s": 0.805,
+   "starts_s": -0.005,
+   "M_max_lufs": -15.6,
+   "true_peak_dbtp": 0.1,
+   "sample_peak_dbfs": 0.25
+  },
+  "flyby": {
+   "dur_s": 2.994,
+   "starts_s": -0.815,
+   "M_max_lufs": -15.8,
+   "true_peak_dbtp": -3.8,
+   "sample_peak_dbfs": -3.75
+  },
+  "afterburner_ignite": {
+   "dur_s": 3.301,
+   "starts_s": -0.005,
+   "M_max_lufs": -16.4,
+   "true_peak_dbtp": -2.8,
+   "sample_peak_dbfs": -2.78
+  },
+  "sonic_boom": {
+   "dur_s": 3.696,
+   "starts_s": 0.0,
+   "M_max_lufs": -11.1,
+   "true_peak_dbtp": 0.3,
+   "sample_peak_dbfs": 1.18
+  },
+  "crash_impact": {
+   "dur_s": 2.086,
+   "starts_s": -0.005,
+   "M_max_lufs": -15.8,
+   "true_peak_dbtp": -9.8,
+   "sample_peak_dbfs": -9.81
+  },
+  "crash_unfold": {
+   "dur_s": 0.878,
+   "starts_s": -0.047,
+   "M_max_lufs": -16.5,
+   "true_peak_dbtp": -4.9,
+   "sample_peak_dbfs": -4.91
+  },
+  "crash_land": {
+   "dur_s": 1.547,
+   "starts_s": -0.005,
+   "M_max_lufs": -12.8,
+   "true_peak_dbtp": -6.8,
+   "sample_peak_dbfs": -6.81
+  },
+  "getup_back": {
+   "dur_s": 2.015,
+   "starts_s": 0.0,
+   "M_max_lufs": -20.6,
+   "true_peak_dbtp": -7.3,
+   "sample_peak_dbfs": -7.3
+  },
+  "roll_tuck": {
+   "dur_s": 0.475,
+   "starts_s": 0.245,
+   "M_max_lufs": -23.1,
+   "true_peak_dbtp": -9.3,
+   "sample_peak_dbfs": -9.34
+  },
+  "punch_whoosh": {
+   "dur_s": 0.557,
+   "starts_s": -0.165,
+   "M_max_lufs": -21.0,
+   "true_peak_dbtp": -7.3,
+   "sample_peak_dbfs": -7.27
+  },
+  "punch_hit": {
+   "dur_s": 0.891,
+   "starts_s": -0.005,
+   "M_max_lufs": -16.8,
+   "true_peak_dbtp": -2.1,
+   "sample_peak_dbfs": -2.14
+  },
+  "blaster_deploy": {
+   "dur_s": 0.345,
+   "starts_s": -0.06,
+   "M_max_lufs": -22.5,
+   "true_peak_dbtp": -7.7,
+   "sample_peak_dbfs": -7.67
+  },
+  "blaster_fire": {
+   "dur_s": 1.143,
+   "starts_s": 0.0,
+   "M_max_lufs": -20.2,
+   "true_peak_dbtp": -3.5,
+   "sample_peak_dbfs": -3.58
+  },
+  "blaster_impact": {
+   "dur_s": 0.641,
+   "starts_s": 0.0,
+   "M_max_lufs": -22.3,
+   "true_peak_dbtp": -3.2,
+   "sample_peak_dbfs": -3.39
+  },
+  "blaster_overheat": {
+   "dur_s": 1.838,
+   "starts_s": -0.005,
+   "M_max_lufs": -20.3,
+   "true_peak_dbtp": -7.3,
+   "sample_peak_dbfs": -7.28
+  },
+  "jet_guns_tail": {
+   "dur_s": 1.568,
+   "starts_s": 0.0,
+   "M_max_lufs": -24.2,
+   "true_peak_dbtp": -6.4,
+   "sample_peak_dbfs": -6.4
+  },
+  "gun_impact": {
+   "dur_s": 0.59,
+   "starts_s": 0.0,
+   "M_max_lufs": -24.0,
+   "true_peak_dbtp": -5.6,
+   "sample_peak_dbfs": -5.7
+  },
+  "missile_launch": {
+   "dur_s": 2.44,
+   "starts_s": -0.005,
+   "M_max_lufs": -15.2,
+   "true_peak_dbtp": -4.5,
+   "sample_peak_dbfs": -4.54
+  },
+  "missile_lock": {
+   "dur_s": 0.7,
+   "starts_s": 0.0,
+   "M_max_lufs": -27.0,
+   "true_peak_dbtp": -26.1,
+   "sample_peak_dbfs": -26.1
+  },
+  "missile_hit": {
+   "dur_s": 2.002,
+   "starts_s": -0.005,
+   "M_max_lufs": -14.0,
+   "true_peak_dbtp": -7.7,
+   "sample_peak_dbfs": -7.7
+  },
+  "explosion_big": {
+   "dur_s": 4.032,
+   "starts_s": -0.005,
+   "M_max_lufs": -11.0,
+   "true_peak_dbtp": -5.9,
+   "sample_peak_dbfs": -5.91
+  },
+  "enemy_down": {
+   "dur_s": 1.51,
+   "starts_s": -0.005,
+   "M_max_lufs": -20.8,
+   "true_peak_dbtp": -8.4,
+   "sample_peak_dbfs": -8.44
+  },
+  "hit_taken": {
+   "dur_s": 0.29,
+   "starts_s": -0.005,
+   "M_max_lufs": -20.7,
+   "true_peak_dbtp": -3.7,
+   "sample_peak_dbfs": -3.84
+  },
+  "hitmarker": {
+   "dur_s": 0.07,
+   "starts_s": 0.0,
+   "M_max_lufs": -27.0,
+   "true_peak_dbtp": -11.7,
+   "sample_peak_dbfs": -11.75
+  },
+  "bullet_hit_metal": {
+   "dur_s": 0.472,
+   "starts_s": 0.0,
+   "M_max_lufs": -22.6,
+   "true_peak_dbtp": -5.1,
+   "sample_peak_dbfs": -5.13
+  }
+ },
+ "loops": {
+  "loop_jet_idle": {
+   "made_by": "generated (ElevenLabs sound effects, loop mode): jet idle: steady compressor whine over a soft exhaust rumble",
+   "source": "el_idle_b.flac",
+   "channels": 1,
+   "crossfade_s": 1.0,
+   "whistle_notch_hz_total": 100,
+   "length_s": 23.0,
+   "seam": {
+    "wrap_jump": 0.12585,
+    "p99_step": 0.18265,
+    "seam_d2": 0.14157,
+    "p999_d2": 0.25827,
+    "seam_rms_db": [
+     -14.5,
+     -14.5
+    ],
+    "rms_p5_p95_db": [
+     -15.0,
+     -13.8
+    ],
+    "pass": true
+   },
+   "lufs_I": -13.9,
+   "true_peak_dbtp": -1.0,
+   "sample_peak_dbfs": -1.05,
+   "level_spread_p5_p95_db": 1.15,
+   "pitch_test": {
+    "0.85": {
+     "centroid_ratio": 0.794,
+     "spread_p5_p95_db": 1.33
+    },
+    "1.0": {
+     "centroid_ratio": 1.0,
+     "spread_p5_p95_db": 1.15
+    },
+    "1.15": {
+     "centroid_ratio": 1.018,
+     "spread_p5_p95_db": 0.97
+    },
+    "1.3": {
+     "centroid_ratio": 0.998,
+     "spread_p5_p95_db": 1.08
+    },
+    "sweep_0.85_1.3": {
+     "min_minus_median_db": -0.7,
+     "max_minus_median_db": 0.52
+    }
+   }
+  },
+  "loop_jet_roar_cruise": {
+   "made_by": "generated (ElevenLabs sound effects, loop mode): jet cruise: constant turbine roar + exhaust rumble",
+   "source": "el_cruise_b.flac",
+   "channels": 1,
+   "crossfade_s": 1.0,
+   "whistle_notch_hz_total": 12,
+   "length_s": 23.0,
+   "seam": {
+    "wrap_jump": 0.00085,
+    "p99_step": 0.24689,
+    "seam_d2": 0.12997,
+    "p999_d2": 0.46027,
+    "seam_rms_db": [
+     -15.0,
+     -15.1
+    ],
+    "rms_p5_p95_db": [
+     -15.7,
+     -14.4
+    ],
+    "pass": true
+   },
+   "lufs_I": -14.4,
+   "true_peak_dbtp": -1.0,
+   "sample_peak_dbfs": -1.0,
+   "level_spread_p5_p95_db": 1.26,
+   "pitch_test": {
+    "0.85": {
+     "centroid_ratio": 0.841,
+     "spread_p5_p95_db": 1.42
+    },
+    "1.0": {
+     "centroid_ratio": 1.0,
+     "spread_p5_p95_db": 1.26
+    },
+    "1.15": {
+     "centroid_ratio": 0.896,
+     "spread_p5_p95_db": 1.25
+    },
+    "1.3": {
+     "centroid_ratio": 0.847,
+     "spread_p5_p95_db": 1.21
+    },
+    "sweep_0.85_1.3": {
+     "min_minus_median_db": -0.84,
+     "max_minus_median_db": 1.01
+    }
+   }
+  },
+  "loop_jet_roar_bright": {
+   "made_by": "generated (ElevenLabs sound effects, loop mode): jet at full military (dry) power: bright tearing roar",
+   "source": "el_mil_a.flac",
+   "channels": 1,
+   "crossfade_s": 1.0,
+   "whistle_notch_hz_total": 0,
+   "length_s": 23.0,
+   "seam": {
+    "wrap_jump": 0.02225,
+    "p99_step": 0.14291,
+    "seam_d2": 0.10339,
+    "p999_d2": 0.1648,
+    "seam_rms_db": [
+     -13.1,
+     -13.1
+    ],
+    "rms_p5_p95_db": [
+     -13.7,
+     -12.9
+    ],
+    "pass": true
+   },
+   "lufs_I": -12.5,
+   "true_peak_dbtp": -1.0,
+   "sample_peak_dbfs": -1.07,
+   "level_spread_p5_p95_db": 0.81,
+   "pitch_test": {
+    "0.85": {
+     "centroid_ratio": 0.837,
+     "spread_p5_p95_db": 0.91
+    },
+    "1.0": {
+     "centroid_ratio": 1.0,
+     "spread_p5_p95_db": 0.81
+    },
+    "1.15": {
+     "centroid_ratio": 1.116,
+     "spread_p5_p95_db": 0.85
+    },
+    "1.3": {
+     "centroid_ratio": 1.251,
+     "spread_p5_p95_db": 0.77
+    },
+    "sweep_0.85_1.3": {
+     "min_minus_median_db": -0.67,
+     "max_minus_median_db": 0.56
+    }
+   }
+  },
+  "loop_jet_afterburner": {
+   "made_by": "generated (ElevenLabs sound effects, loop mode): afterburner: crackling roar (ab_a) over a deep rumbling body (ab_b)",
+   "source": "el_ab_a.flac + el_ab_b.flac",
+   "channels": 1,
+   "crossfade_s": 1.0,
+   "whistle_notch_hz_total": 53,
+   "length_s": 23.0,
+   "seam": {
+    "wrap_jump": 0.00153,
+    "p99_step": 0.03317,
+    "seam_d2": 0.00064,
+    "p999_d2": 0.01068,
+    "seam_rms_db": [
+     -13.0,
+     -13.1
+    ],
+    "rms_p5_p95_db": [
+     -17.5,
+     -11.0
+    ],
+    "pass": true
+   },
+   "lufs_I": -16.0,
+   "true_peak_dbtp": -1.0,
+   "sample_peak_dbfs": -1.0,
+   "level_spread_p5_p95_db": 6.46,
+   "pitch_test": {
+    "0.85": {
+     "centroid_ratio": 0.849,
+     "spread_p5_p95_db": 6.59
+    },
+    "1.0": {
+     "centroid_ratio": 1.0,
+     "spread_p5_p95_db": 6.46
+    },
+    "1.15": {
+     "centroid_ratio": 1.148,
+     "spread_p5_p95_db": 6.3
+    },
+    "1.3": {
+     "centroid_ratio": 1.298,
+     "spread_p5_p95_db": 6.23
+    },
+    "sweep_0.85_1.3": {
+     "min_minus_median_db": -2.22,
+     "max_minus_median_db": 1.57
+    }
+   }
+  },
+  "loop_jet_whistle_idle": {
+   "made_by": "generated (ElevenLabs sound effects, loop mode): tonal idle whine (1.7 / 2.3 kHz compressor tones)",
+   "source": "el_idle_a.flac",
+   "channels": 1,
+   "crossfade_s": 1.0,
+   "whistle_notch_hz_total": 181,
+   "length_s": 23.0,
+   "seam": {
+    "wrap_jump": 0.01767,
+    "p99_step": 0.09207,
+    "seam_d2": 0.03986,
+    "p999_d2": 0.08786,
+    "seam_rms_db": [
+     -14.1,
+     -14.7
+    ],
+    "rms_p5_p95_db": [
+     -16.0,
+     -13.3
+    ],
+    "pass": true
+   },
+   "lufs_I": -13.9,
+   "true_peak_dbtp": -1.0,
+   "sample_peak_dbfs": -1.02,
+   "level_spread_p5_p95_db": 2.66,
+   "pitch_test": {
+    "0.85": {
+     "centroid_ratio": 0.845,
+     "spread_p5_p95_db": 2.76
+    },
+    "1.0": {
+     "centroid_ratio": 1.0,
+     "spread_p5_p95_db": 2.66
+    },
+    "1.15": {
+     "centroid_ratio": 1.138,
+     "spread_p5_p95_db": 2.52
+    },
+    "1.3": {
+     "centroid_ratio": 1.286,
+     "spread_p5_p95_db": 2.48
+    },
+    "sweep_0.85_1.3": {
+     "min_minus_median_db": -1.59,
+     "max_minus_median_db": 1.12
+    }
+   }
+  },
+  "loop_jet_turbine_whine": {
+   "made_by": "generated (ElevenLabs sound effects, loop mode): turbine whine: the idle whine high-passed 900 Hz",
+   "source": "el_idle_a.flac",
+   "channels": 1,
+   "crossfade_s": 1.0,
+   "whistle_notch_hz_total": 181,
+   "length_s": 23.0,
+   "seam": {
+    "wrap_jump": 0.0459,
+    "p99_step": 0.12396,
+    "seam_d2": 0.05905,
+    "p999_d2": 0.12289,
+    "seam_rms_db": [
+     -13.7,
+     -14.3
+    ],
+    "rms_p5_p95_db": [
+     -15.3,
+     -13.2
+    ],
+    "pass": true
+   },
+   "lufs_I": -12.6,
+   "true_peak_dbtp": -1.0,
+   "sample_peak_dbfs": -1.03,
+   "level_spread_p5_p95_db": 2.11,
+   "pitch_test": {
+    "0.85": {
+     "centroid_ratio": 0.847,
+     "spread_p5_p95_db": 2.36
+    },
+    "1.0": {
+     "centroid_ratio": 1.0,
+     "spread_p5_p95_db": 2.11
+    },
+    "1.15": {
+     "centroid_ratio": 1.14,
+     "spread_p5_p95_db": 1.94
+    },
+    "1.3": {
+     "centroid_ratio": 1.288,
+     "spread_p5_p95_db": 1.92
+    },
+    "sweep_0.85_1.3": {
+     "min_minus_median_db": -0.75,
+     "max_minus_median_db": 1.0
+    }
+   }
+  },
+  "loop_jet_whistle_high": {
+   "made_by": "generated (ElevenLabs sound effects, loop mode): turbine scream: the military-power loop high-passed 2.5 kHz",
+   "source": "el_mil_a.flac",
+   "channels": 1,
+   "crossfade_s": 1.0,
+   "whistle_notch_hz_total": 0,
+   "length_s": 23.0,
+   "seam": {
+    "wrap_jump": 0.01584,
+    "p99_step": 0.23257,
+    "seam_d2": 0.08151,
+    "p999_d2": 0.31891,
+    "seam_rms_db": [
+     -15.6,
+     -15.6
+    ],
+    "rms_p5_p95_db": [
+     -16.1,
+     -15.2
+    ],
+    "pass": true
+   },
+   "lufs_I": -12.9,
+   "true_peak_dbtp": -1.0,
+   "sample_peak_dbfs": -1.16,
+   "level_spread_p5_p95_db": 0.8,
+   "pitch_test": {
+    "0.85": {
+     "centroid_ratio": 0.835,
+     "spread_p5_p95_db": 0.85
+    },
+    "1.0": {
+     "centroid_ratio": 1.0,
+     "spread_p5_p95_db": 0.8
+    },
+    "1.15": {
+     "centroid_ratio": 1.091,
+     "spread_p5_p95_db": 0.77
+    },
+    "1.3": {
+     "centroid_ratio": 1.208,
+     "spread_p5_p95_db": 0.78
+    },
+    "sweep_0.85_1.3": {
+     "min_minus_median_db": -0.5,
+     "max_minus_median_db": 0.52
+    }
+   }
+  },
+  "loop_wind_fall": {
+   "made_by": "generated (ElevenLabs sound effects, loop mode): free-fall wind, steady",
+   "source": "el_wind_fall.flac",
+   "channels": 2,
+   "crossfade_s": 1.0,
+   "whistle_notch_hz_total": 0,
+   "length_s": 23.0,
+   "seam": {
+    "wrap_jump": 0.01553,
+    "p99_step": 0.05194,
+    "seam_d2": 0.05069,
+    "p999_d2": 0.09378,
+    "seam_rms_db": [
+     -17.1,
+     -16.5
+    ],
+    "rms_p5_p95_db": [
+     -18.2,
+     -15.5
+    ],
+    "pass": true
+   },
+   "lufs_I": -14.2,
+   "true_peak_dbtp": -1.0,
+   "sample_peak_dbfs": -1.02,
+   "level_spread_p5_p95_db": 2.97
+  },
+  "loop_wind_gusts_high": {
+   "made_by": "generated (ElevenLabs sound effects, loop mode): rooftop / altitude wind with soft gusts",
+   "source": "el_wind_high.flac",
+   "channels": 2,
+   "crossfade_s": 1.0,
+   "whistle_notch_hz_total": 18,
+   "length_s": 23.0,
+   "seam": {
+    "wrap_jump": 0.00195,
+    "p99_step": 0.00739,
+    "seam_d2": 0.00278,
+    "p999_d2": 0.01047,
+    "seam_rms_db": [
+     -19.7,
+     -19.8
+    ],
+    "rms_p5_p95_db": [
+     -28.1,
+     -15.7
+    ],
+    "pass": true
+   },
+   "lufs_I": -20.3,
+   "true_peak_dbtp": -1.0,
+   "sample_peak_dbfs": -1.0,
+   "level_spread_p5_p95_db": 12.99
+  },
+  "loop_city_street": {
+   "made_by": "generated (ElevenLabs sound effects, loop mode): distant city street bed",
+   "source": "el_city.flac",
+   "channels": 2,
+   "crossfade_s": 1.0,
+   "whistle_notch_hz_total": 10,
+   "length_s": 29.0,
+   "seam": {
+    "wrap_jump": 0.00467,
+    "p99_step": 0.02655,
+    "seam_d2": 0.00864,
+    "p999_d2": 0.01346,
+    "seam_rms_db": [
+     -17.8,
+     -18.5
+    ],
+    "rms_p5_p95_db": [
+     -19.3,
+     -15.0
+    ],
+    "pass": true
+   },
+   "lufs_I": -16.1,
+   "true_peak_dbtp": -1.0,
+   "sample_peak_dbfs": -1.0,
+   "level_spread_p5_p95_db": 6.11
+  },
+  "loop_jetbed_original": {
+   "made_by": "original: jetbed_1+2+3 re-cut from the videos and chained",
+   "channels": 1,
+   "source": "seedance25_v10_stride_startframe_720p.mp4 0.300-3.500 s; F_r2a_s2f_4k.mp4 0.200-3.000 s; d1_s2f.mp4 0.200-3.000 s",
+   "length_s": 6.94,
+   "seam": {
+    "wrap_jump": 0.0101,
+    "p99_step": 0.03891,
+    "seam_d2": 0.00552,
+    "p999_d2": 0.02148,
+    "seam_rms_db": [
+     -13.0,
+     -13.8
+    ],
+    "rms_p5_p95_db": [
+     -14.6,
+     -11.9
+    ],
+    "pass": true
+   },
+   "lufs_I": -14.5,
+   "true_peak_dbtp": -1.0,
+   "sample_peak_dbfs": -1.01,
+   "level_spread_p5_p95_db": 3.01,
+   "pitch_test": {
+    "0.85": {
+     "centroid_ratio": 0.846,
+     "spread_p5_p95_db": 2.77
+    },
+    "1.0": {
+     "centroid_ratio": 1.0,
+     "spread_p5_p95_db": 3.01
+    },
+    "1.15": {
+     "centroid_ratio": 1.144,
+     "spread_p5_p95_db": 2.69
+    },
+    "1.3": {
+     "centroid_ratio": 1.293,
+     "spread_p5_p95_db": 2.32
+    },
+    "sweep_0.85_1.3": {
+     "min_minus_median_db": -2.63,
+     "max_minus_median_db": 2.31
+    }
+   }
+  },
+  "loop_jet_guns": {
+   "made_by": "P48: 48 heavy 30 mm rounds (generated reports + rounds, owned thump/crack; Tools/audio/p48_guns.py) on an exact 0.05 s grid (20 rounds/s), summed circularly with their echo (owned outdoor IR) and a barrel-drive whine of whole cycles: seamless by construction",
+   "channels": 1,
+   "crossfade_s": 0.0,
+   "p48": {
+    "rounds": 48,
+    "period_s": 0.05,
+    "grid0_s": 0.04,
+    "drive_hz": [
+     420.0,
+     840.0,
+     1260.0,
+     2100.0
+    ],
+    "echo_db": -6.0,
+    "drive_db": -24.0
+   },
+   "length_s": 2.4,
+   "seam": {
+    "wrap_jump": 0.02377,
+    "p99_step": 0.12531,
+    "seam_d2": 0.01599,
+    "p999_d2": 0.28412,
+    "seam_rms_db": [
+     -16.5,
+     -18.1
+    ],
+    "rms_p5_p95_db": [
+     -18.1,
+     -16.3
+    ],
+    "pass": true
+   },
+   "lufs_I": -17.9,
+   "true_peak_dbtp": -1.1,
+   "sample_peak_dbfs": -1.72,
+   "level_spread_p5_p95_db": 1.81,
+   "pitch_test": {
+    "0.85": {
+     "centroid_ratio": 0.83,
+     "spread_p5_p95_db": 2.6
+    },
+    "1.0": {
+     "centroid_ratio": 1.0,
+     "spread_p5_p95_db": 1.81
+    },
+    "1.15": {
+     "centroid_ratio": 1.085,
+     "spread_p5_p95_db": 2.25
+    },
+    "1.3": {
+     "centroid_ratio": 1.196,
+     "spread_p5_p95_db": 2.13
+    },
+    "sweep_0.85_1.3": {
+     "min_minus_median_db": -1.51,
+     "max_minus_median_db": 1.65
+    }
+   }
+  },
+  "loop_jet_guns_distant": {
+   "made_by": "loop_jet_guns low-passed 2.2 kHz (generated): enemy guns far away (P44)",
+   "channels": 1,
+   "length_s": 2.4,
+   "seam": {
+    "wrap_jump": 0.01602,
+    "p99_step": 0.07187,
+    "seam_d2": 0.00366,
+    "p999_d2": 0.03793,
+    "seam_rms_db": [
+     -14.2,
+     -15.9
+    ],
+    "rms_p5_p95_db": [
+     -15.9,
+     -13.9
+    ],
+    "pass": true
+   },
+   "lufs_I": -16.5,
+   "true_peak_dbtp": -1.0,
+   "sample_peak_dbfs": -1.0,
+   "level_spread_p5_p95_db": 1.95,
+   "pitch_test": {
+    "0.85": {
+     "centroid_ratio": 0.845,
+     "spread_p5_p95_db": 2.64
+    },
+    "1.0": {
+     "centroid_ratio": 1.0,
+     "spread_p5_p95_db": 1.95
+    },
+    "1.15": {
+     "centroid_ratio": 1.143,
+     "spread_p5_p95_db": 2.28
+    },
+    "1.3": {
+     "centroid_ratio": 1.292,
+     "spread_p5_p95_db": 2.23
+    },
+    "sweep_0.85_1.3": {
+     "min_minus_median_db": -1.61,
+     "max_minus_median_db": 1.72
+    }
+   }
+  },
+  "loop_crash_fall": {
+   "made_by": "generated free-fall wind (el_wind_fall.flac) + original air gusts wind_1/2/3/4 (P44)",
+   "source": "el_wind_fall.flac; r2b_s1f.mp4 2.750-4.150 s; seedance25_v12_dive_SE_720p.mp4 2.200-3.800 s; c1_s1f.mp4 2.620-3.220 s; seedance25_v2_drone_720p.mp4 3.250-3.900 s",
+   "channels": 2,
+   "length_s": 23.0,
+   "seam": {
+    "wrap_jump": 0.026,
+    "p99_step": 0.04794,
+    "seam_d2": 0.02637,
+    "p999_d2": 0.08536,
+    "seam_rms_db": [
+     -17.7,
+     -17.2
+    ],
+    "rms_p5_p95_db": [
+     -18.9,
+     -15.0
+    ],
+    "pass": true
+   },
+   "lufs_I": -14.7,
+   "true_peak_dbtp": -1.0,
+   "sample_peak_dbfs": -1.13,
+   "level_spread_p5_p95_db": 5.26
+  },
+  "loop_missile_seek": {
+   "made_by": "synthesised (owned): seeker beeps (P44)",
+   "channels": 1,
+   "length_s": 2.0,
+   "seam": {
+    "wrap_jump": 3e-05,
+    "p99_step": 0.21912,
+    "seam_d2": 0.00162,
+    "p999_d2": 0.0481,
+    "seam_rms_db": [
+     -96.2,
+     -3.1
+    ],
+    "rms_p5_p95_db": [
+     -96.3,
+     -3.1
+    ],
+    "pass": true
+   },
+   "lufs_I": -6.5,
+   "true_peak_dbtp": -1.0,
+   "sample_peak_dbfs": -1.0,
+   "level_spread_p5_p95_db": 93.16
+  },
+  "loop_robot_idle_hum": {
+   "made_by": "synthesised (owned)",
+   "channels": 1,
+   "length_s": 8.0,
+   "seam": {
+    "wrap_jump": 0.01215,
+    "p99_step": 0.03372,
+    "seam_d2": 0.00793,
+    "p999_d2": 0.01312,
+    "seam_rms_db": [
+     -12.6,
+     -12.6
+    ],
+    "rms_p5_p95_db": [
+     -12.9,
+     -12.4
+    ],
+    "pass": true
+   },
+   "lufs_I": -14.8,
+   "true_peak_dbtp": -1.0,
+   "sample_peak_dbfs": -1.0,
+   "level_spread_p5_p95_db": 0.54
+  },
+  "loop_walk_servo": {
+   "made_by": "original run-whine slices + synth motor",
+   "channels": 1,
+   "length_s": 4.0,
+   "seam": {
+    "wrap_jump": 0.00113,
+    "p99_step": 0.07462,
+    "seam_d2": 9e-05,
+    "p999_d2": 0.052,
+    "seam_rms_db": [
+     -26.9,
+     -18.4
+    ],
+    "rms_p5_p95_db": [
+     -33.9,
+     -11.7
+    ],
+    "pass": true
+   },
+   "lufs_I": -17.4,
+   "true_peak_dbtp": -1.0,
+   "sample_peak_dbfs": -1.03,
+   "level_spread_p5_p95_db": 22.2
+  },
+  "loop_air_rush": {
+   "made_by": "synthesised (owned)",
+   "channels": 2,
+   "length_s": 10.0,
+   "seam": {
+    "wrap_jump": 0.02267,
+    "p99_step": 0.30478,
+    "seam_d2": 0.22067,
+    "p999_d2": 0.43375,
+    "seam_rms_db": [
+     -14.5,
+     -14.5
+    ],
+    "rms_p5_p95_db": [
+     -14.8,
+     -14.4
+    ],
+    "pass": true
+   },
+   "lufs_I": -8.7,
+   "true_peak_dbtp": -1.0,
+   "sample_peak_dbfs": -1.05,
+   "level_spread_p5_p95_db": 0.47
+  },
+  "loop_engine_sub": {
+   "made_by": "90 Hz low-pass of loop_jet_roar_cruise (generated)",
+   "channels": 1,
+   "length_s": 23.0,
+   "seam": {
+    "wrap_jump": 0.00021,
+    "p99_step": 0.00708,
+    "seam_d2": 6e-05,
+    "p999_d2": 0.00018,
+    "seam_rms_db": [
+     -13.2,
+     -13.7
+    ],
+    "rms_p5_p95_db": [
+     -16.2,
+     -11.4
+    ],
+    "pass": true
+   },
+   "lufs_I": -15.5,
+   "true_peak_dbtp": -1.0,
+   "sample_peak_dbfs": -1.0,
+   "level_spread_p5_p95_db": 4.78,
+   "pitch_test": {
+    "0.85": {
+     "centroid_ratio": 0.85,
+     "spread_p5_p95_db": 5.3
+    },
+    "1.0": {
+     "centroid_ratio": 1.0,
+     "spread_p5_p95_db": 4.78
+    },
+    "1.15": {
+     "centroid_ratio": 1.15,
+     "spread_p5_p95_db": 4.45
+    },
+    "1.3": {
+     "centroid_ratio": 1.3,
+     "spread_p5_p95_db": 3.7
+    },
+    "sweep_0.85_1.3": {
+     "min_minus_median_db": -5.18,
+     "max_minus_median_db": 2.5
+    }
+   }
+  }
+ },
+ "roll_chain_check": {
+  "147.5": {
+   "repeats": 8,
+   "jumps_s": [
+    0.286,
+    0.564,
+    0.843,
+    1.121,
+    1.4,
+    1.679,
+    1.957,
+    2.236
+   ],
+   "speeds_mps": [
+    132.2,
+    115.2,
+    99.4,
+    84.6,
+    70.9,
+    58.0,
+    46.1,
+    34.9
+   ],
+   "getup_s": 2.519,
+   "loudest_at_s": 0.45,
+   "landing_M_max": -11.0,
+   "repeats_only_M_max": -18.8,
+   "from_2nd_repeat_M_max": -16.2,
+   "landing_minus_repeats_lu": 7.8,
+   "landing_minus_from_2nd_lu": 5.2,
+   "roll_types": [
+    1,
+    3,
+    1,
+    2,
+    3,
+    2,
+    1,
+    3,
+    2
+   ],
+   "pass": true
+  },
+  "80": {
+   "repeats": 4,
+   "jumps_s": [
+    0.328,
+    0.607,
+    0.885,
+    1.164
+   ],
+   "speeds_mps": [
+    68.6,
+    55.9,
+    44.0,
+    33.0
+   ],
+   "getup_s": 1.447,
+   "loudest_at_s": 0.45,
+   "landing_M_max": -11.2,
+   "repeats_only_M_max": -20.4,
+   "from_2nd_repeat_M_max": -16.7,
+   "landing_minus_repeats_lu": 9.2,
+   "landing_minus_from_2nd_lu": 5.5,
+   "roll_types": [
+    1,
+    3,
+    1,
+    2,
+    3
+   ],
+   "pass": true
+  },
+  "40": {
+   "repeats": 1,
+   "jumps_s": [
+    0.42
+   ],
+   "speeds_mps": [
+    30.8
+   ],
+   "getup_s": 0.703,
+   "loudest_at_s": 0.65,
+   "landing_M_max": -12.2,
+   "repeats_only_M_max": -25.6,
+   "from_2nd_repeat_M_max": null,
+   "landing_minus_repeats_lu": 13.4,
+   "landing_minus_from_2nd_lu": null,
+   "roll_types": [
+    1,
+    3
+   ],
+   "pass": true
+  }
+ },
+ "sonic_boom_bands": {
+  "sub_below_250_pct": 75.9,
+  "mid_250_4k_pct": 20.6,
+  "high_above_4k_pct": 3.4
+ },
+ "p44_check": {
+  "landing_moment_M_max": -12.2,
+  "items": {
+   "crash_impact": {
+    "value": -15.8,
+    "limit": "<= -12.2",
+    "pass": true
+   },
+   "crash_unfold": {
+    "value": -16.5,
+    "limit": "<= -12.2",
+    "pass": true
+   },
+   "getup_back": {
+    "value": -20.6,
+    "limit": "<= -12.2",
+    "pass": true
+   },
+   "roll_tuck": {
+    "value": -23.1,
+    "limit": "<= -12.2",
+    "pass": true
+   },
+   "punch_whoosh": {
+    "value": -21.0,
+    "limit": "<= -12.2",
+    "pass": true
+   },
+   "punch_hit (hook +2.5 dB)": {
+    "value": -14.3,
+    "limit": "<= -12.2",
+    "pass": true
+   },
+   "blaster_deploy": {
+    "value": -22.5,
+    "limit": "<= -12.2",
+    "pass": true
+   },
+   "blaster_fire": {
+    "value": -20.2,
+    "limit": "<= -12.2",
+    "pass": true
+   },
+   "blaster_overheat": {
+    "value": -20.3,
+    "limit": "<= -12.2",
+    "pass": true
+   },
+   "jet_guns_tail": {
+    "value": -24.2,
+    "limit": "<= -12.2",
+    "pass": true
+   },
+   "missile_launch": {
+    "value": -15.2,
+    "limit": "<= -12.2",
+    "pass": true
+   },
+   "missile_lock": {
+    "value": -27.0,
+    "limit": "<= -12.2",
+    "pass": true
+   },
+   "enemy_down": {
+    "value": -20.8,
+    "limit": "<= -12.2",
+    "pass": true
+   },
+   "hit_taken": {
+    "value": -20.7,
+    "limit": "<= -12.2",
+    "pass": true
+   },
+   "hitmarker": {
+    "value": -27.0,
+    "limit": "<= -12.2",
+    "pass": true
+   },
+   "crash moment (impact + unfold at +0.06 s)": {
+    "value": -13.3,
+    "limit": "<= -12.7",
+    "pass": true
+   },
+   "crash_land": {
+    "value": -12.8,
+    "limit": "-13.6 .. -12.2",
+    "pass": true
+   },
+   "explosion_big (<= 50 m)": {
+    "value": -11.0,
+    "limit": "<= -9.2",
+    "pass": true
+   },
+   "missile_hit (<= 40 m)": {
+    "value": -14.0,
+    "limit": "<= -9.2",
+    "pass": true
+   },
+   "blaster sustained 6/s (2 s)": {
+    "value": -15.7,
+    "limit": "<= -15.2",
+    "pass": true
+   },
+   "jet_guns loop at gain": {
+    "value": -18.6,
+    "limit": "<= -15.2",
+    "pass": true
+   },
+   "blaster_fire phone proxy hp300 - full (LU)": {
+    "value": -2.3,
+    "limit": ">= -6",
+    "pass": true
+   },
+   "punch_hit phone proxy hp300 - full (LU)": {
+    "value": -3.5,
+    "limit": ">= -6",
+    "pass": true
+   },
+   "explosion_big phone proxy hp300 - full (LU)": {
+    "value": -3.2,
+    "limit": ">= -6",
+    "pass": true
+   },
+   "crash_impact phone proxy hp300 - full (LU)": {
+    "value": -4.1,
+    "limit": ">= -6",
+    "pass": true
+   },
+   "gun_impact phone proxy hp300 - full (LU)": {
+    "value": -2.9,
+    "limit": ">= -6",
+    "pass": true
+   },
+   "roll_tuck - roll_repeat (LU)": {
+    "value": 0.0,
+    "limit": "within +-1.5",
+    "pass": true
+   }
+  },
+  "pass": true
+ },
+ "p48_check": {
+  "landing_moment_M_max": -12.2,
+  "items": {
+   "blaster_fire under explosion_big, crash_land, landing moment": {
+    "value": -20.2,
+    "limit": "< -12.8",
+    "pass": true
+   },
+   "bullet_hit_metal under blaster_fire": {
+    "value": -22.6,
+    "limit": "< -20.2",
+    "pass": true
+   },
+   "blaster_impact under blaster_fire": {
+    "value": -22.3,
+    "limit": "< -20.2",
+    "pass": true
+   },
+   "gun_impact at 0.5 under blaster_fire": {
+    "value": -30.0,
+    "limit": "< -20.2",
+    "pass": true
+   },
+   "held fire 6/s, every layer: valley before the next shot (median / min dB)": {
+    "value": "19.0 / 18.1",
+    "limit": ">= 10 / >= 6",
+    "pass": true
+   },
+   "held fire 3/s, every layer: valley (median dB)": {
+    "value": 32.0,
+    "limit": ">= 15",
+    "pass": true
+   },
+   "metal hits 20/s (0.6, pitch +-6 %): valley before the next hit (median dB)": {
+    "value": 6.6,
+    "limit": ">= 4",
+    "pass": true
+   },
+   "metal hits 6/s: valley (median dB)": {
+    "value": 24.3,
+    "limit": ">= 10",
+    "pass": true
+   },
+   "jet_guns loop seam (wrap diff / p99 step, level step dB, period error samples)": {
+    "value": "0.02377 / 0.12531, 1.39, 0.0",
+    "limit": "wrap <= p99; |step| <= inner p95; error < 0.5",
+    "pass": true
+   },
+   "jet_guns loop: each round distinct (per-cycle peak - valley, median / min dB)": {
+    "value": "14.6 / 9.2",
+    "limit": ">= 10 / >= 6",
+    "pass": true
+   },
+   "metal hits 20/s at 0.6, sustained, minus the jet_guns loop at gain (LU; both at the shooter: hits are farther away)": {
+    "value": 0.5,
+    "limit": "<= +3",
+    "pass": true
+   },
+   "blaster_fire phone proxy hp300 - full (LU)": {
+    "value": -2.3,
+    "limit": ">= -6",
+    "pass": true
+   },
+   "bullet_hit_metal phone proxy hp300 - full (LU)": {
+    "value": -0.4,
+    "limit": ">= -6",
+    "pass": true
+   },
+   "blaster_impact phone proxy hp300 - full (LU)": {
+    "value": -0.7,
+    "limit": ">= -6",
+    "pass": true
+   },
+   "gun_impact phone proxy hp300 - full (LU)": {
+    "value": -2.9,
+    "limit": ">= -6",
+    "pass": true
+   },
+   "jet_guns_tail phone proxy hp300 - full (LU)": {
+    "value": -2.2,
+    "limit": ">= -6",
+    "pass": true
+   },
+   "jet_guns loop phone proxy hp300 - full (LU)": {
+    "value": -1.6,
+    "limit": ">= -6",
+    "pass": true
+   }
+  },
+  "picks": {
+   "blaster_fire_01_p48_high_caliber_shot_crack_v1.wav": {
+    "dur_s": 0.31,
+    "attack_ms": 1.0,
+    "decay_-20dB_s": 0.06,
+    "decay_-40dB_s": 0.155,
+    "shares_pct": {
+     "low_40_120": 33.6,
+     "body_120_300": 24.5,
+     "phone_300_7k": 35.7,
+     "crack_2k_5k": 9.0,
+     "ring_2k_6k": 10.1,
+     "air_7k_up": 1.9
+    },
+    "ring_T20_s": 0.045,
+    "ring_decay_db_per_s": -279.0,
+    "ring_peaks_hz_prom_db": [
+     [
+      2307,
+      12.9
+     ],
+     [
+      3743,
+      8.9
+     ],
+     [
+      4408,
+      13.6
+     ],
+     [
+      5253,
+      9.2
+     ],
+     [
+      5527,
+      9.4
+     ]
+    ]
+   },
+   "blaster_fire_01_p48_high_caliber_shot_crack_v2.wav": {
+    "dur_s": 0.271,
+    "attack_ms": 12.0,
+    "decay_-20dB_s": 0.055,
+    "decay_-40dB_s": 0.12,
+    "shares_pct": {
+     "low_40_120": 49.5,
+     "body_120_300": 6.7,
+     "phone_300_7k": 21.0,
+     "crack_2k_5k": 9.7,
+     "ring_2k_6k": 12.2,
+     "air_7k_up": 5.8
+    },
+    "ring_T20_s": 0.03,
+    "ring_decay_db_per_s": -261.0,
+    "ring_peaks_hz_prom_db": [
+     [
+      2741,
+      9.2
+     ],
+     [
+      3678,
+      9.3
+     ],
+     [
+      4084,
+      9.1
+     ],
+     [
+      4693,
+      8.9
+     ],
+     [
+      6186,
+      9.6
+     ]
+    ]
+   },
+   "blaster_fire_01_p48_high_caliber_shot_crack_v3.wav": {
+    "dur_s": 0.31,
+    "attack_ms": 9.0,
+    "decay_-20dB_s": 0.085,
+    "decay_-40dB_s": 0.16,
+    "shares_pct": {
+     "low_40_120": 44.7,
+     "body_120_300": 3.3,
+     "phone_300_7k": 34.2,
+     "crack_2k_5k": 11.4,
+     "ring_2k_6k": 13.3,
+     "air_7k_up": 3.9
+    },
+    "ring_T20_s": 0.015,
+    "ring_decay_db_per_s": -263.0,
+    "ring_peaks_hz_prom_db": [
+     [
+      3384,
+      8.6
+     ],
+     [
+      4576,
+      8.9
+     ],
+     [
+      6198,
+      10.1
+     ],
+     [
+      6394,
+      8.9
+     ],
+     [
+      6640,
+      10.9
+     ]
+    ]
+   },
+   "blaster_fire_01_p48_high_caliber_shot_crack_v4.wav": {
+    "dur_s": 0.309,
+    "attack_ms": 8.0,
+    "decay_-20dB_s": 0.08,
+    "decay_-40dB_s": 0.18,
+    "shares_pct": {
+     "low_40_120": 30.1,
+     "body_120_300": 27.8,
+     "phone_300_7k": 38.7,
+     "crack_2k_5k": 9.4,
+     "ring_2k_6k": 9.8,
+     "air_7k_up": 0.9
+    },
+    "ring_T20_s": 0.09,
+    "ring_decay_db_per_s": -292.0,
+    "ring_peaks_hz_prom_db": [
+     [
+      1846,
+      9.8
+     ],
+     [
+      2024,
+      9.6
+     ],
+     [
+      3813,
+      9.2
+     ],
+     [
+      5259,
+      10.9
+     ],
+     [
+      6980,
+      10.9
+     ]
+    ]
+   },
+   "blaster_fire_01_p48_high_caliber_shot_crack_v5.wav": {
+    "dur_s": 0.243,
+    "attack_ms": 1.0,
+    "decay_-20dB_s": 0.075,
+    "decay_-40dB_s": 0.15,
+    "shares_pct": {
+     "low_40_120": 30.3,
+     "body_120_300": 13.6,
+     "phone_300_7k": 32.5,
+     "crack_2k_5k": 11.1,
+     "ring_2k_6k": 12.3,
+     "air_7k_up": 2.4
+    },
+    "ring_T20_s": 0.06,
+    "ring_decay_db_per_s": -262.0,
+    "ring_peaks_hz_prom_db": [
+     [
+      2952,
+      8.9
+     ],
+     [
+      3271,
+      10.5
+     ],
+     [
+      4317,
+      9.2
+     ],
+     [
+      5254,
+      9.0
+     ],
+     [
+      6981,
+      9.3
+     ]
+    ]
+   },
+   "blaster_fire_01_p48_high_caliber_shot_crack_v6.wav": {
+    "dur_s": 0.252,
+    "attack_ms": 1.0,
+    "decay_-20dB_s": 0.06,
+    "decay_-40dB_s": 0.15,
+    "shares_pct": {
+     "low_40_120": 35.3,
+     "body_120_300": 25.1,
+     "phone_300_7k": 34.5,
+     "crack_2k_5k": 8.0,
+     "ring_2k_6k": 9.0,
+     "air_7k_up": 1.5
+    },
+    "ring_T20_s": 0.05,
+    "ring_decay_db_per_s": -266.0,
+    "ring_peaks_hz_prom_db": [
+     [
+      2145,
+      10.9
+     ],
+     [
+      4405,
+      9.3
+     ],
+     [
+      4979,
+      10.5
+     ],
+     [
+      5260,
+      9.9
+     ],
+     [
+      6945,
+      10.2
+     ]
+    ]
+   },
+   "blaster_fire_02_p48_outdoor_slap_back_echo_t_v1.wav": {
+    "dur_s": 1.073,
+    "attack_ms": 139.0,
+    "decay_-20dB_s": 0.17,
+    "decay_-40dB_s": 0.54,
+    "shares_pct": {
+     "low_40_120": 13.1,
+     "body_120_300": 30.1,
+     "phone_300_7k": 56.5,
+     "crack_2k_5k": 7.0,
+     "ring_2k_6k": 7.3,
+     "air_7k_up": 0.2
+    },
+    "ring_T20_s": 0.195,
+    "ring_decay_db_per_s": -59.0,
+    "ring_peaks_hz_prom_db": [
+     [
+      2070,
+      13.1
+     ],
+     [
+      2266,
+      13.6
+     ],
+     [
+      2896,
+      13.8
+     ],
+     [
+      5251,
+      17.1
+     ],
+     [
+      6050,
+      15.6
+     ]
+    ]
+   },
+   "blaster_fire_02_p48_outdoor_slap_back_echo_t_v2.wav": {
+    "dur_s": 1.092,
+    "attack_ms": 10.0,
+    "decay_-20dB_s": 0.275,
+    "decay_-40dB_s": 0.52,
+    "shares_pct": {
+     "low_40_120": 17.1,
+     "body_120_300": 21.9,
+     "phone_300_7k": 59.5,
+     "crack_2k_5k": 15.5,
+     "ring_2k_6k": 16.8,
+     "air_7k_up": 1.0
+    },
+    "ring_T20_s": 0.21,
+    "ring_decay_db_per_s": -67.0,
+    "ring_peaks_hz_prom_db": [
+     [
+      2729,
+      12.9
+     ],
+     [
+      3678,
+      13.2
+     ],
+     [
+      3813,
+      14.8
+     ],
+     [
+      5379,
+      12.9
+     ],
+     [
+      6524,
+      16.0
+     ]
+    ]
+   },
+   "blaster_fire_02_p48_outdoor_slap_back_echo_t_v3.wav": {
+    "dur_s": 1.047,
+    "attack_ms": 19.0,
+    "decay_-20dB_s": 0.22,
+    "decay_-40dB_s": 0.61,
+    "shares_pct": {
+     "low_40_120": 9.3,
+     "body_120_300": 7.9,
+     "phone_300_7k": 81.9,
+     "crack_2k_5k": 20.3,
+     "ring_2k_6k": 21.1,
+     "air_7k_up": 0.6
+    },
+    "ring_T20_s": 0.205,
+    "ring_decay_db_per_s": -50.0,
+    "ring_peaks_hz_prom_db": [
+     [
+      2111,
+      12.9
+     ],
+     [
+      3185,
+      15.0
+     ],
+     [
+      3605,
+      13.4
+     ],
+     [
+      5468,
+      13.7
+     ],
+     [
+      5846,
+      17.3
+     ]
+    ]
+   },
+   "blaster_fire_02_p48_outdoor_slap_back_echo_t_v4.wav": {
+    "dur_s": 1.082,
+    "attack_ms": 118.0,
+    "decay_-20dB_s": 0.115,
+    "decay_-40dB_s": 0.485,
+    "shares_pct": {
+     "low_40_120": 10.5,
+     "body_120_300": 42.9,
+     "phone_300_7k": 46.5,
+     "crack_2k_5k": 9.0,
+     "ring_2k_6k": 9.1,
+     "air_7k_up": 0.1
+    },
+    "ring_T20_s": 0.19,
+    "ring_decay_db_per_s": -82.0,
+    "ring_peaks_hz_prom_db": [
+     [
+      2744,
+      13.3
+     ],
+     [
+      3218,
+      12.5
+     ],
+     [
+      3406,
+      12.5
+     ],
+     [
+      4132,
+      14.7
+     ],
+     [
+      5590,
+      12.2
+     ]
+    ]
+   },
+   "blaster_fire_02_p48_outdoor_slap_back_echo_t_v5.wav": {
+    "dur_s": 1.067,
+    "attack_ms": 5.0,
+    "decay_-20dB_s": 0.235,
+    "decay_-40dB_s": 0.57,
+    "shares_pct": {
+     "low_40_120": 20.2,
+     "body_120_300": 33.5,
+     "phone_300_7k": 45.7,
+     "crack_2k_5k": 8.9,
+     "ring_2k_6k": 9.3,
+     "air_7k_up": 0.2
+    },
+    "ring_T20_s": 0.09,
+    "ring_decay_db_per_s": -27.0,
+    "ring_peaks_hz_prom_db": [
+     [
+      1809,
+      12.3
+     ],
+     [
+      2609,
+      13.0
+     ],
+     [
+      3286,
+      12.9
+     ],
+     [
+      3688,
+      15.8
+     ],
+     [
+      4302,
+      11.9
+     ]
+    ]
+   },
+   "blaster_fire_02_p48_outdoor_slap_back_echo_t_v6.wav": {
+    "dur_s": 1.096,
+    "attack_ms": 112.0,
+    "decay_-20dB_s": 0.24,
+    "decay_-40dB_s": 0.515,
+    "shares_pct": {
+     "low_40_120": 17.8,
+     "body_120_300": 37.2,
+     "phone_300_7k": 44.9,
+     "crack_2k_5k": 6.4,
+     "ring_2k_6k": 6.7,
+     "air_7k_up": 0.1
+    },
+    "ring_T20_s": 0.175,
+    "ring_decay_db_per_s": -84.0,
+    "ring_peaks_hz_prom_db": [
+     [
+      2101,
+      15.5
+     ],
+     [
+      2574,
+      14.8
+     ],
+     [
+      3798,
+      14.3
+     ],
+     [
+      4191,
+      16.9
+     ],
+     [
+      5619,
+      14.6
+     ]
+    ]
+   },
+   "bullet_hit_metal_01_p48_heavy_round_on_thick_arm_v1.wav": {
+    "dur_s": 0.472,
+    "attack_ms": 2.0,
+    "decay_-20dB_s": 0.105,
+    "decay_-40dB_s": 0.275,
+    "shares_pct": {
+     "low_40_120": 8.2,
+     "body_120_300": 9.2,
+     "phone_300_7k": 79.7,
+     "crack_2k_5k": 20.4,
+     "ring_2k_6k": 22.2,
+     "air_7k_up": 2.4
+    },
+    "ring_T20_s": 0.135,
+    "ring_decay_db_per_s": -160.0,
+    "ring_peaks_hz_prom_db": [
+     [
+      2312,
+      23.2
+     ],
+     [
+      3356,
+      25.0
+     ],
+     [
+      4436,
+      18.9
+     ],
+     [
+      5438,
+      12.9
+     ],
+     [
+      6542,
+      14.8
+     ]
+    ]
+   },
+   "bullet_hit_metal_01_p48_heavy_round_on_thick_arm_v2.wav": {
+    "dur_s": 0.558,
+    "attack_ms": 1.0,
+    "decay_-20dB_s": 0.165,
+    "decay_-40dB_s": 0.345,
+    "shares_pct": {
+     "low_40_120": 5.6,
+     "body_120_300": 1.9,
+     "phone_300_7k": 86.0,
+     "crack_2k_5k": 45.2,
+     "ring_2k_6k": 48.1,
+     "air_7k_up": 5.5
+    },
+    "ring_T20_s": 0.135,
+    "ring_decay_db_per_s": -138.0,
+    "ring_peaks_hz_prom_db": [
+     [
+      2543,
+      15.1
+     ],
+     [
+      3186,
+      15.4
+     ],
+     [
+      3416,
+      13.3
+     ],
+     [
+      3797,
+      17.3
+     ],
+     [
+      6032,
+      14.3
+     ]
+    ]
+   },
+   "bullet_hit_metal_01_p48_heavy_round_on_thick_arm_v3.wav": {
+    "dur_s": 0.475,
+    "attack_ms": 8.0,
+    "decay_-20dB_s": 0.085,
+    "decay_-40dB_s": 0.285,
+    "shares_pct": {
+     "low_40_120": 47.8,
+     "body_120_300": 8.9,
+     "phone_300_7k": 39.5,
+     "crack_2k_5k": 17.5,
+     "ring_2k_6k": 20.2,
+     "air_7k_up": 2.6
+    },
+    "ring_T20_s": 0.125,
+    "ring_decay_db_per_s": -140.0,
+    "ring_peaks_hz_prom_db": [
+     [
+      2065,
+      44.4
+     ],
+     [
+      2313,
+      28.6
+     ],
+     [
+      2911,
+      31.0
+     ],
+     [
+      3981,
+      34.9
+     ],
+     [
+      4909,
+      28.5
+     ]
+    ]
+   },
+   "bullet_hit_metal_01_p48_heavy_round_on_thick_arm_v4.wav": {
+    "dur_s": 0.51,
+    "attack_ms": 3.0,
+    "decay_-20dB_s": 0.225,
+    "decay_-40dB_s": 0.33,
+    "shares_pct": {
+     "low_40_120": 4.9,
+     "body_120_300": 1.3,
+     "phone_300_7k": 88.1,
+     "crack_2k_5k": 46.1,
+     "ring_2k_6k": 48.5,
+     "air_7k_up": 5.4
+    },
+    "ring_T20_s": 0.19,
+    "ring_decay_db_per_s": -140.0,
+    "ring_peaks_hz_prom_db": [
+     [
+      2676,
+      19.0
+     ],
+     [
+      3942,
+      9.6
+     ],
+     [
+      5200,
+      14.8
+     ],
+     [
+      6000,
+      12.3
+     ],
+     [
+      6334,
+      11.7
+     ]
+    ]
+   },
+   "bullet_hit_metal_01_p48_heavy_round_on_thick_arm_v5.wav": {
+    "dur_s": 0.474,
+    "attack_ms": 3.0,
+    "decay_-20dB_s": 0.1,
+    "decay_-40dB_s": 0.32,
+    "shares_pct": {
+     "low_40_120": 25.5,
+     "body_120_300": 3.2,
+     "phone_300_7k": 64.0,
+     "crack_2k_5k": 40.7,
+     "ring_2k_6k": 44.5,
+     "air_7k_up": 5.1
+    },
+    "ring_T20_s": 0.125,
+    "ring_decay_db_per_s": -126.0,
+    "ring_peaks_hz_prom_db": [
+     [
+      1815,
+      32.5
+     ],
+     [
+      2455,
+      41.3
+     ],
+     [
+      3615,
+      32.1
+     ],
+     [
+      4680,
+      30.0
+     ],
+     [
+      5703,
+      31.4
+     ]
+    ]
+   },
+   "bullet_hit_metal_01_p48_heavy_round_on_thick_arm_v6.wav": {
+    "dur_s": 0.835,
+    "attack_ms": 12.0,
+    "decay_-20dB_s": 0.28,
+    "decay_-40dB_s": 0.49,
+    "shares_pct": {
+     "low_40_120": 5.2,
+     "body_120_300": 5.7,
+     "phone_300_7k": 82.1,
+     "crack_2k_5k": 20.9,
+     "ring_2k_6k": 23.2,
+     "air_7k_up": 6.1
+    },
+    "ring_T20_s": 0.215,
+    "ring_decay_db_per_s": -76.0,
+    "ring_peaks_hz_prom_db": [
+     [
+      2215,
+      15.3
+     ],
+     [
+      3152,
+      11.2
+     ],
+     [
+      4301,
+      14.1
+     ],
+     [
+      5232,
+      12.2
+     ],
+     [
+      6204,
+      12.0
+     ]
+    ]
+   },
+   "bullet_hit_metal_01_p48_heavy_round_on_thick_arm_v7.wav": {
+    "dur_s": 0.468,
+    "attack_ms": 1.0,
+    "decay_-20dB_s": 0.105,
+    "decay_-40dB_s": 0.31,
+    "shares_pct": {
+     "low_40_120": 16.8,
+     "body_120_300": 16.8,
+     "phone_300_7k": 61.3,
+     "crack_2k_5k": 26.8,
+     "ring_2k_6k": 29.6,
+     "air_7k_up": 2.3
+    },
+    "ring_T20_s": 0.16,
+    "ring_decay_db_per_s": -122.0,
+    "ring_peaks_hz_prom_db": [
+     [
+      2565,
+      37.4
+     ],
+     [
+      3523,
+      16.0
+     ],
+     [
+      3863,
+      38.2
+     ],
+     [
+      5090,
+      27.6
+     ],
+     [
+      6148,
+      28.5
+     ]
+    ]
+   },
+   "bullet_hit_metal_01_p48_heavy_round_on_thick_arm_v8.wav": {
+    "dur_s": 0.515,
+    "attack_ms": 2.0,
+    "decay_-20dB_s": 0.165,
+    "decay_-40dB_s": 0.33,
+    "shares_pct": {
+     "low_40_120": 16.0,
+     "body_120_300": 2.0,
+     "phone_300_7k": 73.5,
+     "crack_2k_5k": 46.7,
+     "ring_2k_6k": 53.1,
+     "air_7k_up": 7.9
+    },
+    "ring_T20_s": 0.165,
+    "ring_decay_db_per_s": -109.0,
+    "ring_peaks_hz_prom_db": [
+     [
+      3199,
+      19.2
+     ],
+     [
+      4160,
+      20.9
+     ],
+     [
+      4765,
+      16.9
+     ],
+     [
+      5001,
+      18.2
+     ],
+     [
+      6034,
+      18.1
+     ]
+    ]
+   },
+   "blaster_impact_01_p48_heavy_bullet_on_concrete_v1.wav": {
+    "dur_s": 0.641,
+    "attack_ms": 8.0,
+    "decay_-20dB_s": 0.06,
+    "decay_-40dB_s": 0.18,
+    "shares_pct": {
+     "low_40_120": 21.6,
+     "body_120_300": 9.0,
+     "phone_300_7k": 63.9,
+     "crack_2k_5k": 11.3,
+     "ring_2k_6k": 12.9,
+     "air_7k_up": 4.1
+    },
+    "ring_T20_s": 0.07,
+    "ring_decay_db_per_s": -124.0,
+    "ring_peaks_hz_prom_db": [
+     [
+      1995,
+      9.3
+     ],
+     [
+      3038,
+      9.1
+     ],
+     [
+      3344,
+      8.8
+     ],
+     [
+      4636,
+      9.3
+     ],
+     [
+      4960,
+      10.0
+     ]
+    ]
+   },
+   "blaster_impact_01_p48_heavy_bullet_on_concrete_v2.wav": {
+    "dur_s": 0.641,
+    "attack_ms": 21.0,
+    "decay_-20dB_s": 0.155,
+    "decay_-40dB_s": 0.265,
+    "shares_pct": {
+     "low_40_120": 29.9,
+     "body_120_300": 13.7,
+     "phone_300_7k": 39.1,
+     "crack_2k_5k": 15.8,
+     "ring_2k_6k": 19.2,
+     "air_7k_up": 9.8
+    },
+    "ring_T20_s": 0.11,
+    "ring_decay_db_per_s": -157.0,
+    "ring_peaks_hz_prom_db": [
+     [
+      2082,
+      10.5
+     ],
+     [
+      2996,
+      10.0
+     ],
+     [
+      3970,
+      8.8
+     ],
+     [
+      6245,
+      9.3
+     ],
+     [
+      6973,
+      9.6
+     ]
+    ]
+   },
+   "blaster_impact_01_p48_heavy_bullet_on_concrete_v3.wav": {
+    "dur_s": 0.641,
+    "attack_ms": 9.0,
+    "decay_-20dB_s": 0.075,
+    "decay_-40dB_s": 0.145,
+    "shares_pct": {
+     "low_40_120": 23.1,
+     "body_120_300": 9.3,
+     "phone_300_7k": 58.2,
+     "crack_2k_5k": 10.6,
+     "ring_2k_6k": 12.9,
+     "air_7k_up": 8.0
+    },
+    "ring_T20_s": 0.065,
+    "ring_decay_db_per_s": -156.0,
+    "ring_peaks_hz_prom_db": [
+     [
+      1522,
+      11.9
+     ],
+     [
+      2420,
+      9.9
+     ],
+     [
+      4598,
+      9.8
+     ],
+     [
+      6265,
+      10.8
+     ],
+     [
+      6470,
+      11.5
+     ]
+    ]
+   },
+   "blaster_impact_01_p48_heavy_bullet_on_concrete_v4.wav": {
+    "dur_s": 0.615,
+    "attack_ms": 15.0,
+    "decay_-20dB_s": 0.145,
+    "decay_-40dB_s": 0.24,
+    "shares_pct": {
+     "low_40_120": 28.2,
+     "body_120_300": 13.8,
+     "phone_300_7k": 40.9,
+     "crack_2k_5k": 15.8,
+     "ring_2k_6k": 19.4,
+     "air_7k_up": 9.2
+    },
+    "ring_T20_s": 0.105,
+    "ring_decay_db_per_s": -103.0,
+    "ring_peaks_hz_prom_db": [
+     [
+      2001,
+      9.4
+     ],
+     [
+      3094,
+      9.4
+     ],
+     [
+      4229,
+      9.1
+     ],
+     [
+      5420,
+      9.3
+     ],
+     [
+      5635,
+      9.1
+     ]
+    ]
+   },
+   "gun_impact_01_p48_two_30_mm_rounds_0_05_s_v1.wav": {
+    "dur_s": 0.59,
+    "attack_ms": 17.0,
+    "decay_-20dB_s": 0.13,
+    "decay_-40dB_s": 0.35,
+    "shares_pct": {
+     "low_40_120": 55.3,
+     "body_120_300": 5.7,
+     "phone_300_7k": 21.7,
+     "crack_2k_5k": 5.3,
+     "ring_2k_6k": 6.2,
+     "air_7k_up": 1.5
+    },
+    "ring_T20_s": 0.205,
+    "ring_decay_db_per_s": -29.0,
+    "ring_peaks_hz_prom_db": [
+     [
+      2379,
+      9.4
+     ],
+     [
+      3086,
+      9.7
+     ],
+     [
+      5243,
+      10.6
+     ],
+     [
+      5921,
+      9.7
+     ],
+     [
+      6272,
+      9.0
+     ]
+    ]
+   },
+   "gun_impact_01_p48_two_30_mm_rounds_0_05_s_v2.wav": {
+    "dur_s": 0.591,
+    "attack_ms": 68.0,
+    "decay_-20dB_s": 0.155,
+    "decay_-40dB_s": 0.3,
+    "shares_pct": {
+     "low_40_120": 60.5,
+     "body_120_300": 5.6,
+     "phone_300_7k": 17.2,
+     "crack_2k_5k": 5.7,
+     "ring_2k_6k": 6.8,
+     "air_7k_up": 1.9
+    },
+    "ring_T20_s": 0.105,
+    "ring_decay_db_per_s": -148.0,
+    "ring_peaks_hz_prom_db": [
+     [
+      1756,
+      10.1
+     ],
+     [
+      2517,
+      9.4
+     ],
+     [
+      2823,
+      8.8
+     ],
+     [
+      3337,
+      10.3
+     ],
+     [
+      6674,
+      9.3
+     ]
+    ]
+   },
+   "gun_impact_01_p48_two_30_mm_rounds_0_05_s_v3.wav": {
+    "dur_s": 0.523,
+    "attack_ms": 11.0,
+    "decay_-20dB_s": 0.21,
+    "decay_-40dB_s": 0.34,
+    "shares_pct": {
+     "low_40_120": 54.5,
+     "body_120_300": 5.8,
+     "phone_300_7k": 19.8,
+     "crack_2k_5k": 5.8,
+     "ring_2k_6k": 6.9,
+     "air_7k_up": 1.9
+    },
+    "ring_T20_s": 0.045,
+    "ring_decay_db_per_s": 24.0,
+    "ring_peaks_hz_prom_db": [
+     [
+      3186,
+      9.2
+     ],
+     [
+      4072,
+      9.3
+     ],
+     [
+      5632,
+      9.1
+     ],
+     [
+      5969,
+      9.8
+     ],
+     [
+      6939,
+      9.3
+     ]
+    ]
+   },
+   "gun_impact_01_p48_two_30_mm_rounds_0_05_s_v4.wav": {
+    "dur_s": 0.593,
+    "attack_ms": 18.0,
+    "decay_-20dB_s": 0.185,
+    "decay_-40dB_s": 0.305,
+    "shares_pct": {
+     "low_40_120": 52.7,
+     "body_120_300": 5.9,
+     "phone_300_7k": 20.7,
+     "crack_2k_5k": 7.0,
+     "ring_2k_6k": 8.2,
+     "air_7k_up": 2.0
+    },
+    "ring_T20_s": 0.115,
+    "ring_decay_db_per_s": -114.0,
+    "ring_peaks_hz_prom_db": [
+     [
+      2137,
+      9.2
+     ],
+     [
+      2599,
+      9.3
+     ],
+     [
+      4553,
+      9.5
+     ],
+     [
+      4734,
+      10.4
+     ],
+     [
+      4866,
+      9.2
+     ]
+    ]
+   },
+   "jet_guns_tail_01_p48_last_two_30_mm_rounds_th.wav": {
+    "dur_s": 1.568,
+    "attack_ms": 3.0,
+    "decay_-20dB_s": 0.255,
+    "decay_-40dB_s": 0.555,
+    "shares_pct": {
+     "low_40_120": 45.3,
+     "body_120_300": 9.1,
+     "phone_300_7k": 34.2,
+     "crack_2k_5k": 7.0,
+     "ring_2k_6k": 7.7,
+     "air_7k_up": 1.4
+    },
+    "ring_T20_s": 0.205,
+    "ring_decay_db_per_s": -50.0,
+    "ring_peaks_hz_prom_db": [
+     [
+      1677,
+      11.3
+     ],
+     [
+      1970,
+      11.1
+     ],
+     [
+      3601,
+      11.2
+     ],
+     [
+      3792,
+      11.2
+     ],
+     [
+      6385,
+      11.3
+     ]
+    ]
+   }
+  },
+  "held_fire": {
+   "6/s all_layers": {
+    "valley_depth_db_min": 18.1,
+    "valley_depth_db_median": 19.0,
+    "n_shots": 12,
+    "M_max": -15.7
+   },
+   "6/s echo_duck": {
+    "valley_depth_db_min": 17.6,
+    "valley_depth_db_median": 19.7,
+    "n_shots": 12,
+    "M_max": -15.9
+   },
+   "3/s all_layers": {
+    "valley_depth_db_min": 29.4,
+    "valley_depth_db_median": 32.0,
+    "n_shots": 6,
+    "M_max": -17.7
+   },
+   "3/s echo_duck": {
+    "valley_depth_db_min": 29.4,
+    "valley_depth_db_median": 31.5,
+    "n_shots": 6,
+    "M_max": -17.7
+   }
+  },
+  "metal_rate": {
+   "20/s at 0.6": {
+    "valley_depth_db_min": 3.3,
+    "valley_depth_db_median": 6.6,
+    "n_shots": 40,
+    "M_max": -18.1,
+    "minus_loop_lu": 0.5
+   },
+   "6/s at 1.0": {
+    "valley_depth_db_min": 5.4,
+    "valley_depth_db_median": 24.3,
+    "n_shots": 12,
+    "M_max": -18.1
+   }
+  },
+  "loop": {
+   "seam": {
+    "length_s": 2.4,
+    "periods": 48.0,
+    "period_error_samples": 0.0,
+    "wrap_sample_diff": 0.02377,
+    "median_sample_diff": 0.01285,
+    "p99_sample_diff": 0.12531,
+    "level_step_db_50ms": 1.39,
+    "inner_steps_db_median_p95_max": [
+     0.79,
+     2.03,
+     2.6
+    ],
+    "pass": true
+   },
+   "rounds": {
+    "cycles": 48,
+    "mean_cycle_depth_db": 11.6,
+    "per_cycle_depth_db_min": 9.2,
+    "per_cycle_depth_db_median": 14.6
+   },
+   "shares_pct": {
+    "low_40_120": 41.0,
+    "body_120_300": 6.1,
+    "phone_300_7k": 42.1,
+    "crack_2k_5k": 10.6,
+    "ring_2k_6k": 11.5,
+    "air_7k_up": 1.7
+   },
+   "M_max_at_gain": -18.6
+  },
+  "tail": {
+   "loop_M_max_at_gain": -18.6,
+   "tail_minus_loop_lu": -5.6,
+   "tail_gain_db_was": -1.7,
+   "tail_gain_db": -5.4
+  },
+  "pass": true
+ },
+ "build_s": 23.3,
+ "file_check": {
+  "n_files": 245,
+  "bad": []
+ }
+}

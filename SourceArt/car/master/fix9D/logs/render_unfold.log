@@ -1,0 +1,93 @@
+memgate: granted 8 GB (budget was 33.2 GB, available 97.3, reserve 25.6)
+00:00.886  blend            | Read blend: "~/RobotJetWorld/SourceArt/car/master/fix9D/car_preview_p10.blend"
+MOTION BLUR True shutter 1.0 fps 120.0
+~/RobotJetWorld/Tools/blender/car/master/render_review.py:54: DeprecationWarning: 'World.use_nodes' is expected to be removed in Blender 6.0
+  w = sc.world or bpy.data.worlds.new('W'); sc.world = w; w.use_nodes = True
+~/RobotJetWorld/Tools/blender/car/master/render_review.py:82: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  gm = bpy.data.materials.new('GRID'); gm.use_nodes = True
+~/RobotJetWorld/Tools/blender/car/master/render_review.py:103: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  rm = bpy.data.materials.new('ROAD'); rm.use_nodes = True
+~/RobotJetWorld/Tools/blender/car/master/render_review.py:118: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  m = bpy.data.materials.new(name); m.use_nodes = True
+GLARE skipped off
+CAM TRACK ~/RobotJetWorld/SourceArt/car/master/fix9D/work/cam_track.json body z 0.55..3.09 fall windows [(212, 289), (554, 614), (968, 1028)] cam - body max 0.52 m
+00:05.237  render           | Saved: '~/RobotJetWorld/SourceArt/car/master/fix9D/review/_frames/unfold_chase/00000.png'
+00:06.253  render           | Saved: '~/RobotJetWorld/SourceArt/car/master/fix9D/review/_frames/unfold_chase/00001.png'
+00:07.276  render           | Saved: '~/RobotJetWorld/SourceArt/car/master/fix9D/review/_frames/unfold_chase/00002.png'
+00:08.163  render           | Saved: '~/RobotJetWorld/SourceArt/car/master/fix9D/review/_frames/unfold_chase/00003.png'
+00:08.835  render           | Saved: '~/RobotJetWorld/SourceArt/car/master/fix9D/review/_frames/unfold_chase/00004.png'
+00:09.853  render           | Saved: '~/RobotJetWorld/SourceArt/car/master/fix9D/review/_frames/unfold_chase/00005.png'
+00:10.719  render           | Saved: '~/RobotJetWorld/SourceArt/car/master/fix9D/review/_frames/unfold_chase/00006.png'
+00:11.306  render           | Saved: '~/RobotJetWorld/SourceArt/car/master/fix9D/review/_frames/unfold_chase/00007.png'
+00:12.300  render           | Saved: '~/RobotJetWorld/SourceArt/car/master/fix9D/review/_frames/unfold_chase/00008.png'
+00:13.188  render           | Saved: '~/RobotJetWorld/SourceArt/car/master/fix9D/review/_frames/unfold_chase/00009.png'
+00:13.856  render           | Saved: '~/RobotJetWorld/SourceArt/car/master/fix9D/review/_frames/unfold_chase/00010.png'
+00:14.904  render           | Saved: '~/RobotJetWorld/SourceArt/car/master/fix9D/review/_frames/unfold_chase/00011.png'
+00:15.868  render           | Saved: '~/RobotJetWorld/SourceArt/car/master/fix9D/review/_frames/unfold_chase/00012.png'
+00:16.573  render           | Saved: '~/RobotJetWorld/SourceArt/car/master/fix9D/review/_frames/unfold_chase/00013.png'
+00:17.578  render           | Saved: '~/RobotJetWorld/SourceArt/car/master/fix9D/review/_frames/unfold_chase/00014.png'
+00:18.735  render           | Saved: '~/RobotJetWorld/SourceArt/car/master/fix9D/review/_frames/unfold_chase/00015.png'
+00:19.822  render           | Saved: '~/RobotJetWorld/SourceArt/car/master/fix9D/review/_frames/unfold_chase/00016.png'
+00:20.986  render           | Saved: '~/RobotJetWorld/SourceArt/car/master/fix9D/review/_frames/unfold_chase/00017.png'
+00:22.119  render           | Saved: '~/RobotJetWorld/SourceArt/car/master/fix9D/review/_frames/unfold_chase/00018.png'
+00:22.795  render           | Saved: '~/RobotJetWorld/SourceArt/car/master/fix9D/review/_frames/unfold_chase/00019.png'
+00:23.669  render           | Saved: '~/RobotJetWorld/SourceArt/car/master/fix9D/review/_frames/unfold_chase/00020.png'
+00:24.423  render           | Saved: '~/RobotJetWorld/SourceArt/car/master/fix9D/review/_frames/unfold_chase/00021.png'
+00:25.283  render           | Saved: '~/RobotJetWorld/SourceArt/car/master/fix9D/review/_frames/unfold_chase/00022.png'
+00:26.260  render           | Saved: '~/RobotJetWorld/SourceArt/car/master/fix9D/review/_frames/unfold_chase/00023.png'
+00:26.860  render           | Saved: '~/RobotJetWorld/SourceArt/car/master/fix9D/review/_frames/unfold_chase/00024.png'
+00:27.726  render           | Saved: '~/RobotJetWorld/SourceArt/car/master/fix9D/review/_frames/unfold_chase/00025.png'
+00:28.608  render           | Saved: '~/RobotJetWorld/SourceArt/car/master/fix9D/review/_frames/unfold_chase/00026.png'
+00:29.353  render           | Saved: '~/RobotJetWorld/SourceArt/car/master/fix9D/review/_frames/unfold_chase/00027.png'
+00:30.253  render           | Saved: '~/RobotJetWorld/SourceArt/car/master/fix9D/review/_frames/unfold_chase/00028.png'
+00:31.231  render           | Saved: '~/RobotJetWorld/SourceArt/car/master/fix9D/review/_frames/unfold_chase/00029.png'
+00:31.997  render           | Saved: '~/RobotJetWorld/SourceArt/car/master/fix9D/review/_frames/unfold_chase/00030.png'
+00:32.930  render           | Saved: '~/RobotJetWorld/SourceArt/car/master/fix9D/review/_frames/unfold_chase/00031.png'
+00:33.789  render           | Saved: '~/RobotJetWorld/SourceArt/car/master/fix9D/review/_frames/unfold_chase/00032.png'
+00:34.563  render           | Saved: '~/RobotJetWorld/SourceArt/car/master/fix9D/review/_frames/unfold_chase/00033.png'
+00:35.493  render           | Saved: '~/RobotJetWorld/SourceArt/car/master/fix9D/review/_frames/unfold_chase/00034.png'
+00:36.558  render           | Saved: '~/RobotJetWorld/SourceArt/car/master/fix9D/review/_frames/unfold_chase/00035.png'
+00:37.430  render           | Saved: '~/RobotJetWorld/SourceArt/car/master/fix9D/review/_frames/unfold_chase/00036.png'
+00:38.478  render           | Saved: '~/RobotJetWorld/SourceArt/car/master/fix9D/review/_frames/unfold_chase/00037.png'
+00:39.431  render           | Saved: '~/RobotJetWorld/SourceArt/car/master/fix9D/review/_frames/unfold_chase/00038.png'
+00:40.147  render           | Saved: '~/RobotJetWorld/SourceArt/car/master/fix9D/review/_frames/unfold_chase/00039.png'
+00:41.032  render           | Saved: '~/RobotJetWorld/SourceArt/car/master/fix9D/review/_frames/unfold_chase/00040.png'
+00:41.978  render           | Saved: '~/RobotJetWorld/SourceArt/car/master/fix9D/review/_frames/unfold_chase/00041.png'
+00:42.759  render           | Saved: '~/RobotJetWorld/SourceArt/car/master/fix9D/review/_frames/unfold_chase/00042.png'
+00:43.741  render           | Saved: '~/RobotJetWorld/SourceArt/car/master/fix9D/review/_frames/unfold_chase/00043.png'
+00:44.846  render           | Saved: '~/RobotJetWorld/SourceArt/car/master/fix9D/review/_frames/unfold_chase/00044.png'
+00:45.858  render           | Saved: '~/RobotJetWorld/SourceArt/car/master/fix9D/review/_frames/unfold_chase/00045.png'
+00:46.759  render           | Saved: '~/RobotJetWorld/SourceArt/car/master/fix9D/review/_frames/unfold_chase/00046.png'
+00:47.642  render           | Saved: '~/RobotJetWorld/SourceArt/car/master/fix9D/review/_frames/unfold_chase/00047.png'
+00:48.580  render           | Saved: '~/RobotJetWorld/SourceArt/car/master/fix9D/review/_frames/unfold_chase/00048.png'
+00:49.594  render           | Saved: '~/RobotJetWorld/SourceArt/car/master/fix9D/review/_frames/unfold_chase/00049.png'
+00:50.565  render           | Saved: '~/RobotJetWorld/SourceArt/car/master/fix9D/review/_frames/unfold_chase/00050.png'
+00:51.353  render           | Saved: '~/RobotJetWorld/SourceArt/car/master/fix9D/review/_frames/unfold_chase/00051.png'
+00:52.333  render           | Saved: '~/RobotJetWorld/SourceArt/car/master/fix9D/review/_frames/unfold_chase/00052.png'
+00:53.355  render           | Saved: '~/RobotJetWorld/SourceArt/car/master/fix9D/review/_frames/unfold_chase/00053.png'
+00:54.375  render           | Saved: '~/RobotJetWorld/SourceArt/car/master/fix9D/review/_frames/unfold_chase/00054.png'
+00:55.449  render           | Saved: '~/RobotJetWorld/SourceArt/car/master/fix9D/review/_frames/unfold_chase/00055.png'
+00:56.214  render           | Saved: '~/RobotJetWorld/SourceArt/car/master/fix9D/review/_frames/unfold_chase/00056.png'
+00:57.146  render           | Saved: '~/RobotJetWorld/SourceArt/car/master/fix9D/review/_frames/unfold_chase/00057.png'
+00:58.354  render           | Saved: '~/RobotJetWorld/SourceArt/car/master/fix9D/review/_frames/unfold_chase/00058.png'
+00:59.323  render           | Saved: '~/RobotJetWorld/SourceArt/car/master/fix9D/review/_frames/unfold_chase/00059.png'
+01:00.204  render           | Saved: '~/RobotJetWorld/SourceArt/car/master/fix9D/review/_frames/unfold_chase/00060.png'
+01:01.116  render           | Saved: '~/RobotJetWorld/SourceArt/car/master/fix9D/review/_frames/unfold_chase/00061.png'
+01:02.061  render           | Saved: '~/RobotJetWorld/SourceArt/car/master/fix9D/review/_frames/unfold_chase/00062.png'
+01:03.072  render           | Saved: '~/RobotJetWorld/SourceArt/car/master/fix9D/review/_frames/unfold_chase/00063.png'
+01:04.040  render           | Saved: '~/RobotJetWorld/SourceArt/car/master/fix9D/review/_frames/unfold_chase/00064.png'
+01:05.286  render           | Saved: '~/RobotJetWorld/SourceArt/car/master/fix9D/review/_frames/unfold_chase/00065.png'
+01:06.288  render           | Saved: '~/RobotJetWorld/SourceArt/car/master/fix9D/review/_frames/unfold_chase/00066.png'
+01:07.170  render           | Saved: '~/RobotJetWorld/SourceArt/car/master/fix9D/review/_frames/unfold_chase/00067.png'
+01:08.086  render           | Saved: '~/RobotJetWorld/SourceArt/car/master/fix9D/review/_frames/unfold_chase/00068.png'
+01:09.071  render           | Saved: '~/RobotJetWorld/SourceArt/car/master/fix9D/review/_frames/unfold_chase/00069.png'
+01:09.815  render           | Saved: '~/RobotJetWorld/SourceArt/car/master/fix9D/review/_frames/unfold_chase/00070.png'
+01:10.834  render           | Saved: '~/RobotJetWorld/SourceArt/car/master/fix9D/review/_frames/unfold_chase/00071.png'
+01:11.878  render           | Saved: '~/RobotJetWorld/SourceArt/car/master/fix9D/review/_frames/unfold_chase/00072.png'
+01:12.701  render           | Saved: '~/RobotJetWorld/SourceArt/car/master/fix9D/review/_frames/unfold_chase/00073.png'
+01:13.608  render           | Saved: '~/RobotJetWorld/SourceArt/car/master/fix9D/review/_frames/unfold_chase/00074.png'
+01:14.638  render           | Saved: '~/RobotJetWorld/SourceArt/car/master/fix9D/review/_frames/unfold_chase/00075.png'
+RENDERED chase 76 frames
+Blender 5.2.2 LTS (hash d13f752e3b9c built 2026-09-15 01:49:19)
+
+Blender quit

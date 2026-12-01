@@ -1,0 +1,222 @@
+{
+ "clip": "A_LandBack",
+ "fps": 120,
+ "duration": 0.9,
+ "frames_film": null,
+ "keys": 109,
+ "carrier_speed": 0.0,
+ "loop": false,
+ "push_foot": null,
+ "takeoff_time": null,
+ "switch_t": null,
+ "phases": [
+  {
+   "t0": 0.0,
+   "t1": 0.9,
+   "kind": "ground"
+  }
+ ],
+ "boundaries": [
+  {
+   "t": 0.0,
+   "kind": "touchdown",
+   "centroid_above_root_cm": [
+    125.2,
+    125.2
+   ],
+   "note": "continuous: from A_CrashFallBack (same root plane and body height; supine) or the end of A_KnockBack (same pose and height)"
+  }
+ ],
+ "end_body": null,
+ "stages": {
+  "43": [
+   [
+    0.0,
+    0.9
+   ]
+  ],
+  "41": [],
+  "42": [],
+  "34": [],
+  "32": []
+ },
+ "events": [
+  {
+   "t": 0.0,
+   "name": "touchdown"
+  },
+  {
+   "t": 0.0,
+   "name": "back_hit"
+  },
+  {
+   "t": 0.3,
+   "name": "back_contact"
+  },
+  {
+   "t": 0.9,
+   "name": "lie"
+  }
+ ],
+ "morph": {
+  "NoseBend": [
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.9,
+    0.0
+   ]
+  ]
+ },
+ "centroid": [
+  [
+   0.0,
+   0.0,
+   0.0,
+   125.2
+  ],
+  [
+   0.04167,
+   -0.0,
+   -0.82,
+   137.97
+  ],
+  [
+   0.08333,
+   -0.01,
+   1.02,
+   165.06
+  ],
+  [
+   0.125,
+   -0.01,
+   5.71,
+   183.13
+  ],
+  [
+   0.16667,
+   -0.01,
+   6.03,
+   176.28
+  ],
+  [
+   0.20833,
+   -0.0,
+   2.91,
+   157.19
+  ],
+  [
+   0.25,
+   -0.0,
+   1.32,
+   138.19
+  ],
+  [
+   0.29167,
+   -0.0,
+   0.55,
+   123.19
+  ],
+  [
+   0.33333,
+   -0.0,
+   0.66,
+   119.53
+  ],
+  [
+   0.375,
+   -0.0,
+   0.64,
+   122.97
+  ],
+  [
+   0.41667,
+   -0.0,
+   0.52,
+   120.7
+  ],
+  [
+   0.45833,
+   -0.0,
+   0.3,
+   117.47
+  ],
+  [
+   0.5,
+   0.0,
+   -0.0,
+   117.04
+  ],
+  [
+   0.54167,
+   0.0,
+   -0.0,
+   117.04
+  ],
+  [
+   0.58333,
+   0.0,
+   -0.0,
+   117.03
+  ],
+  [
+   0.625,
+   0.0,
+   -0.0,
+   117.03
+  ],
+  [
+   0.66667,
+   0.0,
+   -0.0,
+   117.04
+  ],
+  [
+   0.70833,
+   0.0,
+   -0.0,
+   117.04
+  ],
+  [
+   0.75,
+   0.0,
+   -0.0,
+   117.04
+  ],
+  [
+   0.79167,
+   0.0,
+   -0.0,
+   117.05
+  ],
+  [
+   0.83333,
+   0.0,
+   0.0,
+   117.05
+  ],
+  [
+   0.875,
+   0.0,
+   0.0,
+   117.05
+  ]
+ ],
+ "centroid_space": "cm relative to root, UE component space (Blender x, -y, z): +Y = forward (the leader mesh has yaw -90, so actor +X)",
+ "foot_flat": {
+  "L": [],
+  "R": []
+ },
+ "foot_contact": {
+  "L": [],
+  "R": []
+ },
+ "foot_contact_note": "foot_flat = sole flat on the ground (lock the foot); foot_contact = heel strike -> toe-off (includes the heel rocker and the heel rise, where the foot pivots about its heel / toe)",
+ "ground_cm": 0.0,
+ "fixes": [],
+ "derived_from": "procedural (heavy-landing machinery, back clamp on the lowest TORSO/WING/CANOPY/HEAD point)",
+ "notes": "Back landing (P44 J9): t 0 = the back touches the ground in A_CrashFallBack's base pose; slam, a 0.30 m bounce (0.15 s), second contact at 0.30 s, a 0.05 m rebound, still by 0.46 s; arms slam down to the ground (0.24 s), legs drop (0.38 s), head whips back and settles; ends lying flat on the back (= A_GetUpBack frame 0). Every limb rests on the ground (settled 3 cm above it); nothing goes below the ground. In place (carrier 0): the game kills the remaining horizontal speed as a short back slide. Hold the last frame for the 'lie' phase. root is keyed identity (in place); move the actor at carrier_speed (play rate = v / carrier_speed on ground). Only stage 43 (the robot) is visible.",
+ "supine": true
+}

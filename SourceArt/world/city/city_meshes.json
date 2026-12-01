@@ -1,0 +1,9810 @@
+{
+ "units": "metres; FBX axes forward Y, up Z (Blender's); UE import maps (x, y, z) -> (x, -y, z)",
+ "import": {
+  "generate_lightmap_uvs": false,
+  "vertex_color": "Replace (linear, no sRGB)",
+  "distance_fields": true,
+  "combine_meshes": true,
+  "transform_vertex_to_absolute": true,
+  "collision": "simple box/convex per proto; complex-as-simple for buildings/tower/ground"
+ },
+ "meshes": [
+  {
+   "fbx": "buildings/SM_City_Bld_xm01_ym01.fbx",
+   "mesh": "SM_City_Bld_xm01_ym01",
+   "kind": "buildings",
+   "collision": "RJ_World",
+   "nanite": true,
+   "tris": 1350,
+   "verts": 1077,
+   "bounds_min_m": [
+    -417.2,
+    -411.91,
+    0.0
+   ],
+   "bounds_max_m": [
+    -18.0,
+    22.0,
+    218.31
+   ],
+   "materials": [
+    "M_Facade",
+    "ROOF_membrane",
+    "STREET_sidewalk"
+   ]
+  },
+  {
+   "fbx": "buildings/SM_City_Bld_xm01_ym02.fbx",
+   "mesh": "SM_City_Bld_xm01_ym02",
+   "kind": "buildings",
+   "collision": "RJ_World",
+   "nanite": true,
+   "tris": 1202,
+   "verts": 961,
+   "bounds_min_m": [
+    -417.2,
+    -811.58,
+    0.0
+   ],
+   "bounds_max_m": [
+    -18.0,
+    -378.0,
+    166.63
+   ],
+   "materials": [
+    "M_Facade",
+    "ROOF_membrane",
+    "STREET_sidewalk"
+   ]
+  },
+  {
+   "fbx": "buildings/SM_City_Bld_xm01_ym03.fbx",
+   "mesh": "SM_City_Bld_xm01_ym03",
+   "kind": "buildings",
+   "collision": "RJ_World",
+   "nanite": true,
+   "tris": 1634,
+   "verts": 1306,
+   "bounds_min_m": [
+    -416.09,
+    -1180.0,
+    0.0
+   ],
+   "bounds_max_m": [
+    -18.0,
+    -778.0,
+    164.59
+   ],
+   "materials": [
+    "M_Facade",
+    "ROOF_membrane",
+    "STREET_sidewalk"
+   ]
+  },
+  {
+   "fbx": "buildings/SM_City_Bld_xm01_ym04.fbx",
+   "mesh": "SM_City_Bld_xm01_ym04",
+   "kind": "buildings",
+   "collision": "RJ_World",
+   "nanite": true,
+   "tris": 1290,
+   "verts": 1029,
+   "bounds_min_m": [
+    -410.92,
+    -1580.0,
+    0.0
+   ],
+   "bounds_max_m": [
+    -18.0,
+    -1198.0,
+    203.91
+   ],
+   "materials": [
+    "M_Facade",
+    "ROOF_membrane",
+    "STREET_sidewalk"
+   ]
+  },
+  {
+   "fbx": "buildings/SM_City_Bld_xm01_ym05.fbx",
+   "mesh": "SM_City_Bld_xm01_ym05",
+   "kind": "buildings",
+   "collision": "RJ_World",
+   "nanite": true,
+   "tris": 1412,
+   "verts": 1126,
+   "bounds_min_m": [
+    -405.58,
+    -1980.0,
+    0.0
+   ],
+   "bounds_max_m": [
+    -18.0,
+    -1598.0,
+    213.05
+   ],
+   "materials": [
+    "M_Facade",
+    "ROOF_membrane",
+    "STREET_sidewalk"
+   ]
+  },
+  {
+   "fbx": "buildings/SM_City_Bld_xm01_ym06.fbx",
+   "mesh": "SM_City_Bld_xm01_ym06",
+   "kind": "buildings",
+   "collision": "RJ_World",
+   "nanite": true,
+   "tris": 1432,
+   "verts": 1142,
+   "bounds_min_m": [
+    -406.7,
+    -2409.93,
+    0.0
+   ],
+   "bounds_max_m": [
+    -18.0,
+    -1998.0,
+    232.85
+   ],
+   "materials": [
+    "M_Facade",
+    "ROOF_membrane",
+    "STREET_sidewalk"
+   ]
+  },
+  {
+   "fbx": "buildings/SM_City_Bld_xm01_ym07.fbx",
+   "mesh": "SM_City_Bld_xm01_ym07",
+   "kind": "buildings",
+   "collision": "RJ_World",
+   "nanite": true,
+   "tris": 140,
+   "verts": 112,
+   "bounds_min_m": [
+    -333.79,
+    -2810.32,
+    0.0
+   ],
+   "bounds_max_m": [
+    20.79,
+    -2416.93,
+    149.35
+   ],
+   "materials": [
+    "M_Facade",
+    "ROOF_membrane"
+   ]
+  },
+  {
+   "fbx": "buildings/SM_City_Bld_xm01_ym08.fbx",
+   "mesh": "SM_City_Bld_xm01_ym08",
+   "kind": "buildings",
+   "collision": "RJ_World",
+   "nanite": true,
+   "tris": 200,
+   "verts": 160,
+   "bounds_min_m": [
+    -420.95,
+    -3188.05,
+    0.0
+   ],
+   "bounds_max_m": [
+    12.42,
+    -2812.78,
+    108.76
+   ],
+   "materials": [
+    "M_Facade",
+    "ROOF_membrane"
+   ]
+  },
+  {
+   "fbx": "buildings/SM_City_Bld_xm01_ym09.fbx",
+   "mesh": "SM_City_Bld_xm01_ym09",
+   "kind": "buildings",
+   "collision": "RJ_World",
+   "nanite": true,
+   "tris": 110,
+   "verts": 88,
+   "bounds_min_m": [
+    -327.36,
+    -3456.69,
+    0.0
+   ],
+   "bounds_max_m": [
+    6.08,
+    -3225.3,
+    369.54
+   ],
+   "materials": [
+    "M_Facade",
+    "ROOF_membrane"
+   ]
+  },
+  {
+   "fbx": "buildings/SM_City_Bld_xm01_yp00.fbx",
+   "mesh": "SM_City_Bld_xm01_yp00",
+   "kind": "buildings",
+   "collision": "RJ_World",
+   "nanite": true,
+   "tris": 1276,
+   "verts": 1019,
+   "bounds_min_m": [
+    -404.12,
+    -15.99,
+    0.0
+   ],
+   "bounds_max_m": [
+    -18.0,
+    422.0,
+    168.17
+   ],
+   "materials": [
+    "M_Facade",
+    "ROOF_membrane",
+    "STREET_sidewalk"
+   ]
+  },
+  {
+   "fbx": "buildings/SM_City_Bld_xm01_yp01.fbx",
+   "mesh": "SM_City_Bld_xm01_yp01",
+   "kind": "buildings",
+   "collision": "RJ_World",
+   "nanite": true,
+   "tris": 1502,
+   "verts": 1198,
+   "bounds_min_m": [
+    -408.98,
+    386.55,
+    0.0
+   ],
+   "bounds_max_m": [
+    -18.0,
+    822.0,
+    230.01
+   ],
+   "materials": [
+    "M_Facade",
+    "ROOF_membrane",
+    "STREET_sidewalk"
+   ]
+  },
+  {
+   "fbx": "buildings/SM_City_Bld_xm01_yp02.fbx",
+   "mesh": "SM_City_Bld_xm01_yp02",
+   "kind": "buildings",
+   "collision": "RJ_World",
+   "nanite": true,
+   "tris": 1366,
+   "verts": 1088,
+   "bounds_min_m": [
+    -412.1,
+    784.44,
+    0.0
+   ],
+   "bounds_max_m": [
+    -18.0,
+    1222.0,
+    225.01
+   ],
+   "materials": [
+    "M_Facade",
+    "ROOF_membrane",
+    "STREET_sidewalk"
+   ]
+  },
+  {
+   "fbx": "buildings/SM_City_Bld_xm01_yp03.fbx",
+   "mesh": "SM_City_Bld_xm01_yp03",
+   "kind": "buildings",
+   "collision": "RJ_World",
+   "nanite": true,
+   "tris": 1282,
+   "verts": 1022,
+   "bounds_min_m": [
+    -408.95,
+    1186.9,
+    0.0
+   ],
+   "bounds_max_m": [
+    -18.0,
+    1622.0,
+    227.28
+   ],
+   "materials": [
+    "M_Facade",
+    "ROOF_membrane",
+    "STREET_sidewalk"
+   ]
+  },
+  {
+   "fbx": "buildings/SM_City_Bld_xm01_yp04.fbx",
+   "mesh": "SM_City_Bld_xm01_yp04",
+   "kind": "buildings",
+   "collision": "RJ_World",
+   "nanite": true,
+   "tris": 1450,
+   "verts": 1157,
+   "bounds_min_m": [
+    -419.47,
+    1582.78,
+    0.0
+   ],
+   "bounds_max_m": [
+    -18.0,
+    2022.0,
+    222.86
+   ],
+   "materials": [
+    "M_Facade",
+    "ROOF_membrane",
+    "STREET_sidewalk"
+   ]
+  },
+  {
+   "fbx": "buildings/SM_City_Bld_xm01_yp05.fbx",
+   "mesh": "SM_City_Bld_xm01_yp05",
+   "kind": "buildings",
+   "collision": "RJ_World",
+   "nanite": true,
+   "tris": 1086,
+   "verts": 867,
+   "bounds_min_m": [
+    -402.28,
+    1983.53,
+    0.0
+   ],
+   "bounds_max_m": [
+    -18.0,
+    2411.6,
+    210.65
+   ],
+   "materials": [
+    "M_Facade",
+    "ROOF_membrane",
+    "STREET_sidewalk"
+   ]
+  },
+  {
+   "fbx": "buildings/SM_City_Bld_xm01_yp06.fbx",
+   "mesh": "SM_City_Bld_xm01_yp06",
+   "kind": "buildings",
+   "collision": "RJ_World",
+   "nanite": true,
+   "tris": 160,
+   "verts": 128,
+   "bounds_min_m": [
+    -419.64,
+    2387.31,
+    0.0
+   ],
+   "bounds_max_m": [
+    -10.97,
+    2756.17,
+    367.59
+   ],
+   "materials": [
+    "M_Facade",
+    "ROOF_membrane"
+   ]
+  },
+  {
+   "fbx": "buildings/SM_City_Bld_xm01_yp07.fbx",
+   "mesh": "SM_City_Bld_xm01_yp07",
+   "kind": "buildings",
+   "collision": "RJ_World",
+   "nanite": true,
+   "tris": 170,
+   "verts": 136,
+   "bounds_min_m": [
+    -414.6,
+    2803.03,
+    0.0
+   ],
+   "bounds_max_m": [
+    -2.04,
+    3149.46,
+    338.92
+   ],
+   "materials": [
+    "M_Facade",
+    "ROOF_membrane"
+   ]
+  },
+  {
+   "fbx": "buildings/SM_City_Bld_xm01_yp08.fbx",
+   "mesh": "SM_City_Bld_xm01_yp08",
+   "kind": "buildings",
+   "collision": "RJ_World",
+   "nanite": true,
+   "tris": 140,
+   "verts": 112,
+   "bounds_min_m": [
+    -413.85,
+    3198.55,
+    0.0
+   ],
+   "bounds_max_m": [
+    23.5,
+    3605.84,
+    314.4
+   ],
+   "materials": [
+    "M_Facade",
+    "ROOF_membrane"
+   ]
+  },
+  {
+   "fbx": "buildings/SM_City_Bld_xm01_yp09.fbx",
+   "mesh": "SM_City_Bld_xm01_yp09",
+   "kind": "buildings",
+   "collision": "RJ_World",
+   "nanite": true,
+   "tris": 130,
+   "verts": 104,
+   "bounds_min_m": [
+    -400.03,
+    3616.55,
+    0.0
+   ],
+   "bounds_max_m": [
+    14.2,
+    3990.82,
+    83.03
+   ],
+   "materials": [
+    "M_Facade",
+    "ROOF_membrane"
+   ]
+  },
+  {
+   "fbx": "buildings/SM_City_Bld_xm01_yp10.fbx",
+   "mesh": "SM_City_Bld_xm01_yp10",
+   "kind": "buildings",
+   "collision": "RJ_World",
+   "nanite": true,
+   "tris": 150,
+   "verts": 120,
+   "bounds_min_m": [
+    -418.29,
+    3981.9,
+    0.0
+   ],
+   "bounds_max_m": [
+    -26.07,
+    4393.74,
+    99.11
+   ],
+   "materials": [
+    "M_Facade",
+    "ROOF_membrane"
+   ]
+  },
+  {
+   "fbx": "buildings/SM_City_Bld_xm01_yp11.fbx",
+   "mesh": "SM_City_Bld_xm01_yp11",
+   "kind": "buildings",
+   "collision": "RJ_World",
+   "nanite": true,
+   "tris": 192,
+   "verts": 152,
+   "bounds_min_m": [
+    -410.72,
+    4391.96,
+    0.0
+   ],
+   "bounds_max_m": [
+    -14.59,
+    4780.0,
+    429.37
+   ],
+   "materials": [
+    "M_Facade",
+    "ROOF_hvac_metal",
+    "ROOF_membrane"
+   ]
+  },
+  {
+   "fbx": "buildings/SM_City_Bld_xm01_yp12.fbx",
+   "mesh": "SM_City_Bld_xm01_yp12",
+   "kind": "buildings",
+   "collision": "RJ_World",
+   "nanite": true,
+   "tris": 170,
+   "verts": 136,
+   "bounds_min_m": [
+    -403.32,
+    4792.23,
+    0.0
+   ],
+   "bounds_max_m": [
+    21.21,
+    5200.1,
+    282.52
+   ],
+   "materials": [
+    "M_Facade",
+    "ROOF_membrane"
+   ]
+  },
+  {
+   "fbx": "buildings/SM_City_Bld_xm01_yp13.fbx",
+   "mesh": "SM_City_Bld_xm01_yp13",
+   "kind": "buildings",
+   "collision": "RJ_World",
+   "nanite": true,
+   "tris": 130,
+   "verts": 104,
+   "bounds_min_m": [
+    -386.96,
+    5181.71,
+    0.0
+   ],
+   "bounds_max_m": [
+    21.05,
+    5558.96,
+    148.44
+   ],
+   "materials": [
+    "M_Facade",
+    "ROOF_membrane"
+   ]
+  },
+  {
+   "fbx": "buildings/SM_City_Bld_xm01_yp14.fbx",
+   "mesh": "SM_City_Bld_xm01_yp14",
+   "kind": "buildings",
+   "collision": "RJ_World",
+   "nanite": true,
+   "tris": 40,
+   "verts": 32,
+   "bounds_min_m": [
+    -386.23,
+    5604.49,
+    0.0
+   ],
+   "bounds_max_m": [
+    7.23,
+    5686.49,
+    100.16
+   ],
+   "materials": [
+    "M_Facade",
+    "ROOF_membrane"
+   ]
+  },
+  {
+   "fbx": "buildings/SM_City_Bld_xm02_ym01.fbx",
+   "mesh": "SM_City_Bld_xm02_ym01",
+   "kind": "buildings",
+   "collision": "RJ_World",
+   "nanite": true,
+   "tris": 1176,
+   "verts": 939,
+   "bounds_min_m": [
+    -760.0,
+    -416.41,
+    0.0
+   ],
+   "bounds_max_m": [
+    -284.0,
+    22.0,
+    160.55
+   ],
+   "materials": [
+    "M_Facade",
+    "ROOF_membrane",
+    "STREET_sidewalk"
+   ]
+  },
+  {
+   "fbx": "buildings/SM_City_Bld_xm02_ym02.fbx",
+   "mesh": "SM_City_Bld_xm02_ym02",
+   "kind": "buildings",
+   "collision": "RJ_World",
+   "nanite": true,
+   "tris": 1294,
+   "verts": 1034,
+   "bounds_min_m": [
+    -760.0,
+    -813.43,
+    0.0
+   ],
+   "bounds_max_m": [
+    -284.0,
+    -378.0,
+    207.53
+   ],
+   "materials": [
+    "M_Facade",
+    "ROOF_membrane",
+    "STREET_sidewalk"
+   ]
+  },
+  {
+   "fbx": "buildings/SM_City_Bld_xm02_ym03.fbx",
+   "mesh": "SM_City_Bld_xm02_ym03",
+   "kind": "buildings",
+   "collision": "RJ_World",
+   "nanite": true,
+   "tris": 1696,
+   "verts": 1355,
+   "bounds_min_m": [
+    -760.0,
+    -1180.0,
+    0.0
+   ],
+   "bounds_max_m": [
+    -284.0,
+    -778.0,
+    221.81
+   ],
+   "materials": [
+    "M_Facade",
+    "ROOF_membrane",
+    "STREET_sidewalk"
+   ]
+  },
+  {
+   "fbx": "buildings/SM_City_Bld_xm02_ym04.fbx",
+   "mesh": "SM_City_Bld_xm02_ym04",
+   "kind": "buildings",
+   "collision": "RJ_World",
+   "nanite": true,
+   "tris": 1412,
+   "verts": 1126,
+   "bounds_min_m": [
+    -760.0,
+    -1580.0,
+    0.0
+   ],
+   "bounds_max_m": [
+    -284.0,
+    -1198.0,
+    224.81
+   ],
+   "materials": [
+    "M_Facade",
+    "ROOF_membrane",
+    "STREET_sidewalk"
+   ]
+  },
+  {
+   "fbx": "buildings/SM_City_Bld_xm02_ym05.fbx",
+   "mesh": "SM_City_Bld_xm02_ym05",
+   "kind": "buildings",
+   "collision": "RJ_World",
+   "nanite": true,
+   "tris": 1416,
+   "verts": 1131,
+   "bounds_min_m": [
+    -760.0,
+    -1980.0,
+    0.0
+   ],
+   "bounds_max_m": [
+    -284.0,
+    -1598.0,
+    218.34
+   ],
+   "materials": [
+    "M_Facade",
+    "ROOF_membrane",
+    "STREET_sidewalk"
+   ]
+  },
+  {
+   "fbx": "buildings/SM_City_Bld_xm02_ym06.fbx",
+   "mesh": "SM_City_Bld_xm02_ym06",
+   "kind": "buildings",
+   "collision": "RJ_World",
+   "nanite": true,
+   "tris": 1342,
+   "verts": 1070,
+   "bounds_min_m": [
+    -760.0,
+    -2405.87,
+    0.0
+   ],
+   "bounds_max_m": [
+    -284.0,
+    -1998.0,
+    219.13
+   ],
+   "materials": [
+    "M_Facade",
+    "ROOF_membrane",
+    "STREET_sidewalk"
+   ]
+  },
+  {
+   "fbx": "buildings/SM_City_Bld_xm02_ym07.fbx",
+   "mesh": "SM_City_Bld_xm02_ym07",
+   "kind": "buildings",
+   "collision": "RJ_World",
+   "nanite": true,
+   "tris": 170,
+   "verts": 136,
+   "bounds_min_m": [
+    -731.55,
+    -2765.34,
+    0.0
+   ],
+   "bounds_max_m": [
+    -382.98,
+    -2384.62,
+    307.87
+   ],
+   "materials": [
+    "M_Facade",
+    "ROOF_membrane"
+   ]
+  },
+  {
+   "fbx": "buildings/SM_City_Bld_xm02_ym08.fbx",
+   "mesh": "SM_City_Bld_xm02_ym08",
+   "kind": "buildings",
+   "collision": "RJ_World",
+   "nanite": true,
+   "tris": 140,
+   "verts": 112,
+   "bounds_min_m": [
+    -749.97,
+    -3169.33,
+    0.0
+   ],
+   "bounds_max_m": [
+    -382.47,
+    -2792.08,
+    282.0
+   ],
+   "materials": [
+    "M_Facade",
+    "ROOF_membrane"
+   ]
+  },
+  {
+   "fbx": "buildings/SM_City_Bld_xm02_ym09.fbx",
+   "mesh": "SM_City_Bld_xm02_ym09",
+   "kind": "buildings",
+   "collision": "RJ_World",
+   "nanite": true,
+   "tris": 120,
+   "verts": 96,
+   "bounds_min_m": [
+    -708.21,
+    -3451.62,
+    0.0
+   ],
+   "bounds_max_m": [
+    -383.21,
+    -3202.15,
+    300.33
+   ],
+   "materials": [
+    "M_Facade",
+    "ROOF_membrane"
+   ]
+  },
+  {
+   "fbx": "buildings/SM_City_Bld_xm02_yp00.fbx",
+   "mesh": "SM_City_Bld_xm02_yp00",
+   "kind": "buildings",
+   "collision": "RJ_World",
+   "nanite": true,
+   "tris": 1472,
+   "verts": 1174,
+   "bounds_min_m": [
+    -760.0,
+    -17.32,
+    0.0
+   ],
+   "bounds_max_m": [
+    -284.0,
+    422.0,
+    190.96
+   ],
+   "materials": [
+    "M_Facade",
+    "ROOF_membrane",
+    "STREET_sidewalk"
+   ]
+  },
+  {
+   "fbx": "buildings/SM_City_Bld_xm02_yp01.fbx",
+   "mesh": "SM_City_Bld_xm02_yp01",
+   "kind": "buildings",
+   "collision": "RJ_World",
+   "nanite": true,
+   "tris": 1310,
+   "verts": 1045,
+   "bounds_min_m": [
+    -760.0,
+    387.32,
+    0.0
+   ],
+   "bounds_max_m": [
+    -284.0,
+    822.0,
+    196.03
+   ],
+   "materials": [
+    "M_Facade",
+    "ROOF_membrane",
+    "STREET_sidewalk"
+   ]
+  },
+  {
+   "fbx": "buildings/SM_City_Bld_xm02_yp02.fbx",
+   "mesh": "SM_City_Bld_xm02_yp02",
+   "kind": "buildings",
+   "collision": "RJ_World",
+   "nanite": true,
+   "tris": 1236,
+   "verts": 987,
+   "bounds_min_m": [
+    -760.0,
+    785.04,
+    0.0
+   ],
+   "bounds_max_m": [
+    -284.0,
+    1222.0,
+    181.14
+   ],
+   "materials": [
+    "M_Facade",
+    "ROOF_membrane",
+    "STREET_sidewalk"
+   ]
+  },
+  {
+   "fbx": "buildings/SM_City_Bld_xm02_yp03.fbx",
+   "mesh": "SM_City_Bld_xm02_yp03",
+   "kind": "buildings",
+   "collision": "RJ_World",
+   "nanite": true,
+   "tris": 1216,
+   "verts": 971,
+   "bounds_min_m": [
+    -760.0,
+    1193.52,
+    0.0
+   ],
+   "bounds_max_m": [
+    -284.0,
+    1622.0,
+    190.62
+   ],
+   "materials": [
+    "M_Facade",
+    "ROOF_membrane",
+    "STREET_sidewalk"
+   ]
+  },
+  {
+   "fbx": "buildings/SM_City_Bld_xm02_yp04.fbx",
+   "mesh": "SM_City_Bld_xm02_yp04",
+   "kind": "buildings",
+   "collision": "RJ_World",
+   "nanite": true,
+   "tris": 1374,
+   "verts": 1095,
+   "bounds_min_m": [
+    -760.0,
+    1583.1,
+    0.0
+   ],
+   "bounds_max_m": [
+    -284.0,
+    2022.0,
+    208.85
+   ],
+   "materials": [
+    "M_Facade",
+    "ROOF_membrane",
+    "STREET_sidewalk"
+   ]
+  },
+  {
+   "fbx": "buildings/SM_City_Bld_xm02_yp05.fbx",
+   "mesh": "SM_City_Bld_xm02_yp05",
+   "kind": "buildings",
+   "collision": "RJ_World",
+   "nanite": true,
+   "tris": 1104,
+   "verts": 882,
+   "bounds_min_m": [
+    -760.0,
+    2040.0,
+    0.0
+   ],
+   "bounds_max_m": [
+    -284.0,
+    2422.7,
+    204.82
+   ],
+   "materials": [
+    "M_Facade",
+    "ROOF_membrane",
+    "STREET_sidewalk"
+   ]
+  },
+  {
+   "fbx": "buildings/SM_City_Bld_xm02_yp06.fbx",
+   "mesh": "SM_City_Bld_xm02_yp06",
+   "kind": "buildings",
+   "collision": "RJ_World",
+   "nanite": true,
+   "tris": 140,
+   "verts": 112,
+   "bounds_min_m": [
+    -752.77,
+    2394.96,
+    0.0
+   ],
+   "bounds_max_m": [
+    -378.26,
+    2710.34,
+    281.64
+   ],
+   "materials": [
+    "M_Facade",
+    "ROOF_membrane"
+   ]
+  },
+  {
+   "fbx": "buildings/SM_City_Bld_xm02_yp07.fbx",
+   "mesh": "SM_City_Bld_xm02_yp07",
+   "kind": "buildings",
+   "collision": "RJ_World",
+   "nanite": true,
+   "tris": 194,
+   "verts": 153,
+   "bounds_min_m": [
+    -747.33,
+    2783.27,
+    0.0
+   ],
+   "bounds_max_m": [
+    -388.0,
+    3187.66,
+    463.53
+   ],
+   "materials": [
+    "M_Facade",
+    "ROOF_dark_metal",
+    "ROOF_hvac_metal",
+    "ROOF_membrane"
+   ]
+  },
+  {
+   "fbx": "buildings/SM_City_Bld_xm02_yp08.fbx",
+   "mesh": "SM_City_Bld_xm02_yp08",
+   "kind": "buildings",
+   "collision": "RJ_World",
+   "nanite": true,
+   "tris": 170,
+   "verts": 136,
+   "bounds_min_m": [
+    -736.23,
+    3190.5,
+    0.0
+   ],
+   "bounds_max_m": [
+    -403.54,
+    3602.34,
+    130.82
+   ],
+   "materials": [
+    "M_Facade",
+    "ROOF_membrane"
+   ]
+  },
+  {
+   "fbx": "buildings/SM_City_Bld_xm02_yp09.fbx",
+   "mesh": "SM_City_Bld_xm02_yp09",
+   "kind": "buildings",
+   "collision": "RJ_World",
+   "nanite": true,
+   "tris": 170,
+   "verts": 136,
+   "bounds_min_m": [
+    -747.9,
+    3620.15,
+    0.0
+   ],
+   "bounds_max_m": [
+    -392.49,
+    4004.46,
+    275.91
+   ],
+   "materials": [
+    "M_Facade",
+    "ROOF_membrane"
+   ]
+  },
+  {
+   "fbx": "buildings/SM_City_Bld_xm02_yp10.fbx",
+   "mesh": "SM_City_Bld_xm02_yp10",
+   "kind": "buildings",
+   "collision": "RJ_World",
+   "nanite": true,
+   "tris": 140,
+   "verts": 112,
+   "bounds_min_m": [
+    -735.13,
+    4038.19,
+    0.0
+   ],
+   "bounds_max_m": [
+    -379.42,
+    4385.62,
+    166.08
+   ],
+   "materials": [
+    "M_Facade",
+    "ROOF_membrane"
+   ]
+  },
+  {
+   "fbx": "buildings/SM_City_Bld_xm02_yp11.fbx",
+   "mesh": "SM_City_Bld_xm02_yp11",
+   "kind": "buildings",
+   "collision": "RJ_World",
+   "nanite": true,
+   "tris": 170,
+   "verts": 136,
+   "bounds_min_m": [
+    -743.85,
+    4379.06,
+    0.0
+   ],
+   "bounds_max_m": [
+    -387.5,
+    4814.85,
+    112.24
+   ],
+   "materials": [
+    "M_Facade",
+    "ROOF_membrane"
+   ]
+  },
+  {
+   "fbx": "buildings/SM_City_Bld_xm02_yp12.fbx",
+   "mesh": "SM_City_Bld_xm02_yp12",
+   "kind": "buildings",
+   "collision": "RJ_World",
+   "nanite": true,
+   "tris": 110,
+   "verts": 88,
+   "bounds_min_m": [
+    -740.29,
+    4809.85,
+    0.0
+   ],
+   "bounds_max_m": [
+    -380.15,
+    5129.95,
+    183.81
+   ],
+   "materials": [
+    "M_Facade",
+    "ROOF_membrane"
+   ]
+  },
+  {
+   "fbx": "buildings/SM_City_Bld_xm02_yp13.fbx",
+   "mesh": "SM_City_Bld_xm02_yp13",
+   "kind": "buildings",
+   "collision": "RJ_World",
+   "nanite": true,
+   "tris": 180,
+   "verts": 144,
+   "bounds_min_m": [
+    -751.89,
+    5181.79,
+    0.0
+   ],
+   "bounds_max_m": [
+    -389.2,
+    5604.94,
+    375.08
+   ],
+   "materials": [
+    "M_Facade",
+    "ROOF_membrane"
+   ]
+  },
+  {
+   "fbx": "buildings/SM_City_Bld_xm02_yp14.fbx",
+   "mesh": "SM_City_Bld_xm02_yp14",
+   "kind": "buildings",
+   "collision": "RJ_World",
+   "nanite": true,
+   "tris": 30,
+   "verts": 24,
+   "bounds_min_m": [
+    -742.44,
+    5605.02,
+    0.0
+   ],
+   "bounds_max_m": [
+    -390.6,
+    5683.16,
+    59.0
+   ],
+   "materials": [
+    "M_Facade",
+    "ROOF_membrane"
+   ]
+  },
+  {
+   "fbx": "buildings/SM_City_Bld_xm04_ym01.fbx",
+   "mesh": "SM_City_Bld_xm04_ym01",
+   "kind": "buildings",
+   "collision": "RJ_World",
+   "nanite": true,
+   "tris": 100,
+   "verts": 80,
+   "bounds_min_m": [
+    -1589.5,
+    -425.78,
+    0.0
+   ],
+   "bounds_max_m": [
+    -1288.79,
+    -22.9,
+    306.95
+   ],
+   "materials": [
+    "M_Facade",
+    "ROOF_membrane"
+   ]
+  },
+  {
+   "fbx": "buildings/SM_City_Bld_xm04_ym02.fbx",
+   "mesh": "SM_City_Bld_xm04_ym02",
+   "kind": "buildings",
+   "collision": "RJ_World",
+   "nanite": true,
+   "tris": 100,
+   "verts": 80,
+   "bounds_min_m": [
+    -1596.37,
+    -789.98,
+    0.0
+   ],
+   "bounds_max_m": [
+    -1302.01,
+    -400.01,
+    196.74
+   ],
+   "materials": [
+    "M_Facade",
+    "ROOF_membrane"
+   ]
+  },
+  {
+   "fbx": "buildings/SM_City_Bld_xm04_ym03.fbx",
+   "mesh": "SM_City_Bld_xm04_ym03",
+   "kind": "buildings",
+   "collision": "RJ_World",
+   "nanite": true,
+   "tris": 110,
+   "verts": 88,
+   "bounds_min_m": [
+    -1597.01,
+    -1213.83,
+    0.0
+   ],
+   "bounds_max_m": [
+    -1328.63,
+    -820.29,
+    156.46
+   ],
+   "materials": [
+    "M_Facade",
+    "ROOF_membrane"
+   ]
+  },
+  {
+   "fbx": "buildings/SM_City_Bld_xm04_ym04.fbx",
+   "mesh": "SM_City_Bld_xm04_ym04",
+   "kind": "buildings",
+   "collision": "RJ_World",
+   "nanite": true,
+   "tris": 90,
+   "verts": 72,
+   "bounds_min_m": [
+    -1585.88,
+    -1606.63,
+    0.0
+   ],
+   "bounds_max_m": [
+    -1315.47,
+    -1207.34,
+    137.89
+   ],
+   "materials": [
+    "M_Facade",
+    "ROOF_membrane"
+   ]
+  },
+  {
+   "fbx": "buildings/SM_City_Bld_xm04_ym05.fbx",
+   "mesh": "SM_City_Bld_xm04_ym05",
+   "kind": "buildings",
+   "collision": "RJ_World",
+   "nanite": true,
+   "tris": 90,
+   "verts": 72,
+   "bounds_min_m": [
+    -1580.74,
+    -1966.39,
+    0.0
+   ],
+   "bounds_max_m": [
+    -1322.0,
+    -1620.04,
+    358.6
+   ],
+   "materials": [
+    "M_Facade",
+    "ROOF_membrane"
+   ]
+  },
+  {
+   "fbx": "buildings/SM_City_Bld_xm04_ym06.fbx",
+   "mesh": "SM_City_Bld_xm04_ym06",
+   "kind": "buildings",
+   "collision": "RJ_World",
+   "nanite": true,
+   "tris": 110,
+   "verts": 88,
+   "bounds_min_m": [
+    -1582.73,
+    -2350.62,
+    0.0
+   ],
+   "bounds_max_m": [
+    -1281.32,
+    -1977.23,
+    285.51
+   ],
+   "materials": [
+    "M_Facade",
+    "ROOF_membrane"
+   ]
+  },
+  {
+   "fbx": "buildings/SM_City_Bld_xm04_ym07.fbx",
+   "mesh": "SM_City_Bld_xm04_ym07",
+   "kind": "buildings",
+   "collision": "RJ_World",
+   "nanite": true,
+   "tris": 80,
+   "verts": 64,
+   "bounds_min_m": [
+    -1563.36,
+    -2727.44,
+    0.0
+   ],
+   "bounds_max_m": [
+    -1350.23,
+    -2437.34,
+    133.38
+   ],
+   "materials": [
+    "M_Facade",
+    "ROOF_membrane"
+   ]
+  },
+  {
+   "fbx": "buildings/SM_City_Bld_xm04_ym08.fbx",
+   "mesh": "SM_City_Bld_xm04_ym08",
+   "kind": "buildings",
+   "collision": "RJ_World",
+   "nanite": true,
+   "tris": 40,
+   "verts": 32,
+   "bounds_min_m": [
+    -1585.07,
+    -2880.64,
+    0.0
+   ],
+   "bounds_max_m": [
+    -1379.81,
+    -2808.05,
+    64.08
+   ],
+   "materials": [
+    "M_Facade",
+    "ROOF_membrane"
+   ]
+  },
+  {
+   "fbx": "buildings/SM_City_Bld_xm04_yp00.fbx",
+   "mesh": "SM_City_Bld_xm04_yp00",
+   "kind": "buildings",
+   "collision": "RJ_World",
+   "nanite": true,
+   "tris": 120,
+   "verts": 96,
+   "bounds_min_m": [
+    -1572.7,
+    -8.57,
+    0.0
+   ],
+   "bounds_max_m": [
+    -1282.72,
+    411.21,
+    323.38
+   ],
+   "materials": [
+    "M_Facade",
+    "ROOF_membrane"
+   ]
+  },
+  {
+   "fbx": "buildings/SM_City_Bld_xm04_yp01.fbx",
+   "mesh": "SM_City_Bld_xm04_yp01",
+   "kind": "buildings",
+   "collision": "RJ_World",
+   "nanite": true,
+   "tris": 80,
+   "verts": 64,
+   "bounds_min_m": [
+    -1558.97,
+    471.08,
+    0.0
+   ],
+   "bounds_max_m": [
+    -1327.12,
+    789.52,
+    69.43
+   ],
+   "materials": [
+    "M_Facade",
+    "ROOF_membrane"
+   ]
+  },
+  {
+   "fbx": "buildings/SM_City_Bld_xm04_yp02.fbx",
+   "mesh": "SM_City_Bld_xm04_yp02",
+   "kind": "buildings",
+   "collision": "RJ_World",
+   "nanite": true,
+   "tris": 110,
+   "verts": 88,
+   "bounds_min_m": [
+    -1577.68,
+    794.5,
+    0.0
+   ],
+   "bounds_max_m": [
+    -1280.92,
+    1215.18,
+    187.9
+   ],
+   "materials": [
+    "M_Facade",
+    "ROOF_membrane"
+   ]
+  },
+  {
+   "fbx": "buildings/SM_City_Bld_xm04_yp03.fbx",
+   "mesh": "SM_City_Bld_xm04_yp03",
+   "kind": "buildings",
+   "collision": "RJ_World",
+   "nanite": true,
+   "tris": 90,
+   "verts": 72,
+   "bounds_min_m": [
+    -1574.12,
+    1185.06,
+    0.0
+   ],
+   "bounds_max_m": [
+    -1296.24,
+    1514.55,
+    112.34
+   ],
+   "materials": [
+    "M_Facade",
+    "ROOF_membrane"
+   ]
+  },
+  {
+   "fbx": "buildings/SM_City_Bld_xm04_yp04.fbx",
+   "mesh": "SM_City_Bld_xm04_yp04",
+   "kind": "buildings",
+   "collision": "RJ_World",
+   "nanite": true,
+   "tris": 120,
+   "verts": 96,
+   "bounds_min_m": [
+    -1586.21,
+    1606.44,
+    0.0
+   ],
+   "bounds_max_m": [
+    -1310.79,
+    2013.33,
+    254.74
+   ],
+   "materials": [
+    "M_Facade",
+    "ROOF_membrane"
+   ]
+  },
+  {
+   "fbx": "buildings/SM_City_Bld_xm04_yp05.fbx",
+   "mesh": "SM_City_Bld_xm04_yp05",
+   "kind": "buildings",
+   "collision": "RJ_World",
+   "nanite": true,
+   "tris": 80,
+   "verts": 64,
+   "bounds_min_m": [
+    -1595.99,
+    2085.63,
+    0.0
+   ],
+   "bounds_max_m": [
+    -1306.88,
+    2366.02,
+    259.72
+   ],
+   "materials": [
+    "M_Facade",
+    "ROOF_membrane"
+   ]
+  },
+  {
+   "fbx": "buildings/SM_City_Bld_xm04_yp06.fbx",
+   "mesh": "SM_City_Bld_xm04_yp06",
+   "kind": "buildings",
+   "collision": "RJ_World",
+   "nanite": true,
+   "tris": 100,
+   "verts": 80,
+   "bounds_min_m": [
+    -1590.93,
+    2411.26,
+    0.0
+   ],
+   "bounds_max_m": [
+    -1326.26,
+    2799.35,
+    69.97
+   ],
+   "materials": [
+    "M_Facade",
+    "ROOF_membrane"
+   ]
+  },
+  {
+   "fbx": "buildings/SM_City_Bld_xm04_yp07.fbx",
+   "mesh": "SM_City_Bld_xm04_yp07",
+   "kind": "buildings",
+   "collision": "RJ_World",
+   "nanite": true,
+   "tris": 100,
+   "verts": 80,
+   "bounds_min_m": [
+    -1570.27,
+    2809.04,
+    0.0
+   ],
+   "bounds_max_m": [
+    -1281.2,
+    3186.73,
+    187.11
+   ],
+   "materials": [
+    "M_Facade",
+    "ROOF_membrane"
+   ]
+  },
+  {
+   "fbx": "buildings/SM_City_Bld_xm04_yp08.fbx",
+   "mesh": "SM_City_Bld_xm04_yp08",
+   "kind": "buildings",
+   "collision": "RJ_World",
+   "nanite": true,
+   "tris": 110,
+   "verts": 88,
+   "bounds_min_m": [
+    -1594.66,
+    3195.0,
+    0.0
+   ],
+   "bounds_max_m": [
+    -1303.53,
+    3615.13,
+    329.97
+   ],
+   "materials": [
+    "M_Facade",
+    "ROOF_membrane"
+   ]
+  },
+  {
+   "fbx": "buildings/SM_City_Bld_xm04_yp09.fbx",
+   "mesh": "SM_City_Bld_xm04_yp09",
+   "kind": "buildings",
+   "collision": "RJ_World",
+   "nanite": true,
+   "tris": 90,
+   "verts": 72,
+   "bounds_min_m": [
+    -1526.5,
+    3609.83,
+    0.0
+   ],
+   "bounds_max_m": [
+    -1285.74,
+    3948.64,
+    73.02
+   ],
+   "materials": [
+    "M_Facade",
+    "ROOF_membrane"
+   ]
+  },
+  {
+   "fbx": "buildings/SM_City_Bld_xm04_yp10.fbx",
+   "mesh": "SM_City_Bld_xm04_yp10",
+   "kind": "buildings",
+   "collision": "RJ_World",
+   "nanite": true,
+   "tris": 120,
+   "verts": 96,
+   "bounds_min_m": [
+    -1597.18,
+    3993.67,
+    0.0
+   ],
+   "bounds_max_m": [
+    -1280.75,
+    4420.61,
+    184.93
+   ],
+   "materials": [
+    "M_Facade",
+    "ROOF_membrane"
+   ]
+  },
+  {
+   "fbx": "buildings/SM_City_Bld_xm04_yp11.fbx",
+   "mesh": "SM_City_Bld_xm04_yp11",
+   "kind": "buildings",
+   "collision": "RJ_World",
+   "nanite": true,
+   "tris": 80,
+   "verts": 64,
+   "bounds_min_m": [
+    -1596.41,
+    4494.91,
+    0.0
+   ],
+   "bounds_max_m": [
+    -1283.27,
+    4754.23,
+    274.29
+   ],
+   "materials": [
+    "M_Facade",
+    "ROOF_membrane"
+   ]
+  },
+  {
+   "fbx": "buildings/SM_City_Bld_xm04_yp12.fbx",
+   "mesh": "SM_City_Bld_xm04_yp12",
+   "kind": "buildings",
+   "collision": "RJ_World",
+   "nanite": true,
+   "tris": 110,
+   "verts": 88,
+   "bounds_min_m": [
+    -1599.35,
+    4809.32,
+    0.0
+   ],
+   "bounds_max_m": [
+    -1295.52,
+    5192.03,
+    93.66
+   ],
+   "materials": [
+    "M_Facade",
+    "ROOF_membrane"
+   ]
+  },
+  {
+   "fbx": "buildings/SM_City_Bld_xm04_yp13.fbx",
+   "mesh": "SM_City_Bld_xm04_yp13",
+   "kind": "buildings",
+   "collision": "RJ_World",
+   "nanite": true,
+   "tris": 90,
+   "verts": 72,
+   "bounds_min_m": [
+    -1588.35,
+    5182.97,
+    0.0
+   ],
+   "bounds_max_m": [
+    -1287.95,
+    5581.22,
+    76.28
+   ],
+   "materials": [
+    "M_Facade",
+    "ROOF_membrane"
+   ]
+  },
+  {
+   "fbx": "buildings/SM_City_Bld_xm04_yp14.fbx",
+   "mesh": "SM_City_Bld_xm04_yp14",
+   "kind": "buildings",
+   "collision": "RJ_World",
+   "nanite": true,
+   "tris": 30,
+   "verts": 24,
+   "bounds_min_m": [
+    -1529.75,
+    5598.83,
+    0.0
+   ],
+   "bounds_max_m": [
+    -1305.02,
+    5667.37,
+    108.47
+   ],
+   "materials": [
+    "M_Facade",
+    "ROOF_membrane"
+   ]
+  },
+  {
+   "fbx": "buildings/SM_City_Bld_xm05_ym01.fbx",
+   "mesh": "SM_City_Bld_xm05_ym01",
+   "kind": "buildings",
+   "collision": "RJ_World",
+   "nanite": true,
+   "tris": 110,
+   "verts": 88,
+   "bounds_min_m": [
+    -1989.22,
+    -383.52,
+    0.0
+   ],
+   "bounds_max_m": [
+    -1604.04,
+    -13.6,
+    81.42
+   ],
+   "materials": [
+    "M_Facade",
+    "ROOF_membrane"
+   ]
+  },
+  {
+   "fbx": "buildings/SM_City_Bld_xm05_ym02.fbx",
+   "mesh": "SM_City_Bld_xm05_ym02",
+   "kind": "buildings",
+   "collision": "RJ_World",
+   "nanite": true,
+   "tris": 150,
+   "verts": 120,
+   "bounds_min_m": [
+    -2022.45,
+    -765.03,
+    0.0
+   ],
+   "bounds_max_m": [
+    -1604.39,
+    -395.35,
+    263.75
+   ],
+   "materials": [
+    "M_Facade",
+    "ROOF_membrane"
+   ]
+  },
+  {
+   "fbx": "buildings/SM_City_Bld_xm05_ym03.fbx",
+   "mesh": "SM_City_Bld_xm05_ym03",
+   "kind": "buildings",
+   "collision": "RJ_World",
+   "nanite": true,
+   "tris": 100,
+   "verts": 80,
+   "bounds_min_m": [
+    -2013.39,
+    -1168.21,
+    0.0
+   ],
+   "bounds_max_m": [
+    -1651.81,
+    -817.13,
+    117.84
+   ],
+   "materials": [
+    "M_Facade",
+    "ROOF_membrane"
+   ]
+  },
+  {
+   "fbx": "buildings/SM_City_Bld_xm05_ym04.fbx",
+   "mesh": "SM_City_Bld_xm05_ym04",
+   "kind": "buildings",
+   "collision": "RJ_World",
+   "nanite": true,
+   "tris": 120,
+   "verts": 96,
+   "bounds_min_m": [
+    -1893.06,
+    -1580.98,
+    0.0
+   ],
+   "bounds_max_m": [
+    -1611.04,
+    -1192.03,
+    268.56
+   ],
+   "materials": [
+    "M_Facade",
+    "ROOF_membrane"
+   ]
+  },
+  {
+   "fbx": "buildings/SM_City_Bld_xm05_ym05.fbx",
+   "mesh": "SM_City_Bld_xm05_ym05",
+   "kind": "buildings",
+   "collision": "RJ_World",
+   "nanite": true,
+   "tris": 120,
+   "verts": 96,
+   "bounds_min_m": [
+    -1975.1,
+    -2001.24,
+    0.0
+   ],
+   "bounds_max_m": [
+    -1602.09,
+    -1611.5,
+    183.14
+   ],
+   "materials": [
+    "M_Facade",
+    "ROOF_membrane"
+   ]
+  },
+  {
+   "fbx": "buildings/SM_City_Bld_xm05_ym06.fbx",
+   "mesh": "SM_City_Bld_xm05_ym06",
+   "kind": "buildings",
+   "collision": "RJ_World",
+   "nanite": true,
+   "tris": 110,
+   "verts": 88,
+   "bounds_min_m": [
+    -1974.86,
+    -2385.76,
+    0.0
+   ],
+   "bounds_max_m": [
+    -1603.52,
+    -1995.82,
+    330.17
+   ],
+   "materials": [
+    "M_Facade",
+    "ROOF_membrane"
+   ]
+  },
+  {
+   "fbx": "buildings/SM_City_Bld_xm05_ym07.fbx",
+   "mesh": "SM_City_Bld_xm05_ym07",
+   "kind": "buildings",
+   "collision": "RJ_World",
+   "nanite": true,
+   "tris": 120,
+   "verts": 96,
+   "bounds_min_m": [
+    -2019.08,
+    -2802.84,
+    0.0
+   ],
+   "bounds_max_m": [
+    -1636.97,
+    -2448.88,
+    218.36
+   ],
+   "materials": [
+    "M_Facade",
+    "ROOF_membrane"
+   ]
+  },
+  {
+   "fbx": "buildings/SM_City_Bld_xm05_ym08.fbx",
+   "mesh": "SM_City_Bld_xm05_ym08",
+   "kind": "buildings",
+   "collision": "RJ_World",
+   "nanite": true,
+   "tris": 40,
+   "verts": 32,
+   "bounds_min_m": [
+    -2019.07,
+    -2877.35,
+    0.0
+   ],
+   "bounds_max_m": [
+    -1654.51,
+    -2781.82,
+    70.92
+   ],
+   "materials": [
+    "M_Facade",
+    "ROOF_membrane"
+   ]
+  },
+  {
+   "fbx": "buildings/SM_City_Bld_xm05_yp00.fbx",
+   "mesh": "SM_City_Bld_xm05_yp00",
+   "kind": "buildings",
+   "collision": "RJ_World",
+   "nanite": true,
+   "tris": 100,
+   "verts": 80,
+   "bounds_min_m": [
+    -1966.07,
+    4.01,
+    0.0
+   ],
+   "bounds_max_m": [
+    -1613.29,
+    356.28,
+    93.89
+   ],
+   "materials": [
+    "M_Facade",
+    "ROOF_membrane"
+   ]
+  },
+  {
+   "fbx": "buildings/SM_City_Bld_xm05_yp01.fbx",
+   "mesh": "SM_City_Bld_xm05_yp01",
+   "kind": "buildings",
+   "collision": "RJ_World",
+   "nanite": true,
+   "tris": 130,
+   "verts": 104,
+   "bounds_min_m": [
+    -2018.14,
+    390.18,
+    0.0
+   ],
+   "bounds_max_m": [
+    -1635.31,
+    776.93,
+    161.57
+   ],
+   "materials": [
+    "M_Facade",
+    "ROOF_membrane"
+   ]
+  },
+  {
+   "fbx": "buildings/SM_City_Bld_xm05_yp02.fbx",
+   "mesh": "SM_City_Bld_xm05_yp02",
+   "kind": "buildings",
+   "collision": "RJ_World",
+   "nanite": true,
+   "tris": 120,
+   "verts": 96,
+   "bounds_min_m": [
+    -2000.09,
+    796.87,
+    0.0
+   ],
+   "bounds_max_m": [
+    -1604.91,
+    1213.33,
+    273.08
+   ],
+   "materials": [
+    "M_Facade",
+    "ROOF_membrane"
+   ]
+  },
+  {
+   "fbx": "buildings/SM_City_Bld_xm05_yp03.fbx",
+   "mesh": "SM_City_Bld_xm05_yp03",
+   "kind": "buildings",
+   "collision": "RJ_World",
+   "nanite": true,
+   "tris": 110,
+   "verts": 88,
+   "bounds_min_m": [
+    -2002.7,
+    1186.49,
+    0.0
+   ],
+   "bounds_max_m": [
+    -1627.47,
+    1580.03,
+    326.11
+   ],
+   "materials": [
+    "M_Facade",
+    "ROOF_membrane"
+   ]
+  },
+  {
+   "fbx": "buildings/SM_City_Bld_xm05_yp04.fbx",
+   "mesh": "SM_City_Bld_xm05_yp04",
+   "kind": "buildings",
+   "collision": "RJ_World",
+   "nanite": true,
+   "tris": 100,
+   "verts": 80,
+   "bounds_min_m": [
+    -1992.53,
+    1600.78,
+    0.0
+   ],
+   "bounds_max_m": [
+    -1628.0,
+    1985.11,
+    98.69
+   ],
+   "materials": [
+    "M_Facade",
+    "ROOF_membrane"
+   ]
+  },
+  {
+   "fbx": "buildings/SM_City_Bld_xm05_yp05.fbx",
+   "mesh": "SM_City_Bld_xm05_yp05",
+   "kind": "buildings",
+   "collision": "RJ_World",
+   "nanite": true,
+   "tris": 150,
+   "verts": 120,
+   "bounds_min_m": [
+    -2025.46,
+    1983.73,
+    0.0
+   ],
+   "bounds_max_m": [
+    -1615.49,
+    2352.16,
+    212.1
+   ],
+   "materials": [
+    "M_Facade",
+    "ROOF_membrane"
+   ]
+  },
+  {
+   "fbx": "buildings/SM_City_Bld_xm05_yp06.fbx",
+   "mesh": "SM_City_Bld_xm05_yp06",
+   "kind": "buildings",
+   "collision": "RJ_World",
+   "nanite": true,
+   "tris": 140,
+   "verts": 112,
+   "bounds_min_m": [
+    -2012.12,
+    2395.62,
+    0.0
+   ],
+   "bounds_max_m": [
+    -1612.52,
+    2814.25,
+    149.69
+   ],
+   "materials": [
+    "M_Facade",
+    "ROOF_membrane"
+   ]
+  },
+  {
+   "fbx": "buildings/SM_City_Bld_xm05_yp07.fbx",
+   "mesh": "SM_City_Bld_xm05_yp07",
+   "kind": "buildings",
+   "collision": "RJ_World",
+   "nanite": true,
+   "tris": 130,
+   "verts": 104,
+   "bounds_min_m": [
+    -1996.82,
+    2791.84,
+    0.0
+   ],
+   "bounds_max_m": [
+    -1621.18,
+    3141.37,
+    84.21
+   ],
+   "materials": [
+    "M_Facade",
+    "ROOF_membrane"
+   ]
+  },
+  {
+   "fbx": "buildings/SM_City_Bld_xm05_yp08.fbx",
+   "mesh": "SM_City_Bld_xm05_yp08",
+   "kind": "buildings",
+   "collision": "RJ_World",
+   "nanite": true,
+   "tris": 140,
+   "verts": 112,
+   "bounds_min_m": [
+    -2007.98,
+    3226.48,
+    0.0
+   ],
+   "bounds_max_m": [
+    -1616.12,
+    3598.92,
+    117.36
+   ],
+   "materials": [
+    "M_Facade",
+    "ROOF_membrane"
+   ]
+  },
+  {
+   "fbx": "buildings/SM_City_Bld_xm05_yp09.fbx",
+   "mesh": "SM_City_Bld_xm05_yp09",
+   "kind": "buildings",
+   "collision": "RJ_World",
+   "nanite": true,
+   "tris": 120,
+   "verts": 96,
+   "bounds_min_m": [
+    -2005.07,
+    3574.17,
+    0.0
+   ],
+   "bounds_max_m": [
+    -1601.84,
+    3984.33,
+    138.74
+   ],
+   "materials": [
+    "M_Facade",
+    "ROOF_membrane"
+   ]
+  },
+  {
+   "fbx": "buildings/SM_City_Bld_xm05_yp10.fbx",
+   "mesh": "SM_City_Bld_xm05_yp10",
+   "kind": "buildings",
+   "collision": "RJ_World",
+   "nanite": true,
+   "tris": 120,
+   "verts": 96,
+   "bounds_min_m": [
+    -1988.54,
+    4016.95,
+    0.0
+   ],
+   "bounds_max_m": [
+    -1603.41,
+    4379.08,
+    143.93
+   ],
+   "materials": [
+    "M_Facade",
+    "ROOF_membrane"
+   ]
+  },
+  {
+   "fbx": "buildings/SM_City_Bld_xm05_yp11.fbx",
+   "mesh": "SM_City_Bld_xm05_yp11",
+   "kind": "buildings",
+   "collision": "RJ_World",
+   "nanite": true,
+   "tris": 120,
+   "verts": 96,
+   "bounds_min_m": [
+    -1986.29,
+    4377.39,
+    0.0
+   ],
+   "bounds_max_m": [
+    -1617.8,
+    4754.8,
+    138.29
+   ],
+   "materials": [
+    "M_Facade",
+    "ROOF_membrane"
+   ]
+  },
+  {
+   "fbx": "buildings/SM_City_Bld_xm05_yp12.fbx",
+   "mesh": "SM_City_Bld_xm05_yp12",
+   "kind": "buildings",
+   "collision": "RJ_World",
+   "nanite": true,
+   "tris": 110,
+   "verts": 88,
+   "bounds_min_m": [
+    -2016.6,
+    4790.64,
+    0.0
+   ],
+   "bounds_max_m": [
+    -1620.62,
+    5196.77,
+    102.45
+   ],
+   "materials": [
+    "M_Facade",
+    "ROOF_membrane"
+   ]
+  },
+  {
+   "fbx": "buildings/SM_City_Bld_xm05_yp13.fbx",
+   "mesh": "SM_City_Bld_xm05_yp13",
+   "kind": "buildings",
+   "collision": "RJ_World",
+   "nanite": true,
+   "tris": 432,
+   "verts": 312,
+   "bounds_min_m": [
+    -2018.08,
+    5170.0,
+    0.0
+   ],
+   "bounds_max_m": [
+    -1608.21,
+    5567.99,
+    407.23
+   ],
+   "materials": [
+    "M_Facade",
+    "ROOF_hvac_metal",
+    "ROOF_membrane"
+   ]
+  },
+  {
+   "fbx": "buildings/SM_City_Bld_xm05_yp14.fbx",
+   "mesh": "SM_City_Bld_xm05_yp14",
+   "kind": "buildings",
+   "collision": "RJ_World",
+   "nanite": true,
+   "tris": 40,
+   "verts": 32,
+   "bounds_min_m": [
+    -1862.21,
+    5607.79,
+    0.0
+   ],
+   "bounds_max_m": [
+    -1706.84,
+    5670.79,
+    74.2
+   ],
+   "materials": [
+    "M_Facade",
+    "ROOF_membrane"
+   ]
+  },
+  {
+   "fbx": "buildings/SM_City_Bld_xm06_ym01.fbx",
+   "mesh": "SM_City_Bld_xm06_ym01",
+   "kind": "buildings",
+   "collision": "RJ_World",
+   "nanite": true,
+   "tris": 10,
+   "verts": 8,
+   "bounds_min_m": [
+    -2025.98,
+    -217.15,
+    0.0
+   ],
+   "bounds_max_m": [
+    -1992.9,
+    -186.1,
+    87.63
+   ],
+   "materials": [
+    "M_Facade",
+    "ROOF_membrane"
+   ]
+  },
+  {
+   "fbx": "buildings/SM_City_Bld_xm06_ym02.fbx",
+   "mesh": "SM_City_Bld_xm06_ym02",
+   "kind": "buildings",
+   "collision": "RJ_World",
+   "nanite": true,
+   "tris": 10,
+   "verts": 8,
+   "bounds_min_m": [
+    -2033.21,
+    -443.1,
+    0.0
+   ],
+   "bounds_max_m": [
+    -1995.35,
+    -394.78,
+    20.88
+   ],
+   "materials": [
+    "M_Facade",
+    "ROOF_membrane"
+   ]
+  },
+  {
+   "fbx": "buildings/SM_City_Bld_xm06_ym03.fbx",
+   "mesh": "SM_City_Bld_xm06_ym03",
+   "kind": "buildings",
+   "collision": "RJ_World",
+   "nanite": true,
+   "tris": 20,
+   "verts": 16,
+   "bounds_min_m": [
+    -2044.75,
+    -1019.87,
+    0.0
+   ],
+   "bounds_max_m": [
+    -1986.7,
+    -822.06,
+    81.51
+   ],
+   "materials": [
+    "M_Facade",
+    "ROOF_membrane"
+   ]
+  },
+  {
+   "fbx": "buildings/SM_City_Bld_xm06_ym04.fbx",
+   "mesh": "SM_City_Bld_xm06_ym04",
+   "kind": "buildings",
+   "collision": "RJ_World",
+   "nanite": true,
+   "tris": 30,
+   "verts": 24,
+   "bounds_min_m": [
+    -2059.1,
+    -1549.04,
+    0.0
+   ],
+   "bounds_max_m": [
+    -2003.6,
+    -1405.57,
+    99.91
+   ],
+   "materials": [
+    "M_Facade",
+    "ROOF_membrane"
+   ]
+  },
+  {
+   "fbx": "buildings/SM_City_Bld_xm06_ym06.fbx",
+   "mesh": "SM_City_Bld_xm06_ym06",
+   "kind": "buildings",
+   "collision": "RJ_World",
+   "nanite": true,
+   "tris": 20,
+   "verts": 16,
+   "bounds_min_m": [
+    -2059.56,
+    -2324.09,
+    0.0
+   ],
+   "bounds_max_m": [
+    -2005.26,
+    -2185.0,
+    54.72
+   ],
+   "materials": [
+    "M_Facade",
+    "ROOF_membrane"
+   ]
+  },
+  {
+   "fbx": "buildings/SM_City_Bld_xm06_ym07.fbx",
+   "mesh": "SM_City_Bld_xm06_ym07",
+   "kind": "buildings",
+   "collision": "RJ_World",
+   "nanite": true,
+   "tris": 10,
+   "verts": 8,
+   "bounds_min_m": [
+    -2037.32,
+    -2556.29,
+    0.0
+   ],
+   "bounds_max_m": [
+    -2005.72,
+    -2513.46,
+    36.6
+   ],
+   "materials": [
+    "M_Facade",
+    "ROOF_membrane"
+   ]
+  },
+  {
+   "fbx": "buildings/SM_City_Bld_xm06_yp00.fbx",
+   "mesh": "SM_City_Bld_xm06_yp00",
+   "kind": "buildings",
+   "collision": "RJ_World",
+   "nanite": true,
+   "tris": 40,
+   "verts": 32,
+   "bounds_min_m": [
+    -2058.44,
+    87.52,
+    0.0
+   ],
+   "bounds_max_m": [
+    -1999.38,
+    405.3,
+    105.31
+   ],
+   "materials": [
+    "M_Facade",
+    "ROOF_membrane"
+   ]
+  },
+  {
+   "fbx": "buildings/SM_City_Bld_xm06_yp02.fbx",
+   "mesh": "SM_City_Bld_xm06_yp02",
+   "kind": "buildings",
+   "collision": "RJ_World",
+   "nanite": true,
+   "tris": 20,
+   "verts": 16,
+   "bounds_min_m": [
+    -2036.15,
+    804.08,
+    0.0
+   ],
+   "bounds_max_m": [
+    -1979.16,
+    1183.99,
+    173.43
+   ],
+   "materials": [
+    "M_Facade",
+    "ROOF_membrane"
+   ]
+  },
+  {
+   "fbx": "buildings/SM_City_Bld_xm06_yp03.fbx",
+   "mesh": "SM_City_Bld_xm06_yp03",
+   "kind": "buildings",
+   "collision": "RJ_World",
+   "nanite": true,
+   "tris": 40,
+   "verts": 32,
+   "bounds_min_m": [
+    -2053.84,
+    1186.03,
+    0.0
+   ],
+   "bounds_max_m": [
+    -1981.4,
+    1508.51,
+    111.98
+   ],
+   "materials": [
+    "M_Facade",
+    "ROOF_membrane"
+   ]
+  },
+  {
+   "fbx": "buildings/SM_City_Bld_xm06_yp04.fbx",
+   "mesh": "SM_City_Bld_xm06_yp04",
+   "kind": "buildings",
+   "collision": "RJ_World",
+   "nanite": true,
+   "tris": 20,
+   "verts": 16,
+   "bounds_min_m": [
+    -2051.81,
+    1596.35,
+    0.0
+   ],
+   "bounds_max_m": [
+    -1994.34,
+    1840.73,
+    317.09
+   ],
+   "materials": [
+    "M_Facade",
+    "ROOF_membrane"
+   ]
+  },
+  {
+   "fbx": "buildings/SM_City_Bld_xm06_yp05.fbx",
+   "mesh": "SM_City_Bld_xm06_yp05",
+   "kind": "buildings",
+   "collision": "RJ_World",
+   "nanite": true,
+   "tris": 10,
+   "verts": 8,
+   "bounds_min_m": [
+    -2050.16,
+    2084.3,
+    0.0
+   ],
+   "bounds_max_m": [
+    -1992.01,
+    2112.84,
+    50.78
+   ],
+   "materials": [
+    "M_Facade",
+    "ROOF_membrane"
+   ]
+  },
+  {
+   "fbx": "buildings/SM_City_Bld_xm06_yp06.fbx",
+   "mesh": "SM_City_Bld_xm06_yp06",
+   "kind": "buildings",
+   "collision": "RJ_World",
+   "nanite": true,
+   "tris": 20,
+   "verts": 16,
+   "bounds_min_m": [
+    -2051.0,
+    2628.53,
+    0.0
+   ],
+   "bounds_max_m": [
+    -2004.47,
+    2694.8,
+    47.51
+   ],
+   "materials": [
+    "M_Facade",
+    "ROOF_membrane"
+   ]
+  },
+  {
+   "fbx": "buildings/SM_City_Bld_xm06_yp07.fbx",
+   "mesh": "SM_City_Bld_xm06_yp07",
+   "kind": "buildings",
+   "collision": "RJ_World",
+   "nanite": true,
+   "tris": 10,
+   "verts": 8,
+   "bounds_min_m": [
+    -2038.73,
+    3090.55,
+    0.0
+   ],
+   "bounds_max_m": [
+    -1981.6,
+    3142.16,
+    50.64
+   ],
+   "materials": [
+    "M_Facade",
+    "ROOF_membrane"
+   ]
+  },
+  {
+   "fbx": "buildings/SM_City_Bld_xm06_yp08.fbx",
+   "mesh": "SM_City_Bld_xm06_yp08",
+   "kind": "buildings",
+   "collision": "RJ_World",
+   "nanite": true,
+   "tris": 82,
+   "verts": 64,
+   "bounds_min_m": [
+    -2184.0,
+    3266.0,
+    0.0
+   ],
+   "bounds_max_m": [
+    -2013.34,
+    3466.22,
+    420.22
+   ],
+   "materials": [
+    "M_Facade",
+    "ROOF_hvac_metal",
+    "ROOF_membrane"
+   ]
+  },
+  {
+   "fbx": "buildings/SM_City_Bld_xm06_yp10.fbx",
+   "mesh": "SM_City_Bld_xm06_yp10",
+   "kind": "buildings",
+   "collision": "RJ_World",
+   "nanite": true,
+   "tris": 30,
+   "verts": 24,
+   "bounds_min_m": [
+    -2055.92,
+    3990.57,
+    0.0
+   ],
+   "bounds_max_m": [
+    -1978.68,
+    4291.58,
+    139.92
+   ],
+   "materials": [
+    "M_Facade",
+    "ROOF_membrane"
+   ]
+  },
+  {
+   "fbx": "buildings/SM_City_Bld_xm06_yp12.fbx",
+   "mesh": "SM_City_Bld_xm06_yp12",
+   "kind": "buildings",
+   "collision": "RJ_World",
+   "nanite": true,
+   "tris": 10,
+   "verts": 8,
+   "bounds_min_m": [
+    -2041.61,
+    4866.81,
+    0.0
+   ],
+   "bounds_max_m": [
+    -2007.21,
+    4920.1,
+    328.05
+   ],
+   "materials": [
+    "M_Facade",
+    "ROOF_membrane"
+   ]
+  },
+  {
+   "fbx": "buildings/SM_City_Bld_xp00_ym01.fbx",
+   "mesh": "SM_City_Bld_xp00_ym01",
+   "kind": "buildings",
+   "collision": "RJ_World",
+   "nanite": true,
+   "tris": 1368,
+   "verts": 1089,
+   "bounds_min_m": [
+    18.0,
+    -414.19,
+    0.0
+   ],
+   "bounds_max_m": [
+    411.46,
+    22.0,
+    216.8
+   ],
+   "materials": [
+    "M_Facade",
+    "ROOF_membrane",
+    "STREET_sidewalk"
+   ]
+  },
+  {
+   "fbx": "buildings/SM_City_Bld_xp00_ym02.fbx",
+   "mesh": "SM_City_Bld_xp00_ym02",
+   "kind": "buildings",
+   "collision": "RJ_World",
+   "nanite": true,
+   "tris": 1250,
+   "verts": 997,
+   "bounds_min_m": [
+    18.0,
+    -817.67,
+    0.0
+   ],
+   "bounds_max_m": [
+    412.91,
+    -378.0,
+    166.74
+   ],
+   "materials": [
+    "M_Facade",
+    "ROOF_membrane",
+    "STREET_sidewalk"
+   ]
+  },
+  {
+   "fbx": "buildings/SM_City_Bld_xp00_ym03.fbx",
+   "mesh": "SM_City_Bld_xp00_ym03",
+   "kind": "buildings",
+   "collision": "RJ_World",
+   "nanite": true,
+   "tris": 1930,
+   "verts": 1541,
+   "bounds_min_m": [
+    18.0,
+    -1180.0,
+    0.0
+   ],
+   "bounds_max_m": [
+    406.23,
+    -778.0,
+    169.12
+   ],
+   "materials": [
+    "M_Facade",
+    "ROOF_membrane",
+    "STREET_sidewalk"
+   ]
+  },
+  {
+   "fbx": "buildings/SM_City_Bld_xp00_ym04.fbx",
+   "mesh": "SM_City_Bld_xp00_ym04",
+   "kind": "buildings",
+   "collision": "RJ_World",
+   "nanite": true,
+   "tris": 1344,
+   "verts": 1071,
+   "bounds_min_m": [
+    18.0,
+    -1580.0,
+    0.0
+   ],
+   "bounds_max_m": [
+    413.9,
+    -1198.0,
+    168.87
+   ],
+   "materials": [
+    "M_Facade",
+    "ROOF_membrane",
+    "STREET_sidewalk"
+   ]
+  },
+  {
+   "fbx": "buildings/SM_City_Bld_xp00_ym05.fbx",
+   "mesh": "SM_City_Bld_xp00_ym05",
+   "kind": "buildings",
+   "collision": "RJ_World",
+   "nanite": true,
+   "tris": 1112,
+   "verts": 889,
+   "bounds_min_m": [
+    18.0,
+    -1980.0,
+    0.0
+   ],
+   "bounds_max_m": [
+    408.55,
+    -1598.0,
+    228.85
+   ],
+   "materials": [
+    "M_Facade",
+    "ROOF_membrane",
+    "STREET_sidewalk"
+   ]
+  },
+  {
+   "fbx": "buildings/SM_City_Bld_xp00_ym06.fbx",
+   "mesh": "SM_City_Bld_xp00_ym06",
+   "kind": "buildings",
+   "collision": "RJ_World",
+   "nanite": true,
+   "tris": 1326,
+   "verts": 1056,
+   "bounds_min_m": [
+    18.0,
+    -2393.54,
+    0.0
+   ],
+   "bounds_max_m": [
+    417.46,
+    -1998.0,
+    224.71
+   ],
+   "materials": [
+    "M_Facade",
+    "ROOF_membrane",
+    "STREET_sidewalk"
+   ]
+  },
+  {
+   "fbx": "buildings/SM_City_Bld_xp00_ym07.fbx",
+   "mesh": "SM_City_Bld_xp00_ym07",
+   "kind": "buildings",
+   "collision": "RJ_World",
+   "nanite": true,
+   "tris": 160,
+   "verts": 128,
+   "bounds_min_m": [
+    -8.08,
+    -2813.19,
+    0.0
+   ],
+   "bounds_max_m": [
+    398.98,
+    -2408.85,
+    184.44
+   ],
+   "materials": [
+    "M_Facade",
+    "ROOF_membrane"
+   ]
+  },
+  {
+   "fbx": "buildings/SM_City_Bld_xp00_ym08.fbx",
+   "mesh": "SM_City_Bld_xp00_ym08",
+   "kind": "buildings",
+   "collision": "RJ_World",
+   "nanite": true,
+   "tris": 202,
+   "verts": 160,
+   "bounds_min_m": [
+    -18.57,
+    -3166.96,
+    0.0
+   ],
+   "bounds_max_m": [
+    426.88,
+    -2777.89,
+    356.62
+   ],
+   "materials": [
+    "M_Facade",
+    "ROOF_hvac_metal",
+    "ROOF_membrane"
+   ]
+  },
+  {
+   "fbx": "buildings/SM_City_Bld_xp00_ym09.fbx",
+   "mesh": "SM_City_Bld_xp00_ym09",
+   "kind": "buildings",
+   "collision": "RJ_World",
+   "nanite": true,
+   "tris": 100,
+   "verts": 80,
+   "bounds_min_m": [
+    25.91,
+    -3422.86,
+    0.0
+   ],
+   "bounds_max_m": [
+    419.46,
+    -3203.39,
+    99.07
+   ],
+   "materials": [
+    "M_Facade",
+    "ROOF_membrane"
+   ]
+  },
+  {
+   "fbx": "buildings/SM_City_Bld_xp00_yp00.fbx",
+   "mesh": "SM_City_Bld_xp00_yp00",
+   "kind": "buildings",
+   "collision": "RJ_World",
+   "nanite": true,
+   "tris": 1320,
+   "verts": 1053,
+   "bounds_min_m": [
+    18.0,
+    -11.4,
+    0.0
+   ],
+   "bounds_max_m": [
+    414.97,
+    422.0,
+    215.31
+   ],
+   "materials": [
+    "M_Facade",
+    "ROOF_membrane",
+    "STREET_sidewalk"
+   ]
+  },
+  {
+   "fbx": "buildings/SM_City_Bld_xp00_yp01.fbx",
+   "mesh": "SM_City_Bld_xp00_yp01",
+   "kind": "buildings",
+   "collision": "RJ_World",
+   "nanite": true,
+   "tris": 1266,
+   "verts": 1011,
+   "bounds_min_m": [
+    18.0,
+    389.39,
+    0.0
+   ],
+   "bounds_max_m": [
+    410.18,
+    822.0,
+    225.36
+   ],
+   "materials": [
+    "M_Facade",
+    "ROOF_membrane",
+    "STREET_sidewalk"
+   ]
+  },
+  {
+   "fbx": "buildings/SM_City_Bld_xp00_yp02.fbx",
+   "mesh": "SM_City_Bld_xp00_yp02",
+   "kind": "buildings",
+   "collision": "RJ_World",
+   "nanite": true,
+   "tris": 1274,
+   "verts": 1015,
+   "bounds_min_m": [
+    18.0,
+    786.04,
+    0.0
+   ],
+   "bounds_max_m": [
+    417.91,
+    1222.0,
+    238.33
+   ],
+   "materials": [
+    "M_Facade",
+    "ROOF_membrane",
+    "STREET_sidewalk"
+   ]
+  },
+  {
+   "fbx": "buildings/SM_City_Bld_xp00_yp03.fbx",
+   "mesh": "SM_City_Bld_xp00_yp03",
+   "kind": "buildings",
+   "collision": "RJ_World",
+   "nanite": true,
+   "tris": 1172,
+   "verts": 937,
+   "bounds_min_m": [
+    18.0,
+    1182.04,
+    0.0
+   ],
+   "bounds_max_m": [
+    415.29,
+    1622.0,
+    198.01
+   ],
+   "materials": [
+    "M_Facade",
+    "ROOF_membrane",
+    "STREET_sidewalk"
+   ]
+  },
+  {
+   "fbx": "buildings/SM_City_Bld_xp00_yp04.fbx",
+   "mesh": "SM_City_Bld_xp00_yp04",
+   "kind": "buildings",
+   "collision": "RJ_World",
+   "nanite": true,
+   "tris": 1448,
+   "verts": 1153,
+   "bounds_min_m": [
+    18.0,
+    1590.27,
+    0.0
+   ],
+   "bounds_max_m": [
+    408.53,
+    2022.0,
+    225.02
+   ],
+   "materials": [
+    "M_Facade",
+    "ROOF_membrane",
+    "STREET_sidewalk"
+   ]
+  },
+  {
+   "fbx": "buildings/SM_City_Bld_xp00_yp05.fbx",
+   "mesh": "SM_City_Bld_xp00_yp05",
+   "kind": "buildings",
+   "collision": "RJ_World",
+   "nanite": true,
+   "tris": 1232,
+   "verts": 982,
+   "bounds_min_m": [
+    0.9,
+    1983.45,
+    0.0
+   ],
+   "bounds_max_m": [
+    408.94,
+    2415.34,
+    233.46
+   ],
+   "materials": [
+    "M_Facade",
+    "ROOF_membrane",
+    "STREET_sidewalk"
+   ]
+  },
+  {
+   "fbx": "buildings/SM_City_Bld_xp00_yp06.fbx",
+   "mesh": "SM_City_Bld_xp00_yp06",
+   "kind": "buildings",
+   "collision": "RJ_World",
+   "nanite": true,
+   "tris": 170,
+   "verts": 136,
+   "bounds_min_m": [
+    -15.52,
+    2399.07,
+    0.0
+   ],
+   "bounds_max_m": [
+    406.31,
+    2825.46,
+    379.28
+   ],
+   "materials": [
+    "M_Facade",
+    "ROOF_membrane"
+   ]
+  },
+  {
+   "fbx": "buildings/SM_City_Bld_xp00_yp07.fbx",
+   "mesh": "SM_City_Bld_xp00_yp07",
+   "kind": "buildings",
+   "collision": "RJ_World",
+   "nanite": true,
+   "tris": 150,
+   "verts": 120,
+   "bounds_min_m": [
+    -7.64,
+    2824.12,
+    0.0
+   ],
+   "bounds_max_m": [
+    419.3,
+    3180.49,
+    224.07
+   ],
+   "materials": [
+    "M_Facade",
+    "ROOF_membrane"
+   ]
+  },
+  {
+   "fbx": "buildings/SM_City_Bld_xp00_yp08.fbx",
+   "mesh": "SM_City_Bld_xp00_yp08",
+   "kind": "buildings",
+   "collision": "RJ_World",
+   "nanite": true,
+   "tris": 180,
+   "verts": 144,
+   "bounds_min_m": [
+    -0.41,
+    3206.05,
+    0.0
+   ],
+   "bounds_max_m": [
+    412.93,
+    3608.14,
+    327.32
+   ],
+   "materials": [
+    "M_Facade",
+    "ROOF_membrane"
+   ]
+  },
+  {
+   "fbx": "buildings/SM_City_Bld_xp00_yp09.fbx",
+   "mesh": "SM_City_Bld_xp00_yp09",
+   "kind": "buildings",
+   "collision": "RJ_World",
+   "nanite": true,
+   "tris": 442,
+   "verts": 320,
+   "bounds_min_m": [
+    -24.02,
+    3610.16,
+    0.0
+   ],
+   "bounds_max_m": [
+    424.13,
+    4012.32,
+    481.03
+   ],
+   "materials": [
+    "M_Facade",
+    "ROOF_hvac_metal",
+    "ROOF_membrane"
+   ]
+  },
+  {
+   "fbx": "buildings/SM_City_Bld_xp00_yp10.fbx",
+   "mesh": "SM_City_Bld_xp00_yp10",
+   "kind": "buildings",
+   "collision": "RJ_World",
+   "nanite": true,
+   "tris": 180,
+   "verts": 144,
+   "bounds_min_m": [
+    -22.64,
+    3987.66,
+    0.0
+   ],
+   "bounds_max_m": [
+    401.03,
+    4417.67,
+    139.54
+   ],
+   "materials": [
+    "M_Facade",
+    "ROOF_membrane"
+   ]
+  },
+  {
+   "fbx": "buildings/SM_City_Bld_xp00_yp11.fbx",
+   "mesh": "SM_City_Bld_xp00_yp11",
+   "kind": "buildings",
+   "collision": "RJ_World",
+   "nanite": true,
+   "tris": 170,
+   "verts": 136,
+   "bounds_min_m": [
+    -14.53,
+    4414.21,
+    0.0
+   ],
+   "bounds_max_m": [
+    410.58,
+    4797.54,
+    286.96
+   ],
+   "materials": [
+    "M_Facade",
+    "ROOF_membrane"
+   ]
+  },
+  {
+   "fbx": "buildings/SM_City_Bld_xp00_yp12.fbx",
+   "mesh": "SM_City_Bld_xp00_yp12",
+   "kind": "buildings",
+   "collision": "RJ_World",
+   "nanite": true,
+   "tris": 140,
+   "verts": 112,
+   "bounds_min_m": [
+    -23.86,
+    4793.11,
+    0.0
+   ],
+   "bounds_max_m": [
+    413.86,
+    5210.57,
+    237.77
+   ],
+   "materials": [
+    "M_Facade",
+    "ROOF_membrane"
+   ]
+  },
+  {
+   "fbx": "buildings/SM_City_Bld_xp00_yp13.fbx",
+   "mesh": "SM_City_Bld_xp00_yp13",
+   "kind": "buildings",
+   "collision": "RJ_World",
+   "nanite": true,
+   "tris": 160,
+   "verts": 128,
+   "bounds_min_m": [
+    -12.11,
+    5189.07,
+    0.0
+   ],
+   "bounds_max_m": [
+    357.78,
+    5551.97,
+    331.85
+   ],
+   "materials": [
+    "M_Facade",
+    "ROOF_membrane"
+   ]
+  },
+  {
+   "fbx": "buildings/SM_City_Bld_xp00_yp14.fbx",
+   "mesh": "SM_City_Bld_xp00_yp14",
+   "kind": "buildings",
+   "collision": "RJ_World",
+   "nanite": true,
+   "tris": 50,
+   "verts": 40,
+   "bounds_min_m": [
+    -16.08,
+    5588.9,
+    0.0
+   ],
+   "bounds_max_m": [
+    403.06,
+    5679.61,
+    349.93
+   ],
+   "materials": [
+    "M_Facade",
+    "ROOF_membrane"
+   ]
+  },
+  {
+   "fbx": "buildings/SM_City_Bld_xp01_ym01.fbx",
+   "mesh": "SM_City_Bld_xp01_ym01",
+   "kind": "buildings",
+   "collision": "RJ_World",
+   "nanite": true,
+   "tris": 1322,
+   "verts": 1057,
+   "bounds_min_m": [
+    284.0,
+    -416.17,
+    0.0
+   ],
+   "bounds_max_m": [
+    760.0,
+    22.0,
+    172.97
+   ],
+   "materials": [
+    "M_Facade",
+    "ROOF_membrane",
+    "STREET_sidewalk"
+   ]
+  },
+  {
+   "fbx": "buildings/SM_City_Bld_xp01_ym02.fbx",
+   "mesh": "SM_City_Bld_xp01_ym02",
+   "kind": "buildings",
+   "collision": "RJ_World",
+   "nanite": true,
+   "tris": 1224,
+   "verts": 978,
+   "bounds_min_m": [
+    284.0,
+    -814.55,
+    0.0
+   ],
+   "bounds_max_m": [
+    760.0,
+    -378.0,
+    217.39
+   ],
+   "materials": [
+    "M_Facade",
+    "ROOF_membrane",
+    "STREET_sidewalk"
+   ]
+  },
+  {
+   "fbx": "buildings/SM_City_Bld_xp01_ym03.fbx",
+   "mesh": "SM_City_Bld_xp01_ym03",
+   "kind": "buildings",
+   "collision": "RJ_World",
+   "nanite": true,
+   "tris": 1746,
+   "verts": 1395,
+   "bounds_min_m": [
+    284.0,
+    -1180.0,
+    0.0
+   ],
+   "bounds_max_m": [
+    760.0,
+    -778.0,
+    179.64
+   ],
+   "materials": [
+    "M_Facade",
+    "ROOF_membrane",
+    "STREET_sidewalk"
+   ]
+  },
+  {
+   "fbx": "buildings/SM_City_Bld_xp01_ym04.fbx",
+   "mesh": "SM_City_Bld_xp01_ym04",
+   "kind": "buildings",
+   "collision": "RJ_World",
+   "nanite": true,
+   "tris": 1264,
+   "verts": 1010,
+   "bounds_min_m": [
+    284.0,
+    -1580.0,
+    0.0
+   ],
+   "bounds_max_m": [
+    760.0,
+    -1198.0,
+    205.26
+   ],
+   "materials": [
+    "M_Facade",
+    "ROOF_membrane",
+    "STREET_sidewalk"
+   ]
+  },
+  {
+   "fbx": "buildings/SM_City_Bld_xp01_ym05.fbx",
+   "mesh": "SM_City_Bld_xp01_ym05",
+   "kind": "buildings",
+   "collision": "RJ_World",
+   "nanite": true,
+   "tris": 1130,
+   "verts": 901,
+   "bounds_min_m": [
+    284.0,
+    -1980.0,
+    0.0
+   ],
+   "bounds_max_m": [
+    760.0,
+    -1598.0,
+    213.77
+   ],
+   "materials": [
+    "M_Facade",
+    "ROOF_membrane",
+    "STREET_sidewalk"
+   ]
+  },
+  {
+   "fbx": "buildings/SM_City_Bld_xp01_ym06.fbx",
+   "mesh": "SM_City_Bld_xp01_ym06",
+   "kind": "buildings",
+   "collision": "RJ_World",
+   "nanite": true,
+   "tris": 1410,
+   "verts": 1125,
+   "bounds_min_m": [
+    284.0,
+    -2405.85,
+    0.0
+   ],
+   "bounds_max_m": [
+    760.0,
+    -1998.0,
+    233.29
+   ],
+   "materials": [
+    "M_Facade",
+    "ROOF_membrane",
+    "STREET_sidewalk"
+   ]
+  },
+  {
+   "fbx": "buildings/SM_City_Bld_xp01_ym07.fbx",
+   "mesh": "SM_City_Bld_xp01_ym07",
+   "kind": "buildings",
+   "collision": "RJ_World",
+   "nanite": true,
+   "tris": 170,
+   "verts": 136,
+   "bounds_min_m": [
+    385.86,
+    -2818.18,
+    0.0
+   ],
+   "bounds_max_m": [
+    764.49,
+    -2379.97,
+    212.95
+   ],
+   "materials": [
+    "M_Facade",
+    "ROOF_membrane"
+   ]
+  },
+  {
+   "fbx": "buildings/SM_City_Bld_xp01_ym08.fbx",
+   "mesh": "SM_City_Bld_xp01_ym08",
+   "kind": "buildings",
+   "collision": "RJ_World",
+   "nanite": true,
+   "tris": 150,
+   "verts": 120,
+   "bounds_min_m": [
+    374.56,
+    -3184.33,
+    0.0
+   ],
+   "bounds_max_m": [
+    779.68,
+    -2808.1,
+    278.34
+   ],
+   "materials": [
+    "M_Facade",
+    "ROOF_membrane"
+   ]
+  },
+  {
+   "fbx": "buildings/SM_City_Bld_xp01_ym09.fbx",
+   "mesh": "SM_City_Bld_xp01_ym09",
+   "kind": "buildings",
+   "collision": "RJ_World",
+   "nanite": true,
+   "tris": 110,
+   "verts": 88,
+   "bounds_min_m": [
+    384.09,
+    -3423.33,
+    0.0
+   ],
+   "bounds_max_m": [
+    721.36,
+    -3190.71,
+    167.59
+   ],
+   "materials": [
+    "M_Facade",
+    "ROOF_membrane"
+   ]
+  },
+  {
+   "fbx": "buildings/SM_City_Bld_xp01_yp00.fbx",
+   "mesh": "SM_City_Bld_xp01_yp00",
+   "kind": "buildings",
+   "collision": "RJ_World",
+   "nanite": true,
+   "tris": 1308,
+   "verts": 1044,
+   "bounds_min_m": [
+    284.0,
+    -15.68,
+    0.0
+   ],
+   "bounds_max_m": [
+    760.0,
+    422.0,
+    225.83
+   ],
+   "materials": [
+    "M_Facade",
+    "ROOF_membrane",
+    "STREET_sidewalk"
+   ]
+  },
+  {
+   "fbx": "buildings/SM_City_Bld_xp01_yp01.fbx",
+   "mesh": "SM_City_Bld_xp01_yp01",
+   "kind": "buildings",
+   "collision": "RJ_World",
+   "nanite": true,
+   "tris": 1208,
+   "verts": 964,
+   "bounds_min_m": [
+    284.0,
+    386.46,
+    0.0
+   ],
+   "bounds_max_m": [
+    760.0,
+    822.0,
+    219.23
+   ],
+   "materials": [
+    "M_Facade",
+    "ROOF_membrane",
+    "STREET_sidewalk"
+   ]
+  },
+  {
+   "fbx": "buildings/SM_City_Bld_xp01_yp02.fbx",
+   "mesh": "SM_City_Bld_xp01_yp02",
+   "kind": "buildings",
+   "collision": "RJ_World",
+   "nanite": true,
+   "tris": 1336,
+   "verts": 1067,
+   "bounds_min_m": [
+    284.0,
+    783.14,
+    0.0
+   ],
+   "bounds_max_m": [
+    760.0,
+    1222.0,
+    216.99
+   ],
+   "materials": [
+    "M_Facade",
+    "ROOF_membrane",
+    "STREET_sidewalk"
+   ]
+  },
+  {
+   "fbx": "buildings/SM_City_Bld_xp01_yp03.fbx",
+   "mesh": "SM_City_Bld_xp01_yp03",
+   "kind": "buildings",
+   "collision": "RJ_World",
+   "nanite": true,
+   "tris": 1054,
+   "verts": 842,
+   "bounds_min_m": [
+    284.0,
+    1240.0,
+    0.0
+   ],
+   "bounds_max_m": [
+    760.0,
+    1622.0,
+    206.68
+   ],
+   "materials": [
+    "M_Facade",
+    "ROOF_membrane",
+    "STREET_sidewalk"
+   ]
+  },
+  {
+   "fbx": "buildings/SM_City_Bld_xp01_yp04.fbx",
+   "mesh": "SM_City_Bld_xp01_yp04",
+   "kind": "buildings",
+   "collision": "RJ_World",
+   "nanite": true,
+   "tris": 1452,
+   "verts": 1158,
+   "bounds_min_m": [
+    284.0,
+    1591.12,
+    0.0
+   ],
+   "bounds_max_m": [
+    760.0,
+    2022.0,
+    211.98
+   ],
+   "materials": [
+    "M_Facade",
+    "ROOF_membrane",
+    "STREET_sidewalk"
+   ]
+  },
+  {
+   "fbx": "buildings/SM_City_Bld_xp01_yp05.fbx",
+   "mesh": "SM_City_Bld_xp01_yp05",
+   "kind": "buildings",
+   "collision": "RJ_World",
+   "nanite": true,
+   "tris": 1294,
+   "verts": 1034,
+   "bounds_min_m": [
+    284.0,
+    1983.37,
+    0.0
+   ],
+   "bounds_max_m": [
+    761.35,
+    2400.59,
+    207.62
+   ],
+   "materials": [
+    "M_Facade",
+    "ROOF_membrane",
+    "STREET_sidewalk"
+   ]
+  },
+  {
+   "fbx": "buildings/SM_City_Bld_xp01_yp06.fbx",
+   "mesh": "SM_City_Bld_xp01_yp06",
+   "kind": "buildings",
+   "collision": "RJ_World",
+   "nanite": true,
+   "tris": 170,
+   "verts": 136,
+   "bounds_min_m": [
+    396.1,
+    2393.31,
+    0.0
+   ],
+   "bounds_max_m": [
+    762.13,
+    2818.41,
+    312.79
+   ],
+   "materials": [
+    "M_Facade",
+    "ROOF_membrane"
+   ]
+  },
+  {
+   "fbx": "buildings/SM_City_Bld_xp01_yp07.fbx",
+   "mesh": "SM_City_Bld_xp01_yp07",
+   "kind": "buildings",
+   "collision": "RJ_World",
+   "nanite": true,
+   "tris": 150,
+   "verts": 120,
+   "bounds_min_m": [
+    387.64,
+    2805.26,
+    0.0
+   ],
+   "bounds_max_m": [
+    771.69,
+    3180.05,
+    156.36
+   ],
+   "materials": [
+    "M_Facade",
+    "ROOF_membrane"
+   ]
+  },
+  {
+   "fbx": "buildings/SM_City_Bld_xp01_yp08.fbx",
+   "mesh": "SM_City_Bld_xp01_yp08",
+   "kind": "buildings",
+   "collision": "RJ_World",
+   "nanite": true,
+   "tris": 170,
+   "verts": 136,
+   "bounds_min_m": [
+    377.22,
+    3212.8,
+    0.0
+   ],
+   "bounds_max_m": [
+    761.71,
+    3597.16,
+    181.95
+   ],
+   "materials": [
+    "M_Facade",
+    "ROOF_membrane"
+   ]
+  },
+  {
+   "fbx": "buildings/SM_City_Bld_xp01_yp09.fbx",
+   "mesh": "SM_City_Bld_xp01_yp09",
+   "kind": "buildings",
+   "collision": "RJ_World",
+   "nanite": true,
+   "tris": 160,
+   "verts": 128,
+   "bounds_min_m": [
+    417.35,
+    3611.75,
+    0.0
+   ],
+   "bounds_max_m": [
+    777.99,
+    4020.31,
+    185.91
+   ],
+   "materials": [
+    "M_Facade",
+    "ROOF_membrane"
+   ]
+  },
+  {
+   "fbx": "buildings/SM_City_Bld_xp01_yp10.fbx",
+   "mesh": "SM_City_Bld_xp01_yp10",
+   "kind": "buildings",
+   "collision": "RJ_World",
+   "nanite": true,
+   "tris": 180,
+   "verts": 144,
+   "bounds_min_m": [
+    379.61,
+    3974.53,
+    0.0
+   ],
+   "bounds_max_m": [
+    779.1,
+    4410.84,
+    322.27
+   ],
+   "materials": [
+    "M_Facade",
+    "ROOF_membrane"
+   ]
+  },
+  {
+   "fbx": "buildings/SM_City_Bld_xp01_yp11.fbx",
+   "mesh": "SM_City_Bld_xp01_yp11",
+   "kind": "buildings",
+   "collision": "RJ_World",
+   "nanite": true,
+   "tris": 130,
+   "verts": 104,
+   "bounds_min_m": [
+    378.81,
+    4463.96,
+    0.0
+   ],
+   "bounds_max_m": [
+    768.53,
+    4826.92,
+    173.92
+   ],
+   "materials": [
+    "M_Facade",
+    "ROOF_membrane"
+   ]
+  },
+  {
+   "fbx": "buildings/SM_City_Bld_xp01_yp12.fbx",
+   "mesh": "SM_City_Bld_xp01_yp12",
+   "kind": "buildings",
+   "collision": "RJ_World",
+   "nanite": true,
+   "tris": 180,
+   "verts": 144,
+   "bounds_min_m": [
+    390.43,
+    4791.21,
+    0.0
+   ],
+   "bounds_max_m": [
+    778.68,
+    5215.36,
+    259.76
+   ],
+   "materials": [
+    "M_Facade",
+    "ROOF_membrane"
+   ]
+  },
+  {
+   "fbx": "buildings/SM_City_Bld_xp01_yp13.fbx",
+   "mesh": "SM_City_Bld_xp01_yp13",
+   "kind": "buildings",
+   "collision": "RJ_World",
+   "nanite": true,
+   "tris": 214,
+   "verts": 169,
+   "bounds_min_m": [
+    417.28,
+    5181.97,
+    0.0
+   ],
+   "bounds_max_m": [
+    752.35,
+    5609.57,
+    508.1
+   ],
+   "materials": [
+    "M_Facade",
+    "ROOF_dark_metal",
+    "ROOF_hvac_metal",
+    "ROOF_membrane"
+   ]
+  },
+  {
+   "fbx": "buildings/SM_City_Bld_xp01_yp14.fbx",
+   "mesh": "SM_City_Bld_xp01_yp14",
+   "kind": "buildings",
+   "collision": "RJ_World",
+   "nanite": true,
+   "tris": 20,
+   "verts": 16,
+   "bounds_min_m": [
+    526.56,
+    5626.97,
+    0.0
+   ],
+   "bounds_max_m": [
+    717.04,
+    5684.47,
+    122.74
+   ],
+   "materials": [
+    "M_Facade",
+    "ROOF_membrane"
+   ]
+  },
+  {
+   "fbx": "buildings/SM_City_Bld_xp03_ym01.fbx",
+   "mesh": "SM_City_Bld_xp03_ym01",
+   "kind": "buildings",
+   "collision": "RJ_World",
+   "nanite": true,
+   "tris": 40,
+   "verts": 32,
+   "bounds_min_m": [
+    1400.84,
+    -283.03,
+    0.0
+   ],
+   "bounds_max_m": [
+    1502.2,
+    -87.53,
+    66.24
+   ],
+   "materials": [
+    "M_Facade",
+    "ROOF_membrane"
+   ]
+  },
+  {
+   "fbx": "buildings/SM_City_Bld_xp03_ym02.fbx",
+   "mesh": "SM_City_Bld_xp03_ym02",
+   "kind": "buildings",
+   "collision": "RJ_World",
+   "nanite": true,
+   "tris": 60,
+   "verts": 48,
+   "bounds_min_m": [
+    1442.95,
+    -809.58,
+    0.0
+   ],
+   "bounds_max_m": [
+    1547.07,
+    -381.75,
+    66.97
+   ],
+   "materials": [
+    "M_Facade",
+    "ROOF_membrane"
+   ]
+  },
+  {
+   "fbx": "buildings/SM_City_Bld_xp03_ym03.fbx",
+   "mesh": "SM_City_Bld_xp03_ym03",
+   "kind": "buildings",
+   "collision": "RJ_World",
+   "nanite": true,
+   "tris": 50,
+   "verts": 40,
+   "bounds_min_m": [
+    1425.17,
+    -1179.29,
+    0.0
+   ],
+   "bounds_max_m": [
+    1538.24,
+    -893.8,
+    117.91
+   ],
+   "materials": [
+    "M_Facade",
+    "ROOF_membrane"
+   ]
+  },
+  {
+   "fbx": "buildings/SM_City_Bld_xp03_ym04.fbx",
+   "mesh": "SM_City_Bld_xp03_ym04",
+   "kind": "buildings",
+   "collision": "RJ_World",
+   "nanite": true,
+   "tris": 50,
+   "verts": 40,
+   "bounds_min_m": [
+    1409.83,
+    -1564.37,
+    0.0
+   ],
+   "bounds_max_m": [
+    1535.98,
+    -1254.62,
+    123.25
+   ],
+   "materials": [
+    "M_Facade",
+    "ROOF_membrane"
+   ]
+  },
+  {
+   "fbx": "buildings/SM_City_Bld_xp03_ym05.fbx",
+   "mesh": "SM_City_Bld_xp03_ym05",
+   "kind": "buildings",
+   "collision": "RJ_World",
+   "nanite": true,
+   "tris": 50,
+   "verts": 40,
+   "bounds_min_m": [
+    1446.21,
+    -2015.85,
+    0.0
+   ],
+   "bounds_max_m": [
+    1547.1,
+    -1658.86,
+    111.03
+   ],
+   "materials": [
+    "M_Facade",
+    "ROOF_membrane"
+   ]
+  },
+  {
+   "fbx": "buildings/SM_City_Bld_xp03_ym06.fbx",
+   "mesh": "SM_City_Bld_xp03_ym06",
+   "kind": "buildings",
+   "collision": "RJ_World",
+   "nanite": true,
+   "tris": 60,
+   "verts": 48,
+   "bounds_min_m": [
+    1415.02,
+    -2405.78,
+    0.0
+   ],
+   "bounds_max_m": [
+    1600.59,
+    -2015.28,
+    84.86
+   ],
+   "materials": [
+    "M_Facade",
+    "ROOF_membrane"
+   ]
+  },
+  {
+   "fbx": "buildings/SM_City_Bld_xp03_ym07.fbx",
+   "mesh": "SM_City_Bld_xp03_ym07",
+   "kind": "buildings",
+   "collision": "RJ_World",
+   "nanite": true,
+   "tris": 50,
+   "verts": 40,
+   "bounds_min_m": [
+    1426.82,
+    -2687.42,
+    0.0
+   ],
+   "bounds_max_m": [
+    1613.03,
+    -2475.35,
+    122.68
+   ],
+   "materials": [
+    "M_Facade",
+    "ROOF_membrane"
+   ]
+  },
+  {
+   "fbx": "buildings/SM_City_Bld_xp03_ym08.fbx",
+   "mesh": "SM_City_Bld_xp03_ym08",
+   "kind": "buildings",
+   "collision": "RJ_World",
+   "nanite": true,
+   "tris": 30,
+   "verts": 24,
+   "bounds_min_m": [
+    1423.48,
+    -2884.93,
+    0.0
+   ],
+   "bounds_max_m": [
+    1613.41,
+    -2784.44,
+    84.31
+   ],
+   "materials": [
+    "M_Facade",
+    "ROOF_membrane"
+   ]
+  },
+  {
+   "fbx": "buildings/SM_City_Bld_xp03_yp00.fbx",
+   "mesh": "SM_City_Bld_xp03_yp00",
+   "kind": "buildings",
+   "collision": "RJ_World",
+   "nanite": true,
+   "tris": 60,
+   "verts": 48,
+   "bounds_min_m": [
+    1437.73,
+    49.31,
+    0.0
+   ],
+   "bounds_max_m": [
+    1621.46,
+    387.31,
+    102.13
+   ],
+   "materials": [
+    "M_Facade",
+    "ROOF_membrane"
+   ]
+  },
+  {
+   "fbx": "buildings/SM_City_Bld_xp03_yp01.fbx",
+   "mesh": "SM_City_Bld_xp03_yp01",
+   "kind": "buildings",
+   "collision": "RJ_World",
+   "nanite": true,
+   "tris": 60,
+   "verts": 48,
+   "bounds_min_m": [
+    1435.78,
+    415.03,
+    0.0
+   ],
+   "bounds_max_m": [
+    1617.22,
+    678.22,
+    208.53
+   ],
+   "materials": [
+    "M_Facade",
+    "ROOF_membrane"
+   ]
+  },
+  {
+   "fbx": "buildings/SM_City_Bld_xp03_yp02.fbx",
+   "mesh": "SM_City_Bld_xp03_yp02",
+   "kind": "buildings",
+   "collision": "RJ_World",
+   "nanite": true,
+   "tris": 50,
+   "verts": 40,
+   "bounds_min_m": [
+    1458.32,
+    814.09,
+    0.0
+   ],
+   "bounds_max_m": [
+    1545.78,
+    1184.27,
+    79.36
+   ],
+   "materials": [
+    "M_Facade",
+    "ROOF_membrane"
+   ]
+  },
+  {
+   "fbx": "buildings/SM_City_Bld_xp03_yp03.fbx",
+   "mesh": "SM_City_Bld_xp03_yp03",
+   "kind": "buildings",
+   "collision": "RJ_World",
+   "nanite": true,
+   "tris": 60,
+   "verts": 48,
+   "bounds_min_m": [
+    1415.55,
+    1181.62,
+    0.0
+   ],
+   "bounds_max_m": [
+    1607.3,
+    1550.68,
+    120.67
+   ],
+   "materials": [
+    "M_Facade",
+    "ROOF_membrane"
+   ]
+  },
+  {
+   "fbx": "buildings/SM_City_Bld_xp03_yp04.fbx",
+   "mesh": "SM_City_Bld_xp03_yp04",
+   "kind": "buildings",
+   "collision": "RJ_World",
+   "nanite": true,
+   "tris": 40,
+   "verts": 32,
+   "bounds_min_m": [
+    1418.9,
+    1593.83,
+    0.0
+   ],
+   "bounds_max_m": [
+    1550.58,
+    1908.42,
+    80.97
+   ],
+   "materials": [
+    "M_Facade",
+    "ROOF_membrane"
+   ]
+  },
+  {
+   "fbx": "buildings/SM_City_Bld_xp03_yp05.fbx",
+   "mesh": "SM_City_Bld_xp03_yp05",
+   "kind": "buildings",
+   "collision": "RJ_World",
+   "nanite": true,
+   "tris": 60,
+   "verts": 48,
+   "bounds_min_m": [
+    1406.92,
+    1976.4,
+    0.0
+   ],
+   "bounds_max_m": [
+    1517.64,
+    2363.19,
+    70.98
+   ],
+   "materials": [
+    "M_Facade",
+    "ROOF_membrane"
+   ]
+  },
+  {
+   "fbx": "buildings/SM_City_Bld_xp03_yp06.fbx",
+   "mesh": "SM_City_Bld_xp03_yp06",
+   "kind": "buildings",
+   "collision": "RJ_World",
+   "nanite": true,
+   "tris": 70,
+   "verts": 56,
+   "bounds_min_m": [
+    1440.3,
+    2434.12,
+    0.0
+   ],
+   "bounds_max_m": [
+    1618.26,
+    2826.99,
+    148.92
+   ],
+   "materials": [
+    "M_Facade",
+    "ROOF_membrane"
+   ]
+  },
+  {
+   "fbx": "buildings/SM_City_Bld_xp03_yp07.fbx",
+   "mesh": "SM_City_Bld_xp03_yp07",
+   "kind": "buildings",
+   "collision": "RJ_World",
+   "nanite": true,
+   "tris": 40,
+   "verts": 32,
+   "bounds_min_m": [
+    1413.14,
+    2874.3,
+    0.0
+   ],
+   "bounds_max_m": [
+    1526.67,
+    3109.21,
+    83.14
+   ],
+   "materials": [
+    "M_Facade",
+    "ROOF_membrane"
+   ]
+  },
+  {
+   "fbx": "buildings/SM_City_Bld_xp03_yp08.fbx",
+   "mesh": "SM_City_Bld_xp03_yp08",
+   "kind": "buildings",
+   "collision": "RJ_World",
+   "nanite": true,
+   "tris": 60,
+   "verts": 48,
+   "bounds_min_m": [
+    1422.1,
+    3213.21,
+    0.0
+   ],
+   "bounds_max_m": [
+    1621.86,
+    3577.0,
+    122.07
+   ],
+   "materials": [
+    "M_Facade",
+    "ROOF_membrane"
+   ]
+  },
+  {
+   "fbx": "buildings/SM_City_Bld_xp03_yp09.fbx",
+   "mesh": "SM_City_Bld_xp03_yp09",
+   "kind": "buildings",
+   "collision": "RJ_World",
+   "nanite": true,
+   "tris": 60,
+   "verts": 48,
+   "bounds_min_m": [
+    1403.26,
+    3611.77,
+    0.0
+   ],
+   "bounds_max_m": [
+    1612.75,
+    3936.94,
+    149.86
+   ],
+   "materials": [
+    "M_Facade",
+    "ROOF_membrane"
+   ]
+  },
+  {
+   "fbx": "buildings/SM_City_Bld_xp03_yp10.fbx",
+   "mesh": "SM_City_Bld_xp03_yp10",
+   "kind": "buildings",
+   "collision": "RJ_World",
+   "nanite": true,
+   "tris": 70,
+   "verts": 56,
+   "bounds_min_m": [
+    1414.43,
+    4027.71,
+    0.0
+   ],
+   "bounds_max_m": [
+    1614.18,
+    4420.66,
+    160.52
+   ],
+   "materials": [
+    "M_Facade",
+    "ROOF_membrane"
+   ]
+  },
+  {
+   "fbx": "buildings/SM_City_Bld_xp03_yp11.fbx",
+   "mesh": "SM_City_Bld_xp03_yp11",
+   "kind": "buildings",
+   "collision": "RJ_World",
+   "nanite": true,
+   "tris": 50,
+   "verts": 40,
+   "bounds_min_m": [
+    1401.26,
+    4407.25,
+    0.0
+   ],
+   "bounds_max_m": [
+    1528.6,
+    4712.91,
+    122.55
+   ],
+   "materials": [
+    "M_Facade",
+    "ROOF_membrane"
+   ]
+  },
+  {
+   "fbx": "buildings/SM_City_Bld_xp03_yp12.fbx",
+   "mesh": "SM_City_Bld_xp03_yp12",
+   "kind": "buildings",
+   "collision": "RJ_World",
+   "nanite": true,
+   "tris": 70,
+   "verts": 56,
+   "bounds_min_m": [
+    1429.34,
+    4845.01,
+    0.0
+   ],
+   "bounds_max_m": [
+    1617.53,
+    5223.2,
+    96.28
+   ],
+   "materials": [
+    "M_Facade",
+    "ROOF_membrane"
+   ]
+  },
+  {
+   "fbx": "buildings/SM_City_Bld_xp03_yp13.fbx",
+   "mesh": "SM_City_Bld_xp03_yp13",
+   "kind": "buildings",
+   "collision": "RJ_World",
+   "nanite": true,
+   "tris": 60,
+   "verts": 48,
+   "bounds_min_m": [
+    1404.0,
+    5218.1,
+    0.0
+   ],
+   "bounds_max_m": [
+    1623.45,
+    5537.51,
+    121.92
+   ],
+   "materials": [
+    "M_Facade",
+    "ROOF_membrane"
+   ]
+  },
+  {
+   "fbx": "buildings/SM_City_Bld_xp03_yp14.fbx",
+   "mesh": "SM_City_Bld_xp03_yp14",
+   "kind": "buildings",
+   "collision": "RJ_World",
+   "nanite": true,
+   "tris": 10,
+   "verts": 8,
+   "bounds_min_m": [
+    1485.12,
+    5622.43,
+    0.0
+   ],
+   "bounds_max_m": [
+    1530.11,
+    5680.06,
+    75.51
+   ],
+   "materials": [
+    "M_Facade",
+    "ROOF_membrane"
+   ]
+  },
+  {
+   "fbx": "buildings/SM_City_Bld_xp04_ym01.fbx",
+   "mesh": "SM_City_Bld_xp04_ym01",
+   "kind": "buildings",
+   "collision": "RJ_World",
+   "nanite": true,
+   "tris": 120,
+   "verts": 96,
+   "bounds_min_m": [
+    1574.06,
+    -421.21,
+    0.0
+   ],
+   "bounds_max_m": [
+    2004.85,
+    -21.21,
+    100.26
+   ],
+   "materials": [
+    "M_Facade",
+    "ROOF_membrane"
+   ]
+  },
+  {
+   "fbx": "buildings/SM_City_Bld_xp04_ym02.fbx",
+   "mesh": "SM_City_Bld_xp04_ym02",
+   "kind": "buildings",
+   "collision": "RJ_World",
+   "nanite": true,
+   "tris": 160,
+   "verts": 128,
+   "bounds_min_m": [
+    1600.78,
+    -807.8,
+    0.0
+   ],
+   "bounds_max_m": [
+    1979.05,
+    -379.2,
+    168.26
+   ],
+   "materials": [
+    "M_Facade",
+    "ROOF_membrane"
+   ]
+  },
+  {
+   "fbx": "buildings/SM_City_Bld_xp04_ym03.fbx",
+   "mesh": "SM_City_Bld_xp04_ym03",
+   "kind": "buildings",
+   "collision": "RJ_World",
+   "nanite": true,
+   "tris": 160,
+   "verts": 128,
+   "bounds_min_m": [
+    1600.66,
+    -1227.39,
+    0.0
+   ],
+   "bounds_max_m": [
+    1988.63,
+    -810.76,
+    234.81
+   ],
+   "materials": [
+    "M_Facade",
+    "ROOF_membrane"
+   ]
+  },
+  {
+   "fbx": "buildings/SM_City_Bld_xp04_ym04.fbx",
+   "mesh": "SM_City_Bld_xp04_ym04",
+   "kind": "buildings",
+   "collision": "RJ_World",
+   "nanite": true,
+   "tris": 120,
+   "verts": 96,
+   "bounds_min_m": [
+    1596.58,
+    -1569.92,
+    0.0
+   ],
+   "bounds_max_m": [
+    1982.27,
+    -1209.95,
+    298.49
+   ],
+   "materials": [
+    "M_Facade",
+    "ROOF_membrane"
+   ]
+  },
+  {
+   "fbx": "buildings/SM_City_Bld_xp04_ym05.fbx",
+   "mesh": "SM_City_Bld_xp04_ym05",
+   "kind": "buildings",
+   "collision": "RJ_World",
+   "nanite": true,
+   "tris": 160,
+   "verts": 128,
+   "bounds_min_m": [
+    1591.25,
+    -2006.86,
+    0.0
+   ],
+   "bounds_max_m": [
+    2012.6,
+    -1634.9,
+    340.24
+   ],
+   "materials": [
+    "M_Facade",
+    "ROOF_membrane"
+   ]
+  },
+  {
+   "fbx": "buildings/SM_City_Bld_xp04_ym06.fbx",
+   "mesh": "SM_City_Bld_xp04_ym06",
+   "kind": "buildings",
+   "collision": "RJ_World",
+   "nanite": true,
+   "tris": 130,
+   "verts": 104,
+   "bounds_min_m": [
+    1598.62,
+    -2387.92,
+    0.0
+   ],
+   "bounds_max_m": [
+    1994.19,
+    -1987.19,
+    346.66
+   ],
+   "materials": [
+    "M_Facade",
+    "ROOF_membrane"
+   ]
+  },
+  {
+   "fbx": "buildings/SM_City_Bld_xp04_ym07.fbx",
+   "mesh": "SM_City_Bld_xp04_ym07",
+   "kind": "buildings",
+   "collision": "RJ_World",
+   "nanite": true,
+   "tris": 120,
+   "verts": 96,
+   "bounds_min_m": [
+    1582.9,
+    -2812.75,
+    0.0
+   ],
+   "bounds_max_m": [
+    2005.28,
+    -2463.53,
+    183.73
+   ],
+   "materials": [
+    "M_Facade",
+    "ROOF_membrane"
+   ]
+  },
+  {
+   "fbx": "buildings/SM_City_Bld_xp04_ym08.fbx",
+   "mesh": "SM_City_Bld_xp04_ym08",
+   "kind": "buildings",
+   "collision": "RJ_World",
+   "nanite": true,
+   "tris": 20,
+   "verts": 16,
+   "bounds_min_m": [
+    1606.69,
+    -2867.36,
+    0.0
+   ],
+   "bounds_max_m": [
+    1780.16,
+    -2816.14,
+    71.32
+   ],
+   "materials": [
+    "M_Facade",
+    "ROOF_membrane"
+   ]
+  },
+  {
+   "fbx": "buildings/SM_City_Bld_xp04_yp00.fbx",
+   "mesh": "SM_City_Bld_xp04_yp00",
+   "kind": "buildings",
+   "collision": "RJ_World",
+   "nanite": true,
+   "tris": 130,
+   "verts": 104,
+   "bounds_min_m": [
+    1582.24,
+    6.08,
+    0.0
+   ],
+   "bounds_max_m": [
+    2006.2,
+    397.48,
+    115.75
+   ],
+   "materials": [
+    "M_Facade",
+    "ROOF_membrane"
+   ]
+  },
+  {
+   "fbx": "buildings/SM_City_Bld_xp04_yp01.fbx",
+   "mesh": "SM_City_Bld_xp04_yp01",
+   "kind": "buildings",
+   "collision": "RJ_World",
+   "nanite": true,
+   "tris": 120,
+   "verts": 96,
+   "bounds_min_m": [
+    1591.48,
+    380.43,
+    0.0
+   ],
+   "bounds_max_m": [
+    2023.19,
+    778.6,
+    225.76
+   ],
+   "materials": [
+    "M_Facade",
+    "ROOF_membrane"
+   ]
+  },
+  {
+   "fbx": "buildings/SM_City_Bld_xp04_yp02.fbx",
+   "mesh": "SM_City_Bld_xp04_yp02",
+   "kind": "buildings",
+   "collision": "RJ_World",
+   "nanite": true,
+   "tris": 160,
+   "verts": 128,
+   "bounds_min_m": [
+    1589.08,
+    793.71,
+    0.0
+   ],
+   "bounds_max_m": [
+    2025.09,
+    1216.97,
+    355.87
+   ],
+   "materials": [
+    "M_Facade",
+    "ROOF_membrane"
+   ]
+  },
+  {
+   "fbx": "buildings/SM_City_Bld_xp04_yp03.fbx",
+   "mesh": "SM_City_Bld_xp04_yp03",
+   "kind": "buildings",
+   "collision": "RJ_World",
+   "nanite": true,
+   "tris": 110,
+   "verts": 88,
+   "bounds_min_m": [
+    1586.5,
+    1226.7,
+    0.0
+   ],
+   "bounds_max_m": [
+    2009.71,
+    1563.28,
+    123.01
+   ],
+   "materials": [
+    "M_Facade",
+    "ROOF_membrane"
+   ]
+  },
+  {
+   "fbx": "buildings/SM_City_Bld_xp04_yp04.fbx",
+   "mesh": "SM_City_Bld_xp04_yp04",
+   "kind": "buildings",
+   "collision": "RJ_World",
+   "nanite": true,
+   "tris": 160,
+   "verts": 128,
+   "bounds_min_m": [
+    1573.97,
+    1620.57,
+    0.0
+   ],
+   "bounds_max_m": [
+    1983.42,
+    1986.33,
+    69.02
+   ],
+   "materials": [
+    "M_Facade",
+    "ROOF_membrane"
+   ]
+  },
+  {
+   "fbx": "buildings/SM_City_Bld_xp04_yp05.fbx",
+   "mesh": "SM_City_Bld_xp04_yp05",
+   "kind": "buildings",
+   "collision": "RJ_World",
+   "nanite": true,
+   "tris": 120,
+   "verts": 96,
+   "bounds_min_m": [
+    1613.03,
+    2034.95,
+    0.0
+   ],
+   "bounds_max_m": [
+    2019.27,
+    2383.62,
+    91.33
+   ],
+   "materials": [
+    "M_Facade",
+    "ROOF_membrane"
+   ]
+  },
+  {
+   "fbx": "buildings/SM_City_Bld_xp04_yp06.fbx",
+   "mesh": "SM_City_Bld_xp04_yp06",
+   "kind": "buildings",
+   "collision": "RJ_World",
+   "nanite": true,
+   "tris": 452,
+   "verts": 328,
+   "bounds_min_m": [
+    1586.43,
+    2393.55,
+    0.0
+   ],
+   "bounds_max_m": [
+    1995.44,
+    2801.33,
+    448.05
+   ],
+   "materials": [
+    "M_Facade",
+    "ROOF_hvac_metal",
+    "ROOF_membrane"
+   ]
+  },
+  {
+   "fbx": "buildings/SM_City_Bld_xp04_yp07.fbx",
+   "mesh": "SM_City_Bld_xp04_yp07",
+   "kind": "buildings",
+   "collision": "RJ_World",
+   "nanite": true,
+   "tris": 130,
+   "verts": 104,
+   "bounds_min_m": [
+    1583.69,
+    2816.33,
+    0.0
+   ],
+   "bounds_max_m": [
+    1974.67,
+    3183.61,
+    371.52
+   ],
+   "materials": [
+    "M_Facade",
+    "ROOF_membrane"
+   ]
+  },
+  {
+   "fbx": "buildings/SM_City_Bld_xp04_yp08.fbx",
+   "mesh": "SM_City_Bld_xp04_yp08",
+   "kind": "buildings",
+   "collision": "RJ_World",
+   "nanite": true,
+   "tris": 150,
+   "verts": 120,
+   "bounds_min_m": [
+    1584.39,
+    3190.05,
+    0.0
+   ],
+   "bounds_max_m": [
+    1998.78,
+    3618.47,
+    161.81
+   ],
+   "materials": [
+    "M_Facade",
+    "ROOF_membrane"
+   ]
+  },
+  {
+   "fbx": "buildings/SM_City_Bld_xp04_yp09.fbx",
+   "mesh": "SM_City_Bld_xp04_yp09",
+   "kind": "buildings",
+   "collision": "RJ_World",
+   "nanite": true,
+   "tris": 130,
+   "verts": 104,
+   "bounds_min_m": [
+    1609.23,
+    3602.14,
+    0.0
+   ],
+   "bounds_max_m": [
+    2027.65,
+    3984.95,
+    296.82
+   ],
+   "materials": [
+    "M_Facade",
+    "ROOF_membrane"
+   ]
+  },
+  {
+   "fbx": "buildings/SM_City_Bld_xp04_yp10.fbx",
+   "mesh": "SM_City_Bld_xp04_yp10",
+   "kind": "buildings",
+   "collision": "RJ_World",
+   "nanite": true,
+   "tris": 130,
+   "verts": 104,
+   "bounds_min_m": [
+    1608.34,
+    3996.55,
+    0.0
+   ],
+   "bounds_max_m": [
+    2013.16,
+    4370.7,
+    201.52
+   ],
+   "materials": [
+    "M_Facade",
+    "ROOF_membrane"
+   ]
+  },
+  {
+   "fbx": "buildings/SM_City_Bld_xp04_yp11.fbx",
+   "mesh": "SM_City_Bld_xp04_yp11",
+   "kind": "buildings",
+   "collision": "RJ_World",
+   "nanite": true,
+   "tris": 140,
+   "verts": 112,
+   "bounds_min_m": [
+    1607.12,
+    4386.27,
+    0.0
+   ],
+   "bounds_max_m": [
+    2001.04,
+    4787.37,
+    262.81
+   ],
+   "materials": [
+    "M_Facade",
+    "ROOF_membrane"
+   ]
+  },
+  {
+   "fbx": "buildings/SM_City_Bld_xp04_yp12.fbx",
+   "mesh": "SM_City_Bld_xp04_yp12",
+   "kind": "buildings",
+   "collision": "RJ_World",
+   "nanite": true,
+   "tris": 130,
+   "verts": 104,
+   "bounds_min_m": [
+    1576.32,
+    4799.62,
+    0.0
+   ],
+   "bounds_max_m": [
+    2001.13,
+    5197.0,
+    283.65
+   ],
+   "materials": [
+    "M_Facade",
+    "ROOF_membrane"
+   ]
+  },
+  {
+   "fbx": "buildings/SM_City_Bld_xp04_yp13.fbx",
+   "mesh": "SM_City_Bld_xp04_yp13",
+   "kind": "buildings",
+   "collision": "RJ_World",
+   "nanite": true,
+   "tris": 130,
+   "verts": 104,
+   "bounds_min_m": [
+    1606.16,
+    5188.52,
+    0.0
+   ],
+   "bounds_max_m": [
+    2008.98,
+    5579.15,
+    99.97
+   ],
+   "materials": [
+    "M_Facade",
+    "ROOF_membrane"
+   ]
+  },
+  {
+   "fbx": "buildings/SM_City_Bld_xp04_yp14.fbx",
+   "mesh": "SM_City_Bld_xp04_yp14",
+   "kind": "buildings",
+   "collision": "RJ_World",
+   "nanite": true,
+   "tris": 30,
+   "verts": 24,
+   "bounds_min_m": [
+    1605.04,
+    5595.68,
+    0.0
+   ],
+   "bounds_max_m": [
+    1935.38,
+    5679.48,
+    79.03
+   ],
+   "materials": [
+    "M_Facade",
+    "ROOF_membrane"
+   ]
+  },
+  {
+   "fbx": "buildings/SM_City_Bld_xp05_ym01.fbx",
+   "mesh": "SM_City_Bld_xp05_ym01",
+   "kind": "buildings",
+   "collision": "RJ_World",
+   "nanite": true,
+   "tris": 20,
+   "verts": 16,
+   "bounds_min_m": [
+    1996.52,
+    -365.99,
+    0.0
+   ],
+   "bounds_max_m": [
+    2037.51,
+    -286.83,
+    56.12
+   ],
+   "materials": [
+    "M_Facade",
+    "ROOF_membrane"
+   ]
+  },
+  {
+   "fbx": "buildings/SM_City_Bld_xp05_ym04.fbx",
+   "mesh": "SM_City_Bld_xp05_ym04",
+   "kind": "buildings",
+   "collision": "RJ_World",
+   "nanite": true,
+   "tris": 20,
+   "verts": 16,
+   "bounds_min_m": [
+    1982.7,
+    -1589.0,
+    0.0
+   ],
+   "bounds_max_m": [
+    2034.73,
+    -1224.73,
+    47.88
+   ],
+   "materials": [
+    "M_Facade",
+    "ROOF_membrane"
+   ]
+  },
+  {
+   "fbx": "buildings/SM_City_Bld_xp05_ym07.fbx",
+   "mesh": "SM_City_Bld_xp05_ym07",
+   "kind": "buildings",
+   "collision": "RJ_World",
+   "nanite": true,
+   "tris": 20,
+   "verts": 16,
+   "bounds_min_m": [
+    1994.93,
+    -2800.07,
+    0.0
+   ],
+   "bounds_max_m": [
+    2034.43,
+    -2649.77,
+    52.91
+   ],
+   "materials": [
+    "M_Facade",
+    "ROOF_membrane"
+   ]
+  },
+  {
+   "fbx": "buildings/SM_City_Bld_xp05_yp00.fbx",
+   "mesh": "SM_City_Bld_xp05_yp00",
+   "kind": "buildings",
+   "collision": "RJ_World",
+   "nanite": true,
+   "tris": 10,
+   "verts": 8,
+   "bounds_min_m": [
+    1979.42,
+    198.53,
+    0.0
+   ],
+   "bounds_max_m": [
+    2023.01,
+    236.32,
+    42.93
+   ],
+   "materials": [
+    "M_Facade",
+    "ROOF_membrane"
+   ]
+  },
+  {
+   "fbx": "buildings/SM_City_Bld_xp05_yp01.fbx",
+   "mesh": "SM_City_Bld_xp05_yp01",
+   "kind": "buildings",
+   "collision": "RJ_World",
+   "nanite": true,
+   "tris": 20,
+   "verts": 16,
+   "bounds_min_m": [
+    1982.18,
+    585.42,
+    0.0
+   ],
+   "bounds_max_m": [
+    2039.79,
+    765.07,
+    369.3
+   ],
+   "materials": [
+    "M_Facade",
+    "ROOF_membrane"
+   ]
+  },
+  {
+   "fbx": "buildings/SM_City_Bld_xp05_yp02.fbx",
+   "mesh": "SM_City_Bld_xp05_yp02",
+   "kind": "buildings",
+   "collision": "RJ_World",
+   "nanite": true,
+   "tris": 10,
+   "verts": 8,
+   "bounds_min_m": [
+    1971.34,
+    826.18,
+    0.0
+   ],
+   "bounds_max_m": [
+    2030.59,
+    851.56,
+    79.7
+   ],
+   "materials": [
+    "M_Facade",
+    "ROOF_membrane"
+   ]
+  },
+  {
+   "fbx": "buildings/SM_City_Bld_xp05_yp03.fbx",
+   "mesh": "SM_City_Bld_xp05_yp03",
+   "kind": "buildings",
+   "collision": "RJ_World",
+   "nanite": true,
+   "tris": 10,
+   "verts": 8,
+   "bounds_min_m": [
+    1996.61,
+    1462.02,
+    0.0
+   ],
+   "bounds_max_m": [
+    2031.36,
+    1504.22,
+    73.94
+   ],
+   "materials": [
+    "M_Facade",
+    "ROOF_membrane"
+   ]
+  },
+  {
+   "fbx": "buildings/SM_City_Bld_xp05_yp04.fbx",
+   "mesh": "SM_City_Bld_xp05_yp04",
+   "kind": "buildings",
+   "collision": "RJ_World",
+   "nanite": true,
+   "tris": 10,
+   "verts": 8,
+   "bounds_min_m": [
+    1985.59,
+    1644.38,
+    0.0
+   ],
+   "bounds_max_m": [
+    2014.64,
+    1700.63,
+    107.77
+   ],
+   "materials": [
+    "M_Facade",
+    "ROOF_membrane"
+   ]
+  },
+  {
+   "fbx": "buildings/SM_City_Bld_xp05_yp05.fbx",
+   "mesh": "SM_City_Bld_xp05_yp05",
+   "kind": "buildings",
+   "collision": "RJ_World",
+   "nanite": true,
+   "tris": 10,
+   "verts": 8,
+   "bounds_min_m": [
+    1978.77,
+    2313.33,
+    0.0
+   ],
+   "bounds_max_m": [
+    2034.84,
+    2358.15,
+    38.55
+   ],
+   "materials": [
+    "M_Facade",
+    "ROOF_membrane"
+   ]
+  },
+  {
+   "fbx": "buildings/SM_City_Bld_xp05_yp11.fbx",
+   "mesh": "SM_City_Bld_xp05_yp11",
+   "kind": "buildings",
+   "collision": "RJ_World",
+   "nanite": true,
+   "tris": 10,
+   "verts": 8,
+   "bounds_min_m": [
+    1990.14,
+    4519.99,
+    0.0
+   ],
+   "bounds_max_m": [
+    2019.71,
+    4576.03,
+    66.11
+   ],
+   "materials": [
+    "M_Facade",
+    "ROOF_membrane"
+   ]
+  },
+  {
+   "fbx": "buildings/SM_City_Bld_xp05_yp12.fbx",
+   "mesh": "SM_City_Bld_xp05_yp12",
+   "kind": "buildings",
+   "collision": "RJ_World",
+   "nanite": true,
+   "tris": 10,
+   "verts": 8,
+   "bounds_min_m": [
+    2003.47,
+    4835.79,
+    0.0
+   ],
+   "bounds_max_m": [
+    2030.49,
+    4889.17,
+    20.64
+   ],
+   "materials": [
+    "M_Facade",
+    "ROOF_membrane"
+   ]
+  },
+  {
+   "fbx": "buildings/SM_City_Bld_xp06_yp11.fbx",
+   "mesh": "SM_City_Bld_xp06_yp11",
+   "kind": "buildings",
+   "collision": "RJ_World",
+   "nanite": true,
+   "tris": 64,
+   "verts": 49,
+   "bounds_min_m": [
+    2418.0,
+    4468.0,
+    0.0
+   ],
+   "bounds_max_m": [
+    2482.0,
+    4532.0,
+    452.87
+   ],
+   "materials": [
+    "M_Facade",
+    "ROOF_dark_metal",
+    "ROOF_hvac_metal",
+    "ROOF_membrane"
+   ]
+  },
+  {
+   "fbx": "street/SM_City_Decal_xm01_ym01.fbx",
+   "mesh": "SM_City_Decal_xm01_ym01",
+   "kind": "street_decals",
+   "collision": "None",
+   "nanite": false,
+   "tris": 2370,
+   "verts": 1872,
+   "bounds_min_m": [
+    -17.4,
+    -394.0,
+    0.0
+   ],
+   "bounds_max_m": [
+    0.0,
+    16.0,
+    0.01
+   ],
+   "materials": [
+    "STREET_manhole",
+    "STREET_paint_white",
+    "STREET_paint_yellow"
+   ]
+  },
+  {
+   "fbx": "street/SM_City_Decal_xm01_ym02.fbx",
+   "mesh": "SM_City_Decal_xm01_ym02",
+   "kind": "street_decals",
+   "collision": "None",
+   "nanite": false,
+   "tris": 2320,
+   "verts": 1832,
+   "bounds_min_m": [
+    -17.4,
+    -790.0,
+    0.0
+   ],
+   "bounds_max_m": [
+    0.0,
+    -384.0,
+    0.01
+   ],
+   "materials": [
+    "STREET_manhole",
+    "STREET_paint_white"
+   ]
+  },
+  {
+   "fbx": "street/SM_City_Decal_xm01_ym03.fbx",
+   "mesh": "SM_City_Decal_xm01_ym03",
+   "kind": "street_decals",
+   "collision": "None",
+   "nanite": false,
+   "tris": 590,
+   "verts": 472,
+   "bounds_min_m": [
+    -17.4,
+    -934.0,
+    0.0
+   ],
+   "bounds_max_m": [
+    0.0,
+    -784.0,
+    0.01
+   ],
+   "materials": [
+    "STREET_paint_white"
+   ]
+  },
+  {
+   "fbx": "street/SM_City_Decal_xm01_yp00.fbx",
+   "mesh": "SM_City_Decal_xm01_yp00",
+   "kind": "street_decals",
+   "collision": "None",
+   "nanite": false,
+   "tris": 2298,
+   "verts": 1824,
+   "bounds_min_m": [
+    -17.4,
+    2.0,
+    0.0
+   ],
+   "bounds_max_m": [
+    0.0,
+    416.0,
+    0.01
+   ],
+   "materials": [
+    "STREET_manhole",
+    "STREET_paint_white",
+    "STREET_paint_yellow"
+   ]
+  },
+  {
+   "fbx": "street/SM_City_Decal_xm01_yp01.fbx",
+   "mesh": "SM_City_Decal_xm01_yp01",
+   "kind": "street_decals",
+   "collision": "None",
+   "nanite": false,
+   "tris": 2274,
+   "verts": 1800,
+   "bounds_min_m": [
+    -17.4,
+    410.0,
+    0.0
+   ],
+   "bounds_max_m": [
+    0.0,
+    816.0,
+    0.01
+   ],
+   "materials": [
+    "STREET_manhole",
+    "STREET_paint_white"
+   ]
+  },
+  {
+   "fbx": "street/SM_City_Decal_xm01_yp02.fbx",
+   "mesh": "SM_City_Decal_xm01_yp02",
+   "kind": "street_decals",
+   "collision": "None",
+   "nanite": false,
+   "tris": 2228,
+   "verts": 1768,
+   "bounds_min_m": [
+    -17.4,
+    806.0,
+    0.0
+   ],
+   "bounds_max_m": [
+    0.0,
+    1216.0,
+    0.01
+   ],
+   "materials": [
+    "STREET_manhole",
+    "STREET_paint_white"
+   ]
+  },
+  {
+   "fbx": "street/SM_City_Decal_xm01_yp03.fbx",
+   "mesh": "SM_City_Decal_xm01_yp03",
+   "kind": "street_decals",
+   "collision": "None",
+   "nanite": false,
+   "tris": 2350,
+   "verts": 1856,
+   "bounds_min_m": [
+    -17.4,
+    1202.0,
+    0.0
+   ],
+   "bounds_max_m": [
+    0.0,
+    1616.0,
+    0.01
+   ],
+   "materials": [
+    "STREET_manhole",
+    "STREET_paint_white"
+   ]
+  },
+  {
+   "fbx": "street/SM_City_Decal_xm01_yp04.fbx",
+   "mesh": "SM_City_Decal_xm01_yp04",
+   "kind": "street_decals",
+   "collision": "None",
+   "nanite": false,
+   "tris": 2274,
+   "verts": 1800,
+   "bounds_min_m": [
+    -17.4,
+    1610.0,
+    0.0
+   ],
+   "bounds_max_m": [
+    0.0,
+    2016.0,
+    0.01
+   ],
+   "materials": [
+    "STREET_manhole",
+    "STREET_paint_white"
+   ]
+  },
+  {
+   "fbx": "street/SM_City_Decal_xm01_yp05.fbx",
+   "mesh": "SM_City_Decal_xm01_yp05",
+   "kind": "street_decals",
+   "collision": "None",
+   "nanite": false,
+   "tris": 1878,
+   "verts": 1488,
+   "bounds_min_m": [
+    -17.4,
+    2006.0,
+    0.0
+   ],
+   "bounds_max_m": [
+    0.0,
+    2345.0,
+    0.01
+   ],
+   "materials": [
+    "STREET_manhole",
+    "STREET_paint_white"
+   ]
+  },
+  {
+   "fbx": "street/SM_City_Decal_xp00_ym01.fbx",
+   "mesh": "SM_City_Decal_xp00_ym01",
+   "kind": "street_decals",
+   "collision": "None",
+   "nanite": false,
+   "tris": 2424,
+   "verts": 1920,
+   "bounds_min_m": [
+    -17.5,
+    -394.0,
+    0.0
+   ],
+   "bounds_max_m": [
+    18.0,
+    16.0,
+    0.01
+   ],
+   "materials": [
+    "STREET_manhole",
+    "STREET_paint_white",
+    "STREET_paint_yellow"
+   ]
+  },
+  {
+   "fbx": "street/SM_City_Decal_xp00_ym02.fbx",
+   "mesh": "SM_City_Decal_xp00_ym02",
+   "kind": "street_decals",
+   "collision": "None",
+   "nanite": false,
+   "tris": 2420,
+   "verts": 1912,
+   "bounds_min_m": [
+    -17.5,
+    -790.0,
+    0.0
+   ],
+   "bounds_max_m": [
+    18.0,
+    -384.0,
+    0.01
+   ],
+   "materials": [
+    "STREET_manhole",
+    "STREET_paint_white"
+   ]
+  },
+  {
+   "fbx": "street/SM_City_Decal_xp00_ym03.fbx",
+   "mesh": "SM_City_Decal_xp00_ym03",
+   "kind": "street_decals",
+   "collision": "None",
+   "nanite": false,
+   "tris": 702,
+   "verts": 552,
+   "bounds_min_m": [
+    -17.5,
+    -934.0,
+    0.0
+   ],
+   "bounds_max_m": [
+    18.0,
+    -784.0,
+    0.01
+   ],
+   "materials": [
+    "STREET_manhole",
+    "STREET_paint_white"
+   ]
+  },
+  {
+   "fbx": "street/SM_City_Decal_xp00_yp00.fbx",
+   "mesh": "SM_City_Decal_xp00_yp00",
+   "kind": "street_decals",
+   "collision": "None",
+   "nanite": false,
+   "tris": 2628,
+   "verts": 2064,
+   "bounds_min_m": [
+    -17.5,
+    2.0,
+    0.0
+   ],
+   "bounds_max_m": [
+    18.0,
+    416.0,
+    0.01
+   ],
+   "materials": [
+    "STREET_manhole",
+    "STREET_paint_white",
+    "STREET_paint_yellow"
+   ]
+  },
+  {
+   "fbx": "street/SM_City_Decal_xp00_yp01.fbx",
+   "mesh": "SM_City_Decal_xp00_yp01",
+   "kind": "street_decals",
+   "collision": "None",
+   "nanite": false,
+   "tris": 2466,
+   "verts": 1944,
+   "bounds_min_m": [
+    -17.5,
+    410.0,
+    0.0
+   ],
+   "bounds_max_m": [
+    18.0,
+    816.0,
+    0.01
+   ],
+   "materials": [
+    "STREET_manhole",
+    "STREET_paint_white"
+   ]
+  },
+  {
+   "fbx": "street/SM_City_Decal_xp00_yp02.fbx",
+   "mesh": "SM_City_Decal_xp00_yp02",
+   "kind": "street_decals",
+   "collision": "None",
+   "nanite": false,
+   "tris": 2420,
+   "verts": 1912,
+   "bounds_min_m": [
+    -17.5,
+    806.0,
+    0.0
+   ],
+   "bounds_max_m": [
+    18.0,
+    1216.0,
+    0.01
+   ],
+   "materials": [
+    "STREET_manhole",
+    "STREET_paint_white"
+   ]
+  },
+  {
+   "fbx": "street/SM_City_Decal_xp00_yp03.fbx",
+   "mesh": "SM_City_Decal_xp00_yp03",
+   "kind": "street_decals",
+   "collision": "None",
+   "nanite": false,
+   "tris": 2542,
+   "verts": 2000,
+   "bounds_min_m": [
+    -17.5,
+    1202.0,
+    0.0
+   ],
+   "bounds_max_m": [
+    18.0,
+    1616.0,
+    0.01
+   ],
+   "materials": [
+    "STREET_manhole",
+    "STREET_paint_white"
+   ]
+  },
+  {
+   "fbx": "street/SM_City_Decal_xp00_yp04.fbx",
+   "mesh": "SM_City_Decal_xp00_yp04",
+   "kind": "street_decals",
+   "collision": "None",
+   "nanite": false,
+   "tris": 2466,
+   "verts": 1944,
+   "bounds_min_m": [
+    -17.5,
+    1610.0,
+    0.0
+   ],
+   "bounds_max_m": [
+    18.0,
+    2016.0,
+    0.01
+   ],
+   "materials": [
+    "STREET_manhole",
+    "STREET_paint_white"
+   ]
+  },
+  {
+   "fbx": "street/SM_City_Decal_xp00_yp05.fbx",
+   "mesh": "SM_City_Decal_xp00_yp05",
+   "kind": "street_decals",
+   "collision": "None",
+   "nanite": false,
+   "tris": 2050,
+   "verts": 1616,
+   "bounds_min_m": [
+    -17.5,
+    2006.0,
+    0.0
+   ],
+   "bounds_max_m": [
+    18.0,
+    2345.0,
+    0.01
+   ],
+   "materials": [
+    "STREET_manhole",
+    "STREET_paint_white"
+   ]
+  },
+  {
+   "fbx": "ground/SM_City_Ground_xm01_ym01.fbx",
+   "mesh": "SM_City_Ground_xm01_ym01",
+   "kind": "ground",
+   "collision": "RJ_World",
+   "nanite": true,
+   "tris": 152,
+   "verts": 272,
+   "bounds_min_m": [
+    -790.0,
+    -800.0,
+    -4.5
+   ],
+   "bounds_max_m": [
+    0.0,
+    50.0,
+    0.15
+   ],
+   "materials": [
+    "STREET_asphalt",
+    "STREET_sidewalk"
+   ]
+  },
+  {
+   "fbx": "ground/SM_City_Ground_xm01_ym02.fbx",
+   "mesh": "SM_City_Ground_xm01_ym02",
+   "kind": "ground",
+   "collision": "RJ_World",
+   "nanite": true,
+   "tris": 152,
+   "verts": 272,
+   "bounds_min_m": [
+    -790.0,
+    -1600.0,
+    -4.5
+   ],
+   "bounds_max_m": [
+    0.0,
+    -750.0,
+    0.15
+   ],
+   "materials": [
+    "STREET_asphalt",
+    "STREET_sidewalk"
+   ]
+  },
+  {
+   "fbx": "ground/SM_City_Ground_xm01_ym03.fbx",
+   "mesh": "SM_City_Ground_xm01_ym03",
+   "kind": "ground",
+   "collision": "RJ_World",
+   "nanite": true,
+   "tris": 152,
+   "verts": 272,
+   "bounds_min_m": [
+    -790.0,
+    -2400.0,
+    -4.5
+   ],
+   "bounds_max_m": [
+    0.0,
+    -1550.0,
+    0.15
+   ],
+   "materials": [
+    "STREET_asphalt",
+    "STREET_sidewalk"
+   ]
+  },
+  {
+   "fbx": "ground/SM_City_Ground_xm01_ym04.fbx",
+   "mesh": "SM_City_Ground_xm01_ym04",
+   "kind": "ground",
+   "collision": "RJ_World",
+   "nanite": true,
+   "tris": 152,
+   "verts": 272,
+   "bounds_min_m": [
+    -790.0,
+    -3200.0,
+    -4.5
+   ],
+   "bounds_max_m": [
+    0.0,
+    -2350.0,
+    0.15
+   ],
+   "materials": [
+    "STREET_asphalt",
+    "STREET_sidewalk"
+   ]
+  },
+  {
+   "fbx": "ground/SM_City_Ground_xm01_ym05.fbx",
+   "mesh": "SM_City_Ground_xm01_ym05",
+   "kind": "ground",
+   "collision": "RJ_World",
+   "nanite": true,
+   "tris": 76,
+   "verts": 136,
+   "bounds_min_m": [
+    -790.0,
+    -3560.0,
+    -4.5
+   ],
+   "bounds_max_m": [
+    0.0,
+    -3150.0,
+    0.15
+   ],
+   "materials": [
+    "STREET_asphalt",
+    "STREET_sidewalk"
+   ]
+  },
+  {
+   "fbx": "ground/SM_City_Ground_xm01_yp00.fbx",
+   "mesh": "SM_City_Ground_xm01_yp00",
+   "kind": "ground",
+   "collision": "RJ_World",
+   "nanite": true,
+   "tris": 152,
+   "verts": 272,
+   "bounds_min_m": [
+    -790.0,
+    -0.0,
+    -4.5
+   ],
+   "bounds_max_m": [
+    0.0,
+    850.0,
+    0.15
+   ],
+   "materials": [
+    "STREET_asphalt",
+    "STREET_sidewalk"
+   ]
+  },
+  {
+   "fbx": "ground/SM_City_Ground_xm01_yp01.fbx",
+   "mesh": "SM_City_Ground_xm01_yp01",
+   "kind": "ground",
+   "collision": "RJ_World",
+   "nanite": true,
+   "tris": 152,
+   "verts": 272,
+   "bounds_min_m": [
+    -790.0,
+    800.0,
+    -4.5
+   ],
+   "bounds_max_m": [
+    0.0,
+    1650.0,
+    0.15
+   ],
+   "materials": [
+    "STREET_asphalt",
+    "STREET_sidewalk"
+   ]
+  },
+  {
+   "fbx": "ground/SM_City_Ground_xm01_yp02.fbx",
+   "mesh": "SM_City_Ground_xm01_yp02",
+   "kind": "ground",
+   "collision": "RJ_World",
+   "nanite": true,
+   "tris": 152,
+   "verts": 272,
+   "bounds_min_m": [
+    -790.0,
+    1600.0,
+    -4.5
+   ],
+   "bounds_max_m": [
+    0.0,
+    2450.0,
+    0.15
+   ],
+   "materials": [
+    "STREET_asphalt",
+    "STREET_sidewalk"
+   ]
+  },
+  {
+   "fbx": "ground/SM_City_Ground_xm01_yp03.fbx",
+   "mesh": "SM_City_Ground_xm01_yp03",
+   "kind": "ground",
+   "collision": "RJ_World",
+   "nanite": true,
+   "tris": 152,
+   "verts": 272,
+   "bounds_min_m": [
+    -790.0,
+    2400.0,
+    -4.5
+   ],
+   "bounds_max_m": [
+    0.0,
+    3250.0,
+    0.15
+   ],
+   "materials": [
+    "STREET_asphalt",
+    "STREET_sidewalk"
+   ]
+  },
+  {
+   "fbx": "ground/SM_City_Ground_xm01_yp04.fbx",
+   "mesh": "SM_City_Ground_xm01_yp04",
+   "kind": "ground",
+   "collision": "RJ_World",
+   "nanite": true,
+   "tris": 152,
+   "verts": 272,
+   "bounds_min_m": [
+    -790.0,
+    3200.0,
+    -4.5
+   ],
+   "bounds_max_m": [
+    0.0,
+    4050.0,
+    0.15
+   ],
+   "materials": [
+    "STREET_asphalt",
+    "STREET_sidewalk"
+   ]
+  },
+  {
+   "fbx": "ground/SM_City_Ground_xm01_yp05.fbx",
+   "mesh": "SM_City_Ground_xm01_yp05",
+   "kind": "ground",
+   "collision": "RJ_World",
+   "nanite": true,
+   "tris": 152,
+   "verts": 272,
+   "bounds_min_m": [
+    -790.0,
+    4000.0,
+    -4.5
+   ],
+   "bounds_max_m": [
+    0.0,
+    4850.0,
+    0.15
+   ],
+   "materials": [
+    "STREET_asphalt",
+    "STREET_sidewalk"
+   ]
+  },
+  {
+   "fbx": "ground/SM_City_Ground_xm01_yp06.fbx",
+   "mesh": "SM_City_Ground_xm01_yp06",
+   "kind": "ground",
+   "collision": "RJ_World",
+   "nanite": true,
+   "tris": 152,
+   "verts": 272,
+   "bounds_min_m": [
+    -790.0,
+    4800.0,
+    -4.5
+   ],
+   "bounds_max_m": [
+    0.0,
+    5650.0,
+    0.15
+   ],
+   "materials": [
+    "STREET_asphalt",
+    "STREET_sidewalk"
+   ]
+  },
+  {
+   "fbx": "ground/SM_City_Ground_xm01_yp07.fbx",
+   "mesh": "SM_City_Ground_xm01_yp07",
+   "kind": "ground",
+   "collision": "RJ_World",
+   "nanite": true,
+   "tris": 52,
+   "verts": 56,
+   "bounds_min_m": [
+    -790.0,
+    5600.0,
+    -4.5
+   ],
+   "bounds_max_m": [
+    10.0,
+    5720.0,
+    0.15
+   ],
+   "materials": [
+    "STREET_asphalt",
+    "STREET_sidewalk"
+   ]
+  },
+  {
+   "fbx": "ground/SM_City_Ground_xm02_ym01.fbx",
+   "mesh": "SM_City_Ground_xm02_ym01",
+   "kind": "ground",
+   "collision": "RJ_World",
+   "nanite": true,
+   "tris": 56,
+   "verts": 80,
+   "bounds_min_m": [
+    -1600.0,
+    -800.0,
+    -4.5
+   ],
+   "bounds_max_m": [
+    -1380.0,
+    50.0,
+    0.15
+   ],
+   "materials": [
+    "STREET_asphalt",
+    "STREET_sidewalk"
+   ]
+  },
+  {
+   "fbx": "ground/SM_City_Ground_xm02_ym02.fbx",
+   "mesh": "SM_City_Ground_xm02_ym02",
+   "kind": "ground",
+   "collision": "RJ_World",
+   "nanite": true,
+   "tris": 56,
+   "verts": 80,
+   "bounds_min_m": [
+    -1600.0,
+    -1600.0,
+    -4.5
+   ],
+   "bounds_max_m": [
+    -1380.0,
+    -750.0,
+    0.15
+   ],
+   "materials": [
+    "STREET_asphalt",
+    "STREET_sidewalk"
+   ]
+  },
+  {
+   "fbx": "ground/SM_City_Ground_xm02_ym03.fbx",
+   "mesh": "SM_City_Ground_xm02_ym03",
+   "kind": "ground",
+   "collision": "RJ_World",
+   "nanite": true,
+   "tris": 56,
+   "verts": 80,
+   "bounds_min_m": [
+    -1600.0,
+    -2400.0,
+    -4.5
+   ],
+   "bounds_max_m": [
+    -1380.0,
+    -1550.0,
+    0.15
+   ],
+   "materials": [
+    "STREET_asphalt",
+    "STREET_sidewalk"
+   ]
+  },
+  {
+   "fbx": "ground/SM_City_Ground_xm02_ym04.fbx",
+   "mesh": "SM_City_Ground_xm02_ym04",
+   "kind": "ground",
+   "collision": "RJ_World",
+   "nanite": true,
+   "tris": 56,
+   "verts": 80,
+   "bounds_min_m": [
+    -1600.0,
+    -3200.0,
+    -4.5
+   ],
+   "bounds_max_m": [
+    -1380.0,
+    -2350.0,
+    0.15
+   ],
+   "materials": [
+    "STREET_asphalt",
+    "STREET_sidewalk"
+   ]
+  },
+  {
+   "fbx": "ground/SM_City_Ground_xm02_ym05.fbx",
+   "mesh": "SM_City_Ground_xm02_ym05",
+   "kind": "ground",
+   "collision": "RJ_World",
+   "nanite": true,
+   "tris": 28,
+   "verts": 40,
+   "bounds_min_m": [
+    -1600.0,
+    -3560.0,
+    -4.5
+   ],
+   "bounds_max_m": [
+    -1380.0,
+    -3150.0,
+    0.15
+   ],
+   "materials": [
+    "STREET_asphalt",
+    "STREET_sidewalk"
+   ]
+  },
+  {
+   "fbx": "ground/SM_City_Ground_xm02_yp00.fbx",
+   "mesh": "SM_City_Ground_xm02_yp00",
+   "kind": "ground",
+   "collision": "RJ_World",
+   "nanite": true,
+   "tris": 56,
+   "verts": 80,
+   "bounds_min_m": [
+    -1600.0,
+    -0.0,
+    -4.5
+   ],
+   "bounds_max_m": [
+    -1380.0,
+    850.0,
+    0.15
+   ],
+   "materials": [
+    "STREET_asphalt",
+    "STREET_sidewalk"
+   ]
+  },
+  {
+   "fbx": "ground/SM_City_Ground_xm02_yp01.fbx",
+   "mesh": "SM_City_Ground_xm02_yp01",
+   "kind": "ground",
+   "collision": "RJ_World",
+   "nanite": true,
+   "tris": 56,
+   "verts": 80,
+   "bounds_min_m": [
+    -1600.0,
+    800.0,
+    -4.5
+   ],
+   "bounds_max_m": [
+    -1380.0,
+    1650.0,
+    0.15
+   ],
+   "materials": [
+    "STREET_asphalt",
+    "STREET_sidewalk"
+   ]
+  },
+  {
+   "fbx": "ground/SM_City_Ground_xm02_yp02.fbx",
+   "mesh": "SM_City_Ground_xm02_yp02",
+   "kind": "ground",
+   "collision": "RJ_World",
+   "nanite": true,
+   "tris": 56,
+   "verts": 80,
+   "bounds_min_m": [
+    -1600.0,
+    1600.0,
+    -4.5
+   ],
+   "bounds_max_m": [
+    -1380.0,
+    2450.0,
+    0.15
+   ],
+   "materials": [
+    "STREET_asphalt",
+    "STREET_sidewalk"
+   ]
+  },
+  {
+   "fbx": "ground/SM_City_Ground_xm02_yp03.fbx",
+   "mesh": "SM_City_Ground_xm02_yp03",
+   "kind": "ground",
+   "collision": "RJ_World",
+   "nanite": true,
+   "tris": 56,
+   "verts": 80,
+   "bounds_min_m": [
+    -1600.0,
+    2400.0,
+    -4.5
+   ],
+   "bounds_max_m": [
+    -1380.0,
+    3250.0,
+    0.15
+   ],
+   "materials": [
+    "STREET_asphalt",
+    "STREET_sidewalk"
+   ]
+  },
+  {
+   "fbx": "ground/SM_City_Ground_xm02_yp04.fbx",
+   "mesh": "SM_City_Ground_xm02_yp04",
+   "kind": "ground",
+   "collision": "RJ_World",
+   "nanite": true,
+   "tris": 56,
+   "verts": 80,
+   "bounds_min_m": [
+    -1600.0,
+    3200.0,
+    -4.5
+   ],
+   "bounds_max_m": [
+    -1380.0,
+    4050.0,
+    0.15
+   ],
+   "materials": [
+    "STREET_asphalt",
+    "STREET_sidewalk"
+   ]
+  },
+  {
+   "fbx": "ground/SM_City_Ground_xm02_yp05.fbx",
+   "mesh": "SM_City_Ground_xm02_yp05",
+   "kind": "ground",
+   "collision": "RJ_World",
+   "nanite": true,
+   "tris": 56,
+   "verts": 80,
+   "bounds_min_m": [
+    -1600.0,
+    4000.0,
+    -4.5
+   ],
+   "bounds_max_m": [
+    -1380.0,
+    4850.0,
+    0.15
+   ],
+   "materials": [
+    "STREET_asphalt",
+    "STREET_sidewalk"
+   ]
+  },
+  {
+   "fbx": "ground/SM_City_Ground_xm02_yp06.fbx",
+   "mesh": "SM_City_Ground_xm02_yp06",
+   "kind": "ground",
+   "collision": "RJ_World",
+   "nanite": true,
+   "tris": 56,
+   "verts": 80,
+   "bounds_min_m": [
+    -1600.0,
+    4800.0,
+    -4.5
+   ],
+   "bounds_max_m": [
+    -1380.0,
+    5650.0,
+    0.15
+   ],
+   "materials": [
+    "STREET_asphalt",
+    "STREET_sidewalk"
+   ]
+  },
+  {
+   "fbx": "ground/SM_City_Ground_xm02_yp07.fbx",
+   "mesh": "SM_City_Ground_xm02_yp07",
+   "kind": "ground",
+   "collision": "RJ_World",
+   "nanite": true,
+   "tris": 28,
+   "verts": 24,
+   "bounds_min_m": [
+    -1670.0,
+    5600.0,
+    -4.5
+   ],
+   "bounds_max_m": [
+    -1380.0,
+    5720.0,
+    0.15
+   ],
+   "materials": [
+    "STREET_asphalt",
+    "STREET_sidewalk"
+   ]
+  },
+  {
+   "fbx": "ground/SM_City_Ground_xm03_ym01.fbx",
+   "mesh": "SM_City_Ground_xm03_ym01",
+   "kind": "ground",
+   "collision": "RJ_World",
+   "nanite": true,
+   "tris": 80,
+   "verts": 160,
+   "bounds_min_m": [
+    -2070.0,
+    -800.0,
+    0.0
+   ],
+   "bounds_max_m": [
+    -1600.0,
+    -0.0,
+    0.0
+   ],
+   "materials": [
+    "STREET_asphalt"
+   ]
+  },
+  {
+   "fbx": "ground/SM_City_Ground_xm03_ym02.fbx",
+   "mesh": "SM_City_Ground_xm03_ym02",
+   "kind": "ground",
+   "collision": "RJ_World",
+   "nanite": true,
+   "tris": 80,
+   "verts": 160,
+   "bounds_min_m": [
+    -2070.0,
+    -1600.0,
+    0.0
+   ],
+   "bounds_max_m": [
+    -1600.0,
+    -800.0,
+    0.0
+   ],
+   "materials": [
+    "STREET_asphalt"
+   ]
+  },
+  {
+   "fbx": "ground/SM_City_Ground_xm03_ym03.fbx",
+   "mesh": "SM_City_Ground_xm03_ym03",
+   "kind": "ground",
+   "collision": "RJ_World",
+   "nanite": true,
+   "tris": 80,
+   "verts": 160,
+   "bounds_min_m": [
+    -2070.0,
+    -2400.0,
+    0.0
+   ],
+   "bounds_max_m": [
+    -1600.0,
+    -1600.0,
+    0.0
+   ],
+   "materials": [
+    "STREET_asphalt"
+   ]
+  },
+  {
+   "fbx": "ground/SM_City_Ground_xm03_ym04.fbx",
+   "mesh": "SM_City_Ground_xm03_ym04",
+   "kind": "ground",
+   "collision": "RJ_World",
+   "nanite": true,
+   "tris": 80,
+   "verts": 160,
+   "bounds_min_m": [
+    -2070.0,
+    -3200.0,
+    0.0
+   ],
+   "bounds_max_m": [
+    -1600.0,
+    -2400.0,
+    0.0
+   ],
+   "materials": [
+    "STREET_asphalt"
+   ]
+  },
+  {
+   "fbx": "ground/SM_City_Ground_xm03_ym05.fbx",
+   "mesh": "SM_City_Ground_xm03_ym05",
+   "kind": "ground",
+   "collision": "RJ_World",
+   "nanite": true,
+   "tris": 40,
+   "verts": 80,
+   "bounds_min_m": [
+    -2070.0,
+    -3560.0,
+    0.0
+   ],
+   "bounds_max_m": [
+    -1600.0,
+    -3200.0,
+    0.0
+   ],
+   "materials": [
+    "STREET_asphalt"
+   ]
+  },
+  {
+   "fbx": "ground/SM_City_Ground_xm03_yp00.fbx",
+   "mesh": "SM_City_Ground_xm03_yp00",
+   "kind": "ground",
+   "collision": "RJ_World",
+   "nanite": true,
+   "tris": 80,
+   "verts": 160,
+   "bounds_min_m": [
+    -2070.0,
+    -0.0,
+    0.0
+   ],
+   "bounds_max_m": [
+    -1600.0,
+    800.0,
+    0.0
+   ],
+   "materials": [
+    "STREET_asphalt"
+   ]
+  },
+  {
+   "fbx": "ground/SM_City_Ground_xm03_yp01.fbx",
+   "mesh": "SM_City_Ground_xm03_yp01",
+   "kind": "ground",
+   "collision": "RJ_World",
+   "nanite": true,
+   "tris": 80,
+   "verts": 160,
+   "bounds_min_m": [
+    -2070.0,
+    800.0,
+    0.0
+   ],
+   "bounds_max_m": [
+    -1600.0,
+    1600.0,
+    0.0
+   ],
+   "materials": [
+    "STREET_asphalt"
+   ]
+  },
+  {
+   "fbx": "ground/SM_City_Ground_xm03_yp02.fbx",
+   "mesh": "SM_City_Ground_xm03_yp02",
+   "kind": "ground",
+   "collision": "RJ_World",
+   "nanite": true,
+   "tris": 80,
+   "verts": 160,
+   "bounds_min_m": [
+    -2070.0,
+    1600.0,
+    0.0
+   ],
+   "bounds_max_m": [
+    -1600.0,
+    2400.0,
+    0.0
+   ],
+   "materials": [
+    "STREET_asphalt"
+   ]
+  },
+  {
+   "fbx": "ground/SM_City_Ground_xm03_yp03.fbx",
+   "mesh": "SM_City_Ground_xm03_yp03",
+   "kind": "ground",
+   "collision": "RJ_World",
+   "nanite": true,
+   "tris": 80,
+   "verts": 160,
+   "bounds_min_m": [
+    -2070.0,
+    2400.0,
+    0.0
+   ],
+   "bounds_max_m": [
+    -1600.0,
+    3200.0,
+    0.0
+   ],
+   "materials": [
+    "STREET_asphalt"
+   ]
+  },
+  {
+   "fbx": "ground/SM_City_Ground_xm03_yp04.fbx",
+   "mesh": "SM_City_Ground_xm03_yp04",
+   "kind": "ground",
+   "collision": "RJ_World",
+   "nanite": true,
+   "tris": 92,
+   "verts": 184,
+   "bounds_min_m": [
+    -2209.0,
+    3200.0,
+    0.0
+   ],
+   "bounds_max_m": [
+    -1600.0,
+    4000.0,
+    0.0
+   ],
+   "materials": [
+    "STREET_asphalt"
+   ]
+  },
+  {
+   "fbx": "ground/SM_City_Ground_xm03_yp05.fbx",
+   "mesh": "SM_City_Ground_xm03_yp05",
+   "kind": "ground",
+   "collision": "RJ_World",
+   "nanite": true,
+   "tris": 80,
+   "verts": 160,
+   "bounds_min_m": [
+    -2070.0,
+    4000.0,
+    0.0
+   ],
+   "bounds_max_m": [
+    -1600.0,
+    4800.0,
+    0.0
+   ],
+   "materials": [
+    "STREET_asphalt"
+   ]
+  },
+  {
+   "fbx": "ground/SM_City_Ground_xm03_yp06.fbx",
+   "mesh": "SM_City_Ground_xm03_yp06",
+   "kind": "ground",
+   "collision": "RJ_World",
+   "nanite": true,
+   "tris": 80,
+   "verts": 160,
+   "bounds_min_m": [
+    -2070.0,
+    4800.0,
+    0.0
+   ],
+   "bounds_max_m": [
+    -1600.0,
+    5600.0,
+    0.0
+   ],
+   "materials": [
+    "STREET_asphalt"
+   ]
+  },
+  {
+   "fbx": "ground/SM_City_Ground_xm03_yp07.fbx",
+   "mesh": "SM_City_Ground_xm03_yp07",
+   "kind": "ground",
+   "collision": "RJ_World",
+   "nanite": true,
+   "tris": 22,
+   "verts": 28,
+   "bounds_min_m": [
+    -2070.0,
+    5600.0,
+    -4.5
+   ],
+   "bounds_max_m": [
+    -1600.0,
+    5720.0,
+    0.15
+   ],
+   "materials": [
+    "STREET_asphalt",
+    "STREET_sidewalk"
+   ]
+  },
+  {
+   "fbx": "ground/SM_City_Ground_xp00_ym01.fbx",
+   "mesh": "SM_City_Ground_xp00_ym01",
+   "kind": "ground",
+   "collision": "RJ_World",
+   "nanite": true,
+   "tris": 272,
+   "verts": 368,
+   "bounds_min_m": [
+    -2.5,
+    -800.0,
+    -4.5
+   ],
+   "bounds_max_m": [
+    790.0,
+    50.0,
+    0.32
+   ],
+   "materials": [
+    "STREET_asphalt",
+    "STREET_median_grass",
+    "STREET_sidewalk"
+   ]
+  },
+  {
+   "fbx": "ground/SM_City_Ground_xp00_ym02.fbx",
+   "mesh": "SM_City_Ground_xp00_ym02",
+   "kind": "ground",
+   "collision": "RJ_World",
+   "nanite": true,
+   "tris": 202,
+   "verts": 312,
+   "bounds_min_m": [
+    -18.0,
+    -1600.0,
+    -4.5
+   ],
+   "bounds_max_m": [
+    790.0,
+    -750.0,
+    0.32
+   ],
+   "materials": [
+    "STREET_asphalt",
+    "STREET_median_grass",
+    "STREET_sidewalk"
+   ]
+  },
+  {
+   "fbx": "ground/SM_City_Ground_xp00_ym03.fbx",
+   "mesh": "SM_City_Ground_xp00_ym03",
+   "kind": "ground",
+   "collision": "RJ_World",
+   "nanite": true,
+   "tris": 152,
+   "verts": 272,
+   "bounds_min_m": [
+    0.0,
+    -2400.0,
+    -4.5
+   ],
+   "bounds_max_m": [
+    790.0,
+    -1550.0,
+    0.15
+   ],
+   "materials": [
+    "STREET_asphalt",
+    "STREET_sidewalk"
+   ]
+  },
+  {
+   "fbx": "ground/SM_City_Ground_xp00_ym04.fbx",
+   "mesh": "SM_City_Ground_xp00_ym04",
+   "kind": "ground",
+   "collision": "RJ_World",
+   "nanite": true,
+   "tris": 152,
+   "verts": 272,
+   "bounds_min_m": [
+    0.0,
+    -3200.0,
+    -4.5
+   ],
+   "bounds_max_m": [
+    790.0,
+    -2350.0,
+    0.15
+   ],
+   "materials": [
+    "STREET_asphalt",
+    "STREET_sidewalk"
+   ]
+  },
+  {
+   "fbx": "ground/SM_City_Ground_xp00_ym05.fbx",
+   "mesh": "SM_City_Ground_xp00_ym05",
+   "kind": "ground",
+   "collision": "RJ_World",
+   "nanite": true,
+   "tris": 76,
+   "verts": 136,
+   "bounds_min_m": [
+    0.0,
+    -3560.0,
+    -4.5
+   ],
+   "bounds_max_m": [
+    790.0,
+    -3150.0,
+    0.15
+   ],
+   "materials": [
+    "STREET_asphalt",
+    "STREET_sidewalk"
+   ]
+  },
+  {
+   "fbx": "ground/SM_City_Ground_xp00_yp00.fbx",
+   "mesh": "SM_City_Ground_xp00_yp00",
+   "kind": "ground",
+   "collision": "RJ_World",
+   "nanite": true,
+   "tris": 292,
+   "verts": 384,
+   "bounds_min_m": [
+    -2.5,
+    -0.0,
+    -4.5
+   ],
+   "bounds_max_m": [
+    790.0,
+    850.0,
+    0.32
+   ],
+   "materials": [
+    "STREET_asphalt",
+    "STREET_median_grass",
+    "STREET_sidewalk"
+   ]
+  },
+  {
+   "fbx": "ground/SM_City_Ground_xp00_yp01.fbx",
+   "mesh": "SM_City_Ground_xp00_yp01",
+   "kind": "ground",
+   "collision": "RJ_World",
+   "nanite": true,
+   "tris": 352,
+   "verts": 432,
+   "bounds_min_m": [
+    -2.5,
+    800.0,
+    -4.5
+   ],
+   "bounds_max_m": [
+    790.0,
+    1650.0,
+    0.32
+   ],
+   "materials": [
+    "STREET_asphalt",
+    "STREET_median_grass",
+    "STREET_sidewalk"
+   ]
+  },
+  {
+   "fbx": "ground/SM_City_Ground_xp00_yp02.fbx",
+   "mesh": "SM_City_Ground_xp00_yp02",
+   "kind": "ground",
+   "collision": "RJ_World",
+   "nanite": true,
+   "tris": 312,
+   "verts": 400,
+   "bounds_min_m": [
+    -2.5,
+    1600.0,
+    -4.5
+   ],
+   "bounds_max_m": [
+    790.0,
+    2450.0,
+    0.32
+   ],
+   "materials": [
+    "STREET_asphalt",
+    "STREET_median_grass",
+    "STREET_sidewalk"
+   ]
+  },
+  {
+   "fbx": "ground/SM_City_Ground_xp00_yp03.fbx",
+   "mesh": "SM_City_Ground_xp00_yp03",
+   "kind": "ground",
+   "collision": "RJ_World",
+   "nanite": true,
+   "tris": 152,
+   "verts": 272,
+   "bounds_min_m": [
+    0.0,
+    2400.0,
+    -4.5
+   ],
+   "bounds_max_m": [
+    790.0,
+    3250.0,
+    0.15
+   ],
+   "materials": [
+    "STREET_asphalt",
+    "STREET_sidewalk"
+   ]
+  },
+  {
+   "fbx": "ground/SM_City_Ground_xp00_yp04.fbx",
+   "mesh": "SM_City_Ground_xp00_yp04",
+   "kind": "ground",
+   "collision": "RJ_World",
+   "nanite": true,
+   "tris": 152,
+   "verts": 272,
+   "bounds_min_m": [
+    0.0,
+    3200.0,
+    -4.5
+   ],
+   "bounds_max_m": [
+    790.0,
+    4050.0,
+    0.15
+   ],
+   "materials": [
+    "STREET_asphalt",
+    "STREET_sidewalk"
+   ]
+  },
+  {
+   "fbx": "ground/SM_City_Ground_xp00_yp05.fbx",
+   "mesh": "SM_City_Ground_xp00_yp05",
+   "kind": "ground",
+   "collision": "RJ_World",
+   "nanite": true,
+   "tris": 152,
+   "verts": 272,
+   "bounds_min_m": [
+    0.0,
+    4000.0,
+    -4.5
+   ],
+   "bounds_max_m": [
+    790.0,
+    4850.0,
+    0.15
+   ],
+   "materials": [
+    "STREET_asphalt",
+    "STREET_sidewalk"
+   ]
+  },
+  {
+   "fbx": "ground/SM_City_Ground_xp00_yp06.fbx",
+   "mesh": "SM_City_Ground_xp00_yp06",
+   "kind": "ground",
+   "collision": "RJ_World",
+   "nanite": true,
+   "tris": 152,
+   "verts": 272,
+   "bounds_min_m": [
+    0.0,
+    4800.0,
+    -4.5
+   ],
+   "bounds_max_m": [
+    790.0,
+    5650.0,
+    0.15
+   ],
+   "materials": [
+    "STREET_asphalt",
+    "STREET_sidewalk"
+   ]
+  },
+  {
+   "fbx": "ground/SM_City_Ground_xp00_yp07.fbx",
+   "mesh": "SM_City_Ground_xp00_yp07",
+   "kind": "ground",
+   "collision": "RJ_World",
+   "nanite": true,
+   "tris": 52,
+   "verts": 56,
+   "bounds_min_m": [
+    0.0,
+    5600.0,
+    -4.5
+   ],
+   "bounds_max_m": [
+    790.0,
+    5720.0,
+    0.15
+   ],
+   "materials": [
+    "STREET_asphalt",
+    "STREET_sidewalk"
+   ]
+  },
+  {
+   "fbx": "ground/SM_City_Ground_xp01_ym01.fbx",
+   "mesh": "SM_City_Ground_xp01_ym01",
+   "kind": "ground",
+   "collision": "RJ_World",
+   "nanite": true,
+   "tris": 56,
+   "verts": 80,
+   "bounds_min_m": [
+    1380.0,
+    -800.0,
+    -4.5
+   ],
+   "bounds_max_m": [
+    1600.0,
+    50.0,
+    0.15
+   ],
+   "materials": [
+    "STREET_asphalt",
+    "STREET_sidewalk"
+   ]
+  },
+  {
+   "fbx": "ground/SM_City_Ground_xp01_ym02.fbx",
+   "mesh": "SM_City_Ground_xp01_ym02",
+   "kind": "ground",
+   "collision": "RJ_World",
+   "nanite": true,
+   "tris": 56,
+   "verts": 80,
+   "bounds_min_m": [
+    1380.0,
+    -1600.0,
+    -4.5
+   ],
+   "bounds_max_m": [
+    1600.0,
+    -750.0,
+    0.15
+   ],
+   "materials": [
+    "STREET_asphalt",
+    "STREET_sidewalk"
+   ]
+  },
+  {
+   "fbx": "ground/SM_City_Ground_xp01_ym03.fbx",
+   "mesh": "SM_City_Ground_xp01_ym03",
+   "kind": "ground",
+   "collision": "RJ_World",
+   "nanite": true,
+   "tris": 56,
+   "verts": 80,
+   "bounds_min_m": [
+    1380.0,
+    -2400.0,
+    -4.5
+   ],
+   "bounds_max_m": [
+    1600.0,
+    -1550.0,
+    0.15
+   ],
+   "materials": [
+    "STREET_asphalt",
+    "STREET_sidewalk"
+   ]
+  },
+  {
+   "fbx": "ground/SM_City_Ground_xp01_ym04.fbx",
+   "mesh": "SM_City_Ground_xp01_ym04",
+   "kind": "ground",
+   "collision": "RJ_World",
+   "nanite": true,
+   "tris": 56,
+   "verts": 80,
+   "bounds_min_m": [
+    1380.0,
+    -3200.0,
+    -4.5
+   ],
+   "bounds_max_m": [
+    1600.0,
+    -2350.0,
+    0.15
+   ],
+   "materials": [
+    "STREET_asphalt",
+    "STREET_sidewalk"
+   ]
+  },
+  {
+   "fbx": "ground/SM_City_Ground_xp01_ym05.fbx",
+   "mesh": "SM_City_Ground_xp01_ym05",
+   "kind": "ground",
+   "collision": "RJ_World",
+   "nanite": true,
+   "tris": 28,
+   "verts": 40,
+   "bounds_min_m": [
+    1380.0,
+    -3560.0,
+    -4.5
+   ],
+   "bounds_max_m": [
+    1600.0,
+    -3150.0,
+    0.15
+   ],
+   "materials": [
+    "STREET_asphalt",
+    "STREET_sidewalk"
+   ]
+  },
+  {
+   "fbx": "ground/SM_City_Ground_xp01_yp00.fbx",
+   "mesh": "SM_City_Ground_xp01_yp00",
+   "kind": "ground",
+   "collision": "RJ_World",
+   "nanite": true,
+   "tris": 56,
+   "verts": 80,
+   "bounds_min_m": [
+    1380.0,
+    -0.0,
+    -4.5
+   ],
+   "bounds_max_m": [
+    1600.0,
+    850.0,
+    0.15
+   ],
+   "materials": [
+    "STREET_asphalt",
+    "STREET_sidewalk"
+   ]
+  },
+  {
+   "fbx": "ground/SM_City_Ground_xp01_yp01.fbx",
+   "mesh": "SM_City_Ground_xp01_yp01",
+   "kind": "ground",
+   "collision": "RJ_World",
+   "nanite": true,
+   "tris": 56,
+   "verts": 80,
+   "bounds_min_m": [
+    1380.0,
+    800.0,
+    -4.5
+   ],
+   "bounds_max_m": [
+    1600.0,
+    1650.0,
+    0.15
+   ],
+   "materials": [
+    "STREET_asphalt",
+    "STREET_sidewalk"
+   ]
+  },
+  {
+   "fbx": "ground/SM_City_Ground_xp01_yp02.fbx",
+   "mesh": "SM_City_Ground_xp01_yp02",
+   "kind": "ground",
+   "collision": "RJ_World",
+   "nanite": true,
+   "tris": 56,
+   "verts": 80,
+   "bounds_min_m": [
+    1380.0,
+    1600.0,
+    -4.5
+   ],
+   "bounds_max_m": [
+    1600.0,
+    2450.0,
+    0.15
+   ],
+   "materials": [
+    "STREET_asphalt",
+    "STREET_sidewalk"
+   ]
+  },
+  {
+   "fbx": "ground/SM_City_Ground_xp01_yp03.fbx",
+   "mesh": "SM_City_Ground_xp01_yp03",
+   "kind": "ground",
+   "collision": "RJ_World",
+   "nanite": true,
+   "tris": 56,
+   "verts": 80,
+   "bounds_min_m": [
+    1380.0,
+    2400.0,
+    -4.5
+   ],
+   "bounds_max_m": [
+    1600.0,
+    3250.0,
+    0.15
+   ],
+   "materials": [
+    "STREET_asphalt",
+    "STREET_sidewalk"
+   ]
+  },
+  {
+   "fbx": "ground/SM_City_Ground_xp01_yp04.fbx",
+   "mesh": "SM_City_Ground_xp01_yp04",
+   "kind": "ground",
+   "collision": "RJ_World",
+   "nanite": true,
+   "tris": 56,
+   "verts": 80,
+   "bounds_min_m": [
+    1380.0,
+    3200.0,
+    -4.5
+   ],
+   "bounds_max_m": [
+    1600.0,
+    4050.0,
+    0.15
+   ],
+   "materials": [
+    "STREET_asphalt",
+    "STREET_sidewalk"
+   ]
+  },
+  {
+   "fbx": "ground/SM_City_Ground_xp01_yp05.fbx",
+   "mesh": "SM_City_Ground_xp01_yp05",
+   "kind": "ground",
+   "collision": "RJ_World",
+   "nanite": true,
+   "tris": 56,
+   "verts": 80,
+   "bounds_min_m": [
+    1380.0,
+    4000.0,
+    -4.5
+   ],
+   "bounds_max_m": [
+    1600.0,
+    4850.0,
+    0.15
+   ],
+   "materials": [
+    "STREET_asphalt",
+    "STREET_sidewalk"
+   ]
+  },
+  {
+   "fbx": "ground/SM_City_Ground_xp01_yp06.fbx",
+   "mesh": "SM_City_Ground_xp01_yp06",
+   "kind": "ground",
+   "collision": "RJ_World",
+   "nanite": true,
+   "tris": 56,
+   "verts": 80,
+   "bounds_min_m": [
+    1380.0,
+    4800.0,
+    -4.5
+   ],
+   "bounds_max_m": [
+    1600.0,
+    5650.0,
+    0.15
+   ],
+   "materials": [
+    "STREET_asphalt",
+    "STREET_sidewalk"
+   ]
+  },
+  {
+   "fbx": "ground/SM_City_Ground_xp01_yp07.fbx",
+   "mesh": "SM_City_Ground_xp01_yp07",
+   "kind": "ground",
+   "collision": "RJ_World",
+   "nanite": true,
+   "tris": 28,
+   "verts": 24,
+   "bounds_min_m": [
+    1380.0,
+    5600.0,
+    -4.5
+   ],
+   "bounds_max_m": [
+    1780.0,
+    5720.0,
+    0.15
+   ],
+   "materials": [
+    "STREET_asphalt",
+    "STREET_sidewalk"
+   ]
+  },
+  {
+   "fbx": "ground/SM_City_Ground_xp02_ym01.fbx",
+   "mesh": "SM_City_Ground_xp02_ym01",
+   "kind": "ground",
+   "collision": "RJ_World",
+   "nanite": true,
+   "tris": 80,
+   "verts": 160,
+   "bounds_min_m": [
+    1600.0,
+    -800.0,
+    0.0
+   ],
+   "bounds_max_m": [
+    2070.0,
+    -0.0,
+    0.0
+   ],
+   "materials": [
+    "STREET_asphalt"
+   ]
+  },
+  {
+   "fbx": "ground/SM_City_Ground_xp02_ym02.fbx",
+   "mesh": "SM_City_Ground_xp02_ym02",
+   "kind": "ground",
+   "collision": "RJ_World",
+   "nanite": true,
+   "tris": 80,
+   "verts": 160,
+   "bounds_min_m": [
+    1600.0,
+    -1600.0,
+    0.0
+   ],
+   "bounds_max_m": [
+    2070.0,
+    -800.0,
+    0.0
+   ],
+   "materials": [
+    "STREET_asphalt"
+   ]
+  },
+  {
+   "fbx": "ground/SM_City_Ground_xp02_ym03.fbx",
+   "mesh": "SM_City_Ground_xp02_ym03",
+   "kind": "ground",
+   "collision": "RJ_World",
+   "nanite": true,
+   "tris": 80,
+   "verts": 160,
+   "bounds_min_m": [
+    1600.0,
+    -2400.0,
+    0.0
+   ],
+   "bounds_max_m": [
+    2070.0,
+    -1600.0,
+    0.0
+   ],
+   "materials": [
+    "STREET_asphalt"
+   ]
+  },
+  {
+   "fbx": "ground/SM_City_Ground_xp02_ym04.fbx",
+   "mesh": "SM_City_Ground_xp02_ym04",
+   "kind": "ground",
+   "collision": "RJ_World",
+   "nanite": true,
+   "tris": 80,
+   "verts": 160,
+   "bounds_min_m": [
+    1600.0,
+    -3200.0,
+    0.0
+   ],
+   "bounds_max_m": [
+    2070.0,
+    -2400.0,
+    0.0
+   ],
+   "materials": [
+    "STREET_asphalt"
+   ]
+  },
+  {
+   "fbx": "ground/SM_City_Ground_xp02_ym05.fbx",
+   "mesh": "SM_City_Ground_xp02_ym05",
+   "kind": "ground",
+   "collision": "RJ_World",
+   "nanite": true,
+   "tris": 40,
+   "verts": 80,
+   "bounds_min_m": [
+    1600.0,
+    -3560.0,
+    0.0
+   ],
+   "bounds_max_m": [
+    2070.0,
+    -3200.0,
+    0.0
+   ],
+   "materials": [
+    "STREET_asphalt"
+   ]
+  },
+  {
+   "fbx": "ground/SM_City_Ground_xp02_yp00.fbx",
+   "mesh": "SM_City_Ground_xp02_yp00",
+   "kind": "ground",
+   "collision": "RJ_World",
+   "nanite": true,
+   "tris": 80,
+   "verts": 160,
+   "bounds_min_m": [
+    1600.0,
+    -0.0,
+    0.0
+   ],
+   "bounds_max_m": [
+    2070.0,
+    800.0,
+    0.0
+   ],
+   "materials": [
+    "STREET_asphalt"
+   ]
+  },
+  {
+   "fbx": "ground/SM_City_Ground_xp02_yp01.fbx",
+   "mesh": "SM_City_Ground_xp02_yp01",
+   "kind": "ground",
+   "collision": "RJ_World",
+   "nanite": true,
+   "tris": 80,
+   "verts": 160,
+   "bounds_min_m": [
+    1600.0,
+    800.0,
+    0.0
+   ],
+   "bounds_max_m": [
+    2070.0,
+    1600.0,
+    0.0
+   ],
+   "materials": [
+    "STREET_asphalt"
+   ]
+  },
+  {
+   "fbx": "ground/SM_City_Ground_xp02_yp02.fbx",
+   "mesh": "SM_City_Ground_xp02_yp02",
+   "kind": "ground",
+   "collision": "RJ_World",
+   "nanite": true,
+   "tris": 80,
+   "verts": 160,
+   "bounds_min_m": [
+    1600.0,
+    1600.0,
+    0.0
+   ],
+   "bounds_max_m": [
+    2070.0,
+    2400.0,
+    0.0
+   ],
+   "materials": [
+    "STREET_asphalt"
+   ]
+  },
+  {
+   "fbx": "ground/SM_City_Ground_xp02_yp03.fbx",
+   "mesh": "SM_City_Ground_xp02_yp03",
+   "kind": "ground",
+   "collision": "RJ_World",
+   "nanite": true,
+   "tris": 80,
+   "verts": 160,
+   "bounds_min_m": [
+    1600.0,
+    2400.0,
+    0.0
+   ],
+   "bounds_max_m": [
+    2070.0,
+    3200.0,
+    0.0
+   ],
+   "materials": [
+    "STREET_asphalt"
+   ]
+  },
+  {
+   "fbx": "ground/SM_City_Ground_xp02_yp04.fbx",
+   "mesh": "SM_City_Ground_xp02_yp04",
+   "kind": "ground",
+   "collision": "RJ_World",
+   "nanite": true,
+   "tris": 80,
+   "verts": 160,
+   "bounds_min_m": [
+    1600.0,
+    3200.0,
+    0.0
+   ],
+   "bounds_max_m": [
+    2070.0,
+    4000.0,
+    0.0
+   ],
+   "materials": [
+    "STREET_asphalt"
+   ]
+  },
+  {
+   "fbx": "ground/SM_City_Ground_xp02_yp05.fbx",
+   "mesh": "SM_City_Ground_xp02_yp05",
+   "kind": "ground",
+   "collision": "RJ_World",
+   "nanite": true,
+   "tris": 84,
+   "verts": 168,
+   "bounds_min_m": [
+    1600.0,
+    4000.0,
+    0.0
+   ],
+   "bounds_max_m": [
+    2400.0,
+    4800.0,
+    0.0
+   ],
+   "materials": [
+    "STREET_asphalt"
+   ]
+  },
+  {
+   "fbx": "ground/SM_City_Ground_xp02_yp06.fbx",
+   "mesh": "SM_City_Ground_xp02_yp06",
+   "kind": "ground",
+   "collision": "RJ_World",
+   "nanite": true,
+   "tris": 80,
+   "verts": 160,
+   "bounds_min_m": [
+    1600.0,
+    4800.0,
+    0.0
+   ],
+   "bounds_max_m": [
+    2070.0,
+    5600.0,
+    0.0
+   ],
+   "materials": [
+    "STREET_asphalt"
+   ]
+  },
+  {
+   "fbx": "ground/SM_City_Ground_xp02_yp07.fbx",
+   "mesh": "SM_City_Ground_xp02_yp07",
+   "kind": "ground",
+   "collision": "RJ_World",
+   "nanite": true,
+   "tris": 22,
+   "verts": 28,
+   "bounds_min_m": [
+    1600.0,
+    5600.0,
+    -4.5
+   ],
+   "bounds_max_m": [
+    2070.0,
+    5720.0,
+    0.15
+   ],
+   "materials": [
+    "STREET_asphalt",
+    "STREET_sidewalk"
+   ]
+  },
+  {
+   "fbx": "ground/SM_City_Ground_xp03_yp05.fbx",
+   "mesh": "SM_City_Ground_xp03_yp05",
+   "kind": "ground",
+   "collision": "RJ_World",
+   "nanite": true,
+   "tris": 8,
+   "verts": 16,
+   "bounds_min_m": [
+    2400.0,
+    4443.0,
+    0.0
+   ],
+   "bounds_max_m": [
+    2507.0,
+    4557.0,
+    0.0
+   ],
+   "materials": [
+    "STREET_asphalt"
+   ]
+  },
+  {
+   "fbx": "parapets/SM_City_Parapet_xm01_ym01.fbx",
+   "mesh": "SM_City_Parapet_xm01_ym01",
+   "kind": "parapets",
+   "collision": "RJ_Parapet",
+   "nanite": true,
+   "tris": 3430,
+   "verts": 2744,
+   "bounds_min_m": [
+    -415.11,
+    -411.91,
+    17.39
+   ],
+   "bounds_max_m": [
+    -24.0,
+    18.0,
+    208.86
+   ],
+   "materials": [
+    "M_Facade",
+    "ROOF_membrane"
+   ]
+  },
+  {
+   "fbx": "parapets/SM_City_Parapet_xm01_ym02.fbx",
+   "mesh": "SM_City_Parapet_xm01_ym02",
+   "kind": "parapets",
+   "collision": "RJ_Parapet",
+   "nanite": true,
+   "tris": 2910,
+   "verts": 2328,
+   "bounds_min_m": [
+    -417.2,
+    -811.58,
+    14.7
+   ],
+   "bounds_max_m": [
+    -24.0,
+    -382.0,
+    167.53
+   ],
+   "materials": [
+    "M_Facade",
+    "ROOF_membrane"
+   ]
+  },
+  {
+   "fbx": "parapets/SM_City_Parapet_xm01_ym03.fbx",
+   "mesh": "SM_City_Parapet_xm01_ym03",
+   "kind": "parapets",
+   "collision": "RJ_Parapet",
+   "nanite": true,
+   "tris": 4240,
+   "verts": 3392,
+   "bounds_min_m": [
+    -416.09,
+    -1176.0,
+    14.71
+   ],
+   "bounds_max_m": [
+    -24.0,
+    -782.0,
+    159.2
+   ],
+   "materials": [
+    "M_Facade",
+    "ROOF_membrane"
+   ]
+  },
+  {
+   "fbx": "parapets/SM_City_Parapet_xm01_ym04.fbx",
+   "mesh": "SM_City_Parapet_xm01_ym04",
+   "kind": "parapets",
+   "collision": "RJ_Parapet",
+   "nanite": true,
+   "tris": 3300,
+   "verts": 2640,
+   "bounds_min_m": [
+    -410.92,
+    -1576.0,
+    14.09
+   ],
+   "bounds_max_m": [
+    -24.0,
+    -1202.0,
+    199.81
+   ],
+   "materials": [
+    "M_Facade",
+    "ROOF_membrane"
+   ]
+  },
+  {
+   "fbx": "parapets/SM_City_Parapet_xm01_ym05.fbx",
+   "mesh": "SM_City_Parapet_xm01_ym05",
+   "kind": "parapets",
+   "collision": "RJ_Parapet",
+   "nanite": true,
+   "tris": 3450,
+   "verts": 2760,
+   "bounds_min_m": [
+    -405.58,
+    -1976.0,
+    16.04
+   ],
+   "bounds_max_m": [
+    -24.0,
+    -1602.0,
+    213.95
+   ],
+   "materials": [
+    "M_Facade",
+    "ROOF_membrane"
+   ]
+  },
+  {
+   "fbx": "parapets/SM_City_Parapet_xm01_ym06.fbx",
+   "mesh": "SM_City_Parapet_xm01_ym06",
+   "kind": "parapets",
+   "collision": "RJ_Parapet",
+   "nanite": true,
+   "tris": 3310,
+   "verts": 2648,
+   "bounds_min_m": [
+    -406.7,
+    -2376.0,
+    12.16
+   ],
+   "bounds_max_m": [
+    -24.0,
+    -2002.0,
+    223.36
+   ],
+   "materials": [
+    "M_Facade",
+    "ROOF_membrane"
+   ]
+  },
+  {
+   "fbx": "parapets/SM_City_Parapet_xm01_yp00.fbx",
+   "mesh": "SM_City_Parapet_xm01_yp00",
+   "kind": "parapets",
+   "collision": "RJ_Parapet",
+   "nanite": true,
+   "tris": 3450,
+   "verts": 2760,
+   "bounds_min_m": [
+    -404.12,
+    -12.25,
+    17.26
+   ],
+   "bounds_max_m": [
+    -24.0,
+    418.0,
+    166.71
+   ],
+   "materials": [
+    "M_Facade",
+    "ROOF_membrane"
+   ]
+  },
+  {
+   "fbx": "parapets/SM_City_Parapet_xm01_yp01.fbx",
+   "mesh": "SM_City_Parapet_xm01_yp01",
+   "kind": "parapets",
+   "collision": "RJ_Parapet",
+   "nanite": true,
+   "tris": 3410,
+   "verts": 2728,
+   "bounds_min_m": [
+    -408.38,
+    387.25,
+    11.71
+   ],
+   "bounds_max_m": [
+    -24.0,
+    818.0,
+    230.91
+   ],
+   "materials": [
+    "M_Facade",
+    "ROOF_membrane"
+   ]
+  },
+  {
+   "fbx": "parapets/SM_City_Parapet_xm01_yp02.fbx",
+   "mesh": "SM_City_Parapet_xm01_yp02",
+   "kind": "parapets",
+   "collision": "RJ_Parapet",
+   "nanite": true,
+   "tris": 3290,
+   "verts": 2632,
+   "bounds_min_m": [
+    -408.4,
+    790.5,
+    13.3
+   ],
+   "bounds_max_m": [
+    -24.0,
+    1218.0,
+    230.91
+   ],
+   "materials": [
+    "M_Facade",
+    "ROOF_membrane"
+   ]
+  },
+  {
+   "fbx": "parapets/SM_City_Parapet_xm01_yp03.fbx",
+   "mesh": "SM_City_Parapet_xm01_yp03",
+   "kind": "parapets",
+   "collision": "RJ_Parapet",
+   "nanite": true,
+   "tris": 3050,
+   "verts": 2440,
+   "bounds_min_m": [
+    -408.95,
+    1190.96,
+    13.99
+   ],
+   "bounds_max_m": [
+    -24.0,
+    1618.0,
+    224.85
+   ],
+   "materials": [
+    "M_Facade",
+    "ROOF_membrane"
+   ]
+  },
+  {
+   "fbx": "parapets/SM_City_Parapet_xm01_yp04.fbx",
+   "mesh": "SM_City_Parapet_xm01_yp04",
+   "kind": "parapets",
+   "collision": "RJ_Parapet",
+   "nanite": true,
+   "tris": 3370,
+   "verts": 2696,
+   "bounds_min_m": [
+    -419.47,
+    1582.78,
+    13.99
+   ],
+   "bounds_max_m": [
+    -24.0,
+    2018.0,
+    212.05
+   ],
+   "materials": [
+    "M_Facade",
+    "ROOF_membrane"
+   ]
+  },
+  {
+   "fbx": "parapets/SM_City_Parapet_xm01_yp05.fbx",
+   "mesh": "SM_City_Parapet_xm01_yp05",
+   "kind": "parapets",
+   "collision": "RJ_Parapet",
+   "nanite": true,
+   "tris": 2620,
+   "verts": 2096,
+   "bounds_min_m": [
+    -402.28,
+    1983.53,
+    16.17
+   ],
+   "bounds_max_m": [
+    -24.0,
+    2338.0,
+    211.55
+   ],
+   "materials": [
+    "M_Facade",
+    "ROOF_membrane"
+   ]
+  },
+  {
+   "fbx": "parapets/SM_City_Parapet_xm02_ym01.fbx",
+   "mesh": "SM_City_Parapet_xm02_ym01",
+   "kind": "parapets",
+   "collision": "RJ_Parapet",
+   "nanite": true,
+   "tris": 2970,
+   "verts": 2376,
+   "bounds_min_m": [
+    -756.0,
+    -416.41,
+    12.73
+   ],
+   "bounds_max_m": [
+    -384.87,
+    18.0,
+    159.59
+   ],
+   "materials": [
+    "M_Facade",
+    "ROOF_membrane"
+   ]
+  },
+  {
+   "fbx": "parapets/SM_City_Parapet_xm02_ym02.fbx",
+   "mesh": "SM_City_Parapet_xm02_ym02",
+   "kind": "parapets",
+   "collision": "RJ_Parapet",
+   "nanite": true,
+   "tris": 3090,
+   "verts": 2472,
+   "bounds_min_m": [
+    -756.0,
+    -813.43,
+    12.73
+   ],
+   "bounds_max_m": [
+    -388.9,
+    -382.0,
+    208.43
+   ],
+   "materials": [
+    "M_Facade",
+    "ROOF_membrane"
+   ]
+  },
+  {
+   "fbx": "parapets/SM_City_Parapet_xm02_ym03.fbx",
+   "mesh": "SM_City_Parapet_xm02_ym03",
+   "kind": "parapets",
+   "collision": "RJ_Parapet",
+   "nanite": true,
+   "tris": 4410,
+   "verts": 3528,
+   "bounds_min_m": [
+    -756.0,
+    -1176.0,
+    17.22
+   ],
+   "bounds_max_m": [
+    -400.01,
+    -782.0,
+    214.92
+   ],
+   "materials": [
+    "M_Facade",
+    "ROOF_membrane"
+   ]
+  },
+  {
+   "fbx": "parapets/SM_City_Parapet_xm02_ym04.fbx",
+   "mesh": "SM_City_Parapet_xm02_ym04",
+   "kind": "parapets",
+   "collision": "RJ_Parapet",
+   "nanite": true,
+   "tris": 3340,
+   "verts": 2672,
+   "bounds_min_m": [
+    -756.0,
+    -1576.0,
+    13.81
+   ],
+   "bounds_max_m": [
+    -393.99,
+    -1202.0,
+    212.12
+   ],
+   "materials": [
+    "M_Facade",
+    "ROOF_membrane"
+   ]
+  },
+  {
+   "fbx": "parapets/SM_City_Parapet_xm02_ym05.fbx",
+   "mesh": "SM_City_Parapet_xm02_ym05",
+   "kind": "parapets",
+   "collision": "RJ_Parapet",
+   "nanite": true,
+   "tris": 3350,
+   "verts": 2680,
+   "bounds_min_m": [
+    -756.0,
+    -1976.0,
+    13.02
+   ],
+   "bounds_max_m": [
+    -387.2,
+    -1602.0,
+    219.24
+   ],
+   "materials": [
+    "M_Facade",
+    "ROOF_membrane"
+   ]
+  },
+  {
+   "fbx": "parapets/SM_City_Parapet_xm02_ym06.fbx",
+   "mesh": "SM_City_Parapet_xm02_ym06",
+   "kind": "parapets",
+   "collision": "RJ_Parapet",
+   "nanite": true,
+   "tris": 2850,
+   "verts": 2280,
+   "bounds_min_m": [
+    -756.0,
+    -2376.0,
+    16.5
+   ],
+   "bounds_max_m": [
+    -386.04,
+    -2002.0,
+    212.14
+   ],
+   "materials": [
+    "M_Facade",
+    "ROOF_membrane"
+   ]
+  },
+  {
+   "fbx": "parapets/SM_City_Parapet_xm02_yp00.fbx",
+   "mesh": "SM_City_Parapet_xm02_yp00",
+   "kind": "parapets",
+   "collision": "RJ_Parapet",
+   "nanite": true,
+   "tris": 3400,
+   "verts": 2720,
+   "bounds_min_m": [
+    -756.0,
+    -17.32,
+    19.33
+   ],
+   "bounds_max_m": [
+    -384.86,
+    418.0,
+    186.16
+   ],
+   "materials": [
+    "M_Facade",
+    "ROOF_membrane"
+   ]
+  },
+  {
+   "fbx": "parapets/SM_City_Parapet_xm02_yp01.fbx",
+   "mesh": "SM_City_Parapet_xm02_yp01",
+   "kind": "parapets",
+   "collision": "RJ_Parapet",
+   "nanite": true,
+   "tris": 3260,
+   "verts": 2608,
+   "bounds_min_m": [
+    -756.0,
+    389.11,
+    13.36
+   ],
+   "bounds_max_m": [
+    -384.86,
+    818.0,
+    187.92
+   ],
+   "materials": [
+    "M_Facade",
+    "ROOF_membrane"
+   ]
+  },
+  {
+   "fbx": "parapets/SM_City_Parapet_xm02_yp02.fbx",
+   "mesh": "SM_City_Parapet_xm02_yp02",
+   "kind": "parapets",
+   "collision": "RJ_Parapet",
+   "nanite": true,
+   "tris": 2950,
+   "verts": 2360,
+   "bounds_min_m": [
+    -756.0,
+    785.04,
+    13.36
+   ],
+   "bounds_max_m": [
+    -388.74,
+    1218.0,
+    184.93
+   ],
+   "materials": [
+    "M_Facade",
+    "ROOF_membrane"
+   ]
+  },
+  {
+   "fbx": "parapets/SM_City_Parapet_xm02_yp03.fbx",
+   "mesh": "SM_City_Parapet_xm02_yp03",
+   "kind": "parapets",
+   "collision": "RJ_Parapet",
+   "nanite": true,
+   "tris": 3010,
+   "verts": 2408,
+   "bounds_min_m": [
+    -756.0,
+    1195.77,
+    13.84
+   ],
+   "bounds_max_m": [
+    -391.43,
+    1618.0,
+    191.52
+   ],
+   "materials": [
+    "M_Facade",
+    "ROOF_membrane"
+   ]
+  },
+  {
+   "fbx": "parapets/SM_City_Parapet_xm02_yp04.fbx",
+   "mesh": "SM_City_Parapet_xm02_yp04",
+   "kind": "parapets",
+   "collision": "RJ_Parapet",
+   "nanite": true,
+   "tris": 3390,
+   "verts": 2712,
+   "bounds_min_m": [
+    -756.0,
+    1583.1,
+    14.05
+   ],
+   "bounds_max_m": [
+    -391.43,
+    2018.0,
+    209.75
+   ],
+   "materials": [
+    "M_Facade",
+    "ROOF_membrane"
+   ]
+  },
+  {
+   "fbx": "parapets/SM_City_Parapet_xm02_yp05.fbx",
+   "mesh": "SM_City_Parapet_xm02_yp05",
+   "kind": "parapets",
+   "collision": "RJ_Parapet",
+   "nanite": true,
+   "tris": 2630,
+   "verts": 2104,
+   "bounds_min_m": [
+    -756.0,
+    2010.22,
+    14.97
+   ],
+   "bounds_max_m": [
+    -394.18,
+    2338.0,
+    209.75
+   ],
+   "materials": [
+    "M_Facade",
+    "ROOF_membrane"
+   ]
+  },
+  {
+   "fbx": "parapets/SM_City_Parapet_xp00_ym01.fbx",
+   "mesh": "SM_City_Parapet_xp00_ym01",
+   "kind": "parapets",
+   "collision": "RJ_Parapet",
+   "nanite": true,
+   "tris": 3070,
+   "verts": 2456,
+   "bounds_min_m": [
+    24.0,
+    -410.56,
+    16.99
+   ],
+   "bounds_max_m": [
+    411.46,
+    18.0,
+    217.7
+   ],
+   "materials": [
+    "M_Facade",
+    "ROOF_membrane"
+   ]
+  },
+  {
+   "fbx": "parapets/SM_City_Parapet_xp00_ym02.fbx",
+   "mesh": "SM_City_Parapet_xp00_ym02",
+   "kind": "parapets",
+   "collision": "RJ_Parapet",
+   "nanite": true,
+   "tris": 2820,
+   "verts": 2256,
+   "bounds_min_m": [
+    24.0,
+    -817.67,
+    14.49
+   ],
+   "bounds_max_m": [
+    412.91,
+    -382.0,
+    160.4
+   ],
+   "materials": [
+    "M_Facade",
+    "ROOF_membrane"
+   ]
+  },
+  {
+   "fbx": "parapets/SM_City_Parapet_xp00_ym03.fbx",
+   "mesh": "SM_City_Parapet_xp00_ym03",
+   "kind": "parapets",
+   "collision": "RJ_Parapet",
+   "nanite": true,
+   "tris": 4800,
+   "verts": 3840,
+   "bounds_min_m": [
+    24.0,
+    -1176.0,
+    13.84
+   ],
+   "bounds_max_m": [
+    406.23,
+    -782.0,
+    170.01
+   ],
+   "materials": [
+    "M_Facade",
+    "ROOF_membrane"
+   ]
+  },
+  {
+   "fbx": "parapets/SM_City_Parapet_xp00_ym04.fbx",
+   "mesh": "SM_City_Parapet_xp00_ym04",
+   "kind": "parapets",
+   "collision": "RJ_Parapet",
+   "nanite": true,
+   "tris": 3440,
+   "verts": 2752,
+   "bounds_min_m": [
+    24.0,
+    -1576.0,
+    12.94
+   ],
+   "bounds_max_m": [
+    413.9,
+    -1202.0,
+    160.49
+   ],
+   "materials": [
+    "M_Facade",
+    "ROOF_membrane"
+   ]
+  },
+  {
+   "fbx": "parapets/SM_City_Parapet_xp00_ym05.fbx",
+   "mesh": "SM_City_Parapet_xp00_ym05",
+   "kind": "parapets",
+   "collision": "RJ_Parapet",
+   "nanite": true,
+   "tris": 2840,
+   "verts": 2272,
+   "bounds_min_m": [
+    24.0,
+    -1976.0,
+    12.19
+   ],
+   "bounds_max_m": [
+    408.55,
+    -1602.0,
+    229.75
+   ],
+   "materials": [
+    "M_Facade",
+    "ROOF_membrane"
+   ]
+  },
+  {
+   "fbx": "parapets/SM_City_Parapet_xp00_ym06.fbx",
+   "mesh": "SM_City_Parapet_xp00_ym06",
+   "kind": "parapets",
+   "collision": "RJ_Parapet",
+   "nanite": true,
+   "tris": 3150,
+   "verts": 2520,
+   "bounds_min_m": [
+    24.0,
+    -2376.0,
+    12.94
+   ],
+   "bounds_max_m": [
+    417.46,
+    -2002.0,
+    219.89
+   ],
+   "materials": [
+    "M_Facade",
+    "ROOF_membrane"
+   ]
+  },
+  {
+   "fbx": "parapets/SM_City_Parapet_xp00_yp00.fbx",
+   "mesh": "SM_City_Parapet_xp00_yp00",
+   "kind": "parapets",
+   "collision": "RJ_Parapet",
+   "nanite": true,
+   "tris": 3270,
+   "verts": 2616,
+   "bounds_min_m": [
+    26.43,
+    -9.27,
+    12.46
+   ],
+   "bounds_max_m": [
+    413.08,
+    418.0,
+    210.78
+   ],
+   "materials": [
+    "M_Facade",
+    "ROOF_membrane"
+   ]
+  },
+  {
+   "fbx": "parapets/SM_City_Parapet_xp00_yp01.fbx",
+   "mesh": "SM_City_Parapet_xp00_yp01",
+   "kind": "parapets",
+   "collision": "RJ_Parapet",
+   "nanite": true,
+   "tris": 3340,
+   "verts": 2672,
+   "bounds_min_m": [
+    24.0,
+    389.39,
+    13.33
+   ],
+   "bounds_max_m": [
+    411.71,
+    818.0,
+    226.26
+   ],
+   "materials": [
+    "M_Facade",
+    "ROOF_membrane"
+   ]
+  },
+  {
+   "fbx": "parapets/SM_City_Parapet_xp00_yp02.fbx",
+   "mesh": "SM_City_Parapet_xp00_yp02",
+   "kind": "parapets",
+   "collision": "RJ_Parapet",
+   "nanite": true,
+   "tris": 3040,
+   "verts": 2432,
+   "bounds_min_m": [
+    24.0,
+    786.04,
+    14.38
+   ],
+   "bounds_max_m": [
+    417.91,
+    1218.0,
+    223.25
+   ],
+   "materials": [
+    "M_Facade",
+    "ROOF_membrane"
+   ]
+  },
+  {
+   "fbx": "parapets/SM_City_Parapet_xp00_yp03.fbx",
+   "mesh": "SM_City_Parapet_xp00_yp03",
+   "kind": "parapets",
+   "collision": "RJ_Parapet",
+   "nanite": true,
+   "tris": 2850,
+   "verts": 2280,
+   "bounds_min_m": [
+    26.14,
+    1185.54,
+    12.93
+   ],
+   "bounds_max_m": [
+    415.29,
+    1618.0,
+    198.91
+   ],
+   "materials": [
+    "M_Facade",
+    "ROOF_membrane"
+   ]
+  },
+  {
+   "fbx": "parapets/SM_City_Parapet_xp00_yp04.fbx",
+   "mesh": "SM_City_Parapet_xp00_yp04",
+   "kind": "parapets",
+   "collision": "RJ_Parapet",
+   "nanite": true,
+   "tris": 3330,
+   "verts": 2664,
+   "bounds_min_m": [
+    24.0,
+    1590.27,
+    15.7
+   ],
+   "bounds_max_m": [
+    408.53,
+    2018.0,
+    212.97
+   ],
+   "materials": [
+    "M_Facade",
+    "ROOF_membrane"
+   ]
+  },
+  {
+   "fbx": "parapets/SM_City_Parapet_xp00_yp05.fbx",
+   "mesh": "SM_City_Parapet_xp00_yp05",
+   "kind": "parapets",
+   "collision": "RJ_Parapet",
+   "nanite": true,
+   "tris": 2740,
+   "verts": 2192,
+   "bounds_min_m": [
+    24.0,
+    1983.45,
+    11.46
+   ],
+   "bounds_max_m": [
+    408.94,
+    2338.0,
+    225.98
+   ],
+   "materials": [
+    "M_Facade",
+    "ROOF_membrane"
+   ]
+  },
+  {
+   "fbx": "parapets/SM_City_Parapet_xp01_ym01.fbx",
+   "mesh": "SM_City_Parapet_xp01_ym01",
+   "kind": "parapets",
+   "collision": "RJ_Parapet",
+   "nanite": true,
+   "tris": 3350,
+   "verts": 2680,
+   "bounds_min_m": [
+    398.77,
+    -416.17,
+    13.36
+   ],
+   "bounds_max_m": [
+    756.0,
+    18.0,
+    179.59
+   ],
+   "materials": [
+    "M_Facade",
+    "ROOF_membrane"
+   ]
+  },
+  {
+   "fbx": "parapets/SM_City_Parapet_xp01_ym02.fbx",
+   "mesh": "SM_City_Parapet_xp01_ym02",
+   "kind": "parapets",
+   "collision": "RJ_Parapet",
+   "nanite": true,
+   "tris": 2940,
+   "verts": 2352,
+   "bounds_min_m": [
+    391.58,
+    -813.74,
+    14.79
+   ],
+   "bounds_max_m": [
+    756.0,
+    -382.0,
+    218.29
+   ],
+   "materials": [
+    "M_Facade",
+    "ROOF_membrane"
+   ]
+  },
+  {
+   "fbx": "parapets/SM_City_Parapet_xp01_ym03.fbx",
+   "mesh": "SM_City_Parapet_xp01_ym03",
+   "kind": "parapets",
+   "collision": "RJ_Parapet",
+   "nanite": true,
+   "tris": 4100,
+   "verts": 3280,
+   "bounds_min_m": [
+    392.9,
+    -1176.0,
+    13.53
+   ],
+   "bounds_max_m": [
+    756.0,
+    -782.0,
+    180.54
+   ],
+   "materials": [
+    "M_Facade",
+    "ROOF_membrane"
+   ]
+  },
+  {
+   "fbx": "parapets/SM_City_Parapet_xp01_ym04.fbx",
+   "mesh": "SM_City_Parapet_xp01_ym04",
+   "kind": "parapets",
+   "collision": "RJ_Parapet",
+   "nanite": true,
+   "tris": 3280,
+   "verts": 2624,
+   "bounds_min_m": [
+    398.5,
+    -1576.0,
+    11.96
+   ],
+   "bounds_max_m": [
+    756.0,
+    -1202.0,
+    206.16
+   ],
+   "materials": [
+    "M_Facade",
+    "ROOF_membrane"
+   ]
+  },
+  {
+   "fbx": "parapets/SM_City_Parapet_xp01_ym05.fbx",
+   "mesh": "SM_City_Parapet_xp01_ym05",
+   "kind": "parapets",
+   "collision": "RJ_Parapet",
+   "nanite": true,
+   "tris": 2640,
+   "verts": 2112,
+   "bounds_min_m": [
+    390.77,
+    -1976.0,
+    17.67
+   ],
+   "bounds_max_m": [
+    756.0,
+    -1602.0,
+    209.07
+   ],
+   "materials": [
+    "M_Facade",
+    "ROOF_membrane"
+   ]
+  },
+  {
+   "fbx": "parapets/SM_City_Parapet_xp01_ym06.fbx",
+   "mesh": "SM_City_Parapet_xp01_ym06",
+   "kind": "parapets",
+   "collision": "RJ_Parapet",
+   "nanite": true,
+   "tris": 3410,
+   "verts": 2728,
+   "bounds_min_m": [
+    391.53,
+    -2376.0,
+    14.17
+   ],
+   "bounds_max_m": [
+    756.0,
+    -2002.0,
+    220.17
+   ],
+   "materials": [
+    "M_Facade",
+    "ROOF_membrane"
+   ]
+  },
+  {
+   "fbx": "parapets/SM_City_Parapet_xp01_yp00.fbx",
+   "mesh": "SM_City_Parapet_xp01_yp00",
+   "kind": "parapets",
+   "collision": "RJ_Parapet",
+   "nanite": true,
+   "tris": 3170,
+   "verts": 2536,
+   "bounds_min_m": [
+    396.08,
+    -15.68,
+    16.26
+   ],
+   "bounds_max_m": [
+    756.0,
+    418.0,
+    226.73
+   ],
+   "materials": [
+    "M_Facade",
+    "ROOF_membrane"
+   ]
+  },
+  {
+   "fbx": "parapets/SM_City_Parapet_xp01_yp01.fbx",
+   "mesh": "SM_City_Parapet_xp01_yp01",
+   "kind": "parapets",
+   "collision": "RJ_Parapet",
+   "nanite": true,
+   "tris": 2910,
+   "verts": 2328,
+   "bounds_min_m": [
+    388.66,
+    386.46,
+    11.86
+   ],
+   "bounds_max_m": [
+    755.4,
+    818.0,
+    226.73
+   ],
+   "materials": [
+    "M_Facade",
+    "ROOF_membrane"
+   ]
+  },
+  {
+   "fbx": "parapets/SM_City_Parapet_xp01_yp02.fbx",
+   "mesh": "SM_City_Parapet_xp01_yp02",
+   "kind": "parapets",
+   "collision": "RJ_Parapet",
+   "nanite": true,
+   "tris": 3090,
+   "verts": 2472,
+   "bounds_min_m": [
+    397.73,
+    783.14,
+    13.84
+   ],
+   "bounds_max_m": [
+    756.0,
+    1218.0,
+    208.07
+   ],
+   "materials": [
+    "M_Facade",
+    "ROOF_membrane"
+   ]
+  },
+  {
+   "fbx": "parapets/SM_City_Parapet_xp01_yp03.fbx",
+   "mesh": "SM_City_Parapet_xp01_yp03",
+   "kind": "parapets",
+   "collision": "RJ_Parapet",
+   "nanite": true,
+   "tris": 2920,
+   "verts": 2336,
+   "bounds_min_m": [
+    385.16,
+    1211.67,
+    14.41
+   ],
+   "bounds_max_m": [
+    756.0,
+    1618.0,
+    193.66
+   ],
+   "materials": [
+    "M_Facade",
+    "ROOF_membrane"
+   ]
+  },
+  {
+   "fbx": "parapets/SM_City_Parapet_xp01_yp04.fbx",
+   "mesh": "SM_City_Parapet_xp01_yp04",
+   "kind": "parapets",
+   "collision": "RJ_Parapet",
+   "nanite": true,
+   "tris": 3220,
+   "verts": 2576,
+   "bounds_min_m": [
+    385.1,
+    1591.12,
+    14.06
+   ],
+   "bounds_max_m": [
+    756.0,
+    2018.0,
+    212.88
+   ],
+   "materials": [
+    "M_Facade",
+    "ROOF_membrane"
+   ]
+  },
+  {
+   "fbx": "parapets/SM_City_Parapet_xp01_yp05.fbx",
+   "mesh": "SM_City_Parapet_xp01_yp05",
+   "kind": "parapets",
+   "collision": "RJ_Parapet",
+   "nanite": true,
+   "tris": 3080,
+   "verts": 2464,
+   "bounds_min_m": [
+    387.89,
+    1983.37,
+    11.46
+   ],
+   "bounds_max_m": [
+    756.0,
+    2338.0,
+    197.01
+   ],
+   "materials": [
+    "M_Facade",
+    "ROOF_membrane"
+   ]
+  },
+  {
+   "fbx": "street/SM_City_Signs_xm01_ym01.fbx",
+   "mesh": "SM_City_Signs_xm01_ym01",
+   "kind": "street_props",
+   "collision": "RJ_Prop",
+   "nanite": true,
+   "tris": 332,
+   "verts": 268,
+   "bounds_min_m": [
+    -24.0,
+    -395.24,
+    3.45
+   ],
+   "bounds_max_m": [
+    -22.22,
+    2.69,
+    21.3
+   ],
+   "materials": [
+    "AWNING_black",
+    "AWNING_green",
+    "BILLBOARD_3",
+    "ROOF_dark_metal",
+    "SIGN_amber",
+    "SIGN_black",
+    "SIGN_blue",
+    "SIGN_green",
+    "SIGN_white"
+   ]
+  },
+  {
+   "fbx": "street/SM_City_Signs_xm01_ym02.fbx",
+   "mesh": "SM_City_Signs_xm01_ym02",
+   "kind": "street_props",
+   "collision": "RJ_Prop",
+   "nanite": true,
+   "tris": 262,
+   "verts": 212,
+   "bounds_min_m": [
+    -24.0,
+    -805.03,
+    3.45
+   ],
+   "bounds_max_m": [
+    -22.44,
+    -396.04,
+    38.3
+   ],
+   "materials": [
+    "AWNING_green",
+    "AWNING_red",
+    "BILLBOARD_1",
+    "ROOF_dark_metal",
+    "SIGN_amber",
+    "SIGN_black",
+    "SIGN_blue",
+    "SIGN_green",
+    "SIGN_red",
+    "SIGN_white"
+   ]
+  },
+  {
+   "fbx": "street/SM_City_Signs_xm01_ym03.fbx",
+   "mesh": "SM_City_Signs_xm01_ym03",
+   "kind": "street_props",
+   "collision": "RJ_Prop",
+   "nanite": true,
+   "tris": 40,
+   "verts": 32,
+   "bounds_min_m": [
+    -24.0,
+    -829.6,
+    3.45
+   ],
+   "bounds_max_m": [
+    -22.6,
+    -805.83,
+    9.5
+   ],
+   "materials": [
+    "AWNING_black",
+    "SIGN_amber",
+    "SIGN_green",
+    "SIGN_white"
+   ]
+  },
+  {
+   "fbx": "street/SM_City_Signs_xm01_yp00.fbx",
+   "mesh": "SM_City_Signs_xm01_yp00",
+   "kind": "street_props",
+   "collision": "RJ_Prop",
+   "nanite": true,
+   "tris": 312,
+   "verts": 252,
+   "bounds_min_m": [
+    -24.0,
+    3.49,
+    3.45
+   ],
+   "bounds_max_m": [
+    -22.33,
+    400.94,
+    21.3
+   ],
+   "materials": [
+    "AWNING_black",
+    "AWNING_green",
+    "AWNING_red",
+    "BILLBOARD_2",
+    "ROOF_dark_metal",
+    "SIGN_black",
+    "SIGN_blue",
+    "SIGN_green",
+    "SIGN_red",
+    "SIGN_white"
+   ]
+  },
+  {
+   "fbx": "street/SM_City_Signs_xm01_yp01.fbx",
+   "mesh": "SM_City_Signs_xm01_yp01",
+   "kind": "street_props",
+   "collision": "RJ_Prop",
+   "nanite": true,
+   "tris": 22,
+   "verts": 20,
+   "bounds_min_m": [
+    -24.0,
+    401.74,
+    4.7
+   ],
+   "bounds_max_m": [
+    -23.33,
+    756.3,
+    33.3
+   ],
+   "materials": [
+    "BILLBOARD_0",
+    "ROOF_dark_metal",
+    "SIGN_red"
+   ]
+  },
+  {
+   "fbx": "street/SM_City_Signs_xp00_ym01.fbx",
+   "mesh": "SM_City_Signs_xp00_ym01",
+   "kind": "street_props",
+   "collision": "RJ_Prop",
+   "nanite": true,
+   "tris": 334,
+   "verts": 272,
+   "bounds_min_m": [
+    22.29,
+    -404.5,
+    3.45
+   ],
+   "bounds_max_m": [
+    24.0,
+    6.42,
+    29.3
+   ],
+   "materials": [
+    "AWNING_black",
+    "AWNING_green",
+    "AWNING_red",
+    "BILLBOARD_0",
+    "BILLBOARD_2",
+    "ROOF_dark_metal",
+    "SIGN_amber",
+    "SIGN_black",
+    "SIGN_blue",
+    "SIGN_green",
+    "SIGN_red",
+    "SIGN_white"
+   ]
+  },
+  {
+   "fbx": "street/SM_City_Signs_xp00_ym02.fbx",
+   "mesh": "SM_City_Signs_xp00_ym02",
+   "kind": "street_props",
+   "collision": "RJ_Prop",
+   "nanite": true,
+   "tris": 382,
+   "verts": 308,
+   "bounds_min_m": [
+    22.35,
+    -795.85,
+    3.45
+   ],
+   "bounds_max_m": [
+    24.0,
+    -405.3,
+    32.3
+   ],
+   "materials": [
+    "AWNING_black",
+    "AWNING_green",
+    "AWNING_red",
+    "BILLBOARD_0",
+    "ROOF_dark_metal",
+    "SIGN_amber",
+    "SIGN_black",
+    "SIGN_blue",
+    "SIGN_green",
+    "SIGN_red",
+    "SIGN_white"
+   ]
+  },
+  {
+   "fbx": "street/SM_City_Signs_xp00_ym03.fbx",
+   "mesh": "SM_City_Signs_xp00_ym03",
+   "kind": "street_props",
+   "collision": "RJ_Prop",
+   "nanite": true,
+   "tris": 50,
+   "verts": 40,
+   "bounds_min_m": [
+    22.6,
+    -829.6,
+    3.45
+   ],
+   "bounds_max_m": [
+    24.0,
+    -796.65,
+    9.5
+   ],
+   "materials": [
+    "AWNING_black",
+    "SIGN_amber",
+    "SIGN_white"
+   ]
+  },
+  {
+   "fbx": "street/SM_City_Signs_xp00_yp00.fbx",
+   "mesh": "SM_City_Signs_xp00_yp00",
+   "kind": "street_props",
+   "collision": "RJ_Prop",
+   "nanite": true,
+   "tris": 362,
+   "verts": 292,
+   "bounds_min_m": [
+    22.23,
+    50.07,
+    3.45
+   ],
+   "bounds_max_m": [
+    24.0,
+    394.75,
+    35.3
+   ],
+   "materials": [
+    "AWNING_black",
+    "AWNING_green",
+    "AWNING_red",
+    "BILLBOARD_1",
+    "ROOF_dark_metal",
+    "SIGN_amber",
+    "SIGN_black",
+    "SIGN_blue",
+    "SIGN_green",
+    "SIGN_red",
+    "SIGN_white"
+   ]
+  },
+  {
+   "fbx": "street/SM_City_Signs_xp00_yp01.fbx",
+   "mesh": "SM_City_Signs_xp00_yp01",
+   "kind": "street_props",
+   "collision": "RJ_Prop",
+   "nanite": true,
+   "tris": 22,
+   "verts": 20,
+   "bounds_min_m": [
+    23.33,
+    395.55,
+    4.7
+   ],
+   "bounds_max_m": [
+    24.0,
+    507.3,
+    40.3
+   ],
+   "materials": [
+    "BILLBOARD_3",
+    "ROOF_dark_metal",
+    "SIGN_green"
+   ]
+  },
+  {
+   "fbx": "street/SM_City_Signs_xp00_yp02.fbx",
+   "mesh": "SM_City_Signs_xp00_yp02",
+   "kind": "street_props",
+   "collision": "RJ_Prop",
+   "nanite": true,
+   "tris": 12,
+   "verts": 12,
+   "bounds_min_m": [
+    23.33,
+    1092.7,
+    17.7
+   ],
+   "bounds_max_m": [
+    23.75,
+    1107.3,
+    38.3
+   ],
+   "materials": [
+    "BILLBOARD_1",
+    "ROOF_dark_metal"
+   ]
+  },
+  {
+   "fbx": "tower/SM_City_Tower.fbx",
+   "mesh": "SM_City_Tower",
+   "kind": "tower",
+   "collision": "RJ_World",
+   "nanite": true,
+   "tris": 4146,
+   "verts": 3265,
+   "bounds_min_m": [
+    -33.0,
+    -1029.0,
+    0.0
+   ],
+   "bounds_max_m": [
+    33.0,
+    -937.0,
+    285.0
+   ],
+   "materials": [
+    "M_Facade",
+    "ROOF_dark_metal",
+    "ROOF_hvac_metal",
+    "ROOF_tank_wood",
+    "TOWER_fin_metal",
+    "TOWER_parapet",
+    "TOWER_roof_membrane"
+   ]
+  },
+  {
+   "fbx": "tower/SM_City_TowerBeacons.fbx",
+   "mesh": "SM_City_TowerBeacons",
+   "kind": "tower_lights",
+   "collision": "None",
+   "nanite": true,
+   "tris": 50,
+   "verts": 36,
+   "bounds_min_m": [
+    17.7,
+    -1016.29,
+    241.18
+   ],
+   "bounds_max_m": [
+    31.55,
+    -938.45,
+    285.6
+   ],
+   "materials": [
+    "TOWER_beacon"
+   ]
+  },
+  {
+   "fbx": "parapets/SM_City_TowerParapet.fbx",
+   "mesh": "SM_City_TowerParapet",
+   "kind": "parapets",
+   "collision": "RJ_Parapet",
+   "nanite": true,
+   "tris": 80,
+   "verts": 64,
+   "bounds_min_m": [
+    -32.05,
+    -1028.05,
+    240.0
+   ],
+   "bounds_max_m": [
+    32.05,
+    -937.95,
+    241.18
+   ],
+   "materials": [
+    "TOWER_fin_metal",
+    "TOWER_parapet"
+   ]
+  },
+  {
+   "fbx": "protos/car_bus.fbx",
+   "mesh": "car_bus",
+   "kind": "proto",
+   "family": "car",
+   "collision": "RJ_Prop",
+   "nanite": true,
+   "cull_m": 1500,
+   "tris": 112992,
+   "verts": 56498,
+   "materials": [
+    "CAR_bus_paint",
+    "CAR_glass",
+    "CAR_trim_black"
+   ],
+   "local_bounds_min_m": [
+    -6.0,
+    -1.275,
+    0.382
+   ],
+   "local_bounds_max_m": [
+    6.0,
+    1.275,
+    3.1
+   ],
+   "vertex_color": "R = brand (face attribute), G = 0"
+  },
+  {
+   "fbx": "protos/car_bus_parts.fbx",
+   "mesh": "car_bus_parts",
+   "kind": "proto",
+   "family": "car",
+   "collision": "None",
+   "nanite": true,
+   "cull_m": 1500,
+   "tris": 2900,
+   "verts": 2088,
+   "materials": [
+    "CAR_headlight",
+    "CAR_rim",
+    "CAR_taillight",
+    "CAR_trim_black",
+    "CAR_tyre"
+   ],
+   "local_bounds_min_m": [
+    -6.003,
+    -1.215,
+    0.0
+   ],
+   "local_bounds_max_m": [
+    6.003,
+    1.215,
+    1.3
+   ],
+   "vertex_color": "R = brand (face attribute), G = 0"
+  },
+  {
+   "fbx": "protos/car_sedan.fbx",
+   "mesh": "car_sedan",
+   "kind": "proto",
+   "family": "car",
+   "collision": "RJ_Prop",
+   "nanite": true,
+   "cull_m": 1500,
+   "tris": 47520,
+   "verts": 23762,
+   "materials": [
+    "CAR_glass",
+    "CAR_paint",
+    "CAR_trim_black"
+   ],
+   "local_bounds_min_m": [
+    -2.4,
+    -0.92,
+    0.302
+   ],
+   "local_bounds_max_m": [
+    2.4,
+    0.92,
+    1.437
+   ],
+   "vertex_color": "R = brand (face attribute), G = 0"
+  },
+  {
+   "fbx": "protos/car_sedan_parts.fbx",
+   "mesh": "car_sedan_parts",
+   "kind": "proto",
+   "family": "car",
+   "collision": "None",
+   "nanite": true,
+   "cull_m": 1500,
+   "tris": 2972,
+   "verts": 2136,
+   "materials": [
+    "CAR_headlight",
+    "CAR_paint",
+    "CAR_plate",
+    "CAR_rim",
+    "CAR_taillight",
+    "CAR_trim_black",
+    "CAR_tyre"
+   ],
+   "local_bounds_min_m": [
+    -2.424,
+    -1.02,
+    0.0
+   ],
+   "local_bounds_max_m": [
+    2.422,
+    1.02,
+    1.1
+   ],
+   "vertex_color": "R = brand (face attribute), G = 0"
+  },
+  {
+   "fbx": "protos/car_suv.fbx",
+   "mesh": "car_suv",
+   "kind": "proto",
+   "family": "car",
+   "collision": "RJ_Prop",
+   "nanite": true,
+   "cull_m": 1500,
+   "tris": 46816,
+   "verts": 23410,
+   "materials": [
+    "CAR_glass",
+    "CAR_paint",
+    "CAR_trim_black"
+   ],
+   "local_bounds_min_m": [
+    -2.375,
+    -0.975,
+    0.422
+   ],
+   "local_bounds_max_m": [
+    2.375,
+    0.975,
+    1.759
+   ],
+   "vertex_color": "R = brand (face attribute), G = 0"
+  },
+  {
+   "fbx": "protos/car_suv_parts.fbx",
+   "mesh": "car_suv_parts",
+   "kind": "proto",
+   "family": "car",
+   "collision": "None",
+   "nanite": true,
+   "cull_m": 1500,
+   "tris": 2972,
+   "verts": 2136,
+   "materials": [
+    "CAR_headlight",
+    "CAR_paint",
+    "CAR_plate",
+    "CAR_rim",
+    "CAR_taillight",
+    "CAR_trim_black",
+    "CAR_tyre"
+   ],
+   "local_bounds_min_m": [
+    -2.399,
+    -1.075,
+    0.0
+   ],
+   "local_bounds_max_m": [
+    2.399,
+    1.075,
+    1.24
+   ],
+   "vertex_color": "R = brand (face attribute), G = 0"
+  },
+  {
+   "fbx": "protos/car_taxi.fbx",
+   "mesh": "car_taxi",
+   "kind": "proto",
+   "family": "car",
+   "collision": "RJ_Prop",
+   "nanite": true,
+   "cull_m": 1500,
+   "tris": 47520,
+   "verts": 23762,
+   "materials": [
+    "CAR_glass",
+    "CAR_taxi_yellow",
+    "CAR_trim_black"
+   ],
+   "local_bounds_min_m": [
+    -2.425,
+    -0.92,
+    0.302
+   ],
+   "local_bounds_max_m": [
+    2.425,
+    0.92,
+    1.479
+   ],
+   "vertex_color": "R = brand (face attribute), G = 0"
+  },
+  {
+   "fbx": "protos/car_taxi_parts.fbx",
+   "mesh": "car_taxi_parts",
+   "kind": "proto",
+   "family": "car",
+   "collision": "None",
+   "nanite": true,
+   "cull_m": 1500,
+   "tris": 2982,
+   "verts": 2144,
+   "materials": [
+    "CAR_headlight",
+    "CAR_plate",
+    "CAR_rim",
+    "CAR_taillight",
+    "CAR_taxi_sign",
+    "CAR_taxi_yellow",
+    "CAR_trim_black",
+    "CAR_tyre"
+   ],
+   "local_bounds_min_m": [
+    -2.45,
+    -1.02,
+    0.0
+   ],
+   "local_bounds_max_m": [
+    2.448,
+    1.02,
+    1.72
+   ],
+   "vertex_color": "R = brand (face attribute), G = 0"
+  },
+  {
+   "fbx": "protos/car_van.fbx",
+   "mesh": "car_van",
+   "kind": "proto",
+   "family": "car",
+   "collision": "RJ_Prop",
+   "nanite": true,
+   "cull_m": 1500,
+   "tris": 55968,
+   "verts": 27986,
+   "materials": [
+    "CAR_glass",
+    "CAR_paint",
+    "CAR_trim_black"
+   ],
+   "local_bounds_min_m": [
+    -2.75,
+    -1.0,
+    0.422
+   ],
+   "local_bounds_max_m": [
+    2.75,
+    1.0,
+    2.45
+   ],
+   "vertex_color": "R = brand (face attribute), G = 0"
+  },
+  {
+   "fbx": "protos/car_van_parts.fbx",
+   "mesh": "car_van_parts",
+   "kind": "proto",
+   "family": "car",
+   "collision": "None",
+   "nanite": true,
+   "cull_m": 1500,
+   "tris": 2972,
+   "verts": 2136,
+   "materials": [
+    "CAR_headlight",
+    "CAR_paint",
+    "CAR_plate",
+    "CAR_rim",
+    "CAR_taillight",
+    "CAR_trim_black",
+    "CAR_tyre"
+   ],
+   "local_bounds_min_m": [
+    -2.775,
+    -1.1,
+    0.0
+   ],
+   "local_bounds_max_m": [
+    2.775,
+    1.1,
+    1.35
+   ],
+   "vertex_color": "R = brand (face attribute), G = 0"
+  },
+  {
+   "fbx": "protos/fu_00_hydrant.fbx",
+   "mesh": "fu_00_hydrant",
+   "kind": "proto",
+   "family": "furniture",
+   "collision": "RJ_Prop",
+   "nanite": true,
+   "cull_m": 500,
+   "tris": 206,
+   "verts": 145,
+   "materials": [
+    "FURN_hydrant",
+    "FURN_steel"
+   ],
+   "local_bounds_min_m": [
+    -0.16,
+    -0.21,
+    0.0
+   ],
+   "local_bounds_max_m": [
+    0.2,
+    0.21,
+    0.74
+   ],
+   "vertex_color": "R = brand (face attribute), G = 0"
+  },
+  {
+   "fbx": "protos/fu_01_bin.fbx",
+   "mesh": "fu_01_bin",
+   "kind": "proto",
+   "family": "furniture",
+   "collision": "RJ_Prop",
+   "nanite": true,
+   "cull_m": 500,
+   "tris": 92,
+   "verts": 64,
+   "materials": [
+    "FURN_bin",
+    "FURN_iron"
+   ],
+   "local_bounds_min_m": [
+    -0.345,
+    -0.345,
+    0.0
+   ],
+   "local_bounds_max_m": [
+    0.345,
+    0.345,
+    0.92
+   ],
+   "vertex_color": "R = brand (face attribute), G = 0"
+  },
+  {
+   "fbx": "protos/fu_02_bench.fbx",
+   "mesh": "fu_02_bench",
+   "kind": "proto",
+   "family": "furniture",
+   "collision": "RJ_Prop",
+   "nanite": true,
+   "cull_m": 500,
+   "tris": 110,
+   "verts": 88,
+   "materials": [
+    "FURN_iron",
+    "FURN_wood"
+   ],
+   "local_bounds_min_m": [
+    -0.32,
+    -0.9,
+    0.0
+   ],
+   "local_bounds_max_m": [
+    0.25,
+    0.9,
+    0.95
+   ],
+   "vertex_color": "R = brand (face attribute), G = 0"
+  },
+  {
+   "fbx": "protos/fu_03_news.fbx",
+   "mesh": "fu_03_news",
+   "kind": "proto",
+   "family": "furniture",
+   "collision": "RJ_Prop",
+   "nanite": true,
+   "cull_m": 500,
+   "tris": 60,
+   "verts": 48,
+   "materials": [
+    "FURN_news_blue",
+    "FURN_news_red",
+    "FURN_news_yellow",
+    "FURN_shelter_glass"
+   ],
+   "local_bounds_min_m": [
+    -0.2,
+    -0.72,
+    0.0
+   ],
+   "local_bounds_max_m": [
+    0.21,
+    0.72,
+    0.95
+   ],
+   "vertex_color": "R = brand (face attribute), G = 0"
+  },
+  {
+   "fbx": "protos/fu_04_bollards.fbx",
+   "mesh": "fu_04_bollards",
+   "kind": "proto",
+   "family": "furniture",
+   "collision": "RJ_Prop",
+   "nanite": true,
+   "cull_m": 500,
+   "tris": 376,
+   "verts": 260,
+   "materials": [
+    "FURN_iron",
+    "FURN_steel"
+   ],
+   "local_bounds_min_m": [
+    -0.12,
+    -2.22,
+    0.0
+   ],
+   "local_bounds_max_m": [
+    0.12,
+    2.22,
+    1.0
+   ],
+   "vertex_color": "R = brand (face attribute), G = 0"
+  },
+  {
+   "fbx": "protos/fu_05_shelter.fbx",
+   "mesh": "fu_05_shelter",
+   "kind": "proto",
+   "family": "furniture",
+   "collision": "RJ_Prop",
+   "nanite": true,
+   "cull_m": 500,
+   "tris": 80,
+   "verts": 64,
+   "materials": [
+    "FURN_ad_panel",
+    "FURN_shelter_glass",
+    "FURN_steel"
+   ],
+   "local_bounds_min_m": [
+    -0.85,
+    -2.2,
+    0.0
+   ],
+   "local_bounds_max_m": [
+    0.85,
+    2.2,
+    2.67
+   ],
+   "vertex_color": "R = brand (face attribute), G = 0"
+  },
+  {
+   "fbx": "protos/rp_00_ac_small.fbx",
+   "mesh": "rp_00_ac_small",
+   "kind": "proto",
+   "family": "roof_prop",
+   "collision": "RJ_Prop",
+   "nanite": true,
+   "cull_m": 1200,
+   "tris": 78,
+   "verts": 56,
+   "materials": [
+    "ROOF_dark_metal",
+    "ROOF_hvac_grime",
+    "ROOF_steel"
+   ],
+   "local_bounds_min_m": [
+    -0.6,
+    -0.45,
+    0.0
+   ],
+   "local_bounds_max_m": [
+    0.6,
+    0.45,
+    0.88
+   ],
+   "vertex_color": "R = brand (face attribute), G = 0"
+  },
+  {
+   "fbx": "protos/rp_01_ac_med.fbx",
+   "mesh": "rp_01_ac_med",
+   "kind": "proto",
+   "family": "roof_prop",
+   "collision": "RJ_Prop",
+   "nanite": true,
+   "cull_m": 1200,
+   "tris": 216,
+   "verts": 152,
+   "materials": [
+    "ROOF_dark_metal",
+    "ROOF_hvac_grime",
+    "ROOF_steel"
+   ],
+   "local_bounds_min_m": [
+    -1.25,
+    -0.8,
+    0.0
+   ],
+   "local_bounds_max_m": [
+    1.25,
+    0.8,
+    1.44
+   ],
+   "vertex_color": "R = brand (face attribute), G = 0"
+  },
+  {
+   "fbx": "protos/rp_02_ac_large.fbx",
+   "mesh": "rp_02_ac_large",
+   "kind": "proto",
+   "family": "roof_prop",
+   "collision": "RJ_Prop",
+   "nanite": true,
+   "cull_m": 1200,
+   "tris": 296,
+   "verts": 216,
+   "materials": [
+    "ROOF_dark_metal",
+    "ROOF_hvac_grime",
+    "ROOF_steel"
+   ],
+   "local_bounds_min_m": [
+    -2.55,
+    -1.25,
+    0.0
+   ],
+   "local_bounds_max_m": [
+    2.55,
+    1.25,
+    2.3
+   ],
+   "vertex_color": "R = brand (face attribute), G = 0"
+  },
+  {
+   "fbx": "protos/rp_03_water_tower.fbx",
+   "mesh": "rp_03_water_tower",
+   "kind": "proto",
+   "family": "roof_prop",
+   "collision": "RJ_World",
+   "nanite": true,
+   "cull_m": 3000,
+   "tris": 822,
+   "verts": 577,
+   "materials": [
+    "ROOF_dark_metal",
+    "ROOF_steel",
+    "ROOF_tank_staves"
+   ],
+   "local_bounds_min_m": [
+    -2.38,
+    -2.38,
+    0.0
+   ],
+   "local_bounds_max_m": [
+    2.38,
+    2.38,
+    10.1
+   ],
+   "vertex_color": "R = brand (face attribute), G = 0"
+  },
+  {
+   "fbx": "protos/rp_04_bulkhead.fbx",
+   "mesh": "rp_04_bulkhead",
+   "kind": "proto",
+   "family": "roof_prop",
+   "collision": "RJ_World",
+   "nanite": true,
+   "cull_m": 3000,
+   "tris": 40,
+   "verts": 32,
+   "materials": [
+    "ROOF_bulkhead_brick",
+    "ROOF_dark_metal",
+    "ROOF_steel"
+   ],
+   "local_bounds_min_m": [
+    -1.9,
+    -2.3,
+    0.0
+   ],
+   "local_bounds_max_m": [
+    1.9,
+    2.3,
+    3.15
+   ],
+   "vertex_color": "R = brand (face attribute), G = 0"
+  },
+  {
+   "fbx": "protos/rp_05_vents.fbx",
+   "mesh": "rp_05_vents",
+   "kind": "proto",
+   "family": "roof_prop",
+   "collision": "RJ_Prop",
+   "nanite": true,
+   "cull_m": 1200,
+   "tris": 280,
+   "verts": 196,
+   "materials": [
+    "ROOF_dark_metal",
+    "ROOF_steel"
+   ],
+   "local_bounds_min_m": [
+    -0.728,
+    -0.752,
+    0.0
+   ],
+   "local_bounds_max_m": [
+    0.79,
+    0.69,
+    1.73
+   ],
+   "vertex_color": "R = brand (face attribute), G = 0"
+  },
+  {
+   "fbx": "protos/rp_06_solar.fbx",
+   "mesh": "rp_06_solar",
+   "kind": "proto",
+   "family": "roof_prop",
+   "collision": "RJ_Prop",
+   "nanite": true,
+   "cull_m": 1200,
+   "tris": 154,
+   "verts": 152,
+   "materials": [
+    "ROOF_solar_glass",
+    "ROOF_steel"
+   ],
+   "local_bounds_min_m": [
+    -3.2,
+    -2.2,
+    0.0
+   ],
+   "local_bounds_max_m": [
+    3.2,
+    2.2,
+    0.65
+   ],
+   "vertex_color": "R = brand (face attribute), G = 0"
+  },
+  {
+   "fbx": "protos/rp_07_antenna.fbx",
+   "mesh": "rp_07_antenna",
+   "kind": "proto",
+   "family": "roof_prop",
+   "collision": "RJ_Prop",
+   "nanite": true,
+   "cull_m": 1200,
+   "tris": 110,
+   "verts": 81,
+   "materials": [
+    "ROOF_dark_metal",
+    "ROOF_hvac_grime",
+    "ROOF_steel"
+   ],
+   "local_bounds_min_m": [
+    -0.9,
+    -0.6,
+    0.0
+   ],
+   "local_bounds_max_m": [
+    0.9,
+    0.6,
+    7.5
+   ],
+   "vertex_color": "R = brand (face attribute), G = 0"
+  },
+  {
+   "fbx": "protos/rp_08_skylight.fbx",
+   "mesh": "rp_08_skylight",
+   "kind": "proto",
+   "family": "roof_prop",
+   "collision": "RJ_Prop",
+   "nanite": true,
+   "cull_m": 1200,
+   "tris": 14,
+   "verts": 14,
+   "materials": [
+    "ROOF_solar_glass",
+    "ROOF_steel"
+   ],
+   "local_bounds_min_m": [
+    -1.6,
+    -1.1,
+    0.0
+   ],
+   "local_bounds_max_m": [
+    1.6,
+    1.1,
+    0.95
+   ],
+   "vertex_color": "R = brand (face attribute), G = 0"
+  },
+  {
+   "fbx": "protos/rp_09_mushroom.fbx",
+   "mesh": "rp_09_mushroom",
+   "kind": "proto",
+   "family": "roof_prop",
+   "collision": "RJ_Prop",
+   "nanite": true,
+   "cull_m": 1200,
+   "tris": 94,
+   "verts": 65,
+   "materials": [
+    "ROOF_hvac_grime"
+   ],
+   "local_bounds_min_m": [
+    -0.55,
+    -0.55,
+    0.0
+   ],
+   "local_bounds_max_m": [
+    0.55,
+    0.55,
+    1.0
+   ],
+   "vertex_color": "R = brand (face attribute), G = 0"
+  },
+  {
+   "fbx": "protos/streetlight.fbx",
+   "mesh": "streetlight",
+   "kind": "proto",
+   "family": "lamp",
+   "collision": "RJ_Prop",
+   "nanite": true,
+   "cull_m": 1500,
+   "tris": 50,
+   "verts": 36,
+   "materials": [
+    "PROP_lamp_glass",
+    "PROP_pole_paint"
+   ],
+   "local_bounds_min_m": [
+    -0.12,
+    -0.25,
+    0.0
+   ],
+   "local_bounds_max_m": [
+    3.1,
+    0.25,
+    9.0
+   ],
+   "vertex_color": "R = brand (face attribute), G = 0"
+  },
+  {
+   "fbx": "protos/trafficlight.fbx",
+   "mesh": "trafficlight",
+   "kind": "proto",
+   "family": "signal",
+   "collision": "RJ_Prop",
+   "nanite": true,
+   "cull_m": 1500,
+   "tris": 136,
+   "verts": 96,
+   "materials": [
+    "PROP_pole_paint",
+    "PROP_signal_green"
+   ],
+   "local_bounds_min_m": [
+    -0.18,
+    -0.2,
+    0.0
+   ],
+   "local_bounds_max_m": [
+    9.0,
+    0.315,
+    6.8
+   ],
+   "vertex_color": "R = brand (face attribute), G = 0"
+  },
+  {
+   "fbx": "protos/tree_0_leaves.fbx",
+   "mesh": "tree_0_leaves",
+   "kind": "proto",
+   "family": "tree",
+   "collision": "RJ_Prop",
+   "nanite": true,
+   "cull_m": 3000,
+   "tris": 72800,
+   "verts": 91000,
+   "materials": [
+    "TREE_leaves"
+   ],
+   "local_bounds_min_m": [
+    -5.883,
+    -6.702,
+    1.943
+   ],
+   "local_bounds_max_m": [
+    6.093,
+    4.89,
+    8.929
+   ],
+   "vertex_color": "R = leafrand (face attribute), G = 0"
+  },
+  {
+   "fbx": "protos/tree_0_pit.fbx",
+   "mesh": "tree_0_pit",
+   "kind": "proto",
+   "family": "tree",
+   "collision": "None",
+   "nanite": true,
+   "cull_m": 600,
+   "tris": 130,
+   "verts": 104,
+   "materials": [
+    "TREE_guard_iron",
+    "TREE_pit_soil"
+   ],
+   "local_bounds_min_m": [
+    -0.8,
+    -0.8,
+    0.0
+   ],
+   "local_bounds_max_m": [
+    0.8,
+    0.8,
+    0.42
+   ],
+   "vertex_color": "R = brand (face attribute), G = 0"
+  },
+  {
+   "fbx": "protos/tree_0_wood.fbx",
+   "mesh": "tree_0_wood",
+   "kind": "proto",
+   "family": "tree",
+   "collision": "RJ_Prop",
+   "nanite": true,
+   "cull_m": 3000,
+   "tris": 2300,
+   "verts": 1508,
+   "materials": [
+    "TREE_bark"
+   ],
+   "local_bounds_min_m": [
+    -4.921,
+    -5.619,
+    -0.034
+   ],
+   "local_bounds_max_m": [
+    5.092,
+    3.869,
+    8.181
+   ],
+   "vertex_color": "R = brand (face attribute), G = 0"
+  },
+  {
+   "fbx": "protos/tree_1_leaves.fbx",
+   "mesh": "tree_1_leaves",
+   "kind": "proto",
+   "family": "tree",
+   "collision": "RJ_Prop",
+   "nanite": true,
+   "cull_m": 3000,
+   "tris": 70720,
+   "verts": 88400,
+   "materials": [
+    "TREE_leaves"
+   ],
+   "local_bounds_min_m": [
+    -5.922,
+    -5.71,
+    -1.215
+   ],
+   "local_bounds_max_m": [
+    5.138,
+    6.817,
+    9.624
+   ],
+   "vertex_color": "R = leafrand (face attribute), G = 0"
+  },
+  {
+   "fbx": "protos/tree_1_pit.fbx",
+   "mesh": "tree_1_pit",
+   "kind": "proto",
+   "family": "tree",
+   "collision": "None",
+   "nanite": true,
+   "cull_m": 600,
+   "tris": 130,
+   "verts": 104,
+   "materials": [
+    "TREE_guard_iron",
+    "TREE_pit_soil"
+   ],
+   "local_bounds_min_m": [
+    -0.8,
+    -0.8,
+    0.0
+   ],
+   "local_bounds_max_m": [
+    0.8,
+    0.8,
+    0.42
+   ],
+   "vertex_color": "R = brand (face attribute), G = 0"
+  },
+  {
+   "fbx": "protos/tree_1_wood.fbx",
+   "mesh": "tree_1_wood",
+   "kind": "proto",
+   "family": "tree",
+   "collision": "RJ_Prop",
+   "nanite": true,
+   "cull_m": 3000,
+   "tris": 1856,
+   "verts": 1216,
+   "materials": [
+    "TREE_bark"
+   ],
+   "local_bounds_min_m": [
+    -4.805,
+    -4.504,
+    -0.344
+   ],
+   "local_bounds_max_m": [
+    4.029,
+    5.697,
+    8.801
+   ],
+   "vertex_color": "R = brand (face attribute), G = 0"
+  },
+  {
+   "fbx": "protos/tree_2_leaves.fbx",
+   "mesh": "tree_2_leaves",
+   "kind": "proto",
+   "family": "tree",
+   "collision": "RJ_Prop",
+   "nanite": true,
+   "cull_m": 3000,
+   "tris": 48000,
+   "verts": 60000,
+   "materials": [
+    "TREE_leaves"
+   ],
+   "local_bounds_min_m": [
+    -2.937,
+    -3.558,
+    2.267
+   ],
+   "local_bounds_max_m": [
+    3.219,
+    4.452,
+    7.799
+   ],
+   "vertex_color": "R = leafrand (face attribute), G = 0"
+  },
+  {
+   "fbx": "protos/tree_2_pit.fbx",
+   "mesh": "tree_2_pit",
+   "kind": "proto",
+   "family": "tree",
+   "collision": "None",
+   "nanite": true,
+   "cull_m": 600,
+   "tris": 130,
+   "verts": 104,
+   "materials": [
+    "TREE_guard_iron",
+    "TREE_pit_soil"
+   ],
+   "local_bounds_min_m": [
+    -0.8,
+    -0.8,
+    0.0
+   ],
+   "local_bounds_max_m": [
+    0.8,
+    0.8,
+    0.42
+   ],
+   "vertex_color": "R = brand (face attribute), G = 0"
+  },
+  {
+   "fbx": "protos/tree_2_wood.fbx",
+   "mesh": "tree_2_wood",
+   "kind": "proto",
+   "family": "tree",
+   "collision": "RJ_Prop",
+   "nanite": true,
+   "cull_m": 3000,
+   "tris": 1664,
+   "verts": 1080,
+   "materials": [
+    "TREE_bark"
+   ],
+   "local_bounds_min_m": [
+    -2.032,
+    -2.557,
+    -0.026
+   ],
+   "local_bounds_max_m": [
+    2.194,
+    3.511,
+    6.94
+   ],
+   "vertex_color": "R = brand (face attribute), G = 0"
+  },
+  {
+   "fbx": "protos/tree_3_leaves.fbx",
+   "mesh": "tree_3_leaves",
+   "kind": "proto",
+   "family": "tree",
+   "collision": "RJ_Prop",
+   "nanite": true,
+   "cull_m": 3000,
+   "tris": 71760,
+   "verts": 89700,
+   "materials": [
+    "TREE_leaves"
+   ],
+   "local_bounds_min_m": [
+    -4.908,
+    -5.385,
+    1.923
+   ],
+   "local_bounds_max_m": [
+    4.16,
+    3.929,
+    8.113
+   ],
+   "vertex_color": "R = leafrand (face attribute), G = 0"
+  },
+  {
+   "fbx": "protos/tree_3_pit.fbx",
+   "mesh": "tree_3_pit",
+   "kind": "proto",
+   "family": "tree",
+   "collision": "None",
+   "nanite": true,
+   "cull_m": 600,
+   "tris": 130,
+   "verts": 104,
+   "materials": [
+    "TREE_guard_iron",
+    "TREE_pit_soil"
+   ],
+   "local_bounds_min_m": [
+    -0.8,
+    -0.8,
+    0.0
+   ],
+   "local_bounds_max_m": [
+    0.8,
+    0.8,
+    0.42
+   ],
+   "vertex_color": "R = brand (face attribute), G = 0"
+  },
+  {
+   "fbx": "protos/tree_3_wood.fbx",
+   "mesh": "tree_3_wood",
+   "kind": "proto",
+   "family": "tree",
+   "collision": "RJ_Prop",
+   "nanite": true,
+   "cull_m": 3000,
+   "tris": 2456,
+   "verts": 1608,
+   "materials": [
+    "TREE_bark"
+   ],
+   "local_bounds_min_m": [
+    -3.686,
+    -4.622,
+    -0.033
+   ],
+   "local_bounds_max_m": [
+    3.247,
+    2.888,
+    7.247
+   ],
+   "vertex_color": "R = brand (face attribute), G = 0"
+  }
+ ]
+}

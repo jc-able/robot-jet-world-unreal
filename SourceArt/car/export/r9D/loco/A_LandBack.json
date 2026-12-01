@@ -1,0 +1,203 @@
+{
+ "clip": "A_LandBack",
+ "char": "car",
+ "fps": 120,
+ "duration": 0.69167,
+ "frames_film": null,
+ "keys": 84,
+ "carrier_speed": 0.0,
+ "loop": false,
+ "push_foot": null,
+ "takeoff_time": null,
+ "switch_t": null,
+ "phases": [
+  {
+   "t0": 0.0,
+   "t1": 0.69167,
+   "kind": "ground"
+  }
+ ],
+ "boundaries": [
+  {
+   "t": 0.0,
+   "kind": "touchdown",
+   "centroid_above_root_cm": [
+    77.36,
+    77.36
+   ],
+   "note": "continuous: the same root plane and body height on both sides (as the jet's) (jet: [125.2, 125.2])"
+  }
+ ],
+ "end_body": null,
+ "stages": {
+  "43": [
+   [
+    0.0,
+    0.69167
+   ]
+  ],
+  "34": [],
+  "32": []
+ },
+ "events": [
+  {
+   "t": 0.0,
+   "name": "touchdown"
+  },
+  {
+   "t": 0.0,
+   "name": "back_hit"
+  },
+  {
+   "t": 0.23056,
+   "name": "back_contact"
+  },
+  {
+   "t": 0.69167,
+   "name": "lie"
+  }
+ ],
+ "morph": {},
+ "centroid": [
+  [
+   0.0,
+   -0.42,
+   -8.28,
+   77.36
+  ],
+  [
+   0.04167,
+   -0.66,
+   -9.66,
+   91.6
+  ],
+  [
+   0.08333,
+   -0.49,
+   -6.54,
+   101.57
+  ],
+  [
+   0.125,
+   -0.13,
+   -4.71,
+   93.93
+  ],
+  [
+   0.16667,
+   0.17,
+   -7.25,
+   83.57
+  ],
+  [
+   0.20833,
+   0.66,
+   -8.76,
+   72.0
+  ],
+  [
+   0.25,
+   1.02,
+   -9.6,
+   65.31
+  ],
+  [
+   0.29167,
+   1.02,
+   -9.81,
+   66.2
+  ],
+  [
+   0.33333,
+   0.92,
+   -9.97,
+   64.61
+  ],
+  [
+   0.375,
+   0.79,
+   -10.21,
+   64.07
+  ],
+  [
+   0.41667,
+   0.58,
+   -10.1,
+   64.1
+  ],
+  [
+   0.45833,
+   0.46,
+   -8.8,
+   64.21
+  ],
+  [
+   0.5,
+   0.51,
+   -8.8,
+   64.2
+  ],
+  [
+   0.54167,
+   0.52,
+   -8.79,
+   64.2
+  ],
+  [
+   0.58333,
+   0.52,
+   -8.79,
+   64.2
+  ],
+  [
+   0.625,
+   0.52,
+   -8.79,
+   64.2
+  ],
+  [
+   0.66667,
+   0.52,
+   -8.79,
+   64.2
+  ],
+  [
+   0.69167,
+   0.52,
+   -8.79,
+   64.21
+  ]
+ ],
+ "centroid_space": "cm relative to root, UE component space (Blender x, -y, z): +Y = forward (read as is: DA_Car.bSidecarYIsUE = true)",
+ "foot_flat": {
+  "L": [],
+  "R": []
+ },
+ "foot_contact": {
+  "L": [],
+  "R": []
+ },
+ "ground_cm": 0.0,
+ "fixes": [],
+ "derived_from": "jet A_LandBack (SourceArt/character/loco/A_LandBack.fbx) via p12_retarget/retarget_groups.py (r8B), s_r 0.59177, k' 0.76852",
+ "supine": true,
+ "notes": "car robot A_LandBack (P12 group-level retarget of the jet's A_LandBack, lambo_p12 / lambo_moves; s_r 0.59177, time x k' 0.76852) on the r9D skeleton (export_loco_car.py). root is keyed identity (in place); move the actor at carrier_speed (play rate = v / carrier_speed on ground). Only stage 43 (the robot) is visible.",
+ "export": {
+  "tag": "r9D",
+  "tool": "Tools/blender/car/export/export_loco_car.py",
+  "source": "~/RobotJetWorld/SourceArt/car/p12_retarget/r8B/clips/A_LandBack.json",
+  "source_kind": "p12",
+  "source_sha256": "bae2b7818195143aadda4ead41fb1dd3f70b1122beef5c165bfd5698b5bbdadb",
+  "keys": 84,
+  "bones": 351,
+  "body_bone": "RIG_WORLD = the chain origin",
+  "nonrigid": 3.5762786865234375e-07,
+  "loc_offsets": [
+   "SHOULDER_L",
+   "SHOULDER_R",
+   "UPPERARM_L",
+   "UPPERARM_R"
+  ],
+  "pods_off": null
+ }
+}

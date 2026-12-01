@@ -1,0 +1,119 @@
+{
+ "units": "UE metres / degrees; loc_m = feet (ground) or body (air); actor_loc_m = PlayerStart location (capsule centre = feet + 4.05 m on the ground)",
+ "placed_by": "Tools/ue/content/build_world_extras.py (PlayerStart, player_start_tag = tag; Roof by build_world.py)",
+ "made_by": "Tools/world/test_starts.py",
+ "starts": [
+  {
+   "tag": "Roof",
+   "loc_m": [
+    0.0,
+    -1000.0,
+    240.0
+   ],
+   "actor_loc_m": [
+    0.0,
+    -1000.0,
+    244.05
+   ],
+   "yaw_deg": 90.0,
+   "ground": true,
+   "why": "terrain.json spawn (the launch tower roof), placed by build_world.py"
+  },
+  {
+   "tag": "Street",
+   "loc_m": [
+    7.8,
+    -913.0,
+    0.0
+   ],
+   "actor_loc_m": [
+    7.8,
+    -913.0,
+    4.05
+   ],
+   "yaw_deg": 90.0,
+   "ground": true,
+   "why": "hero avenue lane X 7.8: 324 m free of cars/props ahead (Y -925..-601), facing +Y along it"
+  },
+  {
+   "tag": "Forest",
+   "loc_m": [
+    5233.75,
+    -3952.75,
+    166.94
+   ],
+   "actor_loc_m": [
+    5233.75,
+    -3952.75,
+    170.99
+   ],
+   "yaw_deg": 0.0,
+   "ground": true,
+   "why": "forest (hills), slope 8.4 deg, open woodland: 164 trees within 120 m, 4951 within 500 m, nearest 19 m, 80 m lane ahead free of trunks"
+  },
+  {
+   "tag": "Mountain",
+   "loc_m": [
+    -4496.0,
+    -1638.35,
+    759.77
+   ],
+   "actor_loc_m": [
+    -4496.0,
+    -1638.35,
+    763.82
+   ],
+   "yaw_deg": 96.4,
+   "ground": true,
+   "why": "west range, z 760 m, slope 13.5 deg, 360 m north of the canyon centreline, facing its nearest point"
+  },
+  {
+   "tag": "Canyon",
+   "loc_m": [
+    -3000.0,
+    -901.01,
+    97.21
+   ],
+   "actor_loc_m": [
+    -3000.0,
+    -901.01,
+    97.21
+   ],
+   "yaw_deg": 158.6,
+   "ground": false,
+   "why": "canyon mouth, floor 27.2 m, 70 m above it, facing west along it"
+  },
+  {
+   "tag": "Coast",
+   "loc_m": [
+    3600.0,
+    4684.46,
+    0.88
+   ],
+   "actor_loc_m": [
+    3600.0,
+    4684.46,
+    4.93
+   ],
+   "yaw_deg": -39.3,
+   "ground": true,
+   "why": "east beach, 2.4 m above the water, facing east along the shore"
+  },
+  {
+   "tag": "Vista",
+   "loc_m": [
+    2600.0,
+    2400.0,
+    900.0
+   ],
+   "actor_loc_m": [
+    2600.0,
+    2400.0,
+    900.0
+   ],
+   "yaw_deg": -110.0,
+   "ground": false,
+   "why": "extra: 900 m over the east plain facing north-north-west (horizon ring, ridge, lake, west range)"
+  }
+ ]
+}

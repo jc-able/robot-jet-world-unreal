@@ -1,0 +1,255 @@
+{
+ "clip": "A_PunchJab_L",
+ "fps": 120,
+ "duration": 0.95,
+ "frames_film": null,
+ "keys": 115,
+ "carrier_speed": 0.0,
+ "loop": false,
+ "push_foot": null,
+ "takeoff_time": null,
+ "switch_t": null,
+ "phases": [
+  {
+   "t0": 0.0,
+   "t1": 0.95,
+   "kind": "ground"
+  }
+ ],
+ "boundaries": [],
+ "end_body": null,
+ "stages": {
+  "43": [
+   [
+    0.0,
+    0.95
+   ]
+  ],
+  "41": [],
+  "42": [],
+  "34": [],
+  "32": []
+ },
+ "events": [
+  {
+   "t": 0.0,
+   "name": "windup",
+   "side": "L"
+  },
+  {
+   "t": 0.1217,
+   "name": "whoosh",
+   "side": "L"
+  },
+  {
+   "t": 0.2417,
+   "name": "hit",
+   "side": "L"
+  },
+  {
+   "t": 0.3,
+   "name": "footstep",
+   "side": "L"
+  },
+  {
+   "t": 0.5917,
+   "name": "recover",
+   "side": "L"
+  },
+  {
+   "t": 0.725,
+   "name": "footstep",
+   "side": "R"
+  }
+ ],
+ "morph": {
+  "NoseBend": [
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.95,
+    0.0
+   ]
+  ]
+ },
+ "centroid": [
+  [
+   0.0,
+   -24.57,
+   -113.74,
+   423.94
+  ],
+  [
+   0.04167,
+   -23.88,
+   -99.75,
+   427.47
+  ],
+  [
+   0.08333,
+   -18.99,
+   -78.28,
+   426.48
+  ],
+  [
+   0.125,
+   -13.68,
+   -55.84,
+   422.31
+  ],
+  [
+   0.16667,
+   -8.13,
+   -33.97,
+   416.01
+  ],
+  [
+   0.20833,
+   1.5,
+   -13.58,
+   417.0
+  ],
+  [
+   0.25,
+   6.05,
+   2.41,
+   418.39
+  ],
+  [
+   0.29167,
+   7.91,
+   14.86,
+   408.99
+  ],
+  [
+   0.33333,
+   9.78,
+   25.35,
+   406.02
+  ],
+  [
+   0.375,
+   10.59,
+   33.97,
+   404.86
+  ],
+  [
+   0.41667,
+   10.82,
+   39.54,
+   404.24
+  ],
+  [
+   0.45833,
+   10.94,
+   42.59,
+   404.44
+  ],
+  [
+   0.5,
+   10.9,
+   43.81,
+   404.81
+  ],
+  [
+   0.54167,
+   10.54,
+   43.48,
+   405.14
+  ],
+  [
+   0.58333,
+   9.73,
+   41.7,
+   405.05
+  ],
+  [
+   0.625,
+   8.37,
+   38.19,
+   404.3
+  ],
+  [
+   0.66667,
+   6.57,
+   32.66,
+   404.61
+  ],
+  [
+   0.70833,
+   6.26,
+   29.53,
+   399.66
+  ],
+  [
+   0.75,
+   3.63,
+   20.61,
+   405.34
+  ],
+  [
+   0.79167,
+   -3.45,
+   7.27,
+   410.05
+  ],
+  [
+   0.83333,
+   -6.19,
+   -4.02,
+   418.29
+  ],
+  [
+   0.875,
+   -9.13,
+   -16.39,
+   430.2
+  ],
+  [
+   0.91667,
+   -12.6,
+   -30.99,
+   437.21
+  ]
+ ],
+ "centroid_space": "cm relative to root, UE component space (Blender x, -y, z): +Y = forward (the leader mesh has yaw -90, so actor +X)",
+ "foot_flat": {
+  "L": [
+   [
+    0.3,
+    0.73333
+   ]
+  ],
+  "R": [
+   [
+    0.725,
+    0.81667
+   ]
+  ]
+ },
+ "foot_contact": {
+  "L": [
+   [
+    0.3,
+    0.73333
+   ]
+  ],
+  "R": [
+   [
+    0.725,
+    0.81667
+   ]
+  ]
+ },
+ "foot_contact_note": "foot_flat = sole flat on the ground (lock the foot); foot_contact = heel strike -> toe-off (includes the heel rocker and the heel rise, where the foot pivots about its heel / toe)",
+ "ground_cm": 0.0,
+ "fixes": [],
+ "derived_from": "Tripo preset:biped:box_01 (v1.0 rig 3493ffda, task e4e85f10) native 0.38-1.10 s, x1.32 slower",
+ "notes": "A_PunchJab_L (P44 J5): full body from Tripo preset:biped:box_01 (native 0.38-1.10 s, played x1.32 slower = SPEC v3 5.5's x1.6 speed-up of the x2.11 Froude slow-down): TORSO = 50 % of the preset Pelvis + Spine02, every group the preset's world rotation (our rest = the Tripo bind pose of the same mesh), the body carried by the preset's own pelvis track, ground clamp on the lower foot, foot plants locked flat by the film leg IK (foot_flat). Event 'hit' at 0.242 s = the HAND_L's farthest reach (3.13 m ahead of the TORSO pivot); 'whoosh' 0.12 s before, 'recover' 0.35 s after (combo window). Starts and ends in the preset's guard stance: crossfade from idle / run in, out to idle. In place (carrier 0): the game lunges. root is keyed identity (in place); move the actor at carrier_speed (play rate = v / carrier_speed on ground). Only stage 43 (the robot) is visible.",
+ "layer": "full",
+ "hit_limb": "HAND_L",
+ "hit_t": 0.2417,
+ "hit_reach_m": 3.128
+}

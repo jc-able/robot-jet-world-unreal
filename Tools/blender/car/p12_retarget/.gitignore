@@ -1,0 +1,3 @@
+# lambo_p12: logs and pid files of background runs (local only)
+_run/
+__pycache__/

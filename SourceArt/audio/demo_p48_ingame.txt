@@ -1,0 +1,15 @@
+demo_p48_ingame.m4a / .wav: 10 s of a REAL game run, every sound placed from the game's own cue triggers (crash round,
+p48_audio_int item 5). Run: L_World, bot first_minutes, -rjseed=7, rendered 1280x720 (Saved/RJTest/p48a_fm.csv + the new cue
+log p48a_fm_cues.csv), window t = 5-15 s. Built with Tools/capture/build_soundtrack_v11.py (v7 + the cue log: enemy cues at
+their distance, the trigger's random pitch, echo duck). Integrated -16.4 LUFS, peak -2.5 dBFS (AAC 192k). No voice, no music.
+
+0.0 - 1.7   the player on the tower roof, robot beds, an enemy robot 37 m away (its idle hum)
+1.7 - 2.3   the player's arm gun: 4 high-caliber shots at 6/s (pitch 1.004-1.014), each a bullet-on-metal hit on the
+            roof enemy 57 m away (-4.8 dB distance loss)
+2.3 - 3.3   the roof enemy fires back: 4 shots at 3/s (-3 dB enemy level, -5.1 dB at 37 m); each hits the player's armour:
+            bullet_hit_metal at the player (-3 dB) + the player's hit_taken
+3.3 - 5.5   the player runs in
+5.6 - 6.9   the punch combo (3 punch_hit), the enemy's punch lands on the player at 6.5
+6.9 - 10.0  enemy jets strafe the roof: their 30 mm rounds hit around the player (gun_impact, -6 to -11 dB) and on the player
+            (bullet_hit_metal at 0.6 x enemy -3 dB = -7.4 dB, pitch 0.948-1.041, never closer than 0.05 s per shooter) with
+            hit_taken; the jets themselves are > 400 m out (their gun loop and tails attenuated to silence, as ATT_RJ does)

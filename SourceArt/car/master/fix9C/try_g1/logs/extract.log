@@ -1,0 +1,15 @@
+memgate: granted 6 GB (budget was 34.1 GB, available 81.9, reserve 25.6)
+00:00.622  blend            | Read blend: "~/MiamiBlueTransformer/07_chain/car/fix9C/alt_g/plan_final/TransformerChain_car_lab_p3.blend"
+extract 0 / 817
+extract 100 / 817
+extract 200 / 817
+extract 300 / 817
+extract 400 / 817
+extract 500 / 817
+extract 600 / 817
+extract 700 / 817
+extract 800 / 817
+WROTE ~/RobotJetWorld/SourceArt/car/master/fix9C/try_g1/work/chain.npz samples 817 groups 23 parts 197 verts 58236
+Blender 5.2.2 LTS (hash d13f752e3b9c built 2026-09-15 01:49:19)
+
+Blender quit

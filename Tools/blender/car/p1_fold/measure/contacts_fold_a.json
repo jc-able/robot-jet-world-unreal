@@ -1,0 +1,272 @@
+{
+ "source": "02_reference/stride/drafts/fold_a_ground.mp4 (side panel; masks = chain_copy/blockout/chain/ref_masks.npz, split per frame at the widest gap)",
+ "method": "No floor in the clip (subject centred), so contact is read on the silhouette: per frame the bottom of the side mask in a 25 px column band at the front tyre (x 510->527 px) and at the rear tyre (x tracked from dark round blobs, measure/measure_contacts.py), plus the lowest silhouette point ahead of the rear tyre. FRONT contact = first frame where the front tyre bottom is the lowest point ahead of the rear wheel (the planted leg under the body lifts at f141: lowest-ahead 364 px at f140 -> 319 = front tyre at f141). REAR contact = first frame where the rear tyre bottom is level with the front tyre bottom within 1 px (f141 rear 3 px above, f142 2 px, f143 0-1 px, level from then on except f153-156 where the dangling foot sits in the rear band). Within 3 px the rear is level already at f141.",
+ "front_contact_frame_1based": 141,
+ "rear_contact_frame_1based": 143,
+ "front_t_s": 5.833333333333333,
+ "rear_t_s": 5.916666666666667,
+ "gap_video_frames": 2,
+ "gap_video_s": 0.08333333333333333,
+ "lab_rule": "lab L = frame_1based - 90 (robot key f101 = lab 11); shot n = (L - 11) / 6.9167 (configs/car.json timing)",
+ "front_contact_shot": 5.783132530120482,
+ "rear_contact_shot": 6.072289156626506,
+ "rear_minus_front_shot": 0.28915662650602414,
+ "alt_rear_read": {
+  "frame_1based": 157,
+  "shot": 8.096385542168674,
+  "note": "first frame from which nothing (trailing feet) hangs below the tyre line; the 2-wheel line itself is level from f143"
+ },
+ "px_per_m": 80.24943774279288,
+ "rows": [
+  {
+   "f": 136,
+   "t": 5.625,
+   "fx": 510,
+   "rx": 680,
+   "front_bot": 316,
+   "rear_bot": 380,
+   "sil_bot": 391,
+   "sil_bot_ahead": 391
+  },
+  {
+   "f": 137,
+   "t": 5.6667,
+   "fx": 510,
+   "rx": 680,
+   "front_bot": 315,
+   "rear_bot": 386,
+   "sil_bot": 391,
+   "sil_bot_ahead": 391
+  },
+  {
+   "f": 138,
+   "t": 5.7083,
+   "fx": 510,
+   "rx": 680,
+   "front_bot": 314,
+   "rear_bot": 390,
+   "sil_bot": 390,
+   "sil_bot_ahead": 390
+  },
+  {
+   "f": 139,
+   "t": 5.75,
+   "fx": 510,
+   "rx": 682,
+   "front_bot": 326,
+   "rear_bot": 331,
+   "sil_bot": 383,
+   "sil_bot_ahead": 383
+  },
+  {
+   "f": 140,
+   "t": 5.7917,
+   "fx": 511,
+   "rx": 693,
+   "front_bot": 325,
+   "rear_bot": 319,
+   "sil_bot": 369,
+   "sil_bot_ahead": 364
+  },
+  {
+   "f": 141,
+   "t": 5.8333,
+   "fx": 511,
+   "rx": 705,
+   "front_bot": 319,
+   "rear_bot": 316,
+   "sil_bot": 343,
+   "sil_bot_ahead": 319
+  },
+  {
+   "f": 142,
+   "t": 5.875,
+   "fx": 512,
+   "rx": 715,
+   "front_bot": 315,
+   "rear_bot": 313,
+   "sil_bot": 316,
+   "sil_bot_ahead": 315
+  },
+  {
+   "f": 143,
+   "t": 5.9167,
+   "fx": 512,
+   "rx": 720,
+   "front_bot": 309,
+   "rear_bot": 310,
+   "sil_bot": 314,
+   "sil_bot_ahead": 314
+  },
+  {
+   "f": 144,
+   "t": 5.9583,
+   "fx": 513,
+   "rx": 728,
+   "front_bot": 308,
+   "rear_bot": 308,
+   "sil_bot": 313,
+   "sil_bot_ahead": 313
+  },
+  {
+   "f": 145,
+   "t": 6.0,
+   "fx": 513,
+   "rx": 736,
+   "front_bot": 307,
+   "rear_bot": 307,
+   "sil_bot": 311,
+   "sil_bot_ahead": 311
+  },
+  {
+   "f": 146,
+   "t": 6.0417,
+   "fx": 514,
+   "rx": 740,
+   "front_bot": 306,
+   "rear_bot": 306,
+   "sil_bot": 310,
+   "sil_bot_ahead": 310
+  },
+  {
+   "f": 147,
+   "t": 6.0833,
+   "fx": 514,
+   "rx": 745,
+   "front_bot": 305,
+   "rear_bot": 305,
+   "sil_bot": 309,
+   "sil_bot_ahead": 309
+  },
+  {
+   "f": 148,
+   "t": 6.125,
+   "fx": 515,
+   "rx": 749,
+   "front_bot": 304,
+   "rear_bot": 304,
+   "sil_bot": 307,
+   "sil_bot_ahead": 307
+  },
+  {
+   "f": 149,
+   "t": 6.1667,
+   "fx": 515,
+   "rx": 752,
+   "front_bot": 303,
+   "rear_bot": 303,
+   "sil_bot": 307,
+   "sil_bot_ahead": 306
+  },
+  {
+   "f": 150,
+   "t": 6.2083,
+   "fx": 516,
+   "rx": 755,
+   "front_bot": 302,
+   "rear_bot": 302,
+   "sil_bot": 314,
+   "sil_bot_ahead": 307
+  },
+  {
+   "f": 151,
+   "t": 6.25,
+   "fx": 516,
+   "rx": 750,
+   "front_bot": 301,
+   "rear_bot": 301,
+   "sil_bot": 321,
+   "sil_bot_ahead": 307
+  },
+  {
+   "f": 152,
+   "t": 6.2917,
+   "fx": 516,
+   "rx": 751,
+   "front_bot": 300,
+   "rear_bot": 300,
+   "sil_bot": 327,
+   "sil_bot_ahead": 307
+  },
+  {
+   "f": 153,
+   "t": 6.3333,
+   "fx": 517,
+   "rx": 750,
+   "front_bot": 299,
+   "rear_bot": 299,
+   "sil_bot": 331,
+   "sil_bot_ahead": 317
+  },
+  {
+   "f": 154,
+   "t": 6.375,
+   "fx": 517,
+   "rx": 750,
+   "front_bot": 299,
+   "rear_bot": 299,
+   "sil_bot": 332,
+   "sil_bot_ahead": 332
+  },
+  {
+   "f": 155,
+   "t": 6.4167,
+   "fx": 518,
+   "rx": 750,
+   "front_bot": 298,
+   "rear_bot": 298,
+   "sil_bot": 332,
+   "sil_bot_ahead": 332
+  },
+  {
+   "f": 156,
+   "t": 6.4583,
+   "fx": 518,
+   "rx": 750,
+   "front_bot": 297,
+   "rear_bot": 324,
+   "sil_bot": 324,
+   "sil_bot_ahead": 324
+  },
+  {
+   "f": 157,
+   "t": 6.5,
+   "fx": 519,
+   "rx": 750,
+   "front_bot": 295,
+   "rear_bot": 295,
+   "sil_bot": 298,
+   "sil_bot_ahead": 298
+  },
+  {
+   "f": 158,
+   "t": 6.5417,
+   "fx": 519,
+   "rx": 750,
+   "front_bot": 295,
+   "rear_bot": 294,
+   "sil_bot": 297,
+   "sil_bot_ahead": 297
+  },
+  {
+   "f": 159,
+   "t": 6.5833,
+   "fx": 520,
+   "rx": 750,
+   "front_bot": 294,
+   "rear_bot": 293,
+   "sil_bot": 295,
+   "sil_bot_ahead": 295
+  },
+  {
+   "f": 160,
+   "t": 6.625,
+   "fx": 520,
+   "rx": 750,
+   "front_bot": 293,
+   "rear_bot": 293,
+   "sil_bot": 294,
+   "sil_bot_ahead": 294
+  }
+ ]
+}

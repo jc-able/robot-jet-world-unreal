@@ -1,0 +1,168 @@
+{
+ "space": "UE bone space of the named bone (Blender bone space with Y negated), cm; rotation = UE FRotator (pitch, yaw, roll) deg; socket +X = the firing direction",
+ "tag": "r8B",
+ "sockets": {
+  "CarGun_L": {
+   "bone": "HOOD",
+   "location_cm": [
+    65.1571,
+    22.1651,
+    66.2196
+   ],
+   "rotation_deg": {
+    "pitch": 51.3357,
+    "yaw": -90.0,
+    "roll": -180.0
+   },
+   "component_cm": [
+    64.7532,
+    242.1408,
+    44.6266
+   ],
+   "forward_ue_bone": [
+    0.0,
+    -0.624756,
+    0.78082
+   ],
+   "up_ue_bone": [
+    0.0,
+    -0.78082,
+    -0.624756
+   ],
+   "clip": "A_CarPose",
+   "key": 0,
+   "check": "A_CarPose: socket +X = component +Y (car forward), +Z = up, within 0.1 deg (clipcheck_ue_car)",
+   "placement": "front intakes by rule: x = +-x_frac x half the car width, z = z_frac x the car height, on the car's front surface (the nearest-forward vertex within window_cm), ahead_cm in front of it"
+  },
+  "CarGun_R": {
+   "bone": "HOOD",
+   "location_cm": [
+    -64.3493,
+    23.0705,
+    65.0881
+   ],
+   "rotation_deg": {
+    "pitch": 51.3357,
+    "yaw": -90.0,
+    "roll": -180.0
+   },
+   "component_cm": [
+    -64.7532,
+    240.6917,
+    44.6266
+   ],
+   "forward_ue_bone": [
+    0.0,
+    -0.624756,
+    0.78082
+   ],
+   "up_ue_bone": [
+    0.0,
+    -0.78082,
+    -0.624756
+   ],
+   "clip": "A_CarPose",
+   "key": 0,
+   "check": "A_CarPose: socket +X = component +Y (car forward), +Z = up, within 0.1 deg (clipcheck_ue_car)",
+   "placement": "front intakes by rule: x = +-x_frac x half the car width, z = z_frac x the car height, on the car's front surface (the nearest-forward vertex within window_cm), ahead_cm in front of it"
+  },
+  "Muzzle_R": {
+   "bone": "FOREARM_R",
+   "location_cm": [
+    -44.9959,
+    41.0657,
+    -116.7961
+   ],
+   "rotation_deg": {
+    "pitch": -69.945,
+    "yaw": 105.608,
+    "roll": 0.0
+   },
+   "firing_axis_ue_bone": [
+    -0.0923,
+    0.3303,
+    -0.9394
+   ],
+   "fist_end_cm_from_elbow": 112.14,
+   "scale_vs_jet": 0.61138,
+   "blaster_scale": 0.61138,
+   "notes": "v0 placement: the jet's Muzzle_R recipe (SourceArt/props/sockets.json) x H / 8 in the robot bind pose; re-check at A_ShootAim_R frame 0 once P12 retargets it (SPEC 2.9 blaster row)"
+  },
+  "WheelHub_FWHEEL_L": {
+   "bone": "FWHEEL_L",
+   "location_cm": [
+    -0.534,
+    -0.3821,
+    -0.792
+   ],
+   "rotation_deg": {
+    "pitch": 0.0,
+    "yaw": 0.0,
+    "roll": 0.0
+   },
+   "component_cm": [
+    86.7056,
+    134.4573,
+    36.7537
+   ],
+   "debug": true
+  },
+  "WheelHub_FWHEEL_R": {
+   "bone": "FWHEEL_R",
+   "location_cm": [
+    0.2732,
+    -1.0051,
+    -0.0425
+   ],
+   "rotation_deg": {
+    "pitch": 0.0,
+    "yaw": 0.0,
+    "roll": 0.0
+   },
+   "component_cm": [
+    -87.6103,
+    135.2895,
+    38.0307
+   ],
+   "debug": true
+  },
+  "WheelHub_RWHEEL_L": {
+   "bone": "RWHEEL_L",
+   "location_cm": [
+    -0.0396,
+    -0.0026,
+    -0.0362
+   ],
+   "rotation_deg": {
+    "pitch": 0.0,
+    "yaw": 0.0,
+    "roll": 0.0
+   },
+   "component_cm": [
+    86.2244,
+    -137.7091,
+    38.2676
+   ],
+   "debug": true
+  },
+  "WheelHub_RWHEEL_R": {
+   "bone": "RWHEEL_R",
+   "location_cm": [
+    -0.3993,
+    0.0319,
+    -0.1603
+   ],
+   "rotation_deg": {
+    "pitch": 0.0,
+    "yaw": 0.0,
+    "roll": 0.0
+   },
+   "component_cm": [
+    -87.448,
+    -137.8226,
+    37.5843
+   ],
+   "debug": true
+  }
+ }
+}

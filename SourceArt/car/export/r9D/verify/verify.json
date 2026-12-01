@@ -1,0 +1,1402 @@
+{
+ "config": "~/MiamiBlueTransformer/07_chain/export_tools/configs/car_r9D.json",
+ "tag": "r9D",
+ "clips": {
+  "A_FoldDrive_L": {
+   "bones": 351,
+   "keys": 121,
+   "action_frame_range": [
+    0.0,
+    120.0
+   ],
+   "frames_ok": true,
+   "frames": [
+    {
+     "key": 0,
+     "visible_master": [
+      "43"
+     ],
+     "visible_sidecar": [
+      "43"
+     ],
+     "vis_match": true,
+     "max_vertex_err_cm": 0.00042,
+     "visible_centroid_ue_cm": [
+      -11.96,
+      -3.65,
+      264.41
+     ]
+    },
+    {
+     "key": 24,
+     "visible_master": [
+      "43"
+     ],
+     "visible_sidecar": [
+      "43"
+     ],
+     "vis_match": true,
+     "max_vertex_err_cm": 0.00045,
+     "visible_centroid_ue_cm": [
+      7.61,
+      -0.49,
+      241.18
+     ]
+    },
+    {
+     "key": 48,
+     "visible_master": [
+      "43"
+     ],
+     "visible_sidecar": [
+      "43"
+     ],
+     "vis_match": true,
+     "max_vertex_err_cm": 0.00043,
+     "visible_centroid_ue_cm": [
+      5.04,
+      -5.03,
+      251.04
+     ]
+    },
+    {
+     "key": 72,
+     "visible_master": [
+      "43"
+     ],
+     "visible_sidecar": [
+      "43"
+     ],
+     "vis_match": true,
+     "max_vertex_err_cm": 0.00047,
+     "visible_centroid_ue_cm": [
+      4.86,
+      -5.03,
+      251.04
+     ]
+    },
+    {
+     "key": 96,
+     "visible_master": [
+      "34",
+      "43"
+     ],
+     "visible_sidecar": [
+      "34",
+      "43"
+     ],
+     "vis_match": true,
+     "max_vertex_err_cm": 0.00074,
+     "visible_centroid_ue_cm": [
+      1.86,
+      -6.68,
+      250.36
+     ]
+    },
+    {
+     "key": 120,
+     "visible_master": [
+      "32"
+     ],
+     "visible_sidecar": [
+      "32"
+     ],
+     "vis_match": true,
+     "max_vertex_err_cm": 0.00104,
+     "visible_centroid_ue_cm": [
+      0.0,
+      0.0,
+      244.55
+     ]
+    }
+   ],
+   "max_vertex_err_cm": 0.00104,
+   "vis_all_match": true,
+   "vis_mismatch_keys_all": 4,
+   "vis_mismatch_examples": [
+    95,
+    99,
+    105,
+    109
+   ],
+   "seconds": 0.6
+  },
+  "A_CarPose": {
+   "bones": 351,
+   "keys": 61,
+   "action_frame_range": [
+    0.0,
+    60.0
+   ],
+   "frames_ok": true,
+   "frames": [
+    {
+     "key": 0,
+     "visible_master": [
+      "32"
+     ],
+     "visible_sidecar": [
+      "32"
+     ],
+     "vis_match": true,
+     "max_vertex_err_cm": 0.0003,
+     "visible_centroid_ue_cm": [
+      -0.0,
+      -0.0,
+      58.38
+     ]
+    },
+    {
+     "key": 12,
+     "visible_master": [
+      "32"
+     ],
+     "visible_sidecar": [
+      "32"
+     ],
+     "vis_match": true,
+     "max_vertex_err_cm": 0.00026,
+     "visible_centroid_ue_cm": [
+      0.0,
+      -0.0,
+      58.38
+     ]
+    },
+    {
+     "key": 24,
+     "visible_master": [
+      "32"
+     ],
+     "visible_sidecar": [
+      "32"
+     ],
+     "vis_match": true,
+     "max_vertex_err_cm": 0.0003,
+     "visible_centroid_ue_cm": [
+      0.0,
+      -0.0,
+      58.38
+     ]
+    },
+    {
+     "key": 36,
+     "visible_master": [
+      "32"
+     ],
+     "visible_sidecar": [
+      "32"
+     ],
+     "vis_match": true,
+     "max_vertex_err_cm": 0.0003,
+     "visible_centroid_ue_cm": [
+      0.0,
+      -0.0,
+      58.38
+     ]
+    },
+    {
+     "key": 48,
+     "visible_master": [
+      "32"
+     ],
+     "visible_sidecar": [
+      "32"
+     ],
+     "vis_match": true,
+     "max_vertex_err_cm": 0.00038,
+     "visible_centroid_ue_cm": [
+      0.0,
+      -0.0,
+      58.38
+     ]
+    },
+    {
+     "key": 60,
+     "visible_master": [
+      "32"
+     ],
+     "visible_sidecar": [
+      "32"
+     ],
+     "vis_match": true,
+     "max_vertex_err_cm": 0.00034,
+     "visible_centroid_ue_cm": [
+      0.0,
+      -0.0,
+      58.38
+     ]
+    }
+   ],
+   "max_vertex_err_cm": 0.00038,
+   "vis_all_match": true,
+   "vis_mismatch_keys_all": 0,
+   "vis_mismatch_examples": [],
+   "seconds": 0.5
+  },
+  "A_FoldDrive_R": {
+   "bones": 351,
+   "keys": 121,
+   "action_frame_range": [
+    0.0,
+    120.0
+   ],
+   "frames_ok": true,
+   "frames": [
+    {
+     "key": 0,
+     "visible_master": [
+      "43"
+     ],
+     "visible_sidecar": [
+      "43"
+     ],
+     "vis_match": true,
+     "max_vertex_err_cm": 0.00055,
+     "visible_centroid_ue_cm": [
+      12.67,
+      -3.34,
+      263.98
+     ]
+    },
+    {
+     "key": 24,
+     "visible_master": [
+      "43"
+     ],
+     "visible_sidecar": [
+      "43"
+     ],
+     "vis_match": true,
+     "max_vertex_err_cm": 0.0009,
+     "visible_centroid_ue_cm": [
+      -7.27,
+      0.77,
+      241.0
+     ]
+    },
+    {
+     "key": 48,
+     "visible_master": [
+      "43"
+     ],
+     "visible_sidecar": [
+      "43"
+     ],
+     "vis_match": true,
+     "max_vertex_err_cm": 0.00097,
+     "visible_centroid_ue_cm": [
+      4.47,
+      -5.03,
+      251.04
+     ]
+    },
+    {
+     "key": 72,
+     "visible_master": [
+      "43"
+     ],
+     "visible_sidecar": [
+      "43"
+     ],
+     "vis_match": true,
+     "max_vertex_err_cm": 0.00078,
+     "visible_centroid_ue_cm": [
+      4.85,
+      -5.04,
+      251.04
+     ]
+    },
+    {
+     "key": 96,
+     "visible_master": [
+      "34",
+      "43"
+     ],
+     "visible_sidecar": [
+      "34",
+      "43"
+     ],
+     "vis_match": true,
+     "max_vertex_err_cm": 0.0035,
+     "visible_centroid_ue_cm": [
+      1.86,
+      -6.67,
+      250.35
+     ]
+    },
+    {
+     "key": 120,
+     "visible_master": [
+      "32"
+     ],
+     "visible_sidecar": [
+      "32"
+     ],
+     "vis_match": true,
+     "max_vertex_err_cm": 0.00116,
+     "visible_centroid_ue_cm": [
+      0.0,
+      -0.0,
+      244.55
+     ]
+    }
+   ],
+   "max_vertex_err_cm": 0.0035,
+   "vis_all_match": true,
+   "vis_mismatch_keys_all": 4,
+   "vis_mismatch_examples": [
+    95,
+    99,
+    105,
+    109
+   ],
+   "seconds": 0.6
+  },
+  "A_UnfoldRun_R": {
+   "bones": 351,
+   "keys": 326,
+   "action_frame_range": [
+    0.0,
+    325.0
+   ],
+   "frames_ok": true,
+   "frames": [
+    {
+     "key": 0,
+     "visible_master": [
+      "32"
+     ],
+     "visible_sidecar": [
+      "32"
+     ],
+     "vis_match": true,
+     "max_vertex_err_cm": 0.00069,
+     "visible_centroid_ue_cm": [
+      0.0,
+      -0.0,
+      58.38
+     ]
+    },
+    {
+     "key": 65,
+     "visible_master": [
+      "34"
+     ],
+     "visible_sidecar": [
+      "34"
+     ],
+     "vis_match": true,
+     "max_vertex_err_cm": 0.00075,
+     "visible_centroid_ue_cm": [
+      -6.86,
+      -6.1,
+      212.97
+     ]
+    },
+    {
+     "key": 130,
+     "visible_master": [
+      "43"
+     ],
+     "visible_sidecar": [
+      "43"
+     ],
+     "vis_match": true,
+     "max_vertex_err_cm": 0.00537,
+     "visible_centroid_ue_cm": [
+      -4.46,
+      1.44,
+      304.35
+     ]
+    },
+    {
+     "key": 195,
+     "visible_master": [
+      "43"
+     ],
+     "visible_sidecar": [
+      "43"
+     ],
+     "vis_match": true,
+     "max_vertex_err_cm": 0.00463,
+     "visible_centroid_ue_cm": [
+      -10.99,
+      -2.8,
+      229.02
+     ]
+    },
+    {
+     "key": 260,
+     "visible_master": [
+      "43"
+     ],
+     "visible_sidecar": [
+      "43"
+     ],
+     "vis_match": true,
+     "max_vertex_err_cm": 0.0045,
+     "visible_centroid_ue_cm": [
+      -6.53,
+      1.89,
+      244.62
+     ]
+    },
+    {
+     "key": 325,
+     "visible_master": [
+      "43"
+     ],
+     "visible_sidecar": [
+      "43"
+     ],
+     "vis_match": true,
+     "max_vertex_err_cm": 0.00549,
+     "visible_centroid_ue_cm": [
+      13.47,
+      -5.32,
+      261.59
+     ]
+    }
+   ],
+   "max_vertex_err_cm": 0.00549,
+   "vis_all_match": true,
+   "vis_mismatch_keys_all": 4,
+   "vis_mismatch_examples": [
+    49,
+    53,
+    68,
+    72
+   ],
+   "seconds": 0.7
+  },
+  "A_UnfoldRun_L": {
+   "bones": 351,
+   "keys": 326,
+   "action_frame_range": [
+    0.0,
+    325.0
+   ],
+   "frames_ok": true,
+   "frames": [
+    {
+     "key": 0,
+     "visible_master": [
+      "32"
+     ],
+     "visible_sidecar": [
+      "32"
+     ],
+     "vis_match": true,
+     "max_vertex_err_cm": 0.00209,
+     "visible_centroid_ue_cm": [
+      -0.0,
+      -0.0,
+      58.38
+     ]
+    },
+    {
+     "key": 65,
+     "visible_master": [
+      "34"
+     ],
+     "visible_sidecar": [
+      "34"
+     ],
+     "vis_match": true,
+     "max_vertex_err_cm": 0.00622,
+     "visible_centroid_ue_cm": [
+      1.84,
+      -4.48,
+      213.0
+     ]
+    },
+    {
+     "key": 130,
+     "visible_master": [
+      "43"
+     ],
+     "visible_sidecar": [
+      "43"
+     ],
+     "vis_match": true,
+     "max_vertex_err_cm": 0.00766,
+     "visible_centroid_ue_cm": [
+      4.25,
+      3.07,
+      304.44
+     ]
+    },
+    {
+     "key": 195,
+     "visible_master": [
+      "43"
+     ],
+     "visible_sidecar": [
+      "43"
+     ],
+     "vis_match": true,
+     "max_vertex_err_cm": 0.00831,
+     "visible_centroid_ue_cm": [
+      11.51,
+      -2.52,
+      229.41
+     ]
+    },
+    {
+     "key": 260,
+     "visible_master": [
+      "43"
+     ],
+     "visible_sidecar": [
+      "43"
+     ],
+     "vis_match": true,
+     "max_vertex_err_cm": 0.00804,
+     "visible_centroid_ue_cm": [
+      5.98,
+      2.37,
+      244.8
+     ]
+    },
+    {
+     "key": 325,
+     "visible_master": [
+      "43"
+     ],
+     "visible_sidecar": [
+      "43"
+     ],
+     "vis_match": true,
+     "max_vertex_err_cm": 0.00883,
+     "visible_centroid_ue_cm": [
+      -13.77,
+      -6.15,
+      261.53
+     ]
+    }
+   ],
+   "max_vertex_err_cm": 0.00883,
+   "vis_all_match": true,
+   "vis_mismatch_keys_all": 4,
+   "vis_mismatch_examples": [
+    49,
+    53,
+    68,
+    72
+   ],
+   "seconds": 0.8
+  },
+  "A_UnfoldFall": {
+   "bones": 351,
+   "keys": 69,
+   "action_frame_range": [
+    0.0,
+    68.0
+   ],
+   "frames_ok": true,
+   "frames": [
+    {
+     "key": 0,
+     "visible_master": [
+      "32"
+     ],
+     "visible_sidecar": [
+      "32"
+     ],
+     "vis_match": true,
+     "max_vertex_err_cm": 0.00197,
+     "visible_centroid_ue_cm": [
+      -0.0,
+      0.0,
+      244.55
+     ]
+    },
+    {
+     "key": 14,
+     "visible_master": [
+      "34"
+     ],
+     "visible_sidecar": [
+      "34"
+     ],
+     "vis_match": true,
+     "max_vertex_err_cm": 0.00726,
+     "visible_centroid_ue_cm": [
+      0.61,
+      -8.14,
+      249.54
+     ]
+    },
+    {
+     "key": 27,
+     "visible_master": [
+      "34"
+     ],
+     "visible_sidecar": [
+      "34",
+      "43"
+     ],
+     "vis_match": false,
+     "max_vertex_err_cm": 0.00669,
+     "visible_centroid_ue_cm": [
+      0.2,
+      -8.11,
+      249.85
+     ]
+    },
+    {
+     "key": 41,
+     "visible_master": [
+      "43"
+     ],
+     "visible_sidecar": [
+      "43"
+     ],
+     "vis_match": true,
+     "max_vertex_err_cm": 0.01468,
+     "visible_centroid_ue_cm": [
+      2.4,
+      -0.42,
+      250.28
+     ]
+    },
+    {
+     "key": 54,
+     "visible_master": [
+      "43"
+     ],
+     "visible_sidecar": [
+      "43"
+     ],
+     "vis_match": true,
+     "max_vertex_err_cm": 0.01404,
+     "visible_centroid_ue_cm": [
+      0.9,
+      -0.07,
+      246.57
+     ]
+    },
+    {
+     "key": 68,
+     "visible_master": [
+      "43"
+     ],
+     "visible_sidecar": [
+      "43"
+     ],
+     "vis_match": true,
+     "max_vertex_err_cm": 0.01387,
+     "visible_centroid_ue_cm": [
+      0.0,
+      -0.0,
+      244.55
+     ]
+    }
+   ],
+   "max_vertex_err_cm": 0.01468,
+   "vis_all_match": false,
+   "vis_mismatch_keys_all": 4,
+   "vis_mismatch_examples": [
+    8,
+    12,
+    27,
+    31
+   ],
+   "seconds": 0.5
+  }
+ },
+ "junctions": {
+  "A_FoldDrive_L_end_vs_A_CarPose_start": {
+   "label": "A_FoldDrive_L end vs A_CarPose start",
+   "stages": [
+    "32"
+   ],
+   "max_vertex_cm_aligned": 0.0086,
+   "max_vertex_cm_root_space": 186.177,
+   "centroid_diff_ue_cm": [
+    -0.0,
+    -0.0,
+    -186.169
+   ],
+   "pass": true
+  },
+  "A_FoldDrive_R_end_vs_A_CarPose_start": {
+   "label": "A_FoldDrive_R end vs A_CarPose start",
+   "stages": [
+    "32"
+   ],
+   "max_vertex_cm_aligned": 0.1033,
+   "max_vertex_cm_root_space": 186.269,
+   "centroid_diff_ue_cm": [
+    -0.0,
+    0.0,
+    -186.169
+   ],
+   "pass": true
+  },
+  "A_CarPose_end_vs_A_UnfoldRun_R_start": {
+   "label": "A_CarPose end vs A_UnfoldRun_R start",
+   "stages": [
+    "32"
+   ],
+   "max_vertex_cm_aligned": 0.6205,
+   "max_vertex_cm_root_space": 0.623,
+   "centroid_diff_ue_cm": [
+    -0.0,
+    0.0,
+    0.002
+   ],
+   "pass": true
+  },
+  "A_CarPose_end_vs_A_UnfoldRun_L_start": {
+   "label": "A_CarPose end vs A_UnfoldRun_L start",
+   "stages": [
+    "32"
+   ],
+   "max_vertex_cm_aligned": 0.6207,
+   "max_vertex_cm_root_space": 0.622,
+   "centroid_diff_ue_cm": [
+    -0.0,
+    -0.0,
+    0.002
+   ],
+   "pass": true
+  },
+  "A_CarPose_end_vs_A_UnfoldFall_start": {
+   "label": "A_CarPose end vs A_UnfoldFall start",
+   "stages": [
+    "32"
+   ],
+   "max_vertex_cm_aligned": 0.6203,
+   "max_vertex_cm_root_space": 186.771,
+   "centroid_diff_ue_cm": [
+    -0.0,
+    0.001,
+    186.17
+   ],
+   "pass": true
+  },
+  "A_Run_80_vs_A_FoldDrive_L_start": {
+   "label": "A_Run key 80 vs A_FoldDrive_L start",
+   "stages": [
+    "43"
+   ],
+   "max_vertex_cm_aligned": 0.003,
+   "max_vertex_cm_root_space": 0.003,
+   "centroid_diff_ue_cm": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "pass": true
+  },
+  "A_Run_34_vs_A_FoldDrive_R_start": {
+   "label": "A_Run key 34 vs A_FoldDrive_R start",
+   "stages": [
+    "43"
+   ],
+   "max_vertex_cm_aligned": 0.0028,
+   "max_vertex_cm_root_space": 0.003,
+   "centroid_diff_ue_cm": [
+    0.0,
+    0.0,
+    -0.0
+   ],
+   "pass": true
+  },
+  "A_UnfoldRun_R_end_vs_A_Run_28": {
+   "label": "A_UnfoldRun_R end vs A_Run key 28",
+   "stages": [
+    "43"
+   ],
+   "max_vertex_cm_aligned": 0.0052,
+   "max_vertex_cm_root_space": 0.006,
+   "centroid_diff_ue_cm": [
+    0.0,
+    0.0,
+    -0.0
+   ],
+   "pass": true
+  },
+  "A_UnfoldRun_L_end_vs_A_Run_74": {
+   "label": "A_UnfoldRun_L end vs A_Run key 74",
+   "stages": [
+    "43"
+   ],
+   "max_vertex_cm_aligned": 0.0087,
+   "max_vertex_cm_root_space": 0.008,
+   "centroid_diff_ue_cm": [
+    0.0,
+    -0.0,
+    0.001
+   ],
+   "pass": true
+  }
+ },
+ "pass": {
+  "round_trip": true,
+  "visibility_6keys": false,
+  "junctions": true,
+  "wheels_on_circle": true,
+  "contact_z": true,
+  "sockets": true
+ },
+ "character": {
+  "bones": 351,
+  "meshes": [
+   "SK_Car32",
+   "SK_CarRobot43",
+   "SK_CarStage34"
+  ],
+  "to_cm_factor": 100.00000839671799,
+  "slots": {
+   "SK_Car32": [
+    "MS_Car32",
+    "MS_CarLamp"
+   ],
+   "SK_CarRobot43": [
+    "MS_Car43",
+    "MS_CarLamp"
+   ],
+   "SK_CarStage34": [
+    "MS_Car34",
+    "M_Graphite_Mech_34"
+   ]
+  },
+  "verts": {
+   "SK_Car32": 29542,
+   "SK_CarRobot43": 28694,
+   "SK_CarStage34": 30785
+  },
+  "ik_deform": [
+   true,
+   true
+  ],
+  "armature_world_scale": [
+   0.01,
+   0.01,
+   0.01
+  ]
+ },
+ "wheels_p5": {
+  "rule": "every wheel vertex on its circle within 0.5 cm while the wheel PART bones spin 0..360 deg about stage_hubs part_hub_cm / part_axle (runtime formula), 121 samples",
+  "car_hold": {
+   "FWHEEL_L": {
+    "vertices": 1965,
+    "max_off_circle_cm": 0.00056,
+    "max_vs_runtime_formula_cm": 0.000549,
+    "unit_test_part_hub_cm": 0.000256,
+    "unit_test_part_axle_deg": 0.0,
+    "unit_test_group_hub_cm": 9e-05,
+    "unit_test_group_axle_deg": 0.0,
+    "contact_z_cm_wheels_json": 0.5579,
+    "contact_z_cm_fbx": 0.5579,
+    "lowest_tyre_vertex_z_cm_fbx": 0.0005,
+    "contact_pass": true,
+    "independent_axle_tread_to_surface_cm_p95_max": {
+     "5": [
+      0.458,
+      1.105
+     ],
+     "30": [
+      1.034,
+      1.669
+     ],
+     "90": [
+      1.99,
+      2.294
+     ],
+     "180": [
+      1.139,
+      2.07
+     ]
+    },
+    "tread_points": 94
+   },
+   "FWHEEL_R": {
+    "vertices": 2399,
+    "max_off_circle_cm": 0.000298,
+    "max_vs_runtime_formula_cm": 0.000259,
+    "unit_test_part_hub_cm": 0.000225,
+    "unit_test_part_axle_deg": 0.050345,
+    "unit_test_group_hub_cm": 0.000108,
+    "unit_test_group_axle_deg": 0.069086,
+    "contact_z_cm_wheels_json": 0.9663,
+    "contact_z_cm_fbx": 0.9664,
+    "lowest_tyre_vertex_z_cm_fbx": 0.0035,
+    "contact_pass": true,
+    "independent_axle_tread_to_surface_cm_p95_max": {
+     "5": [
+      1.119,
+      2.887
+     ],
+     "30": [
+      1.773,
+      2.858
+     ],
+     "90": [
+      2.52,
+      3.155
+     ],
+     "180": [
+      3.124,
+      3.613
+     ]
+    },
+    "tread_points": 105
+   },
+   "RWHEEL_L": {
+    "vertices": 1952,
+    "max_off_circle_cm": 0.00069,
+    "max_vs_runtime_formula_cm": 0.000165,
+    "unit_test_part_hub_cm": 0.000316,
+    "unit_test_part_axle_deg": 0.0,
+    "unit_test_group_hub_cm": 3.1e-05,
+    "unit_test_group_axle_deg": 0.0,
+    "contact_z_cm_wheels_json": -0.2681,
+    "contact_z_cm_fbx": -0.2682,
+    "lowest_tyre_vertex_z_cm_fbx": 0.0056,
+    "contact_pass": true,
+    "independent_axle_tread_to_surface_cm_p95_max": {
+     "5": [
+      1.561,
+      3.284
+     ],
+     "30": [
+      5.026,
+      6.95
+     ],
+     "90": [
+      6.955,
+      8.547
+     ],
+     "180": [
+      3.608,
+      6.648
+     ]
+    },
+    "tread_points": 96
+   },
+   "RWHEEL_R": {
+    "vertices": 2136,
+    "max_off_circle_cm": 0.000555,
+    "max_vs_runtime_formula_cm": 0.000344,
+    "unit_test_part_hub_cm": 0.000254,
+    "unit_test_part_axle_deg": 0.0,
+    "unit_test_group_hub_cm": 0.000132,
+    "unit_test_group_axle_deg": 0.026097,
+    "contact_z_cm_wheels_json": -0.9543,
+    "contact_z_cm_fbx": -0.9543,
+    "lowest_tyre_vertex_z_cm_fbx": -0.0,
+    "contact_pass": true,
+    "independent_axle_tread_to_surface_cm_p95_max": {
+     "5": [
+      2.621,
+      3.328
+     ],
+     "30": [
+      5.368,
+      7.843
+     ],
+     "90": [
+      2.693,
+      5.587
+     ],
+     "180": [
+      2.082,
+      7.164
+     ]
+    },
+    "tread_points": 112
+   }
+  },
+  "stages": {
+   "32": {
+    "FWHEEL_L": {
+     "vertices": 1965,
+     "max_off_circle_cm": 0.000167,
+     "max_vs_runtime_formula_cm": 0.000138,
+     "parts": [
+      "CV_008",
+      "CV_020"
+     ]
+    },
+    "FWHEEL_R": {
+     "vertices": 2399,
+     "max_off_circle_cm": 0.000244,
+     "max_vs_runtime_formula_cm": 0.000229,
+     "parts": [
+      "CV_004w",
+      "CV_009"
+     ]
+    },
+    "RWHEEL_L": {
+     "vertices": 1952,
+     "max_off_circle_cm": 0.000165,
+     "max_vs_runtime_formula_cm": 0.000102,
+     "parts": [
+      "CV_000",
+      "CV_014"
+     ]
+    },
+    "RWHEEL_R": {
+     "vertices": 2136,
+     "max_off_circle_cm": 0.000195,
+     "max_vs_runtime_formula_cm": 9.7e-05,
+     "parts": [
+      "CV_005",
+      "CV_006",
+      "CV_016"
+     ]
+    }
+   },
+   "43": {
+    "FWHEEL_L": {
+     "vertices": 1627,
+     "max_off_circle_cm": 0.000175,
+     "max_vs_runtime_formula_cm": 0.000177,
+     "parts": [
+      "CR_002"
+     ]
+    },
+    "FWHEEL_R": {
+     "vertices": 1523,
+     "max_off_circle_cm": 0.000121,
+     "max_vs_runtime_formula_cm": 0.000121,
+     "parts": [
+      "CR_025"
+     ]
+    },
+    "RWHEEL_L": {
+     "vertices": 1795,
+     "max_off_circle_cm": 0.000115,
+     "max_vs_runtime_formula_cm": 9.3e-05,
+     "parts": [
+      "CR_001"
+     ]
+    },
+    "RWHEEL_R": {
+     "vertices": 1816,
+     "max_off_circle_cm": 0.000158,
+     "max_vs_runtime_formula_cm": 0.00013,
+     "parts": [
+      "CR_000"
+     ]
+    }
+   },
+   "34": {
+    "FWHEEL_L": {
+     "vertices": 1444,
+     "max_off_circle_cm": 0.000307,
+     "max_vs_runtime_formula_cm": 0.000269,
+     "parts": [
+      "C3_002",
+      "C3_028",
+      "C3_114"
+     ]
+    },
+    "FWHEEL_R": {
+     "vertices": 1406,
+     "max_off_circle_cm": 0.000251,
+     "max_vs_runtime_formula_cm": 0.000163,
+     "parts": [
+      "C3_005",
+      "C3_022",
+      "C3_060",
+      "C3_123"
+     ]
+    },
+    "RWHEEL_L": {
+     "vertices": 1358,
+     "max_off_circle_cm": 0.000246,
+     "max_vs_runtime_formula_cm": 0.000215,
+     "parts": [
+      "C3_004w",
+      "C3_050",
+      "C3_106",
+      "C3_124"
+     ]
+    },
+    "RWHEEL_R": {
+     "vertices": 1289,
+     "max_off_circle_cm": 0.000198,
+     "max_vs_runtime_formula_cm": 9e-05,
+     "parts": [
+      "C3_017",
+      "C3_023w",
+      "C3_030",
+      "C3_033"
+     ]
+    }
+   }
+  },
+  "worst_off_circle_cm": 0.00069,
+  "contact_z_cm": {
+   "FWHEEL_L": 0.5579,
+   "FWHEEL_R": 0.9663,
+   "RWHEEL_L": -0.2681,
+   "RWHEEL_R": -0.9543
+  }
+ },
+ "sockets": {
+  "CarGun_L": {
+   "forward_vs_car_forward_deg": 1e-05,
+   "up_vs_up_deg": 1e-05,
+   "axes_field_vs_rotator_deg": 2e-05,
+   "location_vs_component_cm": 4e-05
+  },
+  "CarGun_R": {
+   "forward_vs_car_forward_deg": 1e-05,
+   "up_vs_up_deg": 1e-05,
+   "axes_field_vs_rotator_deg": 2e-05,
+   "location_vs_component_cm": 9e-05
+  }
+ },
+ "centroid_sign": {
+  "clip": "A_FoldDrive_L",
+  "centroid_space": "cm relative to root, UE component space (Blender x, -y, z); D46 bridged visible-surface centroid, anchored at the car end",
+  "rows_abs_y_gt_2cm": 4,
+  "sign_agrees_with_ue_y": 2,
+  "sign_agrees_with_blender_y": 2,
+  "largest_abs_y_row": {
+   "t": 0.16667,
+   "key": 20,
+   "sidecar_y": 7.28,
+   "fbx_visible_blender_y": -2.251,
+   "fbx_visible_ue_y": 2.251,
+   "sidecar_x": 0.63,
+   "fbx_visible_x": 5.239
+  },
+  "max_abs_diff_sidecar_vs_fbx_ue_y_cm": 8.108,
+  "note": "the sidecar y is UE component space (+Y = forward = Blender -Y) already; the D46 bridged centroid differs from the plain visible centroid by the bridging, so compare signs and size. The car's def must read it as it is: DA_Car.bSidecarYIsUE = true (RJCharacter.cpp SidecarY); the jet's false (the double flip E1) must not be used for the car.",
+  "rows": [
+   {
+    "t": 0.0,
+    "key": 0,
+    "sidecar_y": -3.65,
+    "fbx_visible_blender_y": 3.648,
+    "fbx_visible_ue_y": -3.648,
+    "sidecar_x": -11.96,
+    "fbx_visible_x": -11.965
+   },
+   {
+    "t": 0.04167,
+    "key": 5,
+    "sidecar_y": -1.71,
+    "fbx_visible_blender_y": 2.57,
+    "fbx_visible_ue_y": -2.57,
+    "sidecar_x": -9.73,
+    "fbx_visible_x": -8.94
+   },
+   {
+    "t": 0.08333,
+    "key": 10,
+    "sidecar_y": 1.1,
+    "fbx_visible_blender_y": 1.611,
+    "fbx_visible_ue_y": -1.611,
+    "sidecar_x": -7.2,
+    "fbx_visible_x": -4.718
+   },
+   {
+    "t": 0.125,
+    "key": 15,
+    "sidecar_y": 2.88,
+    "fbx_visible_blender_y": 1.579,
+    "fbx_visible_ue_y": -1.579,
+    "sidecar_x": -4.29,
+    "fbx_visible_x": -0.206
+   },
+   {
+    "t": 0.16667,
+    "key": 20,
+    "sidecar_y": 7.28,
+    "fbx_visible_blender_y": -2.251,
+    "fbx_visible_ue_y": 2.251,
+    "sidecar_x": 0.63,
+    "fbx_visible_x": 5.239
+   },
+   {
+    "t": 0.20833,
+    "key": 25,
+    "sidecar_y": 3.97,
+    "fbx_visible_blender_y": 1.058,
+    "fbx_visible_ue_y": -1.058,
+    "sidecar_x": 3.25,
+    "fbx_visible_x": 7.856
+   },
+   {
+    "t": 0.25,
+    "key": 30,
+    "sidecar_y": 1.79,
+    "fbx_visible_blender_y": 3.239,
+    "fbx_visible_ue_y": -3.239,
+    "sidecar_x": 3.05,
+    "fbx_visible_x": 7.657
+   },
+   {
+    "t": 0.29167,
+    "key": 35,
+    "sidecar_y": 0.55,
+    "fbx_visible_blender_y": 4.485,
+    "fbx_visible_ue_y": -4.485,
+    "sidecar_x": 1.52,
+    "fbx_visible_x": 6.133
+   },
+   {
+    "t": 0.33333,
+    "key": 40,
+    "sidecar_y": 0.04,
+    "fbx_visible_blender_y": 4.992,
+    "fbx_visible_ue_y": -4.992,
+    "sidecar_x": 0.16,
+    "fbx_visible_x": 4.773
+   },
+   {
+    "t": 0.375,
+    "key": 45,
+    "sidecar_y": -0.0,
+    "fbx_visible_blender_y": 5.032,
+    "fbx_visible_ue_y": -5.032,
+    "sidecar_x": -0.0,
+    "fbx_visible_x": 4.987
+   },
+   {
+    "t": 0.41667,
+    "key": 50,
+    "sidecar_y": -0.0,
+    "fbx_visible_blender_y": 5.032,
+    "fbx_visible_ue_y": -5.032,
+    "sidecar_x": 0.0,
+    "fbx_visible_x": 4.985
+   },
+   {
+    "t": 0.45833,
+    "key": 55,
+    "sidecar_y": -0.0,
+    "fbx_visible_blender_y": 5.032,
+    "fbx_visible_ue_y": -5.032,
+    "sidecar_x": 0.0,
+    "fbx_visible_x": 4.829
+   },
+   {
+    "t": 0.5,
+    "key": 60,
+    "sidecar_y": -0.0,
+    "fbx_visible_blender_y": 5.04,
+    "fbx_visible_ue_y": -5.04,
+    "sidecar_x": 0.0,
+    "fbx_visible_x": 4.881
+   },
+   {
+    "t": 0.54167,
+    "key": 65,
+    "sidecar_y": -0.0,
+    "fbx_visible_blender_y": 5.032,
+    "fbx_visible_ue_y": -5.032,
+    "sidecar_x": -0.0,
+    "fbx_visible_x": 4.882
+   },
+   {
+    "t": 0.58333,
+    "key": 70,
+    "sidecar_y": -0.0,
+    "fbx_visible_blender_y": 5.034,
+    "fbx_visible_ue_y": -5.034,
+    "sidecar_x": -0.0,
+    "fbx_visible_x": 4.874
+   },
+   {
+    "t": 0.625,
+    "key": 75,
+    "sidecar_y": -0.0,
+    "fbx_visible_blender_y": 5.032,
+    "fbx_visible_ue_y": -5.032,
+    "sidecar_x": -0.0,
+    "fbx_visible_x": 4.814
+   },
+   {
+    "t": 0.66667,
+    "key": 80,
+    "sidecar_y": -0.0,
+    "fbx_visible_blender_y": 5.09,
+    "fbx_visible_ue_y": -5.09,
+    "sidecar_x": -0.0,
+    "fbx_visible_x": 4.625
+   },
+   {
+    "t": 0.70833,
+    "key": 85,
+    "sidecar_y": -0.0,
+    "fbx_visible_blender_y": 5.053,
+    "fbx_visible_ue_y": -5.053,
+    "sidecar_x": -0.0,
+    "fbx_visible_x": 4.611
+   },
+   {
+    "t": 0.75,
+    "key": 90,
+    "sidecar_y": -0.0,
+    "fbx_visible_blender_y": 5.105,
+    "fbx_visible_ue_y": -5.105,
+    "sidecar_x": -0.0,
+    "fbx_visible_x": 4.618
+   },
+   {
+    "t": 0.79167,
+    "key": 95,
+    "sidecar_y": -0.0,
+    "fbx_visible_blender_y": 6.535,
+    "fbx_visible_ue_y": -6.535,
+    "sidecar_x": -0.0,
+    "fbx_visible_x": 2.053
+   },
+   {
+    "t": 0.83333,
+    "key": 100,
+    "sidecar_y": -0.0,
+    "fbx_visible_blender_y": 8.108,
+    "fbx_visible_ue_y": -8.108,
+    "sidecar_x": -0.0,
+    "fbx_visible_x": 0.42
+   },
+   {
+    "t": 0.875,
+    "key": 105,
+    "sidecar_y": -0.0,
+    "fbx_visible_blender_y": 4.153,
+    "fbx_visible_ue_y": -4.153,
+    "sidecar_x": -0.0,
+    "fbx_visible_x": 0.142
+   },
+   {
+    "t": 0.91667,
+    "key": 110,
+    "sidecar_y": -0.0,
+    "fbx_visible_blender_y": -0.0,
+    "fbx_visible_ue_y": 0.0,
+    "sidecar_x": -0.0,
+    "fbx_visible_x": -0.0
+   },
+   {
+    "t": 0.95833,
+    "key": 115,
+    "sidecar_y": -0.0,
+    "fbx_visible_blender_y": 0.0,
+    "fbx_visible_ue_y": -0.0,
+    "sidecar_x": -0.0,
+    "fbx_visible_x": 0.0
+   },
+   {
+    "t": 1.0,
+    "key": 120,
+    "sidecar_y": -0.0,
+    "fbx_visible_blender_y": -0.0,
+    "fbx_visible_ue_y": 0.0,
+    "sidecar_x": -0.0,
+    "fbx_visible_x": 0.0
+   }
+  ]
+ },
+ "worst_vertex_err_cm": 0.01468,
+ "total_s": 14.8
+}

@@ -1,0 +1,9 @@
+[2] build clips
+[3] rules
+  A_FoldDrive_L FAIL ['COMP']
+  A_FoldDrive_R FAIL ['COMP']
+  A_CarPose PASS []
+  A_UnfoldRun_R FAIL ['COMP']
+  A_UnfoldRun_L FAIL ['COMP']
+[4] blends
+DONE 212.2 s FAIL (see clips/*_rules.json)

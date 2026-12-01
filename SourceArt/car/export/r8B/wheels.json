@@ -1,0 +1,1751 @@
+{
+ "version": 3,
+ "tag": "r8B",
+ "source": "~/RobotJetWorld/SourceArt/car/export/r8B/_input/car_master_p10.blend",
+ "clip": "A_CarPose",
+ "key": 0,
+ "stage": "32",
+ "root_rule": "ground: the root is A_CarPose's own carrier (the master's RIG_WORLD on the road under the bridged centroid), z = 0 (SPEC_LAMBO 2.7 root rule; not the air rule centroid - body rest)",
+ "space": "RUNTIME: hub_bone_cm / axle_bone / steer_axis_bone = UE bone space of the wheel GROUP bone (Blender bone space, Y negated), posed at the car hold; stage_hubs.<stage>.hub_bone_cm / axle_bone = group bone space at that stage's fitted pose; stage_hubs.<stage>.parts.<part bone>.part_hub_cm / part_axle = UE bone space of that PART bone (pose independent: the runtime spins these). CHECK-ONLY: hub_cm / contact_cm / axle_ue / steer_axis_ue = UE component space relative to root (Blender x, -y, z) in A_CarPose; *_blender = Blender armature axes (debug)",
+ "spin": "per frame: angle += spin_sign_ue * (forward speed cm/s * dt) / radius_cm; each VISIBLE stage's wheel part bones: delta = T(part_hub_cm) Q(part_axle, angle) T(-part_hub_cm); the group bone carries steer + travel only: T(hub_bone_cm) Q(steer_axis_bone, steer) T(-hub_bone_cm)",
+ "axle_convention": "car stage: the axle points to the car's LEFT on all four wheels; other stages: the sign that agrees (dot > 0 in group bone space) with the car stage's axle_bone of the same group",
+ "steer_sign": "UE: Q(steer_axis_bone, +a) turns the front of the wheel toward the car's RIGHT; left = negative",
+ "cylinder": {
+  "r_fac": 1.15,
+  "half_w_add_cm": 1.5
+ },
+ "wheels": {
+  "FWHEEL_L": {
+   "bone": "FWHEEL_L",
+   "group": "FWHEEL_L",
+   "steer": true,
+   "parts": [
+    "CV_008",
+    "CV_020"
+   ],
+   "seed_parts": [
+    "CV_008",
+    "CV_020"
+   ],
+   "group_parts_not_spun": [],
+   "other_group_parts_inside_cylinder": [],
+   "hub_bone_cm": [
+    -0.534,
+    -0.3821,
+    -0.792
+   ],
+   "axle_bone": [
+    0.881314,
+    0.461261,
+    0.102584
+   ],
+   "steer_axis_bone": [
+    0.207785,
+    -0.183316,
+    -0.960844
+   ],
+   "radius_cm": 36.279,
+   "radius_max_cm": 37.0206,
+   "width_cm": 32.8669,
+   "spin_sign_ue": -1,
+   "camber_deg": 3.881,
+   "hub_cm": [
+    86.7056,
+    134.4573,
+    36.7537
+   ],
+   "contact_cm": [
+    89.1553,
+    134.2912,
+    0.5579
+   ],
+   "lowest_tyre_vertex_z_cm": 0.0007,
+   "axle_ue": [
+    0.995421,
+    -0.067508,
+    0.067678
+   ],
+   "steer_axis_ue": [
+    -0.067523,
+    0.004579,
+    0.997707
+   ],
+   "hub_cm_blender": [
+    86.7056,
+    -134.4573,
+    36.7537
+   ],
+   "axle_blender": [
+    0.995421,
+    0.067508,
+    0.067678
+   ],
+   "pca_variance_cm2": [
+    82.19,
+    250.99,
+    290.91
+   ],
+   "sign_check": "ok",
+   "rim_symmetry_k": null,
+   "rim_symmetry_search_cm": {
+    "2": [
+     12.972,
+     4.76
+    ],
+    "3": [
+     11.949,
+     5.218
+    ],
+    "4": [
+     13.518,
+     5.304
+    ],
+    "5": [
+     12.761,
+     5.296
+    ],
+    "6": [
+     12.758,
+     6.091
+    ],
+    "7": [
+     12.239,
+     5.828
+    ],
+    "8": [
+     11.828,
+     5.28
+    ],
+    "9": [
+     12.61,
+     4.912
+    ],
+    "10": [
+     13.454,
+     5.305
+    ],
+    "11": [
+     13.756,
+     4.791
+    ],
+    "12": [
+     12.627,
+     4.649
+    ],
+    "13": [
+     11.676,
+     4.348
+    ],
+    "14": [
+     10.856,
+     4.302
+    ],
+    "15": [
+     10.144,
+     4.258
+    ],
+    "16": [
+     9.518,
+     3.966
+    ],
+    "17": [
+     8.965,
+     3.703
+    ],
+    "18": [
+     8.472,
+     3.53
+    ],
+    "19": [
+     8.03,
+     3.538
+    ],
+    "20": [
+     7.632,
+     3.566
+    ],
+    "21": [
+     7.271,
+     3.535
+    ],
+    "22": [
+     6.943,
+     3.372
+    ],
+    "23": [
+     6.643,
+     3.258
+    ],
+    "24": [
+     6.368,
+     3.189
+    ],
+    "25": [
+     6.115,
+     3.097
+    ],
+    "26": [
+     5.881,
+     3.018
+    ],
+    "27": [
+     5.664,
+     2.991
+    ],
+    "28": [
+     5.462,
+     2.955
+    ],
+    "29": [
+     5.275,
+     3.033
+    ],
+    "30": [
+     5.107,
+     3.018
+    ],
+    "31": [
+     4.96,
+     3.01
+    ],
+    "32": [
+     4.823,
+     3.056
+    ],
+    "33": [
+     4.695,
+     3.008
+    ],
+    "34": [
+     4.577,
+     2.922
+    ],
+    "35": [
+     4.467,
+     2.923
+    ],
+    "36": [
+     4.364,
+     2.9
+    ],
+    "37": [
+     4.268,
+     2.92
+    ],
+    "38": [
+     4.178,
+     2.908
+    ],
+    "39": [
+     4.093,
+     2.871
+    ],
+    "40": [
+     4.014,
+     2.861
+    ]
+   },
+   "stage_hubs": {
+    "32": {
+     "hub_bone_cm": [
+      -0.534,
+      -0.3819,
+      -0.792
+     ],
+     "axle_bone": [
+      0.881315,
+      0.46126,
+      0.102585
+     ],
+     "radius_cm": 36.279,
+     "radius_max_cm": 37.021,
+     "width_cm": 32.867,
+     "seed_parts": [
+      "CV_008",
+      "CV_020"
+     ],
+     "parts": {
+      "CV_008": {
+       "part_hub_cm": [
+        -2.3474,
+        -0.5862,
+        2.4726
+       ],
+       "part_axle": [
+        0.999382,
+        -0.024094,
+        -0.025596
+       ]
+      },
+      "CV_020": {
+       "part_hub_cm": [
+        -6.8419,
+        0.1729,
+        0.8331
+       ],
+       "part_axle": [
+        0.999382,
+        -0.024094,
+        -0.025596
+       ]
+      }
+     },
+     "group_parts_not_spun": [],
+     "other_group_parts_inside_cylinder": [],
+     "measured": "bind pose = this stage's fitted chain pose relative to its group bones (rest), armature cm",
+     "vs_hold_hub_cm": 0.0002,
+     "vs_hold_axle_deg": 0.0
+    },
+    "43": {
+     "hub_bone_cm": [
+      -4.9872,
+      -0.3775,
+      -1.6332
+     ],
+     "axle_bone": [
+      0.888207,
+      0.441176,
+      0.12827
+     ],
+     "radius_cm": 35.998,
+     "radius_max_cm": 36.182,
+     "width_cm": 23.73,
+     "seed_parts": [
+      "CR_002"
+     ],
+     "parts": {
+      "CR_002": {
+       "part_hub_cm": [
+        -2.9593,
+        0.5387,
+        -1.968
+       ],
+       "part_axle": [
+        0.888207,
+        0.441176,
+        0.12827
+       ]
+      }
+     },
+     "group_parts_not_spun": [],
+     "other_group_parts_inside_cylinder": [],
+     "measured": "bind pose = this stage's fitted chain pose relative to its group bones (rest), armature cm"
+    },
+    "41": {
+     "hub_bone_cm": [
+      -0.2746,
+      0.5466,
+      1.1719
+     ],
+     "axle_bone": [
+      0.878352,
+      0.47696,
+      -0.031737
+     ],
+     "radius_cm": 38.617,
+     "radius_max_cm": 39.078,
+     "width_cm": 43.812,
+     "seed_parts": [
+      "C1_000"
+     ],
+     "parts": {
+      "C1_000": {
+       "part_hub_cm": [
+        -1.8891,
+        0.9418,
+        5.8965
+       ],
+       "part_axle": [
+        0.671724,
+        0.554532,
+        -0.491204
+       ]
+      }
+     },
+     "group_parts_not_spun": [],
+     "other_group_parts_inside_cylinder": [],
+     "measured": "bind pose = this stage's fitted chain pose relative to its group bones (rest), armature cm"
+    },
+    "34": {
+     "hub_bone_cm": [
+      -0.2616,
+      -0.2461,
+      -0.6345
+     ],
+     "axle_bone": [
+      0.815388,
+      0.575426,
+      -0.06346
+     ],
+     "radius_cm": 34.771,
+     "radius_max_cm": 36.027,
+     "width_cm": 49.322,
+     "seed_parts": [
+      "C3_002",
+      "C3_028",
+      "C3_114"
+     ],
+     "parts": {
+      "C3_002": {
+       "part_hub_cm": [
+        -4.0217,
+        -1.4718,
+        3.807
+       ],
+       "part_axle": [
+        0.955148,
+        0.060208,
+        -0.289945
+       ]
+      },
+      "C3_028": {
+       "part_hub_cm": [
+        -5.6042,
+        -4.2464,
+        -3.0085
+       ],
+       "part_axle": [
+        0.955148,
+        0.060208,
+        -0.289945
+       ]
+      },
+      "C3_114": {
+       "part_hub_cm": [
+        -6.2655,
+        13.3511,
+        -4.2006
+       ],
+       "part_axle": [
+        0.955148,
+        0.060208,
+        -0.289945
+       ]
+      }
+     },
+     "group_parts_not_spun": [],
+     "other_group_parts_inside_cylinder": [],
+     "measured": "bind pose = this stage's fitted chain pose relative to its group bones (rest), armature cm"
+    }
+   }
+  },
+  "FWHEEL_R": {
+   "bone": "FWHEEL_R",
+   "group": "FWHEEL_R",
+   "steer": true,
+   "parts": [
+    "CV_004w",
+    "CV_009"
+   ],
+   "seed_parts": [
+    "CV_004w",
+    "CV_009"
+   ],
+   "group_parts_not_spun": [],
+   "other_group_parts_inside_cylinder": [],
+   "hub_bone_cm": [
+    0.2732,
+    -1.0051,
+    -0.0425
+   ],
+   "axle_bone": [
+    0.881187,
+    -0.436604,
+    -0.181345
+   ],
+   "steer_axis_bone": [
+    -0.274006,
+    -0.159064,
+    -0.948482
+   ],
+   "radius_cm": 37.3084,
+   "radius_max_cm": 37.7027,
+   "width_cm": 33.6631,
+   "spin_sign_ue": -1,
+   "camber_deg": 6.557,
+   "hub_cm": [
+    -87.6103,
+    135.2895,
+    38.0307
+   ],
+   "contact_cm": [
+    -91.8701,
+    135.2133,
+    0.9663
+   ],
+   "lowest_tyre_vertex_z_cm": 0.0036,
+   "axle_ue": [
+    0.993299,
+    0.01777,
+    -0.114195
+   ],
+   "steer_axis_ue": [
+    0.114177,
+    0.002043,
+    0.993458
+   ],
+   "hub_cm_blender": [
+    -87.6103,
+    -135.2895,
+    38.0307
+   ],
+   "axle_blender": [
+    0.993299,
+    -0.01777,
+    -0.114195
+   ],
+   "pca_variance_cm2": [
+    94.98,
+    256.99,
+    322.97
+   ],
+   "sign_check": "ok",
+   "rim_symmetry_k": null,
+   "rim_symmetry_search_cm": {
+    "2": [
+     13.266,
+     5.519
+    ],
+    "3": [
+     13.714,
+     6.19
+    ],
+    "4": [
+     13.715,
+     6.013
+    ],
+    "5": [
+     14.826,
+     5.709
+    ],
+    "6": [
+     11.711,
+     6.319
+    ],
+    "7": [
+     11.812,
+     6.017
+    ],
+    "8": [
+     13.291,
+     5.602
+    ],
+    "9": [
+     14.707,
+     5.134
+    ],
+    "10": [
+     15.611,
+     4.745
+    ],
+    "11": [
+     14.409,
+     4.582
+    ],
+    "12": [
+     13.238,
+     4.199
+    ],
+    "13": [
+     12.254,
+     4.132
+    ],
+    "14": [
+     11.416,
+     3.901
+    ],
+    "15": [
+     10.697,
+     3.836
+    ],
+    "16": [
+     10.075,
+     3.746
+    ],
+    "17": [
+     9.534,
+     3.808
+    ],
+    "18": [
+     9.059,
+     3.698
+    ],
+    "19": [
+     8.641,
+     3.584
+    ],
+    "20": [
+     8.271,
+     3.435
+    ],
+    "21": [
+     7.942,
+     3.319
+    ],
+    "22": [
+     7.648,
+     3.259
+    ],
+    "23": [
+     7.385,
+     3.192
+    ],
+    "24": [
+     7.149,
+     3.242
+    ],
+    "25": [
+     6.936,
+     3.191
+    ],
+    "26": [
+     6.744,
+     3.123
+    ],
+    "27": [
+     6.57,
+     3.038
+    ],
+    "28": [
+     6.412,
+     2.979
+    ],
+    "29": [
+     6.269,
+     2.911
+    ],
+    "30": [
+     6.101,
+     2.876
+    ],
+    "31": [
+     5.905,
+     2.911
+    ],
+    "32": [
+     5.721,
+     2.913
+    ],
+    "33": [
+     5.548,
+     2.935
+    ],
+    "34": [
+     5.385,
+     2.946
+    ],
+    "35": [
+     5.232,
+     2.933
+    ],
+    "36": [
+     5.087,
+     2.919
+    ],
+    "37": [
+     4.95,
+     2.904
+    ],
+    "38": [
+     4.82,
+     2.912
+    ],
+    "39": [
+     4.697,
+     2.915
+    ],
+    "40": [
+     4.579,
+     2.908
+    ]
+   },
+   "stage_hubs": {
+    "32": {
+     "hub_bone_cm": [
+      0.2732,
+      -1.005,
+      -0.0426
+     ],
+     "axle_bone": [
+      0.881187,
+      -0.436604,
+      -0.181345
+     ],
+     "radius_cm": 37.308,
+     "radius_max_cm": 37.703,
+     "width_cm": 33.663,
+     "seed_parts": [
+      "CV_004w",
+      "CV_009"
+     ],
+     "parts": {
+      "CV_004w": {
+       "part_hub_cm": [
+        2.0673,
+        -0.7711,
+        1.8086
+       ],
+       "part_axle": [
+        0.997946,
+        0.029766,
+        -0.056725
+       ]
+      },
+      "CV_009": {
+       "part_hub_cm": [
+        8.1105,
+        0.4068,
+        0.7765
+       ],
+       "part_axle": [
+        0.997946,
+        0.029766,
+        -0.056725
+       ]
+      }
+     },
+     "group_parts_not_spun": [],
+     "other_group_parts_inside_cylinder": [],
+     "measured": "bind pose = this stage's fitted chain pose relative to its group bones (rest), armature cm",
+     "vs_hold_hub_cm": 0.0001,
+     "vs_hold_axle_deg": 0.0518
+    },
+    "43": {
+     "hub_bone_cm": [
+      5.2594,
+      0.0729,
+      -1.5869
+     ],
+     "axle_bone": [
+      0.871284,
+      -0.47231,
+      -0.133367
+     ],
+     "radius_cm": 36.445,
+     "radius_max_cm": 39.756,
+     "width_cm": 23.044,
+     "seed_parts": [
+      "CR_025"
+     ],
+     "parts": {
+      "CR_025": {
+       "part_hub_cm": [
+        2.9509,
+        0.7403,
+        -2.0889
+       ],
+       "part_axle": [
+        0.871284,
+        -0.47231,
+        -0.133367
+       ]
+      }
+     },
+     "group_parts_not_spun": [],
+     "other_group_parts_inside_cylinder": [],
+     "measured": "bind pose = this stage's fitted chain pose relative to its group bones (rest), armature cm"
+    },
+    "41": {
+     "hub_bone_cm": [
+      -0.2693,
+      -0.5399,
+      -1.1815
+     ],
+     "axle_bone": [
+      0.832356,
+      -0.478016,
+      -0.280508
+     ],
+     "radius_cm": 38.606,
+     "radius_max_cm": 40.077,
+     "width_cm": 35.096,
+     "seed_parts": [
+      "C1_024"
+     ],
+     "parts": {
+      "C1_024": {
+       "part_hub_cm": [
+        2.956,
+        -0.5987,
+        4.454
+       ],
+       "part_axle": [
+        0.732936,
+        -0.651138,
+        0.197038
+       ]
+      }
+     },
+     "group_parts_not_spun": [],
+     "other_group_parts_inside_cylinder": [],
+     "measured": "bind pose = this stage's fitted chain pose relative to its group bones (rest), armature cm"
+    },
+    "34": {
+     "hub_bone_cm": [
+      -0.2971,
+      -0.0652,
+      -0.7523
+     ],
+     "axle_bone": [
+      0.879498,
+      -0.463814,
+      -0.106586
+     ],
+     "radius_cm": 34.81,
+     "radius_max_cm": 35.487,
+     "width_cm": 41.38,
+     "seed_parts": [
+      "C3_005",
+      "C3_022",
+      "C3_060",
+      "C3_123"
+     ],
+     "parts": {
+      "C3_005": {
+       "part_hub_cm": [
+        3.3156,
+        -1.0387,
+        4.2564
+       ],
+       "part_axle": [
+        0.994157,
+        0.033787,
+        0.102524
+       ]
+      },
+      "C3_022": {
+       "part_hub_cm": [
+        9.8488,
+        -2.54,
+        -11.0342
+       ],
+       "part_axle": [
+        0.994157,
+        0.033787,
+        0.102524
+       ]
+      },
+      "C3_060": {
+       "part_hub_cm": [
+        -0.7473,
+        -1.5382,
+        7.4993
+       ],
+       "part_axle": [
+        0.994157,
+        0.033787,
+        0.102524
+       ]
+      },
+      "C3_123": {
+       "part_hub_cm": [
+        0.4969,
+        -7.6745,
+        -16.1203
+       ],
+       "part_axle": [
+        0.994157,
+        0.033787,
+        0.102524
+       ]
+      }
+     },
+     "group_parts_not_spun": [
+      "C3_118"
+     ],
+     "other_group_parts_inside_cylinder": [],
+     "measured": "bind pose = this stage's fitted chain pose relative to its group bones (rest), armature cm"
+    }
+   }
+  },
+  "RWHEEL_L": {
+   "bone": "RWHEEL_L",
+   "group": "RWHEEL_L",
+   "steer": false,
+   "parts": [
+    "CV_000",
+    "CV_014"
+   ],
+   "seed_parts": [
+    "CV_000",
+    "CV_014"
+   ],
+   "group_parts_not_spun": [],
+   "other_group_parts_inside_cylinder": [],
+   "hub_bone_cm": [
+    -0.0396,
+    -0.0026,
+    -0.0362
+   ],
+   "axle_bone": [
+    0.990561,
+    -0.134619,
+    -0.025826
+   ],
+   "steer_axis_bone": [
+    -0.133711,
+    -0.990432,
+    0.034138
+   ],
+   "radius_cm": 38.6977,
+   "radius_max_cm": 39.3851,
+   "width_cm": 43.7407,
+   "spin_sign_ue": -1,
+   "camber_deg": 5.244,
+   "hub_cm": [
+    86.2244,
+    -137.7091,
+    38.2676
+   ],
+   "contact_cm": [
+    82.6881,
+    -137.6685,
+    -0.2681
+   ],
+   "lowest_tyre_vertex_z_cm": 0.0056,
+   "axle_ue": [
+    0.99575,
+    -0.011432,
+    -0.09139
+   ],
+   "steer_axis_ue": [
+    0.091384,
+    -0.001049,
+    0.995815
+   ],
+   "hub_cm_blender": [
+    86.2244,
+    137.7091,
+    38.2676
+   ],
+   "axle_blender": [
+    0.99575,
+    0.011432,
+    -0.09139
+   ],
+   "pca_variance_cm2": [
+    126.59,
+    270.17,
+    285.03
+   ],
+   "sign_check": "ok",
+   "rim_symmetry_k": null,
+   "rim_symmetry_search_cm": {
+    "2": [
+     15.916,
+     8.896
+    ],
+    "3": [
+     14.063,
+     7.685
+    ],
+    "4": [
+     14.036,
+     7.967
+    ],
+    "5": [
+     15.003,
+     7.975
+    ],
+    "6": [
+     14.522,
+     7.555
+    ],
+    "7": [
+     14.556,
+     6.276
+    ],
+    "8": [
+     15.073,
+     6.19
+    ],
+    "9": [
+     15.549,
+     5.563
+    ],
+    "10": [
+     15.335,
+     5.041
+    ],
+    "11": [
+     14.25,
+     4.89
+    ],
+    "12": [
+     13.091,
+     4.753
+    ],
+    "13": [
+     12.104,
+     4.503
+    ],
+    "14": [
+     11.255,
+     4.312
+    ],
+    "15": [
+     10.516,
+     4.142
+    ],
+    "16": [
+     9.868,
+     3.963
+    ],
+    "17": [
+     9.294,
+     3.808
+    ],
+    "18": [
+     8.783,
+     3.739
+    ],
+    "19": [
+     8.325,
+     3.729
+    ],
+    "20": [
+     7.912,
+     3.596
+    ],
+    "21": [
+     7.538,
+     3.569
+    ],
+    "22": [
+     7.198,
+     3.473
+    ],
+    "23": [
+     6.887,
+     3.479
+    ],
+    "24": [
+     6.602,
+     3.459
+    ],
+    "25": [
+     6.339,
+     3.371
+    ],
+    "26": [
+     6.097,
+     3.326
+    ],
+    "27": [
+     5.874,
+     3.319
+    ],
+    "28": [
+     5.665,
+     3.33
+    ],
+    "29": [
+     5.47,
+     3.311
+    ],
+    "30": [
+     5.289,
+     3.308
+    ],
+    "31": [
+     5.119,
+     3.282
+    ],
+    "32": [
+     5.151,
+     3.307
+    ],
+    "33": [
+     5.243,
+     3.269
+    ],
+    "34": [
+     5.332,
+     3.221
+    ],
+    "35": [
+     5.419,
+     3.167
+    ],
+    "36": [
+     5.393,
+     3.149
+    ],
+    "37": [
+     5.247,
+     3.116
+    ],
+    "38": [
+     5.11,
+     3.089
+    ],
+    "39": [
+     4.979,
+     3.104
+    ],
+    "40": [
+     4.855,
+     3.089
+    ]
+   },
+   "stage_hubs": {
+    "32": {
+     "hub_bone_cm": [
+      -0.0396,
+      -0.0026,
+      -0.0362
+     ],
+     "axle_bone": [
+      0.990561,
+      -0.134619,
+      -0.025826
+     ],
+     "radius_cm": 38.698,
+     "radius_max_cm": 39.385,
+     "width_cm": 43.741,
+     "seed_parts": [
+      "CV_000",
+      "CV_014"
+     ],
+     "parts": {
+      "CV_000": {
+       "part_hub_cm": [
+        -5.7716,
+        1.0709,
+        3.6779
+       ],
+       "part_axle": [
+        0.996222,
+        -0.043962,
+        -0.074899
+       ]
+      },
+      "CV_014": {
+       "part_hub_cm": [
+        -1.2388,
+        1.5518,
+        2.3772
+       ],
+       "part_axle": [
+        0.996222,
+        -0.043962,
+        -0.074899
+       ]
+      }
+     },
+     "group_parts_not_spun": [],
+     "other_group_parts_inside_cylinder": [],
+     "measured": "bind pose = this stage's fitted chain pose relative to its group bones (rest), armature cm",
+     "vs_hold_hub_cm": 0.0,
+     "vs_hold_axle_deg": 0.0
+    },
+    "43": {
+     "hub_bone_cm": [
+      -4.234,
+      2.4293,
+      -1.2259
+     ],
+     "axle_bone": [
+      0.989126,
+      -0.124308,
+      0.078599
+     ],
+     "radius_cm": 39.467,
+     "radius_max_cm": 41.341,
+     "width_cm": 31.697,
+     "seed_parts": [
+      "CR_001"
+     ],
+     "parts": {
+      "CR_001": {
+       "part_hub_cm": [
+        -3.4854,
+        -1.9176,
+        0.1862
+       ],
+       "part_axle": [
+        0.989126,
+        -0.124308,
+        0.078599
+       ]
+      }
+     },
+     "group_parts_not_spun": [],
+     "other_group_parts_inside_cylinder": [],
+     "measured": "bind pose = this stage's fitted chain pose relative to its group bones (rest), armature cm"
+    },
+    "41": {
+     "hub_bone_cm": [
+      0.7771,
+      0.5212,
+      -0.2169
+     ],
+     "axle_bone": [
+      0.993844,
+      -0.076735,
+      0.079913
+     ],
+     "radius_cm": 37.701,
+     "radius_max_cm": 39.0,
+     "width_cm": 22.162,
+     "seed_parts": [
+      "C1_009",
+      "C1_011w"
+     ],
+     "parts": {
+      "C1_009": {
+       "part_hub_cm": [
+        -3.8819,
+        -1.6654,
+        -0.025
+       ],
+       "part_axle": [
+        0.953773,
+        0.065825,
+        -0.29323
+       ]
+      },
+      "C1_011w": {
+       "part_hub_cm": [
+        12.8443,
+        -16.5393,
+        30.0386
+       ],
+       "part_axle": [
+        0.953773,
+        0.065825,
+        -0.29323
+       ]
+      }
+     },
+     "group_parts_not_spun": [],
+     "other_group_parts_inside_cylinder": [],
+     "measured": "bind pose = this stage's fitted chain pose relative to its group bones (rest), armature cm"
+    },
+    "34": {
+     "hub_bone_cm": [
+      -0.1319,
+      -1.6429,
+      -2.6307
+     ],
+     "axle_bone": [
+      0.98221,
+      -0.187446,
+      0.011305
+     ],
+     "radius_cm": 37.767,
+     "radius_max_cm": 38.952,
+     "width_cm": 42.82,
+     "seed_parts": [
+      "C3_004w",
+      "C3_050",
+      "C3_124"
+     ],
+     "parts": {
+      "C3_004w": {
+       "part_hub_cm": [
+        -1.4671,
+        -0.5868,
+        6.4671
+       ],
+       "part_axle": [
+        0.959233,
+        -0.029406,
+        -0.281084
+       ]
+      },
+      "C3_050": {
+       "part_hub_cm": [
+        0.3516,
+        -0.4258,
+        -0.5302
+       ],
+       "part_axle": [
+        0.959233,
+        -0.029406,
+        -0.281084
+       ]
+      },
+      "C3_106": {
+       "part_hub_cm": [
+        20.4506,
+        1.7395,
+        -2.1196
+       ],
+       "part_axle": [
+        0.959233,
+        -0.029406,
+        -0.281084
+       ]
+      },
+      "C3_124": {
+       "part_hub_cm": [
+        9.434,
+        -4.059,
+        -0.4575
+       ],
+       "part_axle": [
+        0.959233,
+        -0.029406,
+        -0.281084
+       ]
+      }
+     },
+     "group_parts_not_spun": [],
+     "other_group_parts_inside_cylinder": [],
+     "measured": "bind pose = this stage's fitted chain pose relative to its group bones (rest), armature cm"
+    }
+   }
+  },
+  "RWHEEL_R": {
+   "bone": "RWHEEL_R",
+   "group": "RWHEEL_R",
+   "steer": false,
+   "parts": [
+    "CV_005",
+    "CV_006",
+    "CV_016"
+   ],
+   "seed_parts": [
+    "CV_005",
+    "CV_006",
+    "CV_016"
+   ],
+   "group_parts_not_spun": [],
+   "other_group_parts_inside_cylinder": [],
+   "hub_bone_cm": [
+    -0.3993,
+    0.0319,
+    -0.1603
+   ],
+   "axle_bone": [
+    0.987452,
+    0.153746,
+    0.036063
+   ],
+   "steer_axis_bone": [
+    0.152834,
+    -0.987887,
+    0.026842
+   ],
+   "radius_cm": 38.8151,
+   "radius_max_cm": 40.2515,
+   "width_cm": 43.3265,
+   "spin_sign_ue": -1,
+   "camber_deg": 6.843,
+   "hub_cm": [
+    -87.448,
+    -137.8226,
+    37.5843
+   ],
+   "contact_cm": [
+    -82.8242,
+    -137.738,
+    -0.9543
+   ],
+   "lowest_tyre_vertex_z_cm": -0.0,
+   "axle_ue": [
+    0.992711,
+    0.01816,
+    0.119143
+   ],
+   "steer_axis_ue": [
+    -0.119123,
+    -0.002179,
+    0.992877
+   ],
+   "hub_cm_blender": [
+    -87.448,
+    137.8226,
+    37.5843
+   ],
+   "axle_blender": [
+    0.992711,
+    -0.01816,
+    0.119143
+   ],
+   "pca_variance_cm2": [
+    129.34,
+    300.71,
+    307.08
+   ],
+   "sign_check": "ok",
+   "rim_symmetry_k": null,
+   "rim_symmetry_search_cm": {
+    "2": [
+     15.861,
+     8.922
+    ],
+    "3": [
+     14.358,
+     6.51
+    ],
+    "4": [
+     14.165,
+     7.063
+    ],
+    "5": [
+     13.71,
+     7.708
+    ],
+    "6": [
+     14.083,
+     7.402
+    ],
+    "7": [
+     14.827,
+     6.833
+    ],
+    "8": [
+     15.052,
+     6.487
+    ],
+    "9": [
+     16.056,
+     5.757
+    ],
+    "10": [
+     16.722,
+     5.677
+    ],
+    "11": [
+     16.209,
+     5.38
+    ],
+    "12": [
+     14.979,
+     5.194
+    ],
+    "13": [
+     13.941,
+     4.789
+    ],
+    "14": [
+     13.055,
+     4.716
+    ],
+    "15": [
+     12.291,
+     4.34
+    ],
+    "16": [
+     11.627,
+     4.254
+    ],
+    "17": [
+     11.046,
+     4.198
+    ],
+    "18": [
+     10.534,
+     4.176
+    ],
+    "19": [
+     9.998,
+     3.96
+    ],
+    "20": [
+     9.505,
+     3.947
+    ],
+    "21": [
+     9.059,
+     3.884
+    ],
+    "22": [
+     8.654,
+     3.734
+    ],
+    "23": [
+     8.284,
+     3.657
+    ],
+    "24": [
+     7.944,
+     3.596
+    ],
+    "25": [
+     7.632,
+     3.542
+    ],
+    "26": [
+     7.343,
+     3.548
+    ],
+    "27": [
+     7.076,
+     3.472
+    ],
+    "28": [
+     6.828,
+     3.452
+    ],
+    "29": [
+     6.597,
+     3.423
+    ],
+    "30": [
+     6.378,
+     3.355
+    ],
+    "31": [
+     6.173,
+     3.38
+    ],
+    "32": [
+     5.981,
+     3.315
+    ],
+    "33": [
+     5.8,
+     3.289
+    ],
+    "34": [
+     5.63,
+     3.243
+    ],
+    "35": [
+     5.47,
+     3.22
+    ],
+    "36": [
+     5.318,
+     3.224
+    ],
+    "37": [
+     5.239,
+     3.223
+    ],
+    "38": [
+     5.102,
+     3.205
+    ],
+    "39": [
+     4.971,
+     3.209
+    ],
+    "40": [
+     4.847,
+     3.205
+    ]
+   },
+   "stage_hubs": {
+    "32": {
+     "hub_bone_cm": [
+      -0.3993,
+      0.0319,
+      -0.1603
+     ],
+     "axle_bone": [
+      0.987452,
+      0.153746,
+      0.036062
+     ],
+     "radius_cm": 38.815,
+     "radius_max_cm": 40.251,
+     "width_cm": 43.326,
+     "seed_parts": [
+      "CV_005",
+      "CV_006",
+      "CV_016"
+     ],
+     "parts": {
+      "CV_005": {
+       "part_hub_cm": [
+        15.0535,
+        -0.3366,
+        0.2443
+       ],
+       "part_axle": [
+        0.994918,
+        0.025964,
+        0.097288
+       ]
+      },
+      "CV_006": {
+       "part_hub_cm": [
+        1.8809,
+        1.3231,
+        4.2723
+       ],
+       "part_axle": [
+        0.994918,
+        0.025964,
+        0.097288
+       ]
+      },
+      "CV_016": {
+       "part_hub_cm": [
+        0.251,
+        1.9888,
+        2.5051
+       ],
+       "part_axle": [
+        0.994918,
+        0.025964,
+        0.097288
+       ]
+      }
+     },
+     "group_parts_not_spun": [],
+     "other_group_parts_inside_cylinder": [],
+     "measured": "bind pose = this stage's fitted chain pose relative to its group bones (rest), armature cm",
+     "vs_hold_hub_cm": 0.0,
+     "vs_hold_axle_deg": 0.0372
+    },
+    "43": {
+     "hub_bone_cm": [
+      4.8291,
+      2.2802,
+      -1.621
+     ],
+     "axle_bone": [
+      0.987176,
+      0.151991,
+      -0.04881
+     ],
+     "radius_cm": 39.412,
+     "radius_max_cm": 40.644,
+     "width_cm": 31.932,
+     "seed_parts": [
+      "CR_000"
+     ],
+     "parts": {
+      "CR_000": {
+       "part_hub_cm": [
+        4.1166,
+        -2.0884,
+        -0.0722
+       ],
+       "part_axle": [
+        0.987176,
+        0.151991,
+        -0.04881
+       ]
+      }
+     },
+     "group_parts_not_spun": [],
+     "other_group_parts_inside_cylinder": [],
+     "measured": "bind pose = this stage's fitted chain pose relative to its group bones (rest), armature cm"
+    },
+    "41": {
+     "hub_bone_cm": [
+      0.0015,
+      0.0219,
+      -0.0052
+     ],
+     "axle_bone": [
+      0.990527,
+      0.124526,
+      -0.057882
+     ],
+     "radius_cm": 37.932,
+     "radius_max_cm": 38.752,
+     "width_cm": 21.544,
+     "seed_parts": [
+      "C1_025"
+     ],
+     "parts": {
+      "C1_025": {
+       "part_hub_cm": [
+        3.8535,
+        -3.0656,
+        -1.5903
+       ],
+       "part_axle": [
+        0.838147,
+        -0.545219,
+        0.015644
+       ]
+      }
+     },
+     "group_parts_not_spun": [
+      "C1_068"
+     ],
+     "other_group_parts_inside_cylinder": [],
+     "measured": "bind pose = this stage's fitted chain pose relative to its group bones (rest), armature cm"
+    },
+    "34": {
+     "hub_bone_cm": [
+      0.7517,
+      2.9478,
+      0.9019
+     ],
+     "axle_bone": [
+      0.969445,
+      0.188766,
+      -0.156664
+     ],
+     "radius_cm": 40.884,
+     "radius_max_cm": 42.005,
+     "width_cm": 39.446,
+     "seed_parts": [
+      "C3_017",
+      "C3_023w",
+      "C3_030",
+      "C3_033"
+     ],
+     "parts": {
+      "C3_017": {
+       "part_hub_cm": [
+        10.4625,
+        4.5664,
+        1.9284
+       ],
+       "part_axle": [
+        0.984134,
+        0.017031,
+        0.176608
+       ]
+      },
+      "C3_023w": {
+       "part_hub_cm": [
+        3.7937,
+        -15.0587,
+        -16.6974
+       ],
+       "part_axle": [
+        0.984134,
+        0.017031,
+        0.176608
+       ]
+      },
+      "C3_030": {
+       "part_hub_cm": [
+        -1.454,
+        3.917,
+        1.0947
+       ],
+       "part_axle": [
+        0.984134,
+        0.017031,
+        0.176608
+       ]
+      },
+      "C3_033": {
+       "part_hub_cm": [
+        0.4137,
+        5.301,
+        9.3559
+       ],
+       "part_axle": [
+        0.984134,
+        0.017031,
+        0.176608
+       ]
+      }
+     },
+     "group_parts_not_spun": [],
+     "other_group_parts_inside_cylinder": [],
+     "measured": "bind pose = this stage's fitted chain pose relative to its group bones (rest), armature cm"
+    }
+   }
+  }
+ },
+ "k_spokes": null,
+ "rim_symmetry": null,
+ "k_spokes_rule": "symmetry search k <= 40 on the car rims (r < 0.8 R); accepted only if the rotated rim maps onto itself within 3 mm (max nearest vertex); null = the runtime uses k = 40 (SPEC_LAMBO 2.7); confirm by eye on the label sheet",
+ "wheelbase_cm": 272.166,
+ "track_front_cm": 174.316,
+ "track_rear_cm": 173.672
+}

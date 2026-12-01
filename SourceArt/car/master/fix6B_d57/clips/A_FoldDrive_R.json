@@ -1,0 +1,313 @@
+{
+ "clip": "A_FoldDrive_R",
+ "char": "car",
+ "fps": 120,
+ "duration": 1.0,
+ "keys": 121,
+ "carrier_speed": 14.2796,
+ "loop": false,
+ "push_foot": "R",
+ "takeoff_time": 0.35,
+ "switch_t": 1.0,
+ "phases": [
+  {
+   "t0": 0.0,
+   "t1": 0.35,
+   "kind": "ground"
+  },
+  {
+   "t0": 0.35,
+   "t1": 1.0,
+   "kind": "air"
+  }
+ ],
+ "boundaries": [
+  {
+   "t": 0.35,
+   "kind": "takeoff",
+   "centroid_above_root_cm": [
+    261.89,
+    244.55
+   ]
+  }
+ ],
+ "end_body": {
+  "pitch_deg": -0.0,
+  "roll_deg": 0.0,
+  "yaw_deg": 0.0,
+  "convention": "UE FRotator of the actor (forward +X, + pitch = nose up), from the four tyre bottoms"
+ },
+ "stages": {
+  "43": [
+   [
+    0.0,
+    0.62917
+   ]
+  ],
+  "41": [
+   [
+    0.5875,
+    0.7625
+   ]
+  ],
+  "34": [
+   [
+    0.72083,
+    0.9125
+   ]
+  ],
+  "32": [
+   [
+    0.87083,
+    1.0
+   ]
+  ]
+ },
+ "events": [
+  {
+   "t": 0.15833,
+   "name": "footstep",
+   "side": "R"
+  },
+  {
+   "t": 0.35,
+   "name": "pushoff",
+   "side": "R"
+  },
+  {
+   "t": 0.35,
+   "name": "takeoff"
+  },
+  {
+   "t": 0.35,
+   "name": "tuck"
+  },
+  {
+   "t": 0.35,
+   "name": "fold_start"
+  },
+  {
+   "t": 0.475,
+   "name": "tuck_done"
+  },
+  {
+   "t": 0.57,
+   "name": "legs_unfold"
+  },
+  {
+   "t": 0.57,
+   "name": "arms_unfold"
+  },
+  {
+   "t": 1.0,
+   "name": "lock"
+  },
+  {
+   "t": 1.0,
+   "name": "switch_t"
+  }
+ ],
+ "morph": {},
+ "centroid": [
+  [
+   0.0,
+   12.67,
+   -3.34,
+   263.98
+  ],
+  [
+   0.04167,
+   9.26,
+   -2.47,
+   259.85
+  ],
+  [
+   0.08333,
+   4.36,
+   -2.31,
+   252.41
+  ],
+  [
+   0.125,
+   -0.43,
+   0.25,
+   243.63
+  ],
+  [
+   0.16667,
+   -5.88,
+   0.72,
+   236.12
+  ],
+  [
+   0.20833,
+   -8.13,
+   0.7,
+   232.05
+  ],
+  [
+   0.25,
+   -6.35,
+   0.48,
+   231.03
+  ],
+  [
+   0.29167,
+   -2.94,
+   0.21,
+   237.87
+  ],
+  [
+   0.33333,
+   -0.3,
+   0.02,
+   253.94
+  ],
+  [
+   0.375,
+   -0.0,
+   -0.0,
+   244.55
+  ],
+  [
+   0.41667,
+   -0.0,
+   -0.0,
+   244.55
+  ],
+  [
+   0.45833,
+   -0.0,
+   -0.0,
+   244.55
+  ],
+  [
+   0.5,
+   -0.0,
+   -0.0,
+   244.55
+  ],
+  [
+   0.54167,
+   -0.0,
+   -0.0,
+   244.55
+  ],
+  [
+   0.58333,
+   -0.0,
+   -0.0,
+   244.55
+  ],
+  [
+   0.625,
+   -0.0,
+   -0.0,
+   244.55
+  ],
+  [
+   0.66667,
+   -0.0,
+   -0.0,
+   244.55
+  ],
+  [
+   0.70833,
+   -0.0,
+   -0.0,
+   244.55
+  ],
+  [
+   0.75,
+   -0.0,
+   -0.0,
+   244.55
+  ],
+  [
+   0.79167,
+   -0.0,
+   -0.0,
+   244.55
+  ],
+  [
+   0.83333,
+   -0.0,
+   -0.0,
+   244.55
+  ],
+  [
+   0.875,
+   -0.0,
+   -0.0,
+   244.55
+  ],
+  [
+   0.91667,
+   0.0,
+   -0.0,
+   244.55
+  ],
+  [
+   0.95833,
+   -0.0,
+   -0.0,
+   244.55
+  ],
+  [
+   1.0,
+   -0.0,
+   -0.0,
+   244.55
+  ]
+ ],
+ "centroid_space": "cm relative to root, UE component space (Blender x, -y, z); D46 bridged visible-surface centroid, anchored at the car end",
+ "foot_flat": {
+  "R": [
+   [
+    0.15833,
+    0.35
+   ]
+  ],
+  "L": []
+ },
+ "ground_cm": 0.0,
+ "takeoff_vz_cms": 478.08,
+ "air": {
+  "airtime_s": 1.2951,
+  "apex_above_takeoff_m": 1.165,
+  "drop_apex_to_landing_m": 3.2,
+  "landing_vz_ms": 7.924,
+  "touchdown_t": 1.64505,
+  "switch_margin_s": 0.6451,
+  "car_centroid_on_wheels_cm": 58.38,
+  "fold_end_after_takeoff_s": 0.65,
+  "car_fall_s": 0.6451,
+  "note": "D57: after take-off the actor flies ballistic (g, horizontal speed constant); the fold (tug + chain) is complete at switch_t, fold_end_after_takeoff_s after take-off (around the apex); the clip ends there and the complete car (A_CarPose, level) falls the rest of the airtime (car_fall_s) in the Drive state and lands at touchdown_t (vz = landing_vz_ms) with the landing sparks"
+ },
+ "swap_steps_cm": [
+  [
+   2.3,
+   -2.35,
+   2.83
+  ],
+  [
+   -3.2,
+   11.31,
+   -5.77
+  ],
+  [
+   0.62,
+   -8.2,
+   -5.26
+  ]
+ ],
+ "fixes": [],
+ "derived_from": null,
+ "notes": "JC P61 (D53): take-off at the push foot's toe-off; the game must give the car's FoldTakeoff the vertical speed takeoff_vz_cms (the jet's TakeoffVzLevel is 452); root keyed identity in the FBX; air phase root z = centroid - 244.6 cm (AIRZ_CM = 50 x H).",
+ "rules": {
+  "failed": [
+   "COMP"
+  ],
+  "pass": false
+ }
+}

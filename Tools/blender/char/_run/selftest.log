@@ -1,0 +1,9 @@
+memgate: granted 6 GB (budget was 84.1 GB, available 115.2, reserve 25.6)
+00:00.346  blend            | Read blend: "~/RobotUltraBlender/master/v5_rev5/master.blend"
+
+FBX export starting... '~/RobotJetWorld/Tools/blender/char/_run/selftest_clip.fbx'
+export finished in 0.3168 sec.
+SELFTEST {"bones": 691, "rest_roundoff": 1.1444091796875e-05, "sample_s_per_frame": 0.008736241947520863, "centroid_vs_tracks_m": [0.005400389724864981, 0.005022989518329847, 0.003976574751036812], "sole_z_cm_f1_3": {"L": [75.79, 73.82, 68.44, 60.47, 50.7, 39.91, 28.84, 18.44, 9.61, 3.05, -0.64], "R": [207.13, 207.65, 208.98, 210.83, 212.88, 214.71, 215.76, 215.86, 215.19, 213.95, 212.35]}, "total_s": 0.7756240367889404}
+Blender 5.2.2 LTS (hash d13f752e3b9c built 2026-09-15 01:49:19)
+
+Blender quit

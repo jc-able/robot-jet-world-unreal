@@ -1,0 +1,12 @@
+1.6 0.5 amax 1.88 amin -1.0 def 0.86 ground -16.5 T 0.9
+1.6 0.7 amax 1.82 amin -1.0 def 5.16 ground -24.5 T 1.1
+1.6 0.9 amax 1.67 amin -1.0 def 3.77 ground -55.5 T 1.3
+1.8 0.5 amax 1.52 amin -1.0 def 2.07 ground -14.7 T 0.85
+1.8 0.7 amax 1.36 amin -1.0 def 8.14 ground -31.0 T 1.05
+1.8 0.9 amax 1.33 amin -1.0 def 4.78 ground -25.4 T 1.25
+2.0 0.5 amax 1.89 amin -1.0 def 14.11 ground -21.4 T 0.8
+2.0 0.7 amax 1.04 amin -1.0 def 11.09 ground -16.7 T 1.0
+2.0 0.9 amax 1.03 amin -1.0 def 5.9 ground -21.7 T 1.2
+2.2 0.5 amax 2.57 amin -1.54 def 27.27 ground -26.7 T 0.733
+2.2 0.7 amax 1.09 amin -1.0 def 19.46 ground -21.8 T 0.933
+2.2 0.9 amax 0.75 amin -1.0 def 8.22 ground -27.8 T 1.133

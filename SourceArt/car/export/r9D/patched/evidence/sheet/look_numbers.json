@@ -1,0 +1,135 @@
+{
+ "title": "Lamborghini r9D + carmesh patch (round tyres, car glass): JC's sheet | grey box (game render, studio) - SPEC_LAMBO 5.4",
+ "views": {
+  "car_front": {
+   "sheet": {
+    "n": 43084,
+    "hue": 186.7,
+    "sat": 0.985,
+    "v10": 0.506,
+    "v50": 0.855,
+    "v90": 0.894,
+    "srgb": [
+     3,
+     193,
+     218
+    ]
+   },
+   "greybox": {
+    "n": 14893,
+    "hue": 186.3,
+    "sat": 0.725,
+    "v10": 0.314,
+    "v50": 0.737,
+    "v90": 0.827,
+    "srgb": [
+     44,
+     174,
+     188
+    ],
+    "classes_v": {
+     "paint": 0.792,
+     "glass": 0.749,
+     "rim": 0.039,
+     "tyre": 0.059,
+     "graphite": 0.392,
+     "lamp": 0.992,
+     "orm": 0.055
+    },
+    "backdrop_v": 0.839,
+    "verdict": {
+     "hue_d": 0.4,
+     "hue_ok": true,
+     "sat_d": 0.26,
+     "sat_ok": false,
+     "v_d": 0.138,
+     "v_ok": false,
+     "spread_ref": 0.388,
+     "spread": 0.513,
+     "spread_d": 0.322,
+     "spread_ok": false
+    }
+   }
+  },
+  "car_side": {
+   "sheet": {
+    "n": 82883,
+    "hue": 188.1,
+    "sat": 0.986,
+    "v10": 0.514,
+    "v50": 0.69,
+    "v90": 0.906,
+    "srgb": [
+     3,
+     153,
+     176
+    ]
+   },
+   "greybox": {
+    "n": 63465,
+    "hue": 186.7,
+    "sat": 0.944,
+    "v10": 0.376,
+    "v50": 0.714,
+    "v90": 0.886,
+    "srgb": [
+     8,
+     163,
+     182
+    ],
+    "classes_v": {
+     "paint": 0.753,
+     "glass": 0.157,
+     "rim": 0.039,
+     "tyre": 0.173,
+     "graphite": 0.129,
+     "lamp": null,
+     "orm": 0.09
+    },
+    "backdrop_v": 0.839,
+    "verdict": {
+     "hue_d": 1.4,
+     "hue_ok": true,
+     "sat_d": 0.042,
+     "sat_ok": true,
+     "v_d": 0.035,
+     "v_ok": true,
+     "spread_ref": 0.392,
+     "spread": 0.51,
+     "spread_d": 0.301,
+     "spread_ok": false
+    }
+   }
+  },
+  "robot_front": {
+   "sheet": {
+    "n": 101982,
+    "hue": 186.8,
+    "sat": 0.98,
+    "v10": 0.427,
+    "v50": 0.694,
+    "v90": 0.835,
+    "srgb": [
+     3,
+     157,
+     177
+    ]
+   }
+  },
+  "robot_side": {
+   "sheet": {
+    "n": 53307,
+    "hue": 186.8,
+    "sat": 0.975,
+    "v10": 0.388,
+    "v50": 0.682,
+    "v90": 0.839,
+    "srgb": [
+     4,
+     154,
+     174
+    ]
+   }
+  }
+ }
+}

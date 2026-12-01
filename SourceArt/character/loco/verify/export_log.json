@@ -1,0 +1,277 @@
+{
+ "rj_version": "1.0",
+ "rest_roundoff": 1.1444091796875e-05,
+ "clips": {
+  "A_Idle": {
+   "keys": 961,
+   "duration": 8.0,
+   "export": {
+    "result": [
+     "FINISHED"
+    ],
+    "seconds": 9.25,
+    "bytes": 39943900
+   },
+   "nonrigid": 3.5762786865234375e-07,
+   "ik_foot_slide_in_foot_flat_cm": {
+    "L": 0.004,
+    "R": 0.006
+   },
+   "ik_foot_abs_z_in_foot_flat_cm": {
+    "L": 0.007,
+    "R": 0.014
+   },
+   "build_report": {
+    "frames": 961,
+    "duration": 8.0,
+    "ik_clamps": 0,
+    "stance_slide_cm": {
+     "L": 0.0,
+     "R": 0.01
+    },
+    "lowest_point_m": -0.0,
+    "torso_yaw_deg": [
+     -2.44,
+     1.6
+    ],
+    "torso_pitch_deg": [
+     2.09,
+     4.54
+    ],
+    "torso_roll_deg": [
+     -1.85,
+     2.46
+    ],
+    "centroid_above_root_cm": [
+     424.7,
+     426.7
+    ],
+    "centroid_xy_residual_cm": 11.8,
+    "loop_seam": {
+     "max_group_deg": 0.0,
+     "body_m": 0.0
+    },
+    "max_step_deg_per_frame": [
+     0.119,
+     "HEAD",
+     71
+    ],
+    "seam_step_deg": 0.0
+   },
+   "seconds": 10.9
+  },
+  "A_Walk": {
+   "keys": 283,
+   "duration": 2.35,
+   "export": {
+    "result": [
+     "FINISHED"
+    ],
+    "seconds": 2.89,
+    "bytes": 15068028
+   },
+   "nonrigid": 3.5762786865234375e-07,
+   "ik_foot_slide_in_foot_flat_cm": {
+    "L": 0.036,
+    "R": 0.036
+   },
+   "ik_foot_abs_z_in_foot_flat_cm": {
+    "L": 0.083,
+    "R": 0.092
+   },
+   "build_report": {
+    "frames": 283,
+    "duration": 2.35,
+    "ik_clamps": 0,
+    "stance_slide_cm": {
+     "L": 0.05,
+     "R": 0.05
+    },
+    "lowest_point_m": -0.001,
+    "torso_yaw_deg": [
+     -4.85,
+     4.3
+    ],
+    "torso_pitch_deg": [
+     3.14,
+     3.97
+    ],
+    "torso_roll_deg": [
+     -1.77,
+     1.89
+    ],
+    "centroid_above_root_cm": [
+     386.4,
+     416.8
+    ],
+    "centroid_xy_residual_cm": 22.5,
+    "loop_seam": {
+     "max_group_deg": 0.0,
+     "body_m": 0.0
+    },
+    "max_step_deg_per_frame": [
+     2.642,
+     "THIGH_R",
+     72
+    ],
+    "seam_step_deg": 1.284
+   },
+   "seconds": 3.6
+  },
+  "A_FallLoop": {
+   "keys": 289,
+   "duration": 2.4,
+   "export": {
+    "result": [
+     "FINISHED"
+    ],
+    "seconds": 2.89,
+    "bytes": 15287196
+   },
+   "nonrigid": 3.5762786865234375e-07,
+   "ik_foot_slide_in_foot_flat_cm": {
+    "L": 0.0,
+    "R": 0.0
+   },
+   "ik_foot_abs_z_in_foot_flat_cm": {
+    "L": 0.0,
+    "R": 0.0
+   },
+   "build_report": {
+    "frames": 289,
+    "duration": 2.4,
+    "ik_clamps": 0,
+    "stance_slide_cm": {
+     "L": 0.0,
+     "R": 0.0
+    },
+    "lowest_point_m": 0.077,
+    "torso_yaw_deg": [
+     -1.67,
+     1.71
+    ],
+    "torso_pitch_deg": [
+     4.0,
+     8.0
+    ],
+    "torso_roll_deg": [
+     -2.51,
+     2.52
+    ],
+    "centroid_above_root_cm": [
+     400.0,
+     400.0
+    ],
+    "centroid_xy_residual_cm": 4.3,
+    "loop_seam": {
+     "max_group_deg": 0.0,
+     "body_m": 0.0
+    },
+    "max_step_deg_per_frame": [
+     0.949,
+     "UPPERARM_L",
+     28
+    ],
+    "seam_step_deg": 0.217
+   },
+   "seconds": 3.6
+  },
+  "A_LandHeavy": {
+   "keys": 181,
+   "duration": 1.5,
+   "export": {
+    "result": [
+     "FINISHED"
+    ],
+    "seconds": 1.9,
+    "bytes": 11343292
+   },
+   "nonrigid": 3.5762786865234375e-07,
+   "ik_foot_slide_in_foot_flat_cm": {
+    "L": 0.087,
+    "R": 0.089
+   },
+   "ik_foot_abs_z_in_foot_flat_cm": {
+    "L": 0.072,
+    "R": 0.087
+   },
+   "build_report": {
+    "frames": 181,
+    "duration": 1.5,
+    "ik_clamps": 0,
+    "stance_slide_cm": {
+     "L": 0.09,
+     "R": 0.09
+    },
+    "lowest_point_m": -0.001,
+    "torso_yaw_deg": [
+     -0.01,
+     9.56
+    ],
+    "torso_pitch_deg": [
+     2.19,
+     62.04
+    ],
+    "torso_roll_deg": [
+     -15.55,
+     -0.0
+    ],
+    "centroid_above_root_cm": [
+     249.7,
+     437.7
+    ],
+    "centroid_xy_residual_cm": 23.3
+   },
+   "seconds": 2.3
+  },
+  "A_LandLight": {
+   "keys": 61,
+   "duration": 0.5,
+   "export": {
+    "result": [
+     "FINISHED"
+    ],
+    "seconds": 0.91,
+    "bytes": 6595500
+   },
+   "nonrigid": 2.980232238769531e-07,
+   "ik_foot_slide_in_foot_flat_cm": {
+    "L": 0.037,
+    "R": 0.037
+   },
+   "ik_foot_abs_z_in_foot_flat_cm": {
+    "L": 0.079,
+    "R": 0.087
+   },
+   "build_report": {
+    "frames": 61,
+    "duration": 0.5,
+    "ik_clamps": 0,
+    "stance_slide_cm": {
+     "L": 0.04,
+     "R": 0.04
+    },
+    "lowest_point_m": -0.001,
+    "torso_yaw_deg": [
+     -0.0,
+     0.08
+    ],
+    "torso_pitch_deg": [
+     2.55,
+     15.01
+    ],
+    "torso_roll_deg": [
+     -1.85,
+     -0.0
+    ],
+    "centroid_above_root_cm": [
+     397.0,
+     435.9
+    ],
+    "centroid_xy_residual_cm": 11.7
+   },
+   "seconds": 1.1
+  }
+ },
+ "fk_check_m": 0.00012207124381902193
+}

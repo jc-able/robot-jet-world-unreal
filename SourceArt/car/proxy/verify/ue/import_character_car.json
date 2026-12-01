@@ -1,0 +1,71 @@
+{
+ "script": "import_character_car",
+ "started": "2026-11-28 14:32:52",
+ "log": [
+  "    0.0 steps ['clips']",
+  "    0.1 clip A_CarPose {'keys': 61, 'want_keys': 61, 'len': 0.5, 'dur': 0.5, 'ok': True, 'skeleton_ok': True}",
+  "    0.1 clip A_CarPoseOffsetY {'keys': 61, 'want_keys': 61, 'len': 0.5, 'dur': 0.5, 'ok': True, 'skeleton_ok': True}",
+  "    0.2 clip A_WheelSpinTest {'keys': 121, 'want_keys': 121, 'len': 1.0, 'dur': 1.0, 'ok': True, 'skeleton_ok': True}",
+  "    0.2 clip A_WheelSteerTest {'keys': 241, 'want_keys': 241, 'len': 2.0, 'dur': 2.0, 'ok': True, 'skeleton_ok': True}"
+ ],
+ "errors": [],
+ "checks": {
+  "clips": {
+   "A_CarPose": {
+    "keys": 61,
+    "want_keys": 61,
+    "len": 0.5,
+    "dur": 0.5,
+    "ok": true,
+    "skeleton_ok": true
+   },
+   "A_CarPoseOffsetY": {
+    "keys": 61,
+    "want_keys": 61,
+    "len": 0.5,
+    "dur": 0.5,
+    "ok": true,
+    "skeleton_ok": true
+   },
+   "A_WheelSpinTest": {
+    "keys": 121,
+    "want_keys": 121,
+    "len": 1.0,
+    "dur": 1.0,
+    "ok": true,
+    "skeleton_ok": true
+   },
+   "A_WheelSteerTest": {
+    "keys": 241,
+    "want_keys": 241,
+    "len": 2.0,
+    "dur": 2.0,
+    "ok": true,
+    "skeleton_ok": true
+   }
+  },
+  "content_bytes_proxy": 790866,
+  "proxy_assets": [
+   "/Game/RobotJet/Car/Proxy/Anims/A_CarPose.A_CarPose",
+   "/Game/RobotJet/Car/Proxy/Anims/A_CarPoseOffsetY.A_CarPoseOffsetY",
+   "/Game/RobotJet/Car/Proxy/Anims/A_WheelSpinTest.A_WheelSpinTest",
+   "/Game/RobotJet/Car/Proxy/Anims/A_WheelSteerTest.A_WheelSteerTest",
+   "/Game/RobotJet/Car/Proxy/Materials/MI_ProxyCar_0.MI_ProxyCar_0",
+   "/Game/RobotJet/Car/Proxy/Materials/MI_ProxyCar_1.MI_ProxyCar_1",
+   "/Game/RobotJet/Car/Proxy/Materials/MI_ProxyCar_2.MI_ProxyCar_2",
+   "/Game/RobotJet/Car/Proxy/SKEL_ProxyCar.SKEL_ProxyCar",
+   "/Game/RobotJet/Car/Proxy/SK_ProxyCar32.SK_ProxyCar32",
+   "/Game/RobotJet/Car/Proxy/Textures/T_MS_ProxyCar_0_basecolor.T_MS_ProxyCar_0_basecolor",
+   "/Game/RobotJet/Car/Proxy/Textures/T_MS_ProxyCar_0_mask.T_MS_ProxyCar_0_mask",
+   "/Game/RobotJet/Car/Proxy/Textures/T_MS_ProxyCar_0_normal.T_MS_ProxyCar_0_normal",
+   "/Game/RobotJet/Car/Proxy/Textures/T_MS_ProxyCar_1_basecolor.T_MS_ProxyCar_1_basecolor",
+   "/Game/RobotJet/Car/Proxy/Textures/T_MS_ProxyCar_1_mask.T_MS_ProxyCar_1_mask",
+   "/Game/RobotJet/Car/Proxy/Textures/T_MS_ProxyCar_1_normal.T_MS_ProxyCar_1_normal",
+   "/Game/RobotJet/Car/Proxy/Textures/T_MS_ProxyCar_2_basecolor.T_MS_ProxyCar_2_basecolor",
+   "/Game/RobotJet/Car/Proxy/Textures/T_MS_ProxyCar_2_mask.T_MS_ProxyCar_2_mask",
+   "/Game/RobotJet/Car/Proxy/Textures/T_MS_ProxyCar_2_normal.T_MS_ProxyCar_2_normal"
+  ]
+ },
+ "seconds": 0.2,
+ "ok": true
+}

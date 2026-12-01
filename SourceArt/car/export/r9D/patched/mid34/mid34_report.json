@@ -1,0 +1,116 @@
+{
+ "tag": "r9D",
+ "tool": "Tools/blender/car/export/patch_mid34_look.py",
+ "params": {
+  "skin_in_m": -0.02,
+  "skin_ramp_m": 0.02,
+  "class_radius": 1,
+  "protrude_m": 0.01,
+  "top_nz": 0.5,
+  "paint_hsv": [
+   188.2,
+   0.97
+  ],
+  "paint_v_rank": [
+   0.0,
+   0.1,
+   0.5,
+   0.9,
+   1.0
+  ],
+  "paint_v": [
+   0.22,
+   0.357,
+   0.725,
+   0.953,
+   0.98
+  ],
+  "dark_tint": [
+   0.957,
+   0.979,
+   1.0
+  ],
+  "dark_v_rank": [
+   0.0,
+   0.1,
+   0.5,
+   0.9,
+   1.0
+  ],
+  "dark_v": [
+   0.07,
+   0.1,
+   0.16,
+   0.24,
+   0.28
+  ],
+  "pale_v": 0.28,
+  "pale_s": 0.45,
+  "mask_paint": [
+   89,
+   179,
+   255
+  ],
+  "mask_graphite": [
+   128,
+   179,
+   26
+  ],
+  "gutter_px": 8
+ },
+ "res": 2048,
+ "keys": {
+  "A_FoldDrive_L:34>32": {
+   "frame": 199,
+   "partner": "32",
+   "sd_cm_p5_50_95": [
+    -9.27,
+    0.02,
+    7.32
+   ],
+   "skin_share": 0.7627,
+   "skin_paint_share": 0.3286
+  },
+  "A_UnfoldRun_R:32>34": {
+   "frame": 538,
+   "partner": "32",
+   "sd_cm_p5_50_95": [
+    -9.23,
+    0.04,
+    7.36
+   ],
+   "skin_share": 0.7642,
+   "skin_paint_share": 0.3329
+  }
+ },
+ "inputs": {
+  "master": "~/RobotJetWorld/SourceArt/car/export/r9D/_input/car_master_p10.blend",
+  "master_sha256": "76c365935e433a914239750fb8373e4cb3e0a3d7bb5277f78470d63fea0073cd",
+  "T_MS_Car34_basecolor.jpg": "f8fdc1374af9aad6da72fcae0e414091b3c547ee8a1a8128a4ac8dd845fd9db9",
+  "T_MS_Car34_mask.png": "9f8a7dec693b2661e2d1e6aad17d5450f67b90110eaf6c6b24793154ef0ff5ce",
+  "T_MS_Car32_basecolor.jpg": "4b235a9f615814bb4c593451133e56938485583481e6f4f792ef15ccc2c16614",
+  "T_MS_Car32_mask.png": "ecb8b05bc1fd9bd9cabe04172a36ab11f23575dd3ec7d0faf56ede8613758627",
+  "texels.npz": "f00cac68a95a16549e935dec87981fd44ee5519270015fd8a0d5bd3f391c67c0"
+ },
+ "car_class_paint_share": 0.2793,
+ "texels": {
+  "covered": 8739228,
+  "to_paint": 1982308,
+  "to_dark": 5942850,
+  "skin_paint": 3047664,
+  "skin_dark": 4121836,
+  "pale_before": 888548,
+  "graphite_slot": 3057148,
+  "gutter_filled": 2137229,
+  "pale_after": 18049
+ },
+ "mask_cells": {
+  "paint": 470319,
+  "graphite": 1233775
+ },
+ "outputs": {
+  "T_CarLook34_mid_basecolor.jpg": "d53024bcd77a0f64de06001eac3c6e140fad2c3b6df291f889373ed48083cabe",
+  "T_CarLook34_mid_mask.png": "61c1b7df54022ae6db01c315d6f02402a9d49e2b4733a9c1fb3065ad1a923a6e"
+ },
+ "seconds": 6.0
+}

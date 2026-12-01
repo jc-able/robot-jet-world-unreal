@@ -1,0 +1,80 @@
+{
+ "empties_range_timeline": {
+  "ok": true,
+  "sec": 0.038,
+  "result": {
+   "frames": 25,
+   "length": 1.0417,
+   "RIG_WORLD_y_f0_1_2_last": [
+    0.0,
+    0.0,
+    8.33,
+    200.0
+   ]
+  }
+ },
+ "armature_range_timeline": {
+  "ok": true,
+  "sec": 0.028,
+  "result": {
+   "frames": 24,
+   "length": 1.0,
+   "root_y_f0_1_2_last": [
+    0.0,
+    -8.33,
+    -16.67,
+    -200.0
+   ]
+  }
+ },
+ "empties_range_animated": {
+  "ok": true,
+  "sec": 0.023,
+  "result": {
+   "frames": 25,
+   "length": 1.0417,
+   "RIG_WORLD_y_f0_1_2_last": [
+    0.0,
+    0.0,
+    8.33,
+    200.0
+   ]
+  }
+ },
+ "armature_range_animated": {
+  "ok": true,
+  "sec": 0.026,
+  "result": {
+   "frames": 24,
+   "length": 1.0,
+   "root_y_f0_1_2_last": [
+    0.0,
+    -8.33,
+    -16.67,
+    -200.0
+   ]
+  }
+ },
+ "physics_asset_on_import": {
+  "ok": true,
+  "sec": 0.03,
+  "result": {
+   "by_class": {
+    "Skeleton": [
+     "SK_ProbeBot_Skeleton"
+    ],
+    "SkeletalMesh": [
+     "SK_ProbeBot"
+    ],
+    "PhysicsAsset": [
+     "SK_ProbeBot_PhysicsAsset"
+    ],
+    "AnimSequence": [
+     "SK_ProbeBot_Anim"
+    ]
+   },
+   "physics_asset": "/Game/Probe/RobotPhys/SK_ProbeBot_PhysicsAsset.SK_ProbeBot_PhysicsAsset",
+   "bodies_err": "Exception(\"PhysicsAsset: Failed to find property 'skeletal_body_setups' for attribute 'skeletal_body_setups' on 'PhysicsAsset'\")"
+  }
+ }
+}

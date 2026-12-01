@@ -1,0 +1,99 @@
+{
+ "armature_scale": [
+  0.009999999776482582,
+  0.009999999776482582,
+  0.009999999776482582
+ ],
+ "clips": {
+  "A_Idle": {
+   "action_frames": [
+    0.0,
+    960.0
+   ],
+   "keys": 961,
+   "bone_pos_err_cm_max": 0.0005,
+   "ik_foot_in_foot_flat": {
+    "L": {
+     "slide_cm": 0.004,
+     "max_abs_z_cm": 0.007
+    },
+    "R": {
+     "slide_cm": 0.006,
+     "max_abs_z_cm": 0.014
+    }
+   }
+  },
+  "A_Walk": {
+   "action_frames": [
+    0.0,
+    282.0
+   ],
+   "keys": 283,
+   "bone_pos_err_cm_max": 0.0004,
+   "ik_foot_in_foot_flat": {
+    "L": {
+     "slide_cm": 0.035,
+     "max_abs_z_cm": 0.082
+    },
+    "R": {
+     "slide_cm": 0.035,
+     "max_abs_z_cm": 0.09
+    }
+   }
+  },
+  "A_FallLoop": {
+   "action_frames": [
+    0.0,
+    288.0
+   ],
+   "keys": 289,
+   "bone_pos_err_cm_max": 0.0004,
+   "ik_foot_in_foot_flat": {
+    "L": {
+     "slide_cm": 0.0,
+     "max_abs_z_cm": 0.0
+    },
+    "R": {
+     "slide_cm": 0.0,
+     "max_abs_z_cm": 0.0
+    }
+   }
+  },
+  "A_LandHeavy": {
+   "action_frames": [
+    0.0,
+    180.0
+   ],
+   "keys": 181,
+   "bone_pos_err_cm_max": 0.0003,
+   "ik_foot_in_foot_flat": {
+    "L": {
+     "slide_cm": 0.082,
+     "max_abs_z_cm": 0.07
+    },
+    "R": {
+     "slide_cm": 0.089,
+     "max_abs_z_cm": 0.058
+    }
+   }
+  },
+  "A_LandLight": {
+   "action_frames": [
+    0.0,
+    60.0
+   ],
+   "keys": 61,
+   "bone_pos_err_cm_max": 0.0004,
+   "ik_foot_in_foot_flat": {
+    "L": {
+     "slide_cm": 0.035,
+     "max_abs_z_cm": 0.071
+    },
+    "R": {
+     "slide_cm": 0.035,
+     "max_abs_z_cm": 0.08
+    }
+   }
+  }
+ }
+}

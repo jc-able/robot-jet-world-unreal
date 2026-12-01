@@ -1,0 +1,503 @@
+{
+ "tag": "r9D",
+ "tool": "Tools/blender/car/export/patch_tyres_glass.py",
+ "fbx_in": "~/RobotJetWorld/SourceArt/car/export/r9D/RJ_Character.fbx",
+ "fbx_in_sha256": "ad7915f38d2429dc4ea3ae8a8792476d1b67779a4a4b13dc3ae05530b7c60028",
+ "fbx_out": "~/RobotJetWorld/SourceArt/car/export/r9D/patched/RJ_Character.fbx",
+ "tyre_stages": [
+  "32"
+ ],
+ "segments": 72,
+ "glass": true,
+ "fbx_common": {
+  "apply_unit_scale": true,
+  "apply_scale_options": "FBX_SCALE_NONE",
+  "global_scale": 1.0,
+  "axis_forward": "Y",
+  "axis_up": "Z",
+  "bake_space_transform": false,
+  "use_mesh_modifiers": false,
+  "mesh_smooth_type": "FACE",
+  "use_tspace": false,
+  "use_triangles": false,
+  "add_leaf_bones": false,
+  "primary_bone_axis": "Y",
+  "secondary_bone_axis": "X",
+  "use_armature_deform_only": false,
+  "armature_nodetype": "NULL",
+  "path_mode": "ABSOLUTE",
+  "embed_textures": false,
+  "use_custom_props": false
+ },
+ "bones": 351,
+ "armature_world_scale": 0.01,
+ "stages": {
+  "32": {
+   "mesh": "SK_Car32",
+   "tris_before": 37730,
+   "verts_before": 29542,
+   "slots_before": [
+    "MS_Car32",
+    "MS_CarLamp"
+   ],
+   "rigid_skin": true,
+   "attributes": [
+    ".corner_edge",
+    ".corner_vert",
+    ".edge_verts",
+    ".select_edge",
+    ".select_poly",
+    ".select_vert",
+    "UVMap",
+    "custom_normal",
+    "material_index",
+    "position",
+    "sharp_edge",
+    "sharp_face"
+   ],
+   "tris_after": 52447,
+   "verts_after": 36823,
+   "faces_deleted": 2047,
+   "faces_to_glass": 535,
+   "added": [
+    {
+     "kind": "tyre FWHEEL_L",
+     "part": "CV_008",
+     "group": "FWHEEL_L",
+     "slot": "MS_CarTyre",
+     "verts": 1224,
+     "tris": 2448
+    },
+    {
+     "kind": "tyre FWHEEL_R",
+     "part": "CV_004w",
+     "group": "FWHEEL_R",
+     "slot": "MS_CarTyre",
+     "verts": 1224,
+     "tris": 2448
+    },
+    {
+     "kind": "tyre RWHEEL_L",
+     "part": "CV_000",
+     "group": "RWHEEL_L",
+     "slot": "MS_CarTyre",
+     "verts": 1224,
+     "tris": 2448
+    },
+    {
+     "kind": "tyre RWHEEL_R",
+     "part": "CV_006",
+     "group": "RWHEEL_R",
+     "slot": "MS_CarTyre",
+     "verts": 1224,
+     "tris": 2448
+    },
+    {
+     "kind": "side window left #4",
+     "part": "CV_033d",
+     "group": "FOREARM_L",
+     "slot": "MS_CarGlass",
+     "verts": 1888,
+     "tris": 3472
+    },
+    {
+     "kind": "side window right #4",
+     "part": "CV_019d",
+     "group": "FOREARM_R",
+     "slot": "MS_CarGlass",
+     "verts": 1908,
+     "tris": 3500
+    }
+   ],
+   "slots_after": [
+    "MS_Car32",
+    "MS_CarLamp",
+    "MS_CarGlass",
+    "MS_CarTyre"
+   ]
+  },
+  "43": {
+   "mesh": "SK_CarRobot43",
+   "tris_before": 39148,
+   "verts_before": 28694,
+   "slots_before": [
+    "MS_Car43",
+    "MS_CarLamp"
+   ],
+   "rigid_skin": true,
+   "attributes": [
+    ".corner_edge",
+    ".corner_vert",
+    ".edge_verts",
+    ".select_edge",
+    ".select_poly",
+    ".select_vert",
+    "UVMap",
+    "custom_normal",
+    "material_index",
+    "position",
+    "sharp_edge",
+    "sharp_face"
+   ],
+   "tris_after": 39148,
+   "unchanged": true,
+   "slots_after": [
+    "MS_Car43",
+    "MS_CarLamp"
+   ]
+  },
+  "34": {
+   "mesh": "SK_CarStage34",
+   "tris_before": 38560,
+   "verts_before": 30785,
+   "slots_before": [
+    "MS_Car34",
+    "M_Graphite_Mech_34"
+   ],
+   "rigid_skin": true,
+   "attributes": [
+    ".corner_edge",
+    ".corner_vert",
+    ".edge_verts",
+    ".select_edge",
+    ".select_poly",
+    ".select_vert",
+    "UVMap",
+    "custom_normal",
+    "material_index",
+    "position",
+    "sharp_edge",
+    "sharp_face"
+   ],
+   "tris_after": 38560,
+   "unchanged": true,
+   "slots_after": [
+    "MS_Car34",
+    "M_Graphite_Mech_34"
+   ]
+  }
+ },
+ "tyres": {
+  "FWHEEL_L|32": {
+   "parts": [
+    "CV_008",
+    "CV_020"
+   ],
+   "tread_parts": {
+    "CV_008": 379,
+    "CV_020": 1
+   },
+   "carrier_part": "CV_008",
+   "deleted_faces": 399,
+   "deleted_area_by_part_cm2": {
+    "CV_008": 7088.1,
+    "CV_020": 1.3
+   },
+   "hub_bind_cm": [
+    100.856,
+    7.572,
+    392.64
+   ],
+   "axle_bind": [
+    0.881315,
+    -0.46126,
+    0.102585
+   ],
+   "member_axis_spread": 4e-05,
+   "R_cm": 36.279,
+   "R_lip_cm": 26.56,
+   "R_lip_measured_cm": 27.14,
+   "lip_ratio": 0.7322,
+   "R_cut_cm": 27.56,
+   "R_in_cm": 26.56,
+   "a_lo_cm": -15.58,
+   "a_hi_cm": 16.63,
+   "width_cm": 32.21,
+   "wheels_json_width_cm": 32.867,
+   "shoulder_cm": 3.4,
+   "profile_points": 17,
+   "new_verts": 1224,
+   "new_tris": 2448,
+   "contact_radius_cm": 36.279,
+   "contact_radius_vs_wheels_json_cm": 0.0
+  },
+  "FWHEEL_R|32": {
+   "parts": [
+    "CV_004w",
+    "CV_009"
+   ],
+   "tread_parts": {
+    "CV_004w": 694
+   },
+   "carrier_part": "CV_004w",
+   "deleted_faces": 733,
+   "deleted_area_by_part_cm2": {
+    "CV_004w": 8806.3
+   },
+   "hub_bind_cm": [
+    -101.117,
+    8.195,
+    393.389
+   ],
+   "axle_bind": [
+    0.881187,
+    0.436605,
+    -0.181344
+   ],
+   "member_axis_spread": 0.0001,
+   "R_cm": 37.308,
+   "R_lip_cm": 27.32,
+   "R_lip_measured_cm": 26.65,
+   "lip_ratio": 0.7322,
+   "R_cut_cm": 28.32,
+   "R_in_cm": 27.32,
+   "a_lo_cm": -17.01,
+   "a_hi_cm": 16.71,
+   "width_cm": 33.72,
+   "wheels_json_width_cm": 33.663,
+   "shoulder_cm": 3.5,
+   "profile_points": 17,
+   "new_verts": 1224,
+   "new_tris": 2448,
+   "contact_radius_cm": 37.308,
+   "contact_radius_vs_wheels_json_cm": 0.0
+  },
+  "RWHEEL_L|32": {
+   "parts": [
+    "CV_000",
+    "CV_014"
+   ],
+   "tread_parts": {
+    "CV_000": 385
+   },
+   "carrier_part": "CV_000",
+   "deleted_faces": 408,
+   "deleted_area_by_part_cm2": {
+    "CV_000": 8599.1
+   },
+   "hub_bind_cm": [
+    82.667,
+    15.556,
+    113.68
+   ],
+   "axle_bind": [
+    0.990561,
+    0.134619,
+    -0.025827
+   ],
+   "member_axis_spread": 7e-05,
+   "R_cm": 38.698,
+   "R_lip_cm": 28.34,
+   "R_lip_measured_cm": 28.35,
+   "lip_ratio": 0.7322,
+   "R_cut_cm": 29.34,
+   "R_in_cm": 28.34,
+   "a_lo_cm": -21.69,
+   "a_hi_cm": 22.17,
+   "width_cm": 43.86,
+   "wheels_json_width_cm": 43.741,
+   "shoulder_cm": 3.63,
+   "profile_points": 17,
+   "new_verts": 1224,
+   "new_tris": 2448,
+   "contact_radius_cm": 38.698,
+   "contact_radius_vs_wheels_json_cm": 0.0
+  },
+  "RWHEEL_R|32": {
+   "parts": [
+    "CV_005",
+    "CV_006",
+    "CV_016"
+   ],
+   "tread_parts": {
+    "CV_006": 471
+   },
+   "carrier_part": "CV_006",
+   "deleted_faces": 507,
+   "deleted_area_by_part_cm2": {
+    "CV_006": 8759.4
+   },
+   "hub_bind_cm": [
+    -83.106,
+    15.521,
+    113.555
+   ],
+   "axle_bind": [
+    0.987452,
+    -0.153746,
+    0.036063
+   ],
+   "member_axis_spread": 7e-05,
+   "R_cm": 38.815,
+   "R_lip_cm": 28.42,
+   "R_lip_measured_cm": 28.41,
+   "lip_ratio": 0.7322,
+   "R_cut_cm": 29.42,
+   "R_in_cm": 28.42,
+   "a_lo_cm": -21.93,
+   "a_hi_cm": 21.42,
+   "width_cm": 43.36,
+   "wheels_json_width_cm": 43.326,
+   "shoulder_cm": 3.64,
+   "profile_points": 17,
+   "new_verts": 1224,
+   "new_tris": 2448,
+   "contact_radius_cm": 38.815,
+   "contact_radius_vs_wheels_json_cm": 0.0
+  }
+ },
+ "lip_ratio": {
+  "32": {
+   "measured": {
+    "FWHEEL_L": 0.7481,
+    "FWHEEL_R": 0.7144,
+    "RWHEEL_L": 0.7326,
+    "RWHEEL_R": 0.7319
+   },
+   "used": 0.7322
+  }
+ },
+ "glass_faces": {
+  "windshield": {
+   "area_cm2": 14662.7,
+   "n_faces": 441,
+   "parts": {
+    "CV_010": 65,
+    "CV_017": 141,
+    "CV_052": 195,
+    "CV_084": 40
+   },
+   "mean_normal": [
+    0.001,
+    -0.349,
+    0.937
+   ],
+   "centroid_cm": [
+    0.8,
+    -101.4,
+    101.0
+   ],
+   "texture_v_median": 0.395,
+   "texture_s_median": 0.081,
+   "components_found": 4,
+   "islands_filled": 0
+  },
+  "rear_window": {
+   "area_cm2": 2445.1,
+   "n_faces": 94,
+   "parts": {
+    "CV_007": 44,
+    "CV_021": 50
+   },
+   "mean_normal": [
+    0.005,
+    0.999,
+    -0.034
+   ],
+   "centroid_cm": [
+    -0.5,
+    19.9,
+    93.0
+   ],
+   "texture_v_median": 0.485,
+   "texture_s_median": 0.05,
+   "components_found": 2,
+   "islands_filled": 0
+  }
+ },
+ "side_panels": [
+  {
+   "side": "left",
+   "component": 4,
+   "opening_first_cm2": 2265,
+   "opening_cm2": 2483,
+   "band_cm2": 3774,
+   "iterations": 8,
+   "occluder_rays_looked_past": 305,
+   "door_part": "CV_033d",
+   "door_top_out_cm": 91.6,
+   "y_cm": [
+    -71.8,
+    27.2
+   ],
+   "z_cm": [
+    83.1,
+    116.1
+   ],
+   "carrier_part": "CV_033d",
+   "carrier_group": "FOREARM_L",
+   "lower_frame_parts": {
+    "CV_033d": 672,
+    "CV_068": 53,
+    "CV_002": 21
+   },
+   "frame_parts": {
+    "CV_002": 32,
+    "CV_010": 347,
+    "CV_033d": 672,
+    "CV_068": 78,
+    "CV_074": 49,
+    "CV_078": 78,
+    "CV_083": 7,
+    "CV_096": 22
+   },
+   "quads": 868,
+   "tris_both_layers": 3472,
+   "x_panel_range_cm": [
+    52.4,
+    98.2
+   ]
+  },
+  {
+   "side": "right",
+   "component": 4,
+   "opening_first_cm2": 2305,
+   "opening_cm2": 2507,
+   "band_cm2": 3806,
+   "iterations": 9,
+   "occluder_rays_looked_past": 419,
+   "door_part": "CV_019d",
+   "door_top_out_cm": 91.3,
+   "y_cm": [
+    -72.8,
+    27.2
+   ],
+   "z_cm": [
+    83.1,
+    117.1
+   ],
+   "carrier_part": "CV_019d",
+   "carrier_group": "FOREARM_R",
+   "lower_frame_parts": {
+    "CV_019d": 587,
+    "CV_071": 66,
+    "CV_002": 6,
+    "CV_054d": 81
+   },
+   "frame_parts": {
+    "CV_002": 48,
+    "CV_010": 109,
+    "CV_017": 1,
+    "CV_019d": 587,
+    "CV_034": 319,
+    "CV_054d": 81,
+    "CV_071": 93,
+    "CV_077": 4,
+    "CV_081": 48
+   },
+   "quads": 875,
+   "tris_both_layers": 3500,
+   "x_panel_range_cm": [
+    -98.5,
+    -54.1
+   ]
+  }
+ ],
+ "fbx": {
+  "result": [
+   "FINISHED"
+  ],
+  "bytes": 6475436
+ },
+ "seconds": 2.8
+}

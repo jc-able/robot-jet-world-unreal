@@ -1,0 +1,142 @@
+{
+ "clip": "A_ShootRecoil_R",
+ "char": "car",
+ "fps": 120,
+ "duration": 0.23333,
+ "frames_film": null,
+ "keys": 29,
+ "carrier_speed": 0.0,
+ "loop": false,
+ "push_foot": null,
+ "takeoff_time": null,
+ "switch_t": null,
+ "phases": [
+  {
+   "t0": 0.0,
+   "t1": 0.23333,
+   "kind": "ground"
+  }
+ ],
+ "boundaries": [],
+ "end_body": null,
+ "stages": {
+  "43": [
+   [
+    0.0,
+    0.23333
+   ]
+  ],
+  "34": [],
+  "32": []
+ },
+ "events": [
+  {
+   "t": 0.0,
+   "name": "fire",
+   "side": "R"
+  },
+  {
+   "t": 0.02722,
+   "name": "recoil_peak",
+   "side": "R"
+  }
+ ],
+ "morph": {},
+ "centroid": [
+  [
+   0.0,
+   -1.9,
+   3.84,
+   266.33
+  ],
+  [
+   0.04167,
+   -2.12,
+   0.71,
+   265.88
+  ],
+  [
+   0.08333,
+   -1.89,
+   2.37,
+   266.3
+  ],
+  [
+   0.125,
+   -1.87,
+   3.15,
+   266.48
+  ],
+  [
+   0.16667,
+   -1.92,
+   3.53,
+   266.41
+  ],
+  [
+   0.20833,
+   -1.9,
+   3.79,
+   266.33
+  ],
+  [
+   0.23333,
+   -1.9,
+   3.84,
+   266.33
+  ]
+ ],
+ "centroid_space": "cm relative to root, UE component space (Blender x, -y, z): +Y = forward (read as is: DA_Car.bSidecarYIsUE = true)",
+ "foot_flat": {
+  "L": [
+   [
+    0.0,
+    0.23333
+   ]
+  ],
+  "R": [
+   [
+    0.0,
+    0.23333
+   ]
+  ]
+ },
+ "foot_contact": {
+  "L": [
+   [
+    0.0,
+    0.23333
+   ]
+  ],
+  "R": [
+   [
+    0.0,
+    0.23333
+   ]
+  ]
+ },
+ "ground_cm": 0.0,
+ "fixes": [],
+ "derived_from": "jet A_ShootRecoil_R (SourceArt/character/loco/A_ShootRecoil_R.fbx) via p12_retarget/retarget_groups.py (r8B), s_r 0.59177, k' 0.77778",
+ "layer": "upper",
+ "additive_ref": "frame 0 (== A_ShootAim_R frame 0)",
+ "notes": "car robot A_ShootRecoil_R (P12 group-level retarget of the jet's A_ShootRecoil_R, lambo_p12 / lambo_moves; s_r 0.59177, time x k' 0.77778) on the r9D skeleton (export_loco_car.py). root is keyed identity (in place); move the actor at carrier_speed (play rate = v / carrier_speed on ground). Only stage 43 (the robot) is visible.",
+ "export": {
+  "tag": "r9D",
+  "tool": "Tools/blender/car/export/export_loco_car.py",
+  "source": "~/RobotJetWorld/SourceArt/car/p12_retarget/r8B/clips/A_ShootRecoil_R.json",
+  "source_kind": "p12",
+  "source_sha256": "758dc8959e82d6c79eba9c95b9327c899188f926622f347b8b5158e1428097bc",
+  "keys": 29,
+  "bones": 351,
+  "body_bone": "RIG_WORLD = the chain origin",
+  "nonrigid": 2.980232238769531e-07,
+  "loc_offsets": [
+   "SHOULDER_L",
+   "SHOULDER_R",
+   "UPPERARM_L",
+   "UPPERARM_R"
+  ],
+  "pods_off": null
+ }
+}

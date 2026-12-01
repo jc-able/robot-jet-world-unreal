@@ -1,0 +1,477 @@
+{
+ "F1": {
+  "pass_": true,
+  "root_speed_max_dev": 5.559996907322784e-13
+ },
+ "F2": {
+  "pass_": true,
+  "first_vs_carpose_cm": 0.0,
+  "last_vs_run_cm": 0.0,
+  "run_key": 76
+ },
+ "F3": {
+  "pass_": false,
+  "az_min_g": -10.763,
+  "az_max_g": 9.555,
+  "unsupported_push": [
+   [
+    37,
+    1.64,
+    2.6
+   ],
+   [
+    38,
+    1.64,
+    4.7
+   ],
+   [
+    39,
+    1.64,
+    3.2
+   ],
+   [
+    41,
+    1.61,
+    2.3
+   ],
+   [
+    42,
+    1.59,
+    6.0
+   ],
+   [
+    45,
+    1.48,
+    2.8
+   ],
+   [
+    46,
+    1.44,
+    2.4
+   ],
+   [
+    47,
+    1.38,
+    18.3
+   ],
+   [
+    48,
+    1.32,
+    15.9
+   ],
+   [
+    49,
+    1.25,
+    9.0
+   ]
+  ],
+  "n_unsupported": 41,
+  "support_ik_deficit_cm": 1.5
+ },
+ "SOLE": {
+  "pass_": false,
+  "strike_sole_drift_cm": 2.99,
+  "strike_t": 1.1
+ },
+ "F11": {
+  "pass_": false,
+  "rot_worst": {
+   "ratio": 5.485,
+   "k": 41,
+   "group": "FOOT_R"
+  },
+  "vert_worst": {
+   "ratio": 5.027,
+   "k": 41,
+   "group": "FOOT_R"
+  },
+  "n_over": 405,
+  "over": [
+   [
+    32,
+    "FOREARM_R",
+    "vert",
+    1.03
+   ],
+   [
+    33,
+    "FOREARM_R",
+    "vert",
+    1.05
+   ],
+   [
+    37,
+    "FWHEEL_L",
+    "rot",
+    1.46
+   ],
+   [
+    37,
+    "FWHEEL_R",
+    "rot",
+    1.48
+   ],
+   [
+    37,
+    "SHOULDER_L",
+    "rot",
+    1.46
+   ],
+   [
+    37,
+    "SHOULDER_R",
+    "rot",
+    1.46
+   ],
+   [
+    38,
+    "FOOT_R",
+    "rot",
+    1.41
+   ],
+   [
+    38,
+    "FWHEEL_L",
+    "rot",
+    1.34
+   ],
+   [
+    38,
+    "FWHEEL_R",
+    "rot",
+    1.36
+   ],
+   [
+    38,
+    "RWHEEL_R",
+    "rot",
+    1.51
+   ],
+   [
+    38,
+    "SHIN_R",
+    "rot",
+    1.42
+   ],
+   [
+    38,
+    "SHOULDER_L",
+    "rot",
+    1.34
+   ],
+   [
+    38,
+    "SHOULDER_R",
+    "rot",
+    1.34
+   ],
+   [
+    38,
+    "THIGH_R",
+    "rot",
+    1.06
+   ],
+   [
+    38,
+    "RWHEEL_R",
+    "vert",
+    1.07
+   ],
+   [
+    38,
+    "RWHEEL_R",
+    "vert",
+    1.03
+   ],
+   [
+    38,
+    "RWHEEL_R",
+    "vert",
+    1.14
+   ],
+   [
+    38,
+    "FOOT_R",
+    "vert",
+    1.31
+   ],
+   [
+    38,
+    "FOOT_R",
+    "vert",
+    1.27
+   ],
+   [
+    38,
+    "THIGH_R",
+    "vert",
+    1.04
+   ]
+  ]
+ },
+ "SWAP": {
+  "pass_": true,
+  "overlaps_keys": [
+   5,
+   5,
+   5,
+   5
+  ],
+  "bad_keys": []
+ },
+ "GROUND": {
+  "pass_": false,
+  "min_z_cm": -15.55,
+  "k": 57
+ },
+ "COMP": {
+  "pass_": false,
+  "n_fail": 78,
+  "worst_added": {
+   "k": 80,
+   "stage": 41,
+   "groups": [
+    "FOOT_R",
+    "RWHEEL_R",
+    "SHIN_R"
+   ],
+   "parts": [
+    "C1_005",
+    "C1_007",
+    "C1_016",
+    "C1_025",
+    "C1_038",
+    "C1_046"
+   ],
+   "gap_cm": 27.5,
+   "key_gap_cm": 0.0,
+   "excess_cm": 27.5,
+   "chain_excess_cm": null,
+   "added_cm": 27.5
+  },
+  "fails": [
+   {
+    "k": 22,
+    "stage": 32,
+    "groups": [
+     "FOOT_L"
+    ],
+    "parts": [
+     "CV_089"
+    ],
+    "gap_cm": 3.1,
+    "key_gap_cm": 0.0,
+    "excess_cm": 3.1,
+    "chain_excess_cm": null,
+    "added_cm": 3.1
+   },
+   {
+    "k": 24,
+    "stage": 32,
+    "groups": [
+     "FOOT_L"
+    ],
+    "parts": [
+     "CV_089"
+    ],
+    "gap_cm": 3.2,
+    "key_gap_cm": 0.0,
+    "excess_cm": 3.2,
+    "chain_excess_cm": null,
+    "added_cm": 3.2
+   },
+   {
+    "k": 25,
+    "stage": 32,
+    "groups": [
+     "FOOT_L"
+    ],
+    "parts": [
+     "CV_089"
+    ],
+    "gap_cm": 4.1,
+    "key_gap_cm": 0.0,
+    "excess_cm": 4.1,
+    "chain_excess_cm": null,
+    "added_cm": 4.1
+   },
+   {
+    "k": 26,
+    "stage": 32,
+    "groups": [
+     "FOOT_L"
+    ],
+    "parts": [
+     "CV_089"
+    ],
+    "gap_cm": 5.6,
+    "key_gap_cm": 0.0,
+    "excess_cm": 5.6,
+    "chain_excess_cm": null,
+    "added_cm": 5.6
+   },
+   {
+    "k": 30,
+    "stage": 34,
+    "groups": [
+     "FOOT_L"
+    ],
+    "parts": [
+     "C3_069"
+    ],
+    "gap_cm": 4.2,
+    "key_gap_cm": 0.0,
+    "excess_cm": 4.2,
+    "chain_excess_cm": null,
+    "added_cm": 4.2
+   },
+   {
+    "k": 42,
+    "stage": 34,
+    "groups": [
+     "ROOF"
+    ],
+    "parts": [
+     "C3_088"
+    ],
+    "gap_cm": 2.1,
+    "key_gap_cm": 0.0,
+    "excess_cm": 2.1,
+    "chain_excess_cm": null,
+    "added_cm": 2.1
+   },
+   {
+    "k": 42,
+    "stage": 34,
+    "groups": [
+     "SHIN_R"
+    ],
+    "parts": [
+     "C3_103"
+    ],
+    "gap_cm": 14.0,
+    "key_gap_cm": 0.0,
+    "excess_cm": 14.0,
+    "chain_excess_cm": null,
+    "added_cm": 14.0
+   },
+   {
+    "k": 42,
+    "stage": 42,
+    "groups": [
+     "SHIN_L"
+    ],
+    "parts": [
+     "C2_082"
+    ],
+    "gap_cm": 2.3,
+    "key_gap_cm": 0.0,
+    "excess_cm": 2.3,
+    "chain_excess_cm": null,
+    "added_cm": 2.3
+   },
+   {
+    "k": 42,
+    "stage": 42,
+    "groups": [
+     "SHIN_L"
+    ],
+    "parts": [
+     "C2_098"
+    ],
+    "gap_cm": 2.1,
+    "key_gap_cm": 0.0,
+    "excess_cm": 2.1,
+    "chain_excess_cm": null,
+    "added_cm": 2.1
+   },
+   {
+    "k": 44,
+    "stage": 34,
+    "groups": [
+     "SHIN_R"
+    ],
+    "parts": [
+     "C3_103"
+    ],
+    "gap_cm": 10.9,
+    "key_gap_cm": 0.0,
+    "excess_cm": 10.9,
+    "chain_excess_cm": null,
+    "added_cm": 10.9
+   },
+   {
+    "k": 44,
+    "stage": 34,
+    "groups": [
+     "SHIN_R"
+    ],
+    "parts": [
+     "C3_100"
+    ],
+    "gap_cm": 2.7,
+    "key_gap_cm": 0.0,
+    "excess_cm": 2.7,
+    "chain_excess_cm": null,
+    "added_cm": 2.7
+   },
+   {
+    "k": 44,
+    "stage": 34,
+    "groups": [
+     "FOOT_R"
+    ],
+    "parts": [
+     "C3_122"
+    ],
+    "gap_cm": 2.1,
+    "key_gap_cm": 0.0,
+    "excess_cm": 2.1,
+    "chain_excess_cm": null,
+    "added_cm": 2.1
+   }
+  ],
+  "chain_own_fails": 49,
+  "chain_own_worst_cm": 17.4,
+  "limit_cm": 2.0,
+  "keys": 34
+ },
+ "NUMBERS": {
+  "unfold_s": 0.8667,
+  "t_strike": 1.1,
+  "liftoff_t": 0.5417,
+  "switch_t": 0.8083
+ },
+ "swap_steps_cm": [
+  [
+   0.48,
+   9.2,
+   5.14
+  ],
+  [
+   -10.65,
+   -38.3,
+   7.04
+  ],
+  [
+   8.44,
+   -1.92,
+   -26.77
+  ],
+  [
+   -2.27,
+   3.58,
+   -7.1
+  ]
+ ],
+ "summary": {
+  "failed": [
+   "F3",
+   "SOLE",
+   "F11",
+   "GROUND",
+   "COMP"
+  ],
+  "pass": false
+ }
+}

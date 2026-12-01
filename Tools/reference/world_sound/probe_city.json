@@ -1,0 +1,6981 @@
+{
+ "city_tree": [
+  {
+   "name": "CITY",
+   "depth": 0,
+   "objects": 0,
+   "children": [
+    "CITY_TOWER",
+    "CITY_BUILDINGS",
+    "CITY_STREET",
+    "CITY_TRAFFIC",
+    "CITY_SKY",
+    "CITY_PROTOS"
+   ]
+  },
+  {
+   "name": "CITY_TOWER",
+   "depth": 1,
+   "objects": 6,
+   "children": []
+  },
+  {
+   "name": "CITY_BUILDINGS",
+   "depth": 1,
+   "objects": 352,
+   "children": []
+  },
+  {
+   "name": "CITY_STREET",
+   "depth": 1,
+   "objects": 909,
+   "children": []
+  },
+  {
+   "name": "CITY_TRAFFIC",
+   "depth": 1,
+   "objects": 496,
+   "children": []
+  },
+  {
+   "name": "CITY_SKY",
+   "depth": 1,
+   "objects": 1,
+   "children": []
+  },
+  {
+   "name": "CITY_PROTOS",
+   "depth": 1,
+   "objects": 0,
+   "children": [
+    "PROTO_roofprops",
+    "PROTO_tree_0",
+    "PROTO_tree_1",
+    "PROTO_tree_2",
+    "PROTO_tree_3",
+    "PROTO_streetlight",
+    "PROTO_trafficlight",
+    "PROTO_car_sedan",
+    "PROTO_car_suv",
+    "PROTO_car_taxi",
+    "PROTO_car_van",
+    "PROTO_car_bus",
+    "PROTO_furniture"
+   ]
+  },
+  {
+   "name": "PROTO_roofprops",
+   "depth": 2,
+   "objects": 10,
+   "children": []
+  },
+  {
+   "name": "PROTO_tree_0",
+   "depth": 2,
+   "objects": 3,
+   "children": []
+  },
+  {
+   "name": "PROTO_tree_1",
+   "depth": 2,
+   "objects": 3,
+   "children": []
+  },
+  {
+   "name": "PROTO_tree_2",
+   "depth": 2,
+   "objects": 3,
+   "children": []
+  },
+  {
+   "name": "PROTO_tree_3",
+   "depth": 2,
+   "objects": 3,
+   "children": []
+  },
+  {
+   "name": "PROTO_streetlight",
+   "depth": 2,
+   "objects": 1,
+   "children": []
+  },
+  {
+   "name": "PROTO_trafficlight",
+   "depth": 2,
+   "objects": 1,
+   "children": []
+  },
+  {
+   "name": "PROTO_car_sedan",
+   "depth": 2,
+   "objects": 2,
+   "children": []
+  },
+  {
+   "name": "PROTO_car_suv",
+   "depth": 2,
+   "objects": 2,
+   "children": []
+  },
+  {
+   "name": "PROTO_car_taxi",
+   "depth": 2,
+   "objects": 2,
+   "children": []
+  },
+  {
+   "name": "PROTO_car_van",
+   "depth": 2,
+   "objects": 2,
+   "children": []
+  },
+  {
+   "name": "PROTO_car_bus",
+   "depth": 2,
+   "objects": 2,
+   "children": []
+  },
+  {
+   "name": "PROTO_furniture",
+   "depth": 2,
+   "objects": 6,
+   "children": []
+  }
+ ],
+ "collections": {
+  "CITY_TOWER": {
+   "objects": 6,
+   "types": {
+    "MESH": 6
+   },
+   "unique_meshes": 6,
+   "tris_unique": 4276,
+   "tris_all_objects": 4276,
+   "modifiers": {
+    "NODES": 1
+   },
+   "gn_groups": {
+    "CITY_roofprops_gn": 1
+   },
+   "animated_objects": 0,
+   "collection_instances": {},
+   "materials": {
+    "TOWER_parapet": 3,
+    "TOWER_fin_metal": 3,
+    "TOWER_glass": 1,
+    "TOWER_roof_membrane": 1,
+    "ROOF_hvac_metal": 1,
+    "ROOF_dark_metal": 1,
+    "ROOF_tank_wood": 1,
+    "TOWER_beacon": 1
+   },
+   "largest_meshes": [
+    [
+     "TOWER_fins",
+     {
+      "verts": 2736,
+      "faces": 1710,
+      "tris": 3420,
+      "users": 1,
+      "mats": [
+       "TOWER_fin_metal"
+      ]
+     }
+    ],
+    [
+     "TOWER_roof_equipment",
+     {
+      "verts": 513,
+      "faces": 311,
+      "tris": 706,
+      "users": 1,
+      "mats": [
+       "ROOF_hvac_metal",
+       "ROOF_dark_metal",
+       "ROOF_tank_wood",
+       "TOWER_fin_metal"
+      ]
+     }
+    ],
+    [
+     "TOWER_parapet",
+     {
+      "verts": 64,
+      "faces": 40,
+      "tris": 80,
+      "users": 1,
+      "mats": [
+       "TOWER_parapet",
+       "TOWER_parapet",
+       "TOWER_fin_metal"
+      ]
+     }
+    ],
+    [
+     "TOWER_beacons",
+     {
+      "verts": 36,
+      "faces": 20,
+      "tris": 50,
+      "users": 1,
+      "mats": [
+       "TOWER_beacon"
+      ]
+     }
+    ],
+    [
+     "TOWER_core",
+     {
+      "verts": 16,
+      "faces": 10,
+      "tris": 20,
+      "users": 1,
+      "mats": [
+       "TOWER_glass",
+       "TOWER_roof_membrane",
+       "TOWER_parapet"
+      ]
+     }
+    ],
+    [
+     "TOWER_roof_props",
+     {
+      "verts": 16,
+      "faces": 0,
+      "tris": 0,
+      "users": 1,
+      "mats": []
+     }
+    ]
+   ]
+  },
+  "CITY_BUILDINGS": {
+   "objects": 352,
+   "types": {
+    "MESH": 352
+   },
+   "unique_meshes": 352,
+   "tris_unique": 257204,
+   "tris_all_objects": 257204,
+   "modifiers": {
+    "NODES": 1
+   },
+   "gn_groups": {
+    "CITY_roofprops_gn": 1
+   },
+   "animated_objects": 0,
+   "collection_instances": {},
+   "materials": {
+    "STREET_sidewalk": 349,
+    "FAC_glass_blue": 347,
+    "FAC_glass_teal": 347,
+    "FAC_glass_dark": 347,
+    "FAC_glass_silver": 347,
+    "FAC_stone_beige": 347,
+    "FAC_stone_grey": 347,
+    "FAC_brick_red": 347,
+    "FAC_brick_brown": 347,
+    "FAC_concrete_white": 347,
+    "ROOF_membrane": 347,
+    "ROOF_hvac_metal": 347,
+    "ROOF_dark_metal": 347,
+    "ROOF_tank_wood": 347,
+    "RIVER_water": 2
+   },
+   "largest_meshes": [
+    [
+     "FAR_1400_-7500",
+     {
+      "verts": 11320,
+      "faces": 7075,
+      "tris": 14150,
+      "users": 1,
+      "mats": [
+       "FAC_glass_blue",
+       "FAC_glass_teal",
+       "FAC_glass_dark",
+       "FAC_glass_silver",
+       "FAC_stone_beige",
+       "FAC_stone_grey",
+       "FAC_brick_red",
+       "FAC_brick_brown",
+       "FAC_concrete_white",
+       "ROOF_membrane",
+       "ROOF_hvac_metal",
+       "ROOF_dark_metal",
+       "ROOF_tank_wood",
+       "STREET_sidewalk"
+      ]
+     }
+    ],
+    [
+     "FAR_-3200_-7500",
+     {
+      "verts": 11304,
+      "faces": 7065,
+      "tris": 14130,
+      "users": 1,
+      "mats": [
+       "FAC_glass_blue",
+       "FAC_glass_teal",
+       "FAC_glass_dark",
+       "FAC_glass_silver",
+       "FAC_stone_beige",
+       "FAC_stone_grey",
+       "FAC_brick_red",
+       "FAC_brick_brown",
+       "FAC_concrete_white",
+       "ROOF_membrane",
+       "ROOF_hvac_metal",
+       "ROOF_dark_metal",
+       "ROOF_tank_wood",
+       "STREET_sidewalk"
+      ]
+     }
+    ],
+    [
+     "FAR_-760_-7500",
+     {
+      "verts": 5240,
+      "faces": 3275,
+      "tris": 6550,
+      "users": 1,
+      "mats": [
+       "FAC_glass_blue",
+       "FAC_glass_teal",
+       "FAC_glass_dark",
+       "FAC_glass_silver",
+       "FAC_stone_beige",
+       "FAC_stone_grey",
+       "FAC_brick_red",
+       "FAC_brick_brown",
+       "FAC_concrete_white",
+       "ROOF_membrane",
+       "ROOF_hvac_metal",
+       "ROOF_dark_metal",
+       "ROOF_tank_wood",
+       "STREET_sidewalk"
+      ]
+     }
+    ],
+    [
+     "BLD_E0_-92",
+     {
+      "verts": 2772,
+      "faces": 1742,
+      "tris": 3468,
+      "users": 1,
+      "mats": [
+       "FAC_glass_blue",
+       "FAC_glass_teal",
+       "FAC_glass_dark",
+       "FAC_glass_silver",
+       "FAC_stone_beige",
+       "FAC_stone_grey",
+       "FAC_brick_red",
+       "FAC_brick_brown",
+       "FAC_concrete_white",
+       "ROOF_membrane",
+       "ROOF_hvac_metal",
+       "ROOF_dark_metal",
+       "ROOF_tank_wood",
+       "STREET_sidewalk"
+      ]
+     }
+    ],
+    [
+     "BLD_W1_-92",
+     {
+      "verts": 2618,
+      "faces": 1641,
+      "tris": 3274,
+      "users": 1,
+      "mats": [
+       "FAC_glass_blue",
+       "FAC_glass_teal",
+       "FAC_glass_dark",
+       "FAC_glass_silver",
+       "FAC_stone_beige",
+       "FAC_stone_grey",
+       "FAC_brick_red",
+       "FAC_brick_brown",
+       "FAC_concrete_white",
+       "ROOF_membrane",
+       "ROOF_hvac_metal",
+       "ROOF_dark_metal",
+       "ROOF_tank_wood",
+       "STREET_sidewalk"
+      ]
+     }
+    ],
+    [
+     "BLD_E1_-92",
+     {
+      "verts": 2609,
+      "faces": 1633,
+      "tris": 3262,
+      "users": 1,
+      "mats": [
+       "FAC_glass_blue",
+       "FAC_glass_teal",
+       "FAC_glass_dark",
+       "FAC_glass_silver",
+       "FAC_stone_beige",
+       "FAC_stone_grey",
+       "FAC_brick_red",
+       "FAC_brick_brown",
+       "FAC_concrete_white",
+       "ROOF_membrane",
+       "ROOF_hvac_metal",
+       "ROOF_dark_metal",
+       "ROOF_tank_wood",
+       "STREET_sidewalk"
+      ]
+     }
+    ],
+    [
+     "BLD_E2_-92",
+     {
+      "verts": 2234,
+      "faces": 1401,
+      "tris": 2794,
+      "users": 1,
+      "mats": [
+       "FAC_glass_blue",
+       "FAC_glass_teal",
+       "FAC_glass_dark",
+       "FAC_glass_silver",
+       "FAC_stone_beige",
+       "FAC_stone_grey",
+       "FAC_brick_red",
+       "FAC_brick_brown",
+       "FAC_concrete_white",
+       "ROOF_membrane",
+       "ROOF_hvac_metal",
+       "ROOF_dark_metal",
+       "ROOF_tank_wood",
+       "STREET_sidewalk"
+      ]
+     }
+    ],
+    [
+     "BLD_W2_-92",
+     {
+      "verts": 2233,
+      "faces": 1398,
+      "tris": 2792,
+      "users": 1,
+      "mats": [
+       "FAC_glass_blue",
+       "FAC_glass_teal",
+       "FAC_glass_dark",
+       "FAC_glass_silver",
+       "FAC_stone_beige",
+       "FAC_stone_grey",
+       "FAC_brick_red",
+       "FAC_brick_brown",
+       "FAC_concrete_white",
+       "ROOF_membrane",
+       "ROOF_hvac_metal",
+       "ROOF_dark_metal",
+       "ROOF_tank_wood",
+       "STREET_sidewalk"
+      ]
+     }
+    ],
+    [
+     "BLD_W0_-92",
+     {
+      "verts": 2105,
+      "faces": 1318,
+      "tris": 2632,
+      "users": 1,
+      "mats": [
+       "FAC_glass_blue",
+       "FAC_glass_teal",
+       "FAC_glass_dark",
+       "FAC_glass_silver",
+       "FAC_stone_beige",
+       "FAC_stone_grey",
+       "FAC_brick_red",
+       "FAC_brick_brown",
+       "FAC_concrete_white",
+       "ROOF_membrane",
+       "ROOF_hvac_metal",
+       "ROOF_dark_metal",
+       "ROOF_tank_wood",
+       "STREET_sidewalk"
+      ]
+     }
+    ],
+    [
+     "FAR_-760_1400",
+     {
+      "verts": 1408,
+      "faces": 880,
+      "tris": 1760,
+      "users": 1,
+      "mats": [
+       "FAC_glass_blue",
+       "FAC_glass_teal",
+       "FAC_glass_dark",
+       "FAC_glass_silver",
+       "FAC_stone_beige",
+       "FAC_stone_grey",
+       "FAC_brick_red",
+       "FAC_brick_brown",
+       "FAC_concrete_white",
+       "ROOF_membrane",
+       "ROOF_hvac_metal",
+       "ROOF_dark_metal",
+       "ROOF_tank_wood",
+       "STREET_sidewalk"
+      ]
+     }
+    ],
+    [
+     "FAR_landmarks",
+     {
+      "verts": 915,
+      "faces": 510,
+      "tris": 1284,
+      "users": 1,
+      "mats": [
+       "FAC_glass_blue",
+       "FAC_glass_teal",
+       "FAC_glass_dark",
+       "FAC_glass_silver",
+       "FAC_stone_beige",
+       "FAC_stone_grey",
+       "FAC_brick_red",
+       "FAC_brick_brown",
+       "FAC_concrete_white",
+       "ROOF_membrane",
+       "ROOF_hvac_metal",
+       "ROOF_dark_metal",
+       "ROOF_tank_wood",
+       "STREET_sidewalk"
+      ]
+     }
+    ],
+    [
+     "BLD_W1_-2732",
+     {
+      "verts": 736,
+      "faces": 460,
+      "tris": 920,
+      "users": 1,
+      "mats": [
+       "FAC_glass_blue",
+       "FAC_glass_teal",
+       "FAC_glass_dark",
+       "FAC_glass_silver",
+       "FAC_stone_beige",
+       "FAC_stone_grey",
+       "FAC_brick_red",
+       "FAC_brick_brown",
+       "FAC_concrete_white",
+       "ROOF_membrane",
+       "ROOF_hvac_metal",
+       "ROOF_dark_metal",
+       "ROOF_tank_wood",
+       "STREET_sidewalk"
+      ]
+     }
+    ]
+   ]
+  },
+  "CITY_STREET": {
+   "objects": 909,
+   "types": {
+    "MESH": 27,
+    "EMPTY": 882
+   },
+   "unique_meshes": 27,
+   "tris_unique": 41510,
+   "tris_all_objects": 41510,
+   "modifiers": {
+    "NODES": 1
+   },
+   "gn_groups": {
+    "CITY_furniture_gn": 1
+   },
+   "animated_objects": 0,
+   "collection_instances": {
+    "PROTO_tree_0": 142,
+    "PROTO_tree_2": 161,
+    "PROTO_streetlight": 160,
+    "PROTO_tree_3": 110,
+    "PROTO_tree_1": 149,
+    "PROTO_trafficlight": 160
+   },
+   "materials": {
+    "ROOF_dark_metal": 10,
+    "BILLBOARD_0": 3,
+    "BILLBOARD_1": 3,
+    "STREET_sidewalk": 2,
+    "BILLBOARD_2": 2,
+    "BILLBOARD_3": 2,
+    "STREET_asphalt": 1,
+    "STREET_paint_white": 1,
+    "STREET_paint_yellow": 1,
+    "STREET_manhole": 1,
+    "STREET_median_grass": 1,
+    "SIGN_red": 1,
+    "SIGN_white": 1,
+    "SIGN_blue": 1,
+    "SIGN_green": 1,
+    "SIGN_black": 1,
+    "SIGN_amber": 1,
+    "AWNING_green": 1,
+    "AWNING_red": 1,
+    "AWNING_black": 1
+   },
+   "largest_meshes": [
+    [
+     "STREET_paint",
+     {
+      "verts": 28016,
+      "faces": 17510,
+      "tris": 35020,
+      "users": 1,
+      "mats": [
+       "STREET_paint_white",
+       "STREET_paint_yellow"
+      ]
+     }
+    ],
+    [
+     "STREET_manholes",
+     {
+      "verts": 2560,
+      "faces": 1360,
+      "tris": 3680,
+      "users": 1,
+      "mats": [
+       "STREET_manhole"
+      ]
+     }
+    ],
+    [
+     "STREET_signage",
+     {
+      "verts": 1608,
+      "faces": 1005,
+      "tris": 2010,
+      "users": 1,
+      "mats": [
+       "SIGN_red",
+       "SIGN_white",
+       "SIGN_blue",
+       "SIGN_green",
+       "SIGN_black",
+       "SIGN_amber",
+       "AWNING_green",
+       "AWNING_red",
+       "AWNING_black"
+      ]
+     }
+    ],
+    [
+     "STREET_median",
+     {
+      "verts": 528,
+      "faces": 330,
+      "tris": 660,
+      "users": 1,
+      "mats": [
+       "STREET_median_grass",
+       "STREET_sidewalk"
+      ]
+     }
+    ],
+    [
+     "STREET_ground",
+     {
+      "verts": 8,
+      "faces": 5,
+      "tris": 10,
+      "users": 1,
+      "mats": [
+       "STREET_asphalt"
+      ]
+     }
+    ],
+    [
+     "STREET_tower_plaza",
+     {
+      "verts": 8,
+      "faces": 5,
+      "tris": 10,
+      "users": 1,
+      "mats": [
+       "STREET_sidewalk"
+      ]
+     }
+    ],
+    [
+     "BILLBOARD_frame_0",
+     {
+      "verts": 8,
+      "faces": 5,
+      "tris": 10,
+      "users": 1,
+      "mats": [
+       "ROOF_dark_metal"
+      ]
+     }
+    ],
+    [
+     "BILLBOARD_frame_1",
+     {
+      "verts": 8,
+      "faces": 5,
+      "tris": 10,
+      "users": 1,
+      "mats": [
+       "ROOF_dark_metal"
+      ]
+     }
+    ],
+    [
+     "BILLBOARD_frame_2",
+     {
+      "verts": 8,
+      "faces": 5,
+      "tris": 10,
+      "users": 1,
+      "mats": [
+       "ROOF_dark_metal"
+      ]
+     }
+    ],
+    [
+     "BILLBOARD_frame_3",
+     {
+      "verts": 8,
+      "faces": 5,
+      "tris": 10,
+      "users": 1,
+      "mats": [
+       "ROOF_dark_metal"
+      ]
+     }
+    ],
+    [
+     "BILLBOARD_frame_4",
+     {
+      "verts": 8,
+      "faces": 5,
+      "tris": 10,
+      "users": 1,
+      "mats": [
+       "ROOF_dark_metal"
+      ]
+     }
+    ],
+    [
+     "BILLBOARD_frame_5",
+     {
+      "verts": 8,
+      "faces": 5,
+      "tris": 10,
+      "users": 1,
+      "mats": [
+       "ROOF_dark_metal"
+      ]
+     }
+    ]
+   ]
+  },
+  "CITY_TRAFFIC": {
+   "objects": 496,
+   "types": {
+    "EMPTY": 496
+   },
+   "unique_meshes": 0,
+   "tris_unique": 0,
+   "tris_all_objects": 0,
+   "modifiers": {},
+   "gn_groups": {},
+   "animated_objects": 283,
+   "collection_instances": {
+    "PROTO_car_sedan": 191,
+    "PROTO_car_suv": 133,
+    "PROTO_car_van": 64,
+    "PROTO_car_taxi": 95,
+    "PROTO_car_bus": 13
+   },
+   "materials": {},
+   "largest_meshes": []
+  },
+  "CITY_SKY": {
+   "objects": 1,
+   "types": {
+    "LIGHT": 1
+   },
+   "unique_meshes": 0,
+   "tris_unique": 0,
+   "tris_all_objects": 0,
+   "modifiers": {},
+   "gn_groups": {},
+   "animated_objects": 0,
+   "collection_instances": {},
+   "materials": {},
+   "largest_meshes": []
+  },
+  "CITY_PROTOS": {
+   "objects": 40,
+   "types": {
+    "MESH": 40
+   },
+   "unique_meshes": 40,
+   "tris_unique": 600904,
+   "tris_all_objects": 600904,
+   "modifiers": {},
+   "gn_groups": {},
+   "animated_objects": 0,
+   "collection_instances": {},
+   "materials": {
+    "ROOF_hvac_grime": 10,
+    "ROOF_dark_metal": 10,
+    "ROOF_tank_staves": 10,
+    "ROOF_bulkhead_brick": 10,
+    "ROOF_solar_glass": 10,
+    "ROOF_steel": 10,
+    "CAR_glass": 10,
+    "CAR_tyre": 10,
+    "CAR_taxi_sign": 10,
+    "CAR_headlight": 10,
+    "CAR_taillight": 10,
+    "CAR_rim": 10,
+    "CAR_trim_black": 10,
+    "CAR_plate": 10,
+    "CAR_paint": 6,
+    "FURN_iron": 6,
+    "FURN_hydrant": 6,
+    "FURN_bin": 6,
+    "FURN_wood": 6,
+    "FURN_shelter_glass": 6,
+    "FURN_news_blue": 6,
+    "FURN_news_red": 6,
+    "FURN_news_yellow": 6,
+    "FURN_ad_panel": 6,
+    "FURN_steel": 6,
+    "TREE_bark": 4,
+    "TREE_leaves": 4,
+    "TREE_pit_soil": 4,
+    "TREE_guard_iron": 4,
+    "PROP_pole_paint": 2,
+    "CAR_taxi_yellow": 2,
+    "CAR_bus_paint": 2,
+    "PROP_lamp_glass": 1,
+    "PROP_signal_green": 1
+   },
+   "largest_meshes": [
+    [
+     "car_bus",
+     {
+      "verts": 56498,
+      "faces": 56496,
+      "tris": 112992,
+      "users": 1,
+      "mats": [
+       "CAR_bus_paint",
+       "CAR_glass",
+       "CAR_tyre",
+       "CAR_taxi_sign",
+       "CAR_headlight",
+       "CAR_taillight",
+       "CAR_rim",
+       "CAR_trim_black",
+       "CAR_plate"
+      ]
+     }
+    ],
+    [
+     "tree_0_leaves",
+     {
+      "verts": 91000,
+      "faces": 72800,
+      "tris": 72800,
+      "users": 1,
+      "mats": [
+       "TREE_leaves"
+      ]
+     }
+    ],
+    [
+     "tree_3_leaves",
+     {
+      "verts": 89700,
+      "faces": 71760,
+      "tris": 71760,
+      "users": 1,
+      "mats": [
+       "TREE_leaves"
+      ]
+     }
+    ],
+    [
+     "tree_1_leaves",
+     {
+      "verts": 88400,
+      "faces": 70720,
+      "tris": 70720,
+      "users": 1,
+      "mats": [
+       "TREE_leaves"
+      ]
+     }
+    ],
+    [
+     "car_van",
+     {
+      "verts": 27986,
+      "faces": 27984,
+      "tris": 55968,
+      "users": 1,
+      "mats": [
+       "CAR_paint",
+       "CAR_glass",
+       "CAR_tyre",
+       "CAR_taxi_sign",
+       "CAR_headlight",
+       "CAR_taillight",
+       "CAR_rim",
+       "CAR_trim_black",
+       "CAR_plate"
+      ]
+     }
+    ],
+    [
+     "tree_2_leaves",
+     {
+      "verts": 60000,
+      "faces": 48000,
+      "tris": 48000,
+      "users": 1,
+      "mats": [
+       "TREE_leaves"
+      ]
+     }
+    ],
+    [
+     "car_sedan",
+     {
+      "verts": 23762,
+      "faces": 23760,
+      "tris": 47520,
+      "users": 1,
+      "mats": [
+       "CAR_paint",
+       "CAR_glass",
+       "CAR_tyre",
+       "CAR_taxi_sign",
+       "CAR_headlight",
+       "CAR_taillight",
+       "CAR_rim",
+       "CAR_trim_black",
+       "CAR_plate"
+      ]
+     }
+    ],
+    [
+     "car_taxi",
+     {
+      "verts": 23762,
+      "faces": 23760,
+      "tris": 47520,
+      "users": 1,
+      "mats": [
+       "CAR_taxi_yellow",
+       "CAR_glass",
+       "CAR_tyre",
+       "CAR_taxi_sign",
+       "CAR_headlight",
+       "CAR_taillight",
+       "CAR_rim",
+       "CAR_trim_black",
+       "CAR_plate"
+      ]
+     }
+    ],
+    [
+     "car_suv",
+     {
+      "verts": 23410,
+      "faces": 23408,
+      "tris": 46816,
+      "users": 1,
+      "mats": [
+       "CAR_paint",
+       "CAR_glass",
+       "CAR_tyre",
+       "CAR_taxi_sign",
+       "CAR_headlight",
+       "CAR_taillight",
+       "CAR_rim",
+       "CAR_trim_black",
+       "CAR_plate"
+      ]
+     }
+    ],
+    [
+     "car_taxi_parts",
+     {
+      "verts": 2144,
+      "faces": 1363,
+      "tris": 2982,
+      "users": 1,
+      "mats": [
+       "CAR_taxi_yellow",
+       "CAR_glass",
+       "CAR_tyre",
+       "CAR_taxi_sign",
+       "CAR_headlight",
+       "CAR_taillight",
+       "CAR_rim",
+       "CAR_trim_black",
+       "CAR_plate"
+      ]
+     }
+    ],
+    [
+     "car_sedan_parts",
+     {
+      "verts": 2136,
+      "faces": 1358,
+      "tris": 2972,
+      "users": 1,
+      "mats": [
+       "CAR_paint",
+       "CAR_glass",
+       "CAR_tyre",
+       "CAR_taxi_sign",
+       "CAR_headlight",
+       "CAR_taillight",
+       "CAR_rim",
+       "CAR_trim_black",
+       "CAR_plate"
+      ]
+     }
+    ],
+    [
+     "car_suv_parts",
+     {
+      "verts": 2136,
+      "faces": 1358,
+      "tris": 2972,
+      "users": 1,
+      "mats": [
+       "CAR_paint",
+       "CAR_glass",
+       "CAR_tyre",
+       "CAR_taxi_sign",
+       "CAR_headlight",
+       "CAR_taillight",
+       "CAR_rim",
+       "CAR_trim_black",
+       "CAR_plate"
+      ]
+     }
+    ]
+   ]
+  }
+ },
+ "protos": {
+  "CITY_PROTOS": [],
+  "PROTO_roofprops": [
+   {
+    "name": "rp_00_ac_small",
+    "type": "MESH",
+    "verts": 56,
+    "tris": 78,
+    "mats": [
+     "ROOF_hvac_grime",
+     "ROOF_dark_metal",
+     "ROOF_tank_staves",
+     "ROOF_bulkhead_brick",
+     "ROOF_solar_glass",
+     "ROOF_steel"
+    ],
+    "dims": [
+     1.2,
+     0.9,
+     0.88
+    ]
+   },
+   {
+    "name": "rp_01_ac_med",
+    "type": "MESH",
+    "verts": 152,
+    "tris": 216,
+    "mats": [
+     "ROOF_hvac_grime",
+     "ROOF_dark_metal",
+     "ROOF_tank_staves",
+     "ROOF_bulkhead_brick",
+     "ROOF_solar_glass",
+     "ROOF_steel"
+    ],
+    "dims": [
+     2.5,
+     1.6,
+     1.44
+    ]
+   },
+   {
+    "name": "rp_02_ac_large",
+    "type": "MESH",
+    "verts": 216,
+    "tris": 296,
+    "mats": [
+     "ROOF_hvac_grime",
+     "ROOF_dark_metal",
+     "ROOF_tank_staves",
+     "ROOF_bulkhead_brick",
+     "ROOF_solar_glass",
+     "ROOF_steel"
+    ],
+    "dims": [
+     5.1,
+     2.5,
+     2.3
+    ]
+   },
+   {
+    "name": "rp_03_water_tower",
+    "type": "MESH",
+    "verts": 577,
+    "tris": 822,
+    "mats": [
+     "ROOF_hvac_grime",
+     "ROOF_dark_metal",
+     "ROOF_tank_staves",
+     "ROOF_bulkhead_brick",
+     "ROOF_solar_glass",
+     "ROOF_steel"
+    ],
+    "dims": [
+     4.76,
+     4.76,
+     10.1
+    ]
+   },
+   {
+    "name": "rp_04_bulkhead",
+    "type": "MESH",
+    "verts": 32,
+    "tris": 40,
+    "mats": [
+     "ROOF_hvac_grime",
+     "ROOF_dark_metal",
+     "ROOF_tank_staves",
+     "ROOF_bulkhead_brick",
+     "ROOF_solar_glass",
+     "ROOF_steel"
+    ],
+    "dims": [
+     3.8,
+     4.6,
+     3.15
+    ]
+   },
+   {
+    "name": "rp_05_vents",
+    "type": "MESH",
+    "verts": 196,
+    "tris": 280,
+    "mats": [
+     "ROOF_hvac_grime",
+     "ROOF_dark_metal",
+     "ROOF_tank_staves",
+     "ROOF_bulkhead_brick",
+     "ROOF_solar_glass",
+     "ROOF_steel"
+    ],
+    "dims": [
+     1.52,
+     1.44,
+     1.73
+    ]
+   },
+   {
+    "name": "rp_06_solar",
+    "type": "MESH",
+    "verts": 152,
+    "tris": 154,
+    "mats": [
+     "ROOF_hvac_grime",
+     "ROOF_dark_metal",
+     "ROOF_tank_staves",
+     "ROOF_bulkhead_brick",
+     "ROOF_solar_glass",
+     "ROOF_steel"
+    ],
+    "dims": [
+     6.4,
+     4.4,
+     0.65
+    ]
+   },
+   {
+    "name": "rp_07_antenna",
+    "type": "MESH",
+    "verts": 81,
+    "tris": 110,
+    "mats": [
+     "ROOF_hvac_grime",
+     "ROOF_dark_metal",
+     "ROOF_tank_staves",
+     "ROOF_bulkhead_brick",
+     "ROOF_solar_glass",
+     "ROOF_steel"
+    ],
+    "dims": [
+     1.8,
+     1.2,
+     7.5
+    ]
+   },
+   {
+    "name": "rp_08_skylight",
+    "type": "MESH",
+    "verts": 14,
+    "tris": 14,
+    "mats": [
+     "ROOF_hvac_grime",
+     "ROOF_dark_metal",
+     "ROOF_tank_staves",
+     "ROOF_bulkhead_brick",
+     "ROOF_solar_glass",
+     "ROOF_steel"
+    ],
+    "dims": [
+     3.2,
+     2.2,
+     0.95
+    ]
+   },
+   {
+    "name": "rp_09_mushroom",
+    "type": "MESH",
+    "verts": 65,
+    "tris": 94,
+    "mats": [
+     "ROOF_hvac_grime",
+     "ROOF_dark_metal",
+     "ROOF_tank_staves",
+     "ROOF_bulkhead_brick",
+     "ROOF_solar_glass",
+     "ROOF_steel"
+    ],
+    "dims": [
+     1.1,
+     1.1,
+     1.0
+    ]
+   }
+  ],
+  "PROTO_tree_0": [
+   {
+    "name": "tree_0_wood",
+    "type": "MESH",
+    "verts": 1508,
+    "tris": 2300,
+    "mats": [
+     "TREE_bark"
+    ],
+    "dims": [
+     10.01,
+     9.49,
+     8.21
+    ]
+   },
+   {
+    "name": "tree_0_leaves",
+    "type": "MESH",
+    "verts": 91000,
+    "tris": 72800,
+    "mats": [
+     "TREE_leaves"
+    ],
+    "dims": [
+     11.98,
+     11.59,
+     6.99
+    ]
+   },
+   {
+    "name": "tree_0_pit",
+    "type": "MESH",
+    "verts": 104,
+    "tris": 130,
+    "mats": [
+     "TREE_pit_soil",
+     "TREE_guard_iron"
+    ],
+    "dims": [
+     1.6,
+     1.6,
+     0.42
+    ]
+   }
+  ],
+  "PROTO_tree_1": [
+   {
+    "name": "tree_1_wood",
+    "type": "MESH",
+    "verts": 1216,
+    "tris": 1856,
+    "mats": [
+     "TREE_bark"
+    ],
+    "dims": [
+     8.83,
+     10.2,
+     9.15
+    ]
+   },
+   {
+    "name": "tree_1_leaves",
+    "type": "MESH",
+    "verts": 88400,
+    "tris": 70720,
+    "mats": [
+     "TREE_leaves"
+    ],
+    "dims": [
+     11.06,
+     12.53,
+     10.84
+    ]
+   },
+   {
+    "name": "tree_1_pit",
+    "type": "MESH",
+    "verts": 104,
+    "tris": 130,
+    "mats": [
+     "TREE_pit_soil",
+     "TREE_guard_iron"
+    ],
+    "dims": [
+     1.6,
+     1.6,
+     0.42
+    ]
+   }
+  ],
+  "PROTO_tree_2": [
+   {
+    "name": "tree_2_wood",
+    "type": "MESH",
+    "verts": 1080,
+    "tris": 1664,
+    "mats": [
+     "TREE_bark"
+    ],
+    "dims": [
+     4.23,
+     6.07,
+     6.97
+    ]
+   },
+   {
+    "name": "tree_2_leaves",
+    "type": "MESH",
+    "verts": 60000,
+    "tris": 48000,
+    "mats": [
+     "TREE_leaves"
+    ],
+    "dims": [
+     6.16,
+     8.01,
+     5.53
+    ]
+   },
+   {
+    "name": "tree_2_pit",
+    "type": "MESH",
+    "verts": 104,
+    "tris": 130,
+    "mats": [
+     "TREE_pit_soil",
+     "TREE_guard_iron"
+    ],
+    "dims": [
+     1.6,
+     1.6,
+     0.42
+    ]
+   }
+  ],
+  "PROTO_tree_3": [
+   {
+    "name": "tree_3_wood",
+    "type": "MESH",
+    "verts": 1608,
+    "tris": 2456,
+    "mats": [
+     "TREE_bark"
+    ],
+    "dims": [
+     6.93,
+     7.51,
+     7.28
+    ]
+   },
+   {
+    "name": "tree_3_leaves",
+    "type": "MESH",
+    "verts": 89700,
+    "tris": 71760,
+    "mats": [
+     "TREE_leaves"
+    ],
+    "dims": [
+     9.07,
+     9.31,
+     6.19
+    ]
+   },
+   {
+    "name": "tree_3_pit",
+    "type": "MESH",
+    "verts": 104,
+    "tris": 130,
+    "mats": [
+     "TREE_pit_soil",
+     "TREE_guard_iron"
+    ],
+    "dims": [
+     1.6,
+     1.6,
+     0.42
+    ]
+   }
+  ],
+  "PROTO_streetlight": [
+   {
+    "name": "streetlight",
+    "type": "MESH",
+    "verts": 36,
+    "tris": 50,
+    "mats": [
+     "PROP_pole_paint",
+     "PROP_lamp_glass"
+    ],
+    "dims": [
+     3.22,
+     0.5,
+     9.0
+    ]
+   }
+  ],
+  "PROTO_trafficlight": [
+   {
+    "name": "trafficlight",
+    "type": "MESH",
+    "verts": 96,
+    "tris": 136,
+    "mats": [
+     "PROP_pole_paint",
+     "PROP_signal_green"
+    ],
+    "dims": [
+     9.18,
+     0.51,
+     6.8
+    ]
+   }
+  ],
+  "PROTO_car_sedan": [
+   {
+    "name": "car_sedan",
+    "type": "MESH",
+    "verts": 23762,
+    "tris": 47520,
+    "mats": [
+     "CAR_paint",
+     "CAR_glass",
+     "CAR_tyre",
+     "CAR_taxi_sign",
+     "CAR_headlight",
+     "CAR_taillight",
+     "CAR_rim",
+     "CAR_trim_black",
+     "CAR_plate"
+    ],
+    "dims": [
+     4.8,
+     1.84,
+     1.14
+    ]
+   },
+   {
+    "name": "car_sedan_parts",
+    "type": "MESH",
+    "verts": 2136,
+    "tris": 2972,
+    "mats": [
+     "CAR_paint",
+     "CAR_glass",
+     "CAR_tyre",
+     "CAR_taxi_sign",
+     "CAR_headlight",
+     "CAR_taillight",
+     "CAR_rim",
+     "CAR_trim_black",
+     "CAR_plate"
+    ],
+    "dims": [
+     4.85,
+     2.04,
+     1.1
+    ]
+   }
+  ],
+  "PROTO_car_suv": [
+   {
+    "name": "car_suv",
+    "type": "MESH",
+    "verts": 23410,
+    "tris": 46816,
+    "mats": [
+     "CAR_paint",
+     "CAR_glass",
+     "CAR_tyre",
+     "CAR_taxi_sign",
+     "CAR_headlight",
+     "CAR_taillight",
+     "CAR_rim",
+     "CAR_trim_black",
+     "CAR_plate"
+    ],
+    "dims": [
+     4.75,
+     1.95,
+     1.34
+    ]
+   },
+   {
+    "name": "car_suv_parts",
+    "type": "MESH",
+    "verts": 2136,
+    "tris": 2972,
+    "mats": [
+     "CAR_paint",
+     "CAR_glass",
+     "CAR_tyre",
+     "CAR_taxi_sign",
+     "CAR_headlight",
+     "CAR_taillight",
+     "CAR_rim",
+     "CAR_trim_black",
+     "CAR_plate"
+    ],
+    "dims": [
+     4.8,
+     2.15,
+     1.24
+    ]
+   }
+  ],
+  "PROTO_car_taxi": [
+   {
+    "name": "car_taxi",
+    "type": "MESH",
+    "verts": 23762,
+    "tris": 47520,
+    "mats": [
+     "CAR_taxi_yellow",
+     "CAR_glass",
+     "CAR_tyre",
+     "CAR_taxi_sign",
+     "CAR_headlight",
+     "CAR_taillight",
+     "CAR_rim",
+     "CAR_trim_black",
+     "CAR_plate"
+    ],
+    "dims": [
+     4.85,
+     1.84,
+     1.18
+    ]
+   },
+   {
+    "name": "car_taxi_parts",
+    "type": "MESH",
+    "verts": 2144,
+    "tris": 2982,
+    "mats": [
+     "CAR_taxi_yellow",
+     "CAR_glass",
+     "CAR_tyre",
+     "CAR_taxi_sign",
+     "CAR_headlight",
+     "CAR_taillight",
+     "CAR_rim",
+     "CAR_trim_black",
+     "CAR_plate"
+    ],
+    "dims": [
+     4.9,
+     2.04,
+     1.72
+    ]
+   }
+  ],
+  "PROTO_car_van": [
+   {
+    "name": "car_van",
+    "type": "MESH",
+    "verts": 27986,
+    "tris": 55968,
+    "mats": [
+     "CAR_paint",
+     "CAR_glass",
+     "CAR_tyre",
+     "CAR_taxi_sign",
+     "CAR_headlight",
+     "CAR_taillight",
+     "CAR_rim",
+     "CAR_trim_black",
+     "CAR_plate"
+    ],
+    "dims": [
+     5.5,
+     2.0,
+     2.03
+    ]
+   },
+   {
+    "name": "car_van_parts",
+    "type": "MESH",
+    "verts": 2136,
+    "tris": 2972,
+    "mats": [
+     "CAR_paint",
+     "CAR_glass",
+     "CAR_tyre",
+     "CAR_taxi_sign",
+     "CAR_headlight",
+     "CAR_taillight",
+     "CAR_rim",
+     "CAR_trim_black",
+     "CAR_plate"
+    ],
+    "dims": [
+     5.55,
+     2.2,
+     1.35
+    ]
+   }
+  ],
+  "PROTO_car_bus": [
+   {
+    "name": "car_bus",
+    "type": "MESH",
+    "verts": 56498,
+    "tris": 112992,
+    "mats": [
+     "CAR_bus_paint",
+     "CAR_glass",
+     "CAR_tyre",
+     "CAR_taxi_sign",
+     "CAR_headlight",
+     "CAR_taillight",
+     "CAR_rim",
+     "CAR_trim_black",
+     "CAR_plate"
+    ],
+    "dims": [
+     12.0,
+     2.55,
+     2.72
+    ]
+   },
+   {
+    "name": "car_bus_parts",
+    "type": "MESH",
+    "verts": 2088,
+    "tris": 2900,
+    "mats": [
+     "CAR_bus_paint",
+     "CAR_glass",
+     "CAR_tyre",
+     "CAR_taxi_sign",
+     "CAR_headlight",
+     "CAR_taillight",
+     "CAR_rim",
+     "CAR_trim_black",
+     "CAR_plate"
+    ],
+    "dims": [
+     12.01,
+     2.43,
+     1.3
+    ]
+   }
+  ],
+  "PROTO_furniture": [
+   {
+    "name": "fu_00_hydrant",
+    "type": "MESH",
+    "verts": 145,
+    "tris": 206,
+    "mats": [
+     "FURN_iron",
+     "FURN_hydrant",
+     "FURN_bin",
+     "FURN_wood",
+     "FURN_shelter_glass",
+     "FURN_news_blue",
+     "FURN_news_red",
+     "FURN_news_yellow",
+     "FURN_ad_panel",
+     "FURN_steel"
+    ],
+    "dims": [
+     0.36,
+     0.42,
+     0.74
+    ]
+   },
+   {
+    "name": "fu_01_bin",
+    "type": "MESH",
+    "verts": 64,
+    "tris": 92,
+    "mats": [
+     "FURN_iron",
+     "FURN_hydrant",
+     "FURN_bin",
+     "FURN_wood",
+     "FURN_shelter_glass",
+     "FURN_news_blue",
+     "FURN_news_red",
+     "FURN_news_yellow",
+     "FURN_ad_panel",
+     "FURN_steel"
+    ],
+    "dims": [
+     0.69,
+     0.69,
+     0.92
+    ]
+   },
+   {
+    "name": "fu_02_bench",
+    "type": "MESH",
+    "verts": 88,
+    "tris": 110,
+    "mats": [
+     "FURN_iron",
+     "FURN_hydrant",
+     "FURN_bin",
+     "FURN_wood",
+     "FURN_shelter_glass",
+     "FURN_news_blue",
+     "FURN_news_red",
+     "FURN_news_yellow",
+     "FURN_ad_panel",
+     "FURN_steel"
+    ],
+    "dims": [
+     0.57,
+     1.8,
+     0.95
+    ]
+   },
+   {
+    "name": "fu_03_news",
+    "type": "MESH",
+    "verts": 48,
+    "tris": 60,
+    "mats": [
+     "FURN_iron",
+     "FURN_hydrant",
+     "FURN_bin",
+     "FURN_wood",
+     "FURN_shelter_glass",
+     "FURN_news_blue",
+     "FURN_news_red",
+     "FURN_news_yellow",
+     "FURN_ad_panel",
+     "FURN_steel"
+    ],
+    "dims": [
+     0.41,
+     1.44,
+     0.95
+    ]
+   },
+   {
+    "name": "fu_04_bollards",
+    "type": "MESH",
+    "verts": 260,
+    "tris": 376,
+    "mats": [
+     "FURN_iron",
+     "FURN_hydrant",
+     "FURN_bin",
+     "FURN_wood",
+     "FURN_shelter_glass",
+     "FURN_news_blue",
+     "FURN_news_red",
+     "FURN_news_yellow",
+     "FURN_ad_panel",
+     "FURN_steel"
+    ],
+    "dims": [
+     0.24,
+     4.44,
+     1.0
+    ]
+   },
+   {
+    "name": "fu_05_shelter",
+    "type": "MESH",
+    "verts": 64,
+    "tris": 80,
+    "mats": [
+     "FURN_iron",
+     "FURN_hydrant",
+     "FURN_bin",
+     "FURN_wood",
+     "FURN_shelter_glass",
+     "FURN_news_blue",
+     "FURN_news_red",
+     "FURN_news_yellow",
+     "FURN_ad_panel",
+     "FURN_steel"
+    ],
+    "dims": [
+     1.7,
+     4.4,
+     2.67
+    ]
+   }
+  ]
+ },
+ "name_prefixes": {
+  "CITY_TOWER": {
+   "TOWER_roof": 2,
+   "TOWER_core": 1,
+   "TOWER_fins": 1,
+   "TOWER_parapet": 1,
+   "TOWER_beacons": 1
+  },
+  "CITY_BUILDINGS": {
+   "BLD_E0": 57,
+   "BLD_E1": 57,
+   "BLD_E2": 57,
+   "BLD_W0": 57,
+   "BLD_W1": 57,
+   "BLD_W2": 57,
+   "FAR_-760": 2,
+   "ROOF_props": 1,
+   "FAR_1400": 1,
+   "FAR_-3200": 1,
+   "FAR_landmarks": 1,
+   "RIVER_E": 1,
+   "EMBANK_E": 1,
+   "RIVER_W": 1,
+   "EMBANK_W": 1
+  },
+  "CITY_STREET": {
+   "tree_s1": 201,
+   "tree_s-1": 201,
+   "tree_m": 160,
+   "lamp_s1": 80,
+   "lamp_s-1": 80,
+   "BILLBOARD_frame": 10,
+   "tl_-110": 2,
+   "tlp_-110": 2,
+   "tl_-190": 2,
+   "tlp_-190": 2,
+   "tl_-270": 2,
+   "tlp_-270": 2,
+   "tl_-350": 2,
+   "tlp_-350": 2,
+   "tl_-430": 2,
+   "tlp_-430": 2,
+   "tl_-510": 2,
+   "tlp_-510": 2,
+   "tl_-590": 2,
+   "tlp_-590": 2,
+   "tl_-670": 2,
+   "tlp_-670": 2,
+   "tl_-750": 2,
+   "tlp_-750": 2,
+   "tl_-830": 2,
+   "tlp_-830": 2,
+   "tl_-910": 2,
+   "tlp_-910": 2,
+   "tl_-990": 2,
+   "tlp_-990": 2,
+   "tl_-1070": 2,
+   "tlp_-1070": 2,
+   "tl_-1150": 2,
+   "tlp_-1150": 2,
+   "tl_-1230": 2,
+   "tlp_-1230": 2,
+   "tl_-1310": 2,
+   "tlp_-1310": 2,
+   "tl_-1390": 2,
+   "tlp_-1390": 2
+  },
+  "CITY_TRAFFIC": {
+   "car_sedan": 115,
+   "car_suv": 79,
+   "parked_sedan": 76,
+   "parked_suv": 54,
+   "parked_taxi": 52,
+   "car_taxi": 43,
+   "car_van": 33,
+   "parked_van": 31,
+   "car_bus": 13
+  },
+  "CITY_SKY": {
+   "CITY_Sun": 1
+  }
+ },
+ "instances": [
+  {
+   "instancer": "ROOF_props",
+   "source": "rp_00_ac_small",
+   "count": 2977,
+   "polys": 92287
+  },
+  {
+   "instancer": "ROOF_props",
+   "source": "rp_05_vents",
+   "count": 2639,
+   "polys": 390572
+  },
+  {
+   "instancer": "ROOF_props",
+   "source": "rp_01_ac_med",
+   "count": 2627,
+   "polys": 215414
+  },
+  {
+   "instancer": "ROOF_props",
+   "source": "rp_09_mushroom",
+   "count": 2548,
+   "polys": 124852
+  },
+  {
+   "instancer": "ROOF_props",
+   "source": "rp_02_ac_large",
+   "count": 1623,
+   "polys": 198006
+  },
+  {
+   "instancer": "ROOF_props",
+   "source": "rp_08_skylight",
+   "count": 1433,
+   "polys": 10031
+  },
+  {
+   "instancer": "ROOF_props",
+   "source": "rp_04_bulkhead",
+   "count": 1168,
+   "polys": 23360
+  },
+  {
+   "instancer": "ROOF_props",
+   "source": "rp_06_solar",
+   "count": 935,
+   "polys": 71995
+  },
+  {
+   "instancer": "ROOF_props",
+   "source": "rp_03_water_tower",
+   "count": 878,
+   "polys": 299398
+  },
+  {
+   "instancer": "ROOF_props",
+   "source": "rp_07_antenna",
+   "count": 805,
+   "polys": 49105
+  },
+  {
+   "instancer": "car_sedan",
+   "source": "car_sedan",
+   "count": 115,
+   "polys": 2732400
+  },
+  {
+   "instancer": "car_sedan",
+   "source": "car_sedan_parts",
+   "count": 115,
+   "polys": 156170
+  },
+  {
+   "instancer": "lamp_s1",
+   "source": "streetlight",
+   "count": 80,
+   "polys": 1760
+  },
+  {
+   "instancer": "lamp_s-1",
+   "source": "streetlight",
+   "count": 80,
+   "polys": 1760
+  },
+  {
+   "instancer": "car_suv",
+   "source": "car_suv",
+   "count": 79,
+   "polys": 1849232
+  },
+  {
+   "instancer": "car_suv",
+   "source": "car_suv_parts",
+   "count": 79,
+   "polys": 107282
+  },
+  {
+   "instancer": "parked_sedan",
+   "source": "car_sedan",
+   "count": 76,
+   "polys": 1805760
+  },
+  {
+   "instancer": "parked_sedan",
+   "source": "car_sedan_parts",
+   "count": 76,
+   "polys": 103208
+  },
+  {
+   "instancer": "tree_s-1",
+   "source": "tree_2_wood",
+   "count": 58,
+   "polys": 48256
+  },
+  {
+   "instancer": "tree_s-1",
+   "source": "tree_2_leaves",
+   "count": 58,
+   "polys": 2784000
+  },
+  {
+   "instancer": "tree_s-1",
+   "source": "tree_2_pit",
+   "count": 58,
+   "polys": 3770
+  },
+  {
+   "instancer": "tree_s1",
+   "source": "tree_2_wood",
+   "count": 58,
+   "polys": 48256
+  },
+  {
+   "instancer": "tree_s1",
+   "source": "tree_2_leaves",
+   "count": 58,
+   "polys": 2784000
+  },
+  {
+   "instancer": "tree_s1",
+   "source": "tree_2_pit",
+   "count": 58,
+   "polys": 3770
+  },
+  {
+   "instancer": "tree_s1",
+   "source": "tree_1_wood",
+   "count": 55,
+   "polys": 51040
+  },
+  {
+   "instancer": "tree_s1",
+   "source": "tree_1_leaves",
+   "count": 55,
+   "polys": 3889600
+  },
+  {
+   "instancer": "tree_s1",
+   "source": "tree_1_pit",
+   "count": 55,
+   "polys": 3575
+  },
+  {
+   "instancer": "tree_s-1",
+   "source": "tree_1_wood",
+   "count": 54,
+   "polys": 50112
+  },
+  {
+   "instancer": "tree_s-1",
+   "source": "tree_1_leaves",
+   "count": 54,
+   "polys": 3818880
+  },
+  {
+   "instancer": "tree_s-1",
+   "source": "tree_1_pit",
+   "count": 54,
+   "polys": 3510
+  },
+  {
+   "instancer": "parked_suv",
+   "source": "car_suv",
+   "count": 54,
+   "polys": 1264032
+  },
+  {
+   "instancer": "parked_suv",
+   "source": "car_suv_parts",
+   "count": 54,
+   "polys": 73332
+  },
+  {
+   "instancer": "parked_taxi",
+   "source": "car_taxi",
+   "count": 52,
+   "polys": 1235520
+  },
+  {
+   "instancer": "parked_taxi",
+   "source": "car_taxi_parts",
+   "count": 52,
+   "polys": 70876
+  },
+  {
+   "instancer": "tree_s-1",
+   "source": "tree_0_wood",
+   "count": 51,
+   "polys": 58650
+  },
+  {
+   "instancer": "tree_s-1",
+   "source": "tree_0_leaves",
+   "count": 51,
+   "polys": 3712800
+  },
+  {
+   "instancer": "tree_s-1",
+   "source": "tree_0_pit",
+   "count": 51,
+   "polys": 3315
+  },
+  {
+   "instancer": "tree_m",
+   "source": "tree_0_wood",
+   "count": 47,
+   "polys": 54050
+  },
+  {
+   "instancer": "tree_m",
+   "source": "tree_0_leaves",
+   "count": 47,
+   "polys": 3421600
+  },
+  {
+   "instancer": "tree_m",
+   "source": "tree_0_pit",
+   "count": 47,
+   "polys": 3055
+  },
+  {
+   "instancer": "tree_m",
+   "source": "tree_2_wood",
+   "count": 45,
+   "polys": 37440
+  },
+  {
+   "instancer": "tree_m",
+   "source": "tree_2_leaves",
+   "count": 45,
+   "polys": 2160000
+  },
+  {
+   "instancer": "tree_m",
+   "source": "tree_2_pit",
+   "count": 45,
+   "polys": 2925
+  },
+  {
+   "instancer": "tree_s1",
+   "source": "tree_0_wood",
+   "count": 44,
+   "polys": 50600
+  },
+  {
+   "instancer": "tree_s1",
+   "source": "tree_0_leaves",
+   "count": 44,
+   "polys": 3203200
+  },
+  {
+   "instancer": "tree_s1",
+   "source": "tree_0_pit",
+   "count": 44,
+   "polys": 2860
+  },
+  {
+   "instancer": "tree_s1",
+   "source": "tree_3_wood",
+   "count": 44,
+   "polys": 54032
+  },
+  {
+   "instancer": "tree_s1",
+   "source": "tree_3_leaves",
+   "count": 44,
+   "polys": 3157440
+  },
+  {
+   "instancer": "tree_s1",
+   "source": "tree_3_pit",
+   "count": 44,
+   "polys": 2860
+  },
+  {
+   "instancer": "STREET_furniture",
+   "source": "fu_02_bench",
+   "count": 44,
+   "polys": 2420
+  },
+  {
+   "instancer": "car_taxi",
+   "source": "car_taxi",
+   "count": 43,
+   "polys": 1021680
+  },
+  {
+   "instancer": "car_taxi",
+   "source": "car_taxi_parts",
+   "count": 43,
+   "polys": 58609
+  },
+  {
+   "instancer": "tree_m",
+   "source": "tree_1_wood",
+   "count": 40,
+   "polys": 37120
+  },
+  {
+   "instancer": "tree_m",
+   "source": "tree_1_leaves",
+   "count": 40,
+   "polys": 2828800
+  },
+  {
+   "instancer": "tree_m",
+   "source": "tree_1_pit",
+   "count": 40,
+   "polys": 2600
+  },
+  {
+   "instancer": "tree_s-1",
+   "source": "tree_3_wood",
+   "count": 38,
+   "polys": 46664
+  },
+  {
+   "instancer": "tree_s-1",
+   "source": "tree_3_leaves",
+   "count": 38,
+   "polys": 2726880
+  },
+  {
+   "instancer": "tree_s-1",
+   "source": "tree_3_pit",
+   "count": 38,
+   "polys": 2470
+  },
+  {
+   "instancer": "STREET_furniture",
+   "source": "fu_01_bin",
+   "count": 38,
+   "polys": 1292
+  },
+  {
+   "instancer": "car_van",
+   "source": "car_van",
+   "count": 33,
+   "polys": 923472
+  },
+  {
+   "instancer": "car_van",
+   "source": "car_van_parts",
+   "count": 33,
+   "polys": 44814
+  },
+  {
+   "instancer": "parked_van",
+   "source": "car_van",
+   "count": 31,
+   "polys": 867504
+  },
+  {
+   "instancer": "parked_van",
+   "source": "car_van_parts",
+   "count": 31,
+   "polys": 42098
+  },
+  {
+   "instancer": "tree_m",
+   "source": "tree_3_wood",
+   "count": 28,
+   "polys": 34384
+  },
+  {
+   "instancer": "tree_m",
+   "source": "tree_3_leaves",
+   "count": 28,
+   "polys": 2009280
+  },
+  {
+   "instancer": "tree_m",
+   "source": "tree_3_pit",
+   "count": 28,
+   "polys": 1820
+  },
+  {
+   "instancer": "STREET_furniture",
+   "source": "fu_00_hydrant",
+   "count": 19,
+   "polys": 1767
+  },
+  {
+   "instancer": "STREET_furniture",
+   "source": "fu_03_news",
+   "count": 18,
+   "polys": 540
+  },
+  {
+   "instancer": "car_bus",
+   "source": "car_bus",
+   "count": 13,
+   "polys": 734448
+  },
+  {
+   "instancer": "car_bus",
+   "source": "car_bus_parts",
+   "count": 13,
+   "polys": 17186
+  },
+  {
+   "instancer": "STREET_furniture",
+   "source": "fu_05_shelter",
+   "count": 10,
+   "polys": 400
+  },
+  {
+   "instancer": "TOWER_roof",
+   "source": "rp_02_ac_large",
+   "count": 4,
+   "polys": 488
+  },
+  {
+   "instancer": "TOWER_roof",
+   "source": "rp_01_ac_med",
+   "count": 3,
+   "polys": 246
+  },
+  {
+   "instancer": "STREET_furniture",
+   "source": "fu_04_bollards",
+   "count": 3,
+   "polys": 588
+  },
+  {
+   "instancer": "TOWER_roof",
+   "source": "rp_05_vents",
+   "count": 2,
+   "polys": 296
+  },
+  {
+   "instancer": "TOWER_roof",
+   "source": "rp_09_mushroom",
+   "count": 2,
+   "polys": 98
+  },
+  {
+   "instancer": "TOWER_roof",
+   "source": "rp_00_ac_small",
+   "count": 2,
+   "polys": 62
+  },
+  {
+   "instancer": "tl_-110",
+   "source": "trafficlight",
+   "count": 2,
+   "polys": 116
+  },
+  {
+   "instancer": "tlp_-110",
+   "source": "trafficlight",
+   "count": 2,
+   "polys": 116
+  },
+  {
+   "instancer": "tl_-190",
+   "source": "trafficlight",
+   "count": 2,
+   "polys": 116
+  }
+ ],
+ "instances_total": 20779,
+ "layout": {
+  "CITY_TOWER": [
+   [
+    -33.0,
+    -13.0,
+    0.0
+   ],
+   [
+    33.0,
+    79.0,
+    285.6
+   ]
+  ],
+  "CITY_BUILDINGS": [
+   [
+    -3199.3,
+    -8000.0,
+    -3.0
+   ],
+   [
+    3319.4,
+    3000.0,
+    508.1
+   ]
+  ],
+  "CITY_STREET": [
+   [
+    -8000.0,
+    -8000.0,
+    -0.1
+   ],
+   [
+    8000.0,
+    3000.0,
+    40.3
+   ]
+  ],
+  "block_top_z_top10": [
+   [
+    "BLD_E0_-2012",
+    238.3
+   ],
+   [
+    "BLD_E0_-3132",
+    233.5
+   ],
+   [
+    "BLD_E2_1288",
+    233.3
+   ],
+   [
+    "BLD_W0_1288",
+    232.8
+   ],
+   [
+    "BLD_W0_-1772",
+    230.9
+   ],
+   [
+    "BLD_E0_648",
+    229.8
+   ],
+   [
+    "BLD_W1_-2492",
+    227.3
+   ],
+   [
+    "BLD_E2_-1372",
+    226.7
+   ],
+   [
+    "BLD_W0_-1452",
+    226.7
+   ],
+   [
+    "BLD_E0_-1612",
+    226.3
+   ]
+  ],
+  "block_top_z_quartiles": [
+   54.2,
+   130.7,
+   158.2,
+   187.1,
+   238.3
+  ],
+  "n_BLD_blocks": 342,
+  "front_row_roof_levels_sample": [
+   [
+    "BLD_E0_-3292",
+    [
+     139,
+     145,
+     152
+    ]
+   ],
+   [
+    "BLD_E0_-3212",
+    [
+     91,
+     103,
+     138
+    ]
+   ],
+   [
+    "BLD_E0_-3132",
+    [
+     140,
+     169,
+     225
+    ]
+   ],
+   [
+    "BLD_E0_-3052",
+    [
+     150,
+     160,
+     211
+    ]
+   ],
+   [
+    "BLD_E0_-2972",
+    [
+     172,
+     195,
+     209
+    ]
+   ],
+   [
+    "BLD_E0_-2892",
+    [
+     123,
+     135,
+     141
+    ]
+   ],
+   [
+    "BLD_E0_-2812",
+    [
+     117,
+     122,
+     212
+    ]
+   ],
+   [
+    "BLD_E0_-2732",
+    [
+     114,
+     152,
+     185
+    ]
+   ],
+   [
+    "BLD_E0_-2652",
+    [
+     121,
+     148,
+     198
+    ]
+   ],
+   [
+    "BLD_E0_-2572",
+    [
+     84,
+     91,
+     93
+    ]
+   ],
+   [
+    "BLD_E0_-2492",
+    [
+     158,
+     172,
+     179
+    ]
+   ],
+   [
+    "BLD_E0_-2412",
+    [
+     64,
+     83,
+     109
+    ]
+   ],
+   [
+    "BLD_E0_-2332",
+    [
+     118,
+     128,
+     162
+    ]
+   ],
+   [
+    "BLD_E0_-2252",
+    [
+     87,
+     116,
+     153
+    ]
+   ],
+   [
+    "BLD_E0_-2172",
+    [
+     127,
+     165,
+     175
+    ]
+   ],
+   [
+    "BLD_E0_-2092",
+    [
+     90,
+     136,
+     212
+    ]
+   ],
+   [
+    "BLD_E0_-2012",
+    [
+     122,
+     139,
+     222
+    ]
+   ],
+   [
+    "BLD_E0_-1932",
+    [
+     122,
+     130,
+     222
+    ]
+   ],
+   [
+    "BLD_E0_-1852",
+    [
+     86,
+     97,
+     112
+    ]
+   ],
+   [
+    "BLD_E0_-1772",
+    [
+     105,
+     112,
+     191
+    ]
+   ],
+   [
+    "BLD_E0_-1692",
+    [
+     95,
+     140,
+     151
+    ]
+   ],
+   [
+    "BLD_E0_-1612",
+    [
+     169,
+     187,
+     225
+    ]
+   ],
+   [
+    "BLD_E0_-1532",
+    [
+     149,
+     163,
+     221
+    ]
+   ],
+   [
+    "BLD_E0_-1452",
+    [
+     147,
+     196,
+     222
+    ]
+   ],
+   [
+    "BLD_E0_-1372",
+    [
+     142,
+     172,
+     173
+    ]
+   ],
+   [
+    "BLD_E0_-1292",
+    [
+     92,
+     127,
+     146
+    ]
+   ],
+   [
+    "BLD_E0_-1212",
+    [
+     143,
+     148,
+     210
+    ]
+   ],
+   [
+    "BLD_E0_-1132",
+    [
+     101,
+     127,
+     161
+    ]
+   ],
+   [
+    "BLD_E0_-1052",
+    [
+     95,
+     104,
+     190
+    ]
+   ],
+   [
+    "BLD_E0_-972",
+    [
+     93,
+     131,
+     149
+    ]
+   ],
+   [
+    "BLD_E0_-892",
+    [
+     97,
+     145,
+     176
+    ]
+   ],
+   [
+    "BLD_E0_-812",
+    [
+     139,
+     160,
+     192
+    ]
+   ],
+   [
+    "BLD_E0_-732",
+    [
+     119,
+     149,
+     217
+    ]
+   ],
+   [
+    "BLD_E0_-652",
+    [
+     148,
+     151,
+     182
+    ]
+   ],
+   [
+    "BLD_E0_-572",
+    [
+     119,
+     121,
+     127
+    ]
+   ],
+   [
+    "BLD_E0_-492",
+    [
+     73,
+     103,
+     138
+    ]
+   ],
+   [
+    "BLD_E0_-412",
+    [
+     121,
+     133,
+     137
+    ]
+   ],
+   [
+    "BLD_E0_-332",
+    [
+     98,
+     107,
+     159
+    ]
+   ],
+   [
+    "BLD_E0_-252",
+    [
+     101,
+     134,
+     135
+    ]
+   ],
+   [
+    "BLD_E0_-172",
+    [
+     101,
+     110,
+     134
+    ]
+   ]
+  ],
+  "tower_objects": [
+   [
+    "TOWER_core",
+    "MESH",
+    [
+     66.0,
+     92.0,
+     240.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.0
+    ]
+   ],
+   [
+    "TOWER_fins",
+    "MESH",
+    [
+     64.5,
+     90.5,
+     239.3
+    ],
+    [
+     0.0,
+     0.0,
+     0.0
+    ]
+   ],
+   [
+    "TOWER_parapet",
+    "MESH",
+    [
+     64.1,
+     90.1,
+     1.2
+    ],
+    [
+     0.0,
+     0.0,
+     0.0
+    ]
+   ],
+   [
+    "TOWER_roof_equipment",
+    "MESH",
+    [
+     55.4,
+     82.3,
+     45.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.0
+    ]
+   ],
+   [
+    "TOWER_beacons",
+    "MESH",
+    [
+     13.8,
+     77.8,
+     44.4
+    ],
+    [
+     0.0,
+     0.0,
+     0.0
+    ]
+   ],
+   [
+    "TOWER_roof_props",
+    "MESH",
+    [
+     48.5,
+     54.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.0
+    ]
+   ]
+  ]
+ },
+ "materials": {
+  "AWNING_black": {
+   "nodes": 8,
+   "types": {
+    "MIX": 2,
+    "OUTPUT_MATERIAL": 1,
+    "TEX_COORD": 1,
+    "SEPXYZ": 1,
+    "TEX_NOISE": 1,
+    "MATH": 1,
+    "BSDF_PRINCIPLED": 1
+   },
+   "images": [],
+   "emission_strength": 0.0,
+   "groups": [],
+   "emission_sampling": "NONE",
+   "users": 1
+  },
+  "AWNING_green": {
+   "nodes": 8,
+   "types": {
+    "MIX": 2,
+    "OUTPUT_MATERIAL": 1,
+    "TEX_COORD": 1,
+    "SEPXYZ": 1,
+    "TEX_NOISE": 1,
+    "MATH": 1,
+    "BSDF_PRINCIPLED": 1
+   },
+   "images": [],
+   "emission_strength": 0.0,
+   "groups": [],
+   "emission_sampling": "NONE",
+   "users": 1
+  },
+  "AWNING_red": {
+   "nodes": 12,
+   "types": {
+    "MATH": 5,
+    "MIX": 2,
+    "OUTPUT_MATERIAL": 1,
+    "TEX_COORD": 1,
+    "SEPXYZ": 1,
+    "TEX_NOISE": 1,
+    "BSDF_PRINCIPLED": 1
+   },
+   "images": [],
+   "emission_strength": 0.0,
+   "groups": [],
+   "emission_sampling": "NONE",
+   "users": 1
+  },
+  "BILLBOARD_0": {
+   "nodes": 125,
+   "types": {
+    "MATH": 75,
+    "COMBXYZ": 15,
+    "MIX": 14,
+    "TEX_NOISE": 9,
+    "MAP_RANGE": 6,
+    "TEX_WHITE_NOISE": 2,
+    "OUTPUT_MATERIAL": 1,
+    "TEX_COORD": 1,
+    "SEPXYZ": 1,
+    "BSDF_PRINCIPLED": 1
+   },
+   "images": [],
+   "emission_strength": 0.2199999988079071,
+   "groups": [],
+   "emission_sampling": "NONE",
+   "users": 3
+  },
+  "BILLBOARD_1": {
+   "nodes": 158,
+   "types": {
+    "MATH": 129,
+    "MIX": 10,
+    "COMBXYZ": 6,
+    "MAP_RANGE": 4,
+    "TEX_WHITE_NOISE": 4,
+    "OUTPUT_MATERIAL": 1,
+    "TEX_COORD": 1,
+    "SEPXYZ": 1,
+    "TEX_NOISE": 1,
+    "BSDF_PRINCIPLED": 1
+   },
+   "images": [],
+   "emission_strength": 0.2199999988079071,
+   "groups": [],
+   "emission_sampling": "NONE",
+   "users": 3
+  },
+  "BILLBOARD_2": {
+   "nodes": 125,
+   "types": {
+    "MATH": 75,
+    "COMBXYZ": 15,
+    "MIX": 14,
+    "TEX_NOISE": 9,
+    "MAP_RANGE": 6,
+    "TEX_WHITE_NOISE": 2,
+    "OUTPUT_MATERIAL": 1,
+    "TEX_COORD": 1,
+    "SEPXYZ": 1,
+    "BSDF_PRINCIPLED": 1
+   },
+   "images": [],
+   "emission_strength": 0.2199999988079071,
+   "groups": [],
+   "emission_sampling": "NONE",
+   "users": 2
+  },
+  "BILLBOARD_3": {
+   "nodes": 70,
+   "types": {
+    "MATH": 51,
+    "MIX": 5,
+    "COMBXYZ": 5,
+    "TEX_WHITE_NOISE": 3,
+    "OUTPUT_MATERIAL": 1,
+    "TEX_COORD": 1,
+    "SEPXYZ": 1,
+    "MAP_RANGE": 1,
+    "TEX_NOISE": 1,
+    "BSDF_PRINCIPLED": 1
+   },
+   "images": [],
+   "emission_strength": 0.2199999988079071,
+   "groups": [],
+   "emission_sampling": "NONE",
+   "users": 2
+  },
+  "CAR_bus_paint": {
+   "nodes": 18,
+   "types": {
+    "MATH": 7,
+    "MIX": 3,
+    "TEX_NOISE": 2,
+    "OUTPUT_MATERIAL": 1,
+    "TEX_COORD": 1,
+    "SEPXYZ": 1,
+    "MAP_RANGE": 1,
+    "BUMP": 1,
+    "BSDF_PRINCIPLED": 1
+   },
+   "images": [],
+   "emission_strength": 0.0,
+   "groups": [],
+   "emission_sampling": "NONE",
+   "users": 2
+  },
+  "CAR_glass": {
+   "nodes": 2,
+   "types": {
+    "OUTPUT_MATERIAL": 1,
+    "BSDF_PRINCIPLED": 1
+   },
+   "images": [],
+   "emission_strength": 0.0,
+   "groups": [],
+   "emission_sampling": "NONE",
+   "users": 10
+  },
+  "CAR_headlight": {
+   "nodes": 2,
+   "types": {
+    "OUTPUT_MATERIAL": 1,
+    "BSDF_PRINCIPLED": 1
+   },
+   "images": [],
+   "emission_strength": 0.6000000238418579,
+   "groups": [],
+   "emission_sampling": "NONE",
+   "users": 10
+  },
+  "CAR_paint": {
+   "nodes": 16,
+   "types": {
+    "MATH": 4,
+    "VALTORGB": 2,
+    "TEX_NOISE": 2,
+    "OUTPUT_MATERIAL": 1,
+    "TEX_COORD": 1,
+    "SEPXYZ": 1,
+    "OBJECT_INFO": 1,
+    "MAP_RANGE": 1,
+    "MIX": 1,
+    "BUMP": 1,
+    "BSDF_PRINCIPLED": 1
+   },
+   "images": [],
+   "emission_strength": 0.0,
+   "groups": [],
+   "emission_sampling": "NONE",
+   "users": 6
+  },
+  "CAR_plate": {
+   "nodes": 2,
+   "types": {
+    "OUTPUT_MATERIAL": 1,
+    "BSDF_PRINCIPLED": 1
+   },
+   "images": [],
+   "emission_strength": 0.0,
+   "groups": [],
+   "emission_sampling": "NONE",
+   "users": 10
+  },
+  "CAR_rim": {
+   "nodes": 2,
+   "types": {
+    "OUTPUT_MATERIAL": 1,
+    "BSDF_PRINCIPLED": 1
+   },
+   "images": [],
+   "emission_strength": 0.0,
+   "groups": [],
+   "emission_sampling": "NONE",
+   "users": 10
+  },
+  "CAR_taillight": {
+   "nodes": 2,
+   "types": {
+    "OUTPUT_MATERIAL": 1,
+    "BSDF_PRINCIPLED": 1
+   },
+   "images": [],
+   "emission_strength": 1.5,
+   "groups": [],
+   "emission_sampling": "NONE",
+   "users": 10
+  },
+  "CAR_taxi_sign": {
+   "nodes": 2,
+   "types": {
+    "OUTPUT_MATERIAL": 1,
+    "BSDF_PRINCIPLED": 1
+   },
+   "images": [],
+   "emission_strength": 1.5,
+   "groups": [],
+   "emission_sampling": "NONE",
+   "users": 10
+  },
+  "CAR_taxi_yellow": {
+   "nodes": 14,
+   "types": {
+    "MATH": 4,
+    "MIX": 2,
+    "TEX_NOISE": 2,
+    "OUTPUT_MATERIAL": 1,
+    "TEX_COORD": 1,
+    "SEPXYZ": 1,
+    "MAP_RANGE": 1,
+    "BUMP": 1,
+    "BSDF_PRINCIPLED": 1
+   },
+   "images": [],
+   "emission_strength": 0.0,
+   "groups": [],
+   "emission_sampling": "NONE",
+   "users": 2
+  },
+  "CAR_trim_black": {
+   "nodes": 2,
+   "types": {
+    "OUTPUT_MATERIAL": 1,
+    "BSDF_PRINCIPLED": 1
+   },
+   "images": [],
+   "emission_strength": 0.0,
+   "groups": [],
+   "emission_sampling": "NONE",
+   "users": 10
+  },
+  "CAR_tyre": {
+   "nodes": 2,
+   "types": {
+    "OUTPUT_MATERIAL": 1,
+    "BSDF_PRINCIPLED": 1
+   },
+   "images": [],
+   "emission_strength": 0.0,
+   "groups": [],
+   "emission_sampling": "NONE",
+   "users": 10
+  },
+  "FAC_brick_brown": {
+   "nodes": 237,
+   "types": {
+    "MATH": 183,
+    "MIX": 19,
+    "COMBXYZ": 10,
+    "VALTORGB": 7,
+    "TEX_WHITE_NOISE": 4,
+    "MAP_RANGE": 3,
+    "TEX_NOISE": 3,
+    "OUTPUT_MATERIAL": 1,
+    "TEX_COORD": 1,
+    "SEPXYZ": 1,
+    "ATTRIBUTE": 1,
+    "CAMERA": 1
+   },
+   "images": [],
+   "emission_strength": "linked",
+   "groups": [],
+   "emission_sampling": "NONE",
+   "users": 347
+  },
+  "FAC_brick_red": {
+   "nodes": 237,
+   "types": {
+    "MATH": 183,
+    "MIX": 19,
+    "COMBXYZ": 10,
+    "VALTORGB": 7,
+    "TEX_WHITE_NOISE": 4,
+    "MAP_RANGE": 3,
+    "TEX_NOISE": 3,
+    "OUTPUT_MATERIAL": 1,
+    "TEX_COORD": 1,
+    "SEPXYZ": 1,
+    "ATTRIBUTE": 1,
+    "CAMERA": 1
+   },
+   "images": [],
+   "emission_strength": "linked",
+   "groups": [],
+   "emission_sampling": "NONE",
+   "users": 347
+  },
+  "FAC_concrete_white": {
+   "nodes": 237,
+   "types": {
+    "MATH": 183,
+    "MIX": 19,
+    "COMBXYZ": 10,
+    "VALTORGB": 7,
+    "TEX_WHITE_NOISE": 4,
+    "MAP_RANGE": 3,
+    "TEX_NOISE": 3,
+    "OUTPUT_MATERIAL": 1,
+    "TEX_COORD": 1,
+    "SEPXYZ": 1,
+    "ATTRIBUTE": 1,
+    "CAMERA": 1
+   },
+   "images": [],
+   "emission_strength": "linked",
+   "groups": [],
+   "emission_sampling": "NONE",
+   "users": 347
+  },
+  "FAC_glass_blue": {
+   "nodes": 202,
+   "types": {
+    "MATH": 151,
+    "MIX": 18,
+    "COMBXYZ": 10,
+    "VALTORGB": 6,
+    "TEX_WHITE_NOISE": 4,
+    "MAP_RANGE": 3,
+    "TEX_NOISE": 3,
+    "OUTPUT_MATERIAL": 1,
+    "TEX_COORD": 1,
+    "SEPXYZ": 1,
+    "ATTRIBUTE": 1,
+    "CAMERA": 1
+   },
+   "images": [],
+   "emission_strength": "linked",
+   "groups": [],
+   "emission_sampling": "NONE",
+   "users": 347
+  },
+  "FAC_glass_dark": {
+   "nodes": 202,
+   "types": {
+    "MATH": 151,
+    "MIX": 18,
+    "COMBXYZ": 10,
+    "VALTORGB": 6,
+    "TEX_WHITE_NOISE": 4,
+    "MAP_RANGE": 3,
+    "TEX_NOISE": 3,
+    "OUTPUT_MATERIAL": 1,
+    "TEX_COORD": 1,
+    "SEPXYZ": 1,
+    "ATTRIBUTE": 1,
+    "CAMERA": 1
+   },
+   "images": [],
+   "emission_strength": "linked",
+   "groups": [],
+   "emission_sampling": "NONE",
+   "users": 347
+  },
+  "FAC_glass_silver": {
+   "nodes": 202,
+   "types": {
+    "MATH": 151,
+    "MIX": 18,
+    "COMBXYZ": 10,
+    "VALTORGB": 6,
+    "TEX_WHITE_NOISE": 4,
+    "MAP_RANGE": 3,
+    "TEX_NOISE": 3,
+    "OUTPUT_MATERIAL": 1,
+    "TEX_COORD": 1,
+    "SEPXYZ": 1,
+    "ATTRIBUTE": 1,
+    "CAMERA": 1
+   },
+   "images": [],
+   "emission_strength": "linked",
+   "groups": [],
+   "emission_sampling": "NONE",
+   "users": 347
+  },
+  "FAC_glass_teal": {
+   "nodes": 202,
+   "types": {
+    "MATH": 151,
+    "MIX": 18,
+    "COMBXYZ": 10,
+    "VALTORGB": 6,
+    "TEX_WHITE_NOISE": 4,
+    "MAP_RANGE": 3,
+    "TEX_NOISE": 3,
+    "OUTPUT_MATERIAL": 1,
+    "TEX_COORD": 1,
+    "SEPXYZ": 1,
+    "ATTRIBUTE": 1,
+    "CAMERA": 1
+   },
+   "images": [],
+   "emission_strength": "linked",
+   "groups": [],
+   "emission_sampling": "NONE",
+   "users": 347
+  },
+  "FAC_stone_beige": {
+   "nodes": 237,
+   "types": {
+    "MATH": 183,
+    "MIX": 19,
+    "COMBXYZ": 10,
+    "VALTORGB": 7,
+    "TEX_WHITE_NOISE": 4,
+    "MAP_RANGE": 3,
+    "TEX_NOISE": 3,
+    "OUTPUT_MATERIAL": 1,
+    "TEX_COORD": 1,
+    "SEPXYZ": 1,
+    "ATTRIBUTE": 1,
+    "CAMERA": 1
+   },
+   "images": [],
+   "emission_strength": "linked",
+   "groups": [],
+   "emission_sampling": "NONE",
+   "users": 347
+  },
+  "FAC_stone_grey": {
+   "nodes": 237,
+   "types": {
+    "MATH": 183,
+    "MIX": 19,
+    "COMBXYZ": 10,
+    "VALTORGB": 7,
+    "TEX_WHITE_NOISE": 4,
+    "MAP_RANGE": 3,
+    "TEX_NOISE": 3,
+    "OUTPUT_MATERIAL": 1,
+    "TEX_COORD": 1,
+    "SEPXYZ": 1,
+    "ATTRIBUTE": 1,
+    "CAMERA": 1
+   },
+   "images": [],
+   "emission_strength": "linked",
+   "groups": [],
+   "emission_sampling": "NONE",
+   "users": 347
+  },
+  "FURN_ad_panel": {
+   "nodes": 125,
+   "types": {
+    "MATH": 75,
+    "COMBXYZ": 15,
+    "MIX": 14,
+    "TEX_NOISE": 9,
+    "MAP_RANGE": 6,
+    "TEX_WHITE_NOISE": 2,
+    "OUTPUT_MATERIAL": 1,
+    "TEX_COORD": 1,
+    "SEPXYZ": 1,
+    "BSDF_PRINCIPLED": 1
+   },
+   "images": [],
+   "emission_strength": 0.2199999988079071,
+   "groups": [],
+   "emission_sampling": "NONE",
+   "users": 6
+  },
+  "FURN_bin": {
+   "nodes": 2,
+   "types": {
+    "OUTPUT_MATERIAL": 1,
+    "BSDF_PRINCIPLED": 1
+   },
+   "images": [],
+   "emission_strength": 0.0,
+   "groups": [],
+   "emission_sampling": "NONE",
+   "users": 6
+  },
+  "FURN_hydrant": {
+   "nodes": 2,
+   "types": {
+    "OUTPUT_MATERIAL": 1,
+    "BSDF_PRINCIPLED": 1
+   },
+   "images": [],
+   "emission_strength": 0.0,
+   "groups": [],
+   "emission_sampling": "NONE",
+   "users": 6
+  },
+  "FURN_iron": {
+   "nodes": 2,
+   "types": {
+    "OUTPUT_MATERIAL": 1,
+    "BSDF_PRINCIPLED": 1
+   },
+   "images": [],
+   "emission_strength": 0.0,
+   "groups": [],
+   "emission_sampling": "NONE",
+   "users": 6
+  },
+  "FURN_news_blue": {
+   "nodes": 2,
+   "types": {
+    "OUTPUT_MATERIAL": 1,
+    "BSDF_PRINCIPLED": 1
+   },
+   "images": [],
+   "emission_strength": 0.0,
+   "groups": [],
+   "emission_sampling": "NONE",
+   "users": 6
+  },
+  "FURN_news_red": {
+   "nodes": 2,
+   "types": {
+    "OUTPUT_MATERIAL": 1,
+    "BSDF_PRINCIPLED": 1
+   },
+   "images": [],
+   "emission_strength": 0.0,
+   "groups": [],
+   "emission_sampling": "NONE",
+   "users": 6
+  },
+  "FURN_news_yellow": {
+   "nodes": 2,
+   "types": {
+    "OUTPUT_MATERIAL": 1,
+    "BSDF_PRINCIPLED": 1
+   },
+   "images": [],
+   "emission_strength": 0.0,
+   "groups": [],
+   "emission_sampling": "NONE",
+   "users": 6
+  },
+  "FURN_shelter_glass": {
+   "nodes": 2,
+   "types": {
+    "OUTPUT_MATERIAL": 1,
+    "BSDF_PRINCIPLED": 1
+   },
+   "images": [],
+   "emission_strength": 0.0,
+   "groups": [],
+   "emission_sampling": "NONE",
+   "users": 6
+  },
+  "FURN_steel": {
+   "nodes": 2,
+   "types": {
+    "OUTPUT_MATERIAL": 1,
+    "BSDF_PRINCIPLED": 1
+   },
+   "images": [],
+   "emission_strength": 0.0,
+   "groups": [],
+   "emission_sampling": "NONE",
+   "users": 6
+  },
+  "FURN_wood": {
+   "nodes": 2,
+   "types": {
+    "OUTPUT_MATERIAL": 1,
+    "BSDF_PRINCIPLED": 1
+   },
+   "images": [],
+   "emission_strength": 0.0,
+   "groups": [],
+   "emission_sampling": "NONE",
+   "users": 6
+  },
+  "FX_burner_C_disc_mat": {
+   "nodes": 14,
+   "types": {
+    "MATH": 8,
+    "OUTPUT_MATERIAL": 1,
+    "EMISSION": 1,
+    "TEX_COORD": 1,
+    "VECT_MATH": 1,
+    "MIX": 1,
+    "VALUE": 1
+   },
+   "images": [],
+   "emission_strength": null,
+   "groups": [],
+   "emission_sampling": "AUTO",
+   "users": 1
+  },
+  "FX_burner_C_plume_mat": {
+   "nodes": 74,
+   "types": {
+    "MATH": 59,
+    "VECT_MATH": 3,
+    "VALUE": 2,
+    "OUTPUT_MATERIAL": 1,
+    "TEX_COORD": 1,
+    "SEPXYZ": 1,
+    "TEX_NOISE": 1,
+    "COMBXYZ": 1,
+    "NEW_GEOMETRY": 1,
+    "VECT_TRANSFORM": 1,
+    "VALTORGB": 1,
+    "MIX": 1
+   },
+   "images": [],
+   "emission_strength": null,
+   "groups": [],
+   "emission_sampling": "AUTO",
+   "users": 1
+  },
+  "FX_burner_L_disc_mat": {
+   "nodes": 14,
+   "types": {
+    "MATH": 8,
+    "OUTPUT_MATERIAL": 1,
+    "EMISSION": 1,
+    "TEX_COORD": 1,
+    "VECT_MATH": 1,
+    "MIX": 1,
+    "VALUE": 1
+   },
+   "images": [],
+   "emission_strength": null,
+   "groups": [],
+   "emission_sampling": "AUTO",
+   "users": 1
+  },
+  "FX_burner_L_plume_mat": {
+   "nodes": 74,
+   "types": {
+    "MATH": 59,
+    "VECT_MATH": 3,
+    "VALUE": 2,
+    "OUTPUT_MATERIAL": 1,
+    "TEX_COORD": 1,
+    "SEPXYZ": 1,
+    "TEX_NOISE": 1,
+    "COMBXYZ": 1,
+    "NEW_GEOMETRY": 1,
+    "VECT_TRANSFORM": 1,
+    "VALTORGB": 1,
+    "MIX": 1
+   },
+   "images": [],
+   "emission_strength": null,
+   "groups": [],
+   "emission_sampling": "AUTO",
+   "users": 1
+  },
+  "FX_burner_R_disc_mat": {
+   "nodes": 14,
+   "types": {
+    "MATH": 8,
+    "OUTPUT_MATERIAL": 1,
+    "EMISSION": 1,
+    "TEX_COORD": 1,
+    "VECT_MATH": 1,
+    "MIX": 1,
+    "VALUE": 1
+   },
+   "images": [],
+   "emission_strength": null,
+   "groups": [],
+   "emission_sampling": "AUTO",
+   "users": 1
+  },
+  "FX_burner_R_plume_mat": {
+   "nodes": 74,
+   "types": {
+    "MATH": 59,
+    "VECT_MATH": 3,
+    "VALUE": 2,
+    "OUTPUT_MATERIAL": 1,
+    "TEX_COORD": 1,
+    "SEPXYZ": 1,
+    "TEX_NOISE": 1,
+    "COMBXYZ": 1,
+    "NEW_GEOMETRY": 1,
+    "VECT_TRANSFORM": 1,
+    "VALTORGB": 1,
+    "MIX": 1
+   },
+   "images": [],
+   "emission_strength": null,
+   "groups": [],
+   "emission_sampling": "AUTO",
+   "users": 1
+  },
+  "FX_getup_011_ring_mat": {
+   "nodes": 84,
+   "types": {
+    "MATH": 65,
+    "VALUE": 9,
+    "TEX_NOISE": 3,
+    "VECT_MATH": 2,
+    "OUTPUT_MATERIAL": 1,
+    "TEX_COORD": 1,
+    "SEPXYZ": 1,
+    "COMBXYZ": 1,
+    "PRINCIPLED_VOLUME": 1
+   },
+   "images": [],
+   "emission_strength": null,
+   "groups": [],
+   "emission_sampling": "AUTO",
+   "users": 1
+  },
+  "FX_haze_L_mat": {
+   "nodes": 7,
+   "types": {
+    "OUTPUT_MATERIAL": 2,
+    "TEX_COORD": 1,
+    "TEX_NOISE": 1,
+    "BUMP": 1,
+    "BSDF_REFRACTION": 1,
+    "BSDF_TRANSPARENT": 1
+   },
+   "images": [],
+   "emission_strength": null,
+   "groups": [],
+   "emission_sampling": "AUTO",
+   "users": 1
+  },
+  "FX_haze_R_mat": {
+   "nodes": 7,
+   "types": {
+    "OUTPUT_MATERIAL": 2,
+    "TEX_COORD": 1,
+    "TEX_NOISE": 1,
+    "BUMP": 1,
+    "BSDF_REFRACTION": 1,
+    "BSDF_TRANSPARENT": 1
+   },
+   "images": [],
+   "emission_strength": null,
+   "groups": [],
+   "emission_sampling": "AUTO",
+   "users": 1
+  },
+  "FX_land_chips_asph_mat": {
+   "nodes": 12,
+   "types": {
+    "MATH": 4,
+    "OUTPUT_MATERIAL": 1,
+    "BSDF_PRINCIPLED": 1,
+    "TEX_COORD": 1,
+    "TEX_NOISE": 1,
+    "TEX_VORONOI": 1,
+    "VALTORGB": 1,
+    "MIX": 1,
+    "BUMP": 1
+   },
+   "images": [],
+   "emission_strength": 0.0,
+   "groups": [],
+   "emission_sampling": "AUTO",
+   "users": 1
+  },
+  "FX_land_chips_conc_mat": {
+   "nodes": 12,
+   "types": {
+    "MATH": 4,
+    "OUTPUT_MATERIAL": 1,
+    "BSDF_PRINCIPLED": 1,
+    "TEX_COORD": 1,
+    "TEX_NOISE": 1,
+    "TEX_VORONOI": 1,
+    "VALTORGB": 1,
+    "MIX": 1,
+    "BUMP": 1
+   },
+   "images": [],
+   "emission_strength": 0.0,
+   "groups": [],
+   "emission_sampling": "AUTO",
+   "users": 1
+  },
+  "FX_land_crack_crush_mat": {
+   "nodes": 30,
+   "types": {
+    "MATH": 15,
+    "VECT_MATH": 4,
+    "TEX_NOISE": 2,
+    "OUTPUT_MATERIAL": 1,
+    "TEX_COORD": 1,
+    "VALUE": 1,
+    "VALTORGB": 1,
+    "MIX": 1,
+    "BSDF_PRINCIPLED": 1,
+    "BUMP": 1,
+    "BSDF_TRANSPARENT": 1,
+    "MIX_SHADER": 1
+   },
+   "images": [],
+   "emission_strength": 0.0,
+   "groups": [],
+   "emission_sampling": "AUTO",
+   "users": 1
+  },
+  "FX_land_crack_fiss_mat": {
+   "nodes": 17,
+   "types": {
+    "MATH": 9,
+    "ATTRIBUTE": 2,
+    "OUTPUT_MATERIAL": 1,
+    "VALUE": 1,
+    "MIX": 1,
+    "BSDF_PRINCIPLED": 1,
+    "BSDF_TRANSPARENT": 1,
+    "MIX_SHADER": 1
+   },
+   "images": [],
+   "emission_strength": 0.0,
+   "groups": [],
+   "emission_sampling": "AUTO",
+   "users": 1
+  },
+  "FX_land_crack_slab_mat": {
+   "nodes": 12,
+   "types": {
+    "MATH": 4,
+    "OUTPUT_MATERIAL": 1,
+    "BSDF_PRINCIPLED": 1,
+    "TEX_COORD": 1,
+    "TEX_NOISE": 1,
+    "TEX_VORONOI": 1,
+    "VALTORGB": 1,
+    "MIX": 1,
+    "BUMP": 1
+   },
+   "images": [],
+   "emission_strength": 0.0,
+   "groups": [],
+   "emission_sampling": "AUTO",
+   "users": 14
+  },
+  "FX_land_debris_asph": {
+   "nodes": 12,
+   "types": {
+    "MATH": 4,
+    "OUTPUT_MATERIAL": 1,
+    "BSDF_PRINCIPLED": 1,
+    "TEX_COORD": 1,
+    "TEX_NOISE": 1,
+    "TEX_VORONOI": 1,
+    "VALTORGB": 1,
+    "MIX": 1,
+    "BUMP": 1
+   },
+   "images": [],
+   "emission_strength": 0.0,
+   "groups": [],
+   "emission_sampling": "AUTO",
+   "users": 30
+  },
+  "FX_land_debris_conc": {
+   "nodes": 12,
+   "types": {
+    "MATH": 4,
+    "OUTPUT_MATERIAL": 1,
+    "BSDF_PRINCIPLED": 1,
+    "TEX_COORD": 1,
+    "TEX_NOISE": 1,
+    "TEX_VORONOI": 1,
+    "VALTORGB": 1,
+    "MIX": 1,
+    "BUMP": 1
+   },
+   "images": [],
+   "emission_strength": 0.0,
+   "groups": [],
+   "emission_sampling": "AUTO",
+   "users": 10
+  },
+  "FX_land_dust_plume_mat": {
+   "nodes": 67,
+   "types": {
+    "MATH": 52,
+    "VALUE": 5,
+    "TEX_NOISE": 3,
+    "VECT_MATH": 2,
+    "OUTPUT_MATERIAL": 1,
+    "TEX_COORD": 1,
+    "SEPXYZ": 1,
+    "COMBXYZ": 1,
+    "PRINCIPLED_VOLUME": 1
+   },
+   "images": [],
+   "emission_strength": null,
+   "groups": [],
+   "emission_sampling": "AUTO",
+   "users": 1
+  },
+  "FX_land_dust_ring_mat": {
+   "nodes": 84,
+   "types": {
+    "MATH": 65,
+    "VALUE": 9,
+    "TEX_NOISE": 3,
+    "VECT_MATH": 2,
+    "OUTPUT_MATERIAL": 1,
+    "TEX_COORD": 1,
+    "SEPXYZ": 1,
+    "COMBXYZ": 1,
+    "PRINCIPLED_VOLUME": 1
+   },
+   "images": [],
+   "emission_strength": null,
+   "groups": [],
+   "emission_sampling": "AUTO",
+   "users": 1
+  },
+  "FX_land_sparks_R_mat": {
+   "nodes": 16,
+   "types": {
+    "MATH": 10,
+    "OUTPUT_MATERIAL": 1,
+    "ATTRIBUTE": 1,
+    "BLACKBODY": 1,
+    "EMISSION": 1,
+    "BSDF_TRANSPARENT": 1,
+    "MIX_SHADER": 1
+   },
+   "images": [],
+   "emission_strength": null,
+   "groups": [],
+   "emission_sampling": "AUTO",
+   "users": 1
+  },
+  "FX_push_005_chips_asph_mat": {
+   "nodes": 12,
+   "types": {
+    "MATH": 4,
+    "OUTPUT_MATERIAL": 1,
+    "BSDF_PRINCIPLED": 1,
+    "TEX_COORD": 1,
+    "TEX_NOISE": 1,
+    "TEX_VORONOI": 1,
+    "VALTORGB": 1,
+    "MIX": 1,
+    "BUMP": 1
+   },
+   "images": [],
+   "emission_strength": 0.0,
+   "groups": [],
+   "emission_sampling": "AUTO",
+   "users": 1
+  },
+  "FX_push_005_chips_conc_mat": {
+   "nodes": 12,
+   "types": {
+    "MATH": 4,
+    "OUTPUT_MATERIAL": 1,
+    "BSDF_PRINCIPLED": 1,
+    "TEX_COORD": 1,
+    "TEX_NOISE": 1,
+    "TEX_VORONOI": 1,
+    "VALTORGB": 1,
+    "MIX": 1,
+    "BUMP": 1
+   },
+   "images": [],
+   "emission_strength": 0.0,
+   "groups": [],
+   "emission_sampling": "AUTO",
+   "users": 1
+  },
+  "FX_push_005_kick_plume_mat": {
+   "nodes": 67,
+   "types": {
+    "MATH": 52,
+    "VALUE": 5,
+    "TEX_NOISE": 3,
+    "VECT_MATH": 2,
+    "OUTPUT_MATERIAL": 1,
+    "TEX_COORD": 1,
+    "SEPXYZ": 1,
+    "COMBXYZ": 1,
+    "PRINCIPLED_VOLUME": 1
+   },
+   "images": [],
+   "emission_strength": null,
+   "groups": [],
+   "emission_sampling": "AUTO",
+   "users": 1
+  },
+  "FX_push_005_kick_ring_mat": {
+   "nodes": 84,
+   "types": {
+    "MATH": 65,
+    "VALUE": 9,
+    "TEX_NOISE": 3,
+    "VECT_MATH": 2,
+    "OUTPUT_MATERIAL": 1,
+    "TEX_COORD": 1,
+    "SEPXYZ": 1,
+    "COMBXYZ": 1,
+    "PRINCIPLED_VOLUME": 1
+   },
+   "images": [],
+   "emission_strength": null,
+   "groups": [],
+   "emission_sampling": "AUTO",
+   "users": 1
+  },
+  "FX_push_005_ring_ring_mat": {
+   "nodes": 84,
+   "types": {
+    "MATH": 65,
+    "VALUE": 9,
+    "TEX_NOISE": 3,
+    "VECT_MATH": 2,
+    "OUTPUT_MATERIAL": 1,
+    "TEX_COORD": 1,
+    "SEPXYZ": 1,
+    "COMBXYZ": 1,
+    "PRINCIPLED_VOLUME": 1
+   },
+   "images": [],
+   "emission_strength": null,
+   "groups": [],
+   "emission_sampling": "AUTO",
+   "users": 1
+  },
+  "FX_push_012_chips_asph_mat": {
+   "nodes": 12,
+   "types": {
+    "MATH": 4,
+    "OUTPUT_MATERIAL": 1,
+    "BSDF_PRINCIPLED": 1,
+    "TEX_COORD": 1,
+    "TEX_NOISE": 1,
+    "TEX_VORONOI": 1,
+    "VALTORGB": 1,
+    "MIX": 1,
+    "BUMP": 1
+   },
+   "images": [],
+   "emission_strength": 0.0,
+   "groups": [],
+   "emission_sampling": "AUTO",
+   "users": 1
+  },
+  "FX_push_012_chips_conc_mat": {
+   "nodes": 12,
+   "types": {
+    "MATH": 4,
+    "OUTPUT_MATERIAL": 1,
+    "BSDF_PRINCIPLED": 1,
+    "TEX_COORD": 1,
+    "TEX_NOISE": 1,
+    "TEX_VORONOI": 1,
+    "VALTORGB": 1,
+    "MIX": 1,
+    "BUMP": 1
+   },
+   "images": [],
+   "emission_strength": 0.0,
+   "groups": [],
+   "emission_sampling": "AUTO",
+   "users": 1
+  },
+  "FX_push_012_crack_crush_mat": {
+   "nodes": 30,
+   "types": {
+    "MATH": 15,
+    "VECT_MATH": 4,
+    "TEX_NOISE": 2,
+    "OUTPUT_MATERIAL": 1,
+    "TEX_COORD": 1,
+    "VALUE": 1,
+    "VALTORGB": 1,
+    "MIX": 1,
+    "BSDF_PRINCIPLED": 1,
+    "BUMP": 1,
+    "BSDF_TRANSPARENT": 1,
+    "MIX_SHADER": 1
+   },
+   "images": [],
+   "emission_strength": 0.0,
+   "groups": [],
+   "emission_sampling": "AUTO",
+   "users": 1
+  },
+  "FX_push_012_crack_fiss_mat": {
+   "nodes": 17,
+   "types": {
+    "MATH": 9,
+    "ATTRIBUTE": 2,
+    "OUTPUT_MATERIAL": 1,
+    "VALUE": 1,
+    "MIX": 1,
+    "BSDF_PRINCIPLED": 1,
+    "BSDF_TRANSPARENT": 1,
+    "MIX_SHADER": 1
+   },
+   "images": [],
+   "emission_strength": 0.0,
+   "groups": [],
+   "emission_sampling": "AUTO",
+   "users": 1
+  },
+  "FX_push_012_kick_plume_mat": {
+   "nodes": 67,
+   "types": {
+    "MATH": 52,
+    "VALUE": 5,
+    "TEX_NOISE": 3,
+    "VECT_MATH": 2,
+    "OUTPUT_MATERIAL": 1,
+    "TEX_COORD": 1,
+    "SEPXYZ": 1,
+    "COMBXYZ": 1,
+    "PRINCIPLED_VOLUME": 1
+   },
+   "images": [],
+   "emission_strength": null,
+   "groups": [],
+   "emission_sampling": "AUTO",
+   "users": 1
+  },
+  "FX_push_012_kick_ring_mat": {
+   "nodes": 84,
+   "types": {
+    "MATH": 65,
+    "VALUE": 9,
+    "TEX_NOISE": 3,
+    "VECT_MATH": 2,
+    "OUTPUT_MATERIAL": 1,
+    "TEX_COORD": 1,
+    "SEPXYZ": 1,
+    "COMBXYZ": 1,
+    "PRINCIPLED_VOLUME": 1
+   },
+   "images": [],
+   "emission_strength": null,
+   "groups": [],
+   "emission_sampling": "AUTO",
+   "users": 1
+  },
+  "FX_push_012_ring_ring_mat": {
+   "nodes": 84,
+   "types": {
+    "MATH": 65,
+    "VALUE": 9,
+    "TEX_NOISE": 3,
+    "VECT_MATH": 2,
+    "OUTPUT_MATERIAL": 1,
+    "TEX_COORD": 1,
+    "SEPXYZ": 1,
+    "COMBXYZ": 1,
+    "PRINCIPLED_VOLUME": 1
+   },
+   "images": [],
+   "emission_strength": null,
+   "groups": [],
+   "emission_sampling": "AUTO",
+   "users": 1
+  },
+  "FX_roll_marks_mat": {
+   "nodes": 25,
+   "types": {
+    "MATH": 13,
+    "ATTRIBUTE": 2,
+    "OUTPUT_MATERIAL": 1,
+    "VALUE": 1,
+    "TEX_COORD": 1,
+    "TEX_NOISE": 1,
+    "TEX_WAVE": 1,
+    "COMBXYZ": 1,
+    "MIX": 1,
+    "BSDF_PRINCIPLED": 1,
+    "BSDF_TRANSPARENT": 1,
+    "MIX_SHADER": 1
+   },
+   "images": [],
+   "emission_strength": 0.0,
+   "groups": [],
+   "emission_sampling": "AUTO",
+   "users": 1
+  },
+  "FX_roll_puff0_ring_mat": {
+   "nodes": 84,
+   "types": {
+    "MATH": 65,
+    "VALUE": 9,
+    "TEX_NOISE": 3,
+    "VECT_MATH": 2,
+    "OUTPUT_MATERIAL": 1,
+    "TEX_COORD": 1,
+    "SEPXYZ": 1,
+    "COMBXYZ": 1,
+    "PRINCIPLED_VOLUME": 1
+   },
+   "images": [],
+   "emission_strength": null,
+   "groups": [],
+   "emission_sampling": "AUTO",
+   "users": 1
+  },
+  "FX_roll_puff1_ring_mat": {
+   "nodes": 84,
+   "types": {
+    "MATH": 65,
+    "VALUE": 9,
+    "TEX_NOISE": 3,
+    "VECT_MATH": 2,
+    "OUTPUT_MATERIAL": 1,
+    "TEX_COORD": 1,
+    "SEPXYZ": 1,
+    "COMBXYZ": 1,
+    "PRINCIPLED_VOLUME": 1
+   },
+   "images": [],
+   "emission_strength": null,
+   "groups": [],
+   "emission_sampling": "AUTO",
+   "users": 1
+  },
+  "FX_roll_sparks_mat": {
+   "nodes": 16,
+   "types": {
+    "MATH": 10,
+    "OUTPUT_MATERIAL": 1,
+    "ATTRIBUTE": 1,
+    "BLACKBODY": 1,
+    "EMISSION": 1,
+    "BSDF_TRANSPARENT": 1,
+    "MIX_SHADER": 1
+   },
+   "images": [],
+   "emission_strength": null,
+   "groups": [],
+   "emission_sampling": "AUTO",
+   "users": 1
+  },
+  "FX_step_000_chips_asph_mat": {
+   "nodes": 12,
+   "types": {
+    "MATH": 4,
+    "OUTPUT_MATERIAL": 1,
+    "BSDF_PRINCIPLED": 1,
+    "TEX_COORD": 1,
+    "TEX_NOISE": 1,
+    "TEX_VORONOI": 1,
+    "VALTORGB": 1,
+    "MIX": 1,
+    "BUMP": 1
+   },
+   "images": [],
+   "emission_strength": 0.0,
+   "groups": [],
+   "emission_sampling": "AUTO",
+   "users": 1
+  },
+  "FX_step_000_chips_conc_mat": {
+   "nodes": 12,
+   "types": {
+    "MATH": 4,
+    "OUTPUT_MATERIAL": 1,
+    "BSDF_PRINCIPLED": 1,
+    "TEX_COORD": 1,
+    "TEX_NOISE": 1,
+    "TEX_VORONOI": 1,
+    "VALTORGB": 1,
+    "MIX": 1,
+    "BUMP": 1
+   },
+   "images": [],
+   "emission_strength": 0.0,
+   "groups": [],
+   "emission_sampling": "AUTO",
+   "users": 1
+  },
+  "FX_step_000_dust_ring_mat": {
+   "nodes": 84,
+   "types": {
+    "MATH": 65,
+    "VALUE": 9,
+    "TEX_NOISE": 3,
+    "VECT_MATH": 2,
+    "OUTPUT_MATERIAL": 1,
+    "TEX_COORD": 1,
+    "SEPXYZ": 1,
+    "COMBXYZ": 1,
+    "PRINCIPLED_VOLUME": 1
+   },
+   "images": [],
+   "emission_strength": null,
+   "groups": [],
+   "emission_sampling": "AUTO",
+   "users": 1
+  },
+  "FX_step_001_chips_asph_mat": {
+   "nodes": 12,
+   "types": {
+    "MATH": 4,
+    "OUTPUT_MATERIAL": 1,
+    "BSDF_PRINCIPLED": 1,
+    "TEX_COORD": 1,
+    "TEX_NOISE": 1,
+    "TEX_VORONOI": 1,
+    "VALTORGB": 1,
+    "MIX": 1,
+    "BUMP": 1
+   },
+   "images": [],
+   "emission_strength": 0.0,
+   "groups": [],
+   "emission_sampling": "AUTO",
+   "users": 1
+  },
+  "FX_step_001_chips_conc_mat": {
+   "nodes": 12,
+   "types": {
+    "MATH": 4,
+    "OUTPUT_MATERIAL": 1,
+    "BSDF_PRINCIPLED": 1,
+    "TEX_COORD": 1,
+    "TEX_NOISE": 1,
+    "TEX_VORONOI": 1,
+    "VALTORGB": 1,
+    "MIX": 1,
+    "BUMP": 1
+   },
+   "images": [],
+   "emission_strength": 0.0,
+   "groups": [],
+   "emission_sampling": "AUTO",
+   "users": 1
+  },
+  "FX_step_001_dust_ring_mat": {
+   "nodes": 84,
+   "types": {
+    "MATH": 65,
+    "VALUE": 9,
+    "TEX_NOISE": 3,
+    "VECT_MATH": 2,
+    "OUTPUT_MATERIAL": 1,
+    "TEX_COORD": 1,
+    "SEPXYZ": 1,
+    "COMBXYZ": 1,
+    "PRINCIPLED_VOLUME": 1
+   },
+   "images": [],
+   "emission_strength": null,
+   "groups": [],
+   "emission_sampling": "AUTO",
+   "users": 1
+  },
+  "FX_step_002_chips_asph_mat": {
+   "nodes": 12,
+   "types": {
+    "MATH": 4,
+    "OUTPUT_MATERIAL": 1,
+    "BSDF_PRINCIPLED": 1,
+    "TEX_COORD": 1,
+    "TEX_NOISE": 1,
+    "TEX_VORONOI": 1,
+    "VALTORGB": 1,
+    "MIX": 1,
+    "BUMP": 1
+   },
+   "images": [],
+   "emission_strength": 0.0,
+   "groups": [],
+   "emission_sampling": "AUTO",
+   "users": 1
+  },
+  "FX_step_002_chips_conc_mat": {
+   "nodes": 12,
+   "types": {
+    "MATH": 4,
+    "OUTPUT_MATERIAL": 1,
+    "BSDF_PRINCIPLED": 1,
+    "TEX_COORD": 1,
+    "TEX_NOISE": 1,
+    "TEX_VORONOI": 1,
+    "VALTORGB": 1,
+    "MIX": 1,
+    "BUMP": 1
+   },
+   "images": [],
+   "emission_strength": 0.0,
+   "groups": [],
+   "emission_sampling": "AUTO",
+   "users": 1
+  },
+  "FX_step_002_dust_ring_mat": {
+   "nodes": 84,
+   "types": {
+    "MATH": 65,
+    "VALUE": 9,
+    "TEX_NOISE": 3,
+    "VECT_MATH": 2,
+    "OUTPUT_MATERIAL": 1,
+    "TEX_COORD": 1,
+    "SEPXYZ": 1,
+    "COMBXYZ": 1,
+    "PRINCIPLED_VOLUME": 1
+   },
+   "images": [],
+   "emission_strength": null,
+   "groups": [],
+   "emission_sampling": "AUTO",
+   "users": 1
+  },
+  "FX_step_003_chips_asph_mat": {
+   "nodes": 12,
+   "types": {
+    "MATH": 4,
+    "OUTPUT_MATERIAL": 1,
+    "BSDF_PRINCIPLED": 1,
+    "TEX_COORD": 1,
+    "TEX_NOISE": 1,
+    "TEX_VORONOI": 1,
+    "VALTORGB": 1,
+    "MIX": 1,
+    "BUMP": 1
+   },
+   "images": [],
+   "emission_strength": 0.0,
+   "groups": [],
+   "emission_sampling": "AUTO",
+   "users": 1
+  },
+  "FX_step_003_chips_conc_mat": {
+   "nodes": 12,
+   "types": {
+    "MATH": 4,
+    "OUTPUT_MATERIAL": 1,
+    "BSDF_PRINCIPLED": 1,
+    "TEX_COORD": 1,
+    "TEX_NOISE": 1,
+    "TEX_VORONOI": 1,
+    "VALTORGB": 1,
+    "MIX": 1,
+    "BUMP": 1
+   },
+   "images": [],
+   "emission_strength": 0.0,
+   "groups": [],
+   "emission_sampling": "AUTO",
+   "users": 1
+  },
+  "FX_step_003_dust_ring_mat": {
+   "nodes": 84,
+   "types": {
+    "MATH": 65,
+    "VALUE": 9,
+    "TEX_NOISE": 3,
+    "VECT_MATH": 2,
+    "OUTPUT_MATERIAL": 1,
+    "TEX_COORD": 1,
+    "SEPXYZ": 1,
+    "COMBXYZ": 1,
+    "PRINCIPLED_VOLUME": 1
+   },
+   "images": [],
+   "emission_strength": null,
+   "groups": [],
+   "emission_sampling": "AUTO",
+   "users": 1
+  },
+  "FX_step_004_chips_asph_mat": {
+   "nodes": 12,
+   "types": {
+    "MATH": 4,
+    "OUTPUT_MATERIAL": 1,
+    "BSDF_PRINCIPLED": 1,
+    "TEX_COORD": 1,
+    "TEX_NOISE": 1,
+    "TEX_VORONOI": 1,
+    "VALTORGB": 1,
+    "MIX": 1,
+    "BUMP": 1
+   },
+   "images": [],
+   "emission_strength": 0.0,
+   "groups": [],
+   "emission_sampling": "AUTO",
+   "users": 1
+  },
+  "FX_step_004_chips_conc_mat": {
+   "nodes": 12,
+   "types": {
+    "MATH": 4,
+    "OUTPUT_MATERIAL": 1,
+    "BSDF_PRINCIPLED": 1,
+    "TEX_COORD": 1,
+    "TEX_NOISE": 1,
+    "TEX_VORONOI": 1,
+    "VALTORGB": 1,
+    "MIX": 1,
+    "BUMP": 1
+   },
+   "images": [],
+   "emission_strength": 0.0,
+   "groups": [],
+   "emission_sampling": "AUTO",
+   "users": 1
+  },
+  "FX_step_004_dust_ring_mat": {
+   "nodes": 84,
+   "types": {
+    "MATH": 65,
+    "VALUE": 9,
+    "TEX_NOISE": 3,
+    "VECT_MATH": 2,
+    "OUTPUT_MATERIAL": 1,
+    "TEX_COORD": 1,
+    "SEPXYZ": 1,
+    "COMBXYZ": 1,
+    "PRINCIPLED_VOLUME": 1
+   },
+   "images": [],
+   "emission_strength": null,
+   "groups": [],
+   "emission_sampling": "AUTO",
+   "users": 1
+  },
+  "FX_step_006_chips_asph_mat": {
+   "nodes": 12,
+   "types": {
+    "MATH": 4,
+    "OUTPUT_MATERIAL": 1,
+    "BSDF_PRINCIPLED": 1,
+    "TEX_COORD": 1,
+    "TEX_NOISE": 1,
+    "TEX_VORONOI": 1,
+    "VALTORGB": 1,
+    "MIX": 1,
+    "BUMP": 1
+   },
+   "images": [],
+   "emission_strength": 0.0,
+   "groups": [],
+   "emission_sampling": "AUTO",
+   "users": 1
+  },
+  "FX_step_006_chips_conc_mat": {
+   "nodes": 12,
+   "types": {
+    "MATH": 4,
+    "OUTPUT_MATERIAL": 1,
+    "BSDF_PRINCIPLED": 1,
+    "TEX_COORD": 1,
+    "TEX_NOISE": 1,
+    "TEX_VORONOI": 1,
+    "VALTORGB": 1,
+    "MIX": 1,
+    "BUMP": 1
+   },
+   "images": [],
+   "emission_strength": 0.0,
+   "groups": [],
+   "emission_sampling": "AUTO",
+   "users": 1
+  },
+  "FX_step_006_dust_plume_mat": {
+   "nodes": 67,
+   "types": {
+    "MATH": 52,
+    "VALUE": 5,
+    "TEX_NOISE": 3,
+    "VECT_MATH": 2,
+    "OUTPUT_MATERIAL": 1,
+    "TEX_COORD": 1,
+    "SEPXYZ": 1,
+    "COMBXYZ": 1,
+    "PRINCIPLED_VOLUME": 1
+   },
+   "images": [],
+   "emission_strength": null,
+   "groups": [],
+   "emission_sampling": "AUTO",
+   "users": 1
+  },
+  "FX_step_006_dust_ring_mat": {
+   "nodes": 84,
+   "types": {
+    "MATH": 65,
+    "VALUE": 9,
+    "TEX_NOISE": 3,
+    "VECT_MATH": 2,
+    "OUTPUT_MATERIAL": 1,
+    "TEX_COORD": 1,
+    "SEPXYZ": 1,
+    "COMBXYZ": 1,
+    "PRINCIPLED_VOLUME": 1
+   },
+   "images": [],
+   "emission_strength": null,
+   "groups": [],
+   "emission_sampling": "AUTO",
+   "users": 1
+  },
+  "FX_step_007_chips_asph_mat": {
+   "nodes": 12,
+   "types": {
+    "MATH": 4,
+    "OUTPUT_MATERIAL": 1,
+    "BSDF_PRINCIPLED": 1,
+    "TEX_COORD": 1,
+    "TEX_NOISE": 1,
+    "TEX_VORONOI": 1,
+    "VALTORGB": 1,
+    "MIX": 1,
+    "BUMP": 1
+   },
+   "images": [],
+   "emission_strength": 0.0,
+   "groups": [],
+   "emission_sampling": "AUTO",
+   "users": 1
+  },
+  "FX_step_007_chips_conc_mat": {
+   "nodes": 12,
+   "types": {
+    "MATH": 4,
+    "OUTPUT_MATERIAL": 1,
+    "BSDF_PRINCIPLED": 1,
+    "TEX_COORD": 1,
+    "TEX_NOISE": 1,
+    "TEX_VORONOI": 1,
+    "VALTORGB": 1,
+    "MIX": 1,
+    "BUMP": 1
+   },
+   "images": [],
+   "emission_strength": 0.0,
+   "groups": [],
+   "emission_sampling": "AUTO",
+   "users": 1
+  },
+  "FX_step_007_dust_plume_mat": {
+   "nodes": 67,
+   "types": {
+    "MATH": 52,
+    "VALUE": 5,
+    "TEX_NOISE": 3,
+    "VECT_MATH": 2,
+    "OUTPUT_MATERIAL": 1,
+    "TEX_COORD": 1,
+    "SEPXYZ": 1,
+    "COMBXYZ": 1,
+    "PRINCIPLED_VOLUME": 1
+   },
+   "images": [],
+   "emission_strength": null,
+   "groups": [],
+   "emission_sampling": "AUTO",
+   "users": 1
+  },
+  "FX_step_007_dust_ring_mat": {
+   "nodes": 84,
+   "types": {
+    "MATH": 65,
+    "VALUE": 9,
+    "TEX_NOISE": 3,
+    "VECT_MATH": 2,
+    "OUTPUT_MATERIAL": 1,
+    "TEX_COORD": 1,
+    "SEPXYZ": 1,
+    "COMBXYZ": 1,
+    "PRINCIPLED_VOLUME": 1
+   },
+   "images": [],
+   "emission_strength": null,
+   "groups": [],
+   "emission_sampling": "AUTO",
+   "users": 1
+  },
+  "FX_step_008_chips_asph_mat": {
+   "nodes": 12,
+   "types": {
+    "MATH": 4,
+    "OUTPUT_MATERIAL": 1,
+    "BSDF_PRINCIPLED": 1,
+    "TEX_COORD": 1,
+    "TEX_NOISE": 1,
+    "TEX_VORONOI": 1,
+    "VALTORGB": 1,
+    "MIX": 1,
+    "BUMP": 1
+   },
+   "images": [],
+   "emission_strength": 0.0,
+   "groups": [],
+   "emission_sampling": "AUTO",
+   "users": 1
+  },
+  "FX_step_008_chips_conc_mat": {
+   "nodes": 12,
+   "types": {
+    "MATH": 4,
+    "OUTPUT_MATERIAL": 1,
+    "BSDF_PRINCIPLED": 1,
+    "TEX_COORD": 1,
+    "TEX_NOISE": 1,
+    "TEX_VORONOI": 1,
+    "VALTORGB": 1,
+    "MIX": 1,
+    "BUMP": 1
+   },
+   "images": [],
+   "emission_strength": 0.0,
+   "groups": [],
+   "emission_sampling": "AUTO",
+   "users": 1
+  },
+  "FX_step_008_dust_plume_mat": {
+   "nodes": 67,
+   "types": {
+    "MATH": 52,
+    "VALUE": 5,
+    "TEX_NOISE": 3,
+    "VECT_MATH": 2,
+    "OUTPUT_MATERIAL": 1,
+    "TEX_COORD": 1,
+    "SEPXYZ": 1,
+    "COMBXYZ": 1,
+    "PRINCIPLED_VOLUME": 1
+   },
+   "images": [],
+   "emission_strength": null,
+   "groups": [],
+   "emission_sampling": "AUTO",
+   "users": 1
+  },
+  "FX_step_008_dust_ring_mat": {
+   "nodes": 84,
+   "types": {
+    "MATH": 65,
+    "VALUE": 9,
+    "TEX_NOISE": 3,
+    "VECT_MATH": 2,
+    "OUTPUT_MATERIAL": 1,
+    "TEX_COORD": 1,
+    "SEPXYZ": 1,
+    "COMBXYZ": 1,
+    "PRINCIPLED_VOLUME": 1
+   },
+   "images": [],
+   "emission_strength": null,
+   "groups": [],
+   "emission_sampling": "AUTO",
+   "users": 1
+  },
+  "FX_step_009_chips_asph_mat": {
+   "nodes": 12,
+   "types": {
+    "MATH": 4,
+    "OUTPUT_MATERIAL": 1,
+    "BSDF_PRINCIPLED": 1,
+    "TEX_COORD": 1,
+    "TEX_NOISE": 1,
+    "TEX_VORONOI": 1,
+    "VALTORGB": 1,
+    "MIX": 1,
+    "BUMP": 1
+   },
+   "images": [],
+   "emission_strength": 0.0,
+   "groups": [],
+   "emission_sampling": "AUTO",
+   "users": 1
+  },
+  "FX_step_009_chips_conc_mat": {
+   "nodes": 12,
+   "types": {
+    "MATH": 4,
+    "OUTPUT_MATERIAL": 1,
+    "BSDF_PRINCIPLED": 1,
+    "TEX_COORD": 1,
+    "TEX_NOISE": 1,
+    "TEX_VORONOI": 1,
+    "VALTORGB": 1,
+    "MIX": 1,
+    "BUMP": 1
+   },
+   "images": [],
+   "emission_strength": 0.0,
+   "groups": [],
+   "emission_sampling": "AUTO",
+   "users": 1
+  },
+  "FX_step_009_dust_plume_mat": {
+   "nodes": 67,
+   "types": {
+    "MATH": 52,
+    "VALUE": 5,
+    "TEX_NOISE": 3,
+    "VECT_MATH": 2,
+    "OUTPUT_MATERIAL": 1,
+    "TEX_COORD": 1,
+    "SEPXYZ": 1,
+    "COMBXYZ": 1,
+    "PRINCIPLED_VOLUME": 1
+   },
+   "images": [],
+   "emission_strength": null,
+   "groups": [],
+   "emission_sampling": "AUTO",
+   "users": 1
+  },
+  "FX_step_009_dust_ring_mat": {
+   "nodes": 84,
+   "types": {
+    "MATH": 65,
+    "VALUE": 9,
+    "TEX_NOISE": 3,
+    "VECT_MATH": 2,
+    "OUTPUT_MATERIAL": 1,
+    "TEX_COORD": 1,
+    "SEPXYZ": 1,
+    "COMBXYZ": 1,
+    "PRINCIPLED_VOLUME": 1
+   },
+   "images": [],
+   "emission_strength": null,
+   "groups": [],
+   "emission_sampling": "AUTO",
+   "users": 1
+  },
+  "FX_step_010_chips_asph_mat": {
+   "nodes": 12,
+   "types": {
+    "MATH": 4,
+    "OUTPUT_MATERIAL": 1,
+    "BSDF_PRINCIPLED": 1,
+    "TEX_COORD": 1,
+    "TEX_NOISE": 1,
+    "TEX_VORONOI": 1,
+    "VALTORGB": 1,
+    "MIX": 1,
+    "BUMP": 1
+   },
+   "images": [],
+   "emission_strength": 0.0,
+   "groups": [],
+   "emission_sampling": "AUTO",
+   "users": 1
+  },
+  "FX_step_010_chips_conc_mat": {
+   "nodes": 12,
+   "types": {
+    "MATH": 4,
+    "OUTPUT_MATERIAL": 1,
+    "BSDF_PRINCIPLED": 1,
+    "TEX_COORD": 1,
+    "TEX_NOISE": 1,
+    "TEX_VORONOI": 1,
+    "VALTORGB": 1,
+    "MIX": 1,
+    "BUMP": 1
+   },
+   "images": [],
+   "emission_strength": 0.0,
+   "groups": [],
+   "emission_sampling": "AUTO",
+   "users": 1
+  },
+  "FX_step_010_dust_plume_mat": {
+   "nodes": 67,
+   "types": {
+    "MATH": 52,
+    "VALUE": 5,
+    "TEX_NOISE": 3,
+    "VECT_MATH": 2,
+    "OUTPUT_MATERIAL": 1,
+    "TEX_COORD": 1,
+    "SEPXYZ": 1,
+    "COMBXYZ": 1,
+    "PRINCIPLED_VOLUME": 1
+   },
+   "images": [],
+   "emission_strength": null,
+   "groups": [],
+   "emission_sampling": "AUTO",
+   "users": 1
+  },
+  "FX_step_010_dust_ring_mat": {
+   "nodes": 84,
+   "types": {
+    "MATH": 65,
+    "VALUE": 9,
+    "TEX_NOISE": 3,
+    "VECT_MATH": 2,
+    "OUTPUT_MATERIAL": 1,
+    "TEX_COORD": 1,
+    "SEPXYZ": 1,
+    "COMBXYZ": 1,
+    "PRINCIPLED_VOLUME": 1
+   },
+   "images": [],
+   "emission_strength": null,
+   "groups": [],
+   "emission_sampling": "AUTO",
+   "users": 1
+  },
+  "FX_wash0_leaf_mat": {
+   "nodes": 5,
+   "types": {
+    "OUTPUT_MATERIAL": 1,
+    "BSDF_PRINCIPLED": 1,
+    "TEX_COORD": 1,
+    "TEX_NOISE": 1,
+    "VALTORGB": 1
+   },
+   "images": [],
+   "emission_strength": 0.0,
+   "groups": [],
+   "emission_sampling": "AUTO",
+   "users": 1
+  },
+  "FX_wash0_paper_mat": {
+   "nodes": 5,
+   "types": {
+    "OUTPUT_MATERIAL": 1,
+    "BSDF_PRINCIPLED": 1,
+    "TEX_COORD": 1,
+    "TEX_NOISE": 1,
+    "VALTORGB": 1
+   },
+   "images": [],
+   "emission_strength": 0.0,
+   "groups": [],
+   "emission_sampling": "AUTO",
+   "users": 1
+  },
+  "FX_wash0_v415_mat": {
+   "nodes": 72,
+   "types": {
+    "MATH": 60,
+    "VALUE": 3,
+    "VECT_MATH": 2,
+    "TEX_NOISE": 2,
+    "OUTPUT_MATERIAL": 1,
+    "TEX_COORD": 1,
+    "SEPXYZ": 1,
+    "COMBXYZ": 1,
+    "PRINCIPLED_VOLUME": 1
+   },
+   "images": [],
+   "emission_strength": null,
+   "groups": [],
+   "emission_sampling": "AUTO",
+   "users": 1
+  },
+  "FX_wash0_v418_mat": {
+   "nodes": 72,
+   "types": {
+    "MATH": 60,
+    "VALUE": 3,
+    "VECT_MATH": 2,
+    "TEX_NOISE": 2,
+    "OUTPUT_MATERIAL": 1,
+    "TEX_COORD": 1,
+    "SEPXYZ": 1,
+    "COMBXYZ": 1,
+    "PRINCIPLED_VOLUME": 1
+   },
+   "images": [],
+   "emission_strength": null,
+   "groups": [],
+   "emission_sampling": "AUTO",
+   "users": 1
+  },
+  "FX_wash0_v421_mat": {
+   "nodes": 72,
+   "types": {
+    "MATH": 60,
+    "VALUE": 3,
+    "VECT_MATH": 2,
+    "TEX_NOISE": 2,
+    "OUTPUT_MATERIAL": 1,
+    "TEX_COORD": 1,
+    "SEPXYZ": 1,
+    "COMBXYZ": 1,
+    "PRINCIPLED_VOLUME": 1
+   },
+   "images": [],
+   "emission_strength": null,
+   "groups": [],
+   "emission_sampling": "AUTO",
+   "users": 1
+  },
+  "FX_wash0_v424_mat": {
+   "nodes": 72,
+   "types": {
+    "MATH": 60,
+    "VALUE": 3,
+    "VECT_MATH": 2,
+    "TEX_NOISE": 2,
+    "OUTPUT_MATERIAL": 1,
+    "TEX_COORD": 1,
+    "SEPXYZ": 1,
+    "COMBXYZ": 1,
+    "PRINCIPLED_VOLUME": 1
+   },
+   "images": [],
+   "emission_strength": null,
+   "groups": [],
+   "emission_sampling": "AUTO",
+   "users": 1
+  },
+  "FX_wash0_v427_mat": {
+   "nodes": 72,
+   "types": {
+    "MATH": 60,
+    "VALUE": 3,
+    "VECT_MATH": 2,
+    "TEX_NOISE": 2,
+    "OUTPUT_MATERIAL": 1,
+    "TEX_COORD": 1,
+    "SEPXYZ": 1,
+    "COMBXYZ": 1,
+    "PRINCIPLED_VOLUME": 1
+   },
+   "images": [],
+   "emission_strength": null,
+   "groups": [],
+   "emission_sampling": "AUTO",
+   "users": 1
+  },
+  "FX_wash0_v430_mat": {
+   "nodes": 72,
+   "types": {
+    "MATH": 60,
+    "VALUE": 3,
+    "VECT_MATH": 2,
+    "TEX_NOISE": 2,
+    "OUTPUT_MATERIAL": 1,
+    "TEX_COORD": 1,
+    "SEPXYZ": 1,
+    "COMBXYZ": 1,
+    "PRINCIPLED_VOLUME": 1
+   },
+   "images": [],
+   "emission_strength": null,
+   "groups": [],
+   "emission_sampling": "AUTO",
+   "users": 1
+  },
+  "FX_wash0_v433_mat": {
+   "nodes": 72,
+   "types": {
+    "MATH": 60,
+    "VALUE": 3,
+    "VECT_MATH": 2,
+    "TEX_NOISE": 2,
+    "OUTPUT_MATERIAL": 1,
+    "TEX_COORD": 1,
+    "SEPXYZ": 1,
+    "COMBXYZ": 1,
+    "PRINCIPLED_VOLUME": 1
+   },
+   "images": [],
+   "emission_strength": null,
+   "groups": [],
+   "emission_sampling": "AUTO",
+   "users": 1
+  },
+  "FX_wash0_v436_mat": {
+   "nodes": 72,
+   "types": {
+    "MATH": 60,
+    "VALUE": 3,
+    "VECT_MATH": 2,
+    "TEX_NOISE": 2,
+    "OUTPUT_MATERIAL": 1,
+    "TEX_COORD": 1,
+    "SEPXYZ": 1,
+    "COMBXYZ": 1,
+    "PRINCIPLED_VOLUME": 1
+   },
+   "images": [],
+   "emission_strength": null,
+   "groups": [],
+   "emission_sampling": "AUTO",
+   "users": 1
+  },
+  "FX_wash0_v439_mat": {
+   "nodes": 72,
+   "types": {
+    "MATH": 60,
+    "VALUE": 3,
+    "VECT_MATH": 2,
+    "TEX_NOISE": 2,
+    "OUTPUT_MATERIAL": 1,
+    "TEX_COORD": 1,
+    "SEPXYZ": 1,
+    "COMBXYZ": 1,
+    "PRINCIPLED_VOLUME": 1
+   },
+   "images": [],
+   "emission_strength": null,
+   "groups": [],
+   "emission_sampling": "AUTO",
+   "users": 1
+  },
+  "FX_wash0_v442_mat": {
+   "nodes": 72,
+   "types": {
+    "MATH": 60,
+    "VALUE": 3,
+    "VECT_MATH": 2,
+    "TEX_NOISE": 2,
+    "OUTPUT_MATERIAL": 1,
+    "TEX_COORD": 1,
+    "SEPXYZ": 1,
+    "COMBXYZ": 1,
+    "PRINCIPLED_VOLUME": 1
+   },
+   "images": [],
+   "emission_strength": null,
+   "groups": [],
+   "emission_sampling": "AUTO",
+   "users": 1
+  },
+  "FX_wash0_v445_mat": {
+   "nodes": 72,
+   "types": {
+    "MATH": 60,
+    "VALUE": 3,
+    "VECT_MATH": 2,
+    "TEX_NOISE": 2,
+    "OUTPUT_MATERIAL": 1,
+    "TEX_COORD": 1,
+    "SEPXYZ": 1,
+    "COMBXYZ": 1,
+    "PRINCIPLED_VOLUME": 1
+   },
+   "images": [],
+   "emission_strength": null,
+   "groups": [],
+   "emission_sampling": "AUTO",
+   "users": 1
+  },
+  "FX_wash0_v448_mat": {
+   "nodes": 72,
+   "types": {
+    "MATH": 60,
+    "VALUE": 3,
+    "VECT_MATH": 2,
+    "TEX_NOISE": 2,
+    "OUTPUT_MATERIAL": 1,
+    "TEX_COORD": 1,
+    "SEPXYZ": 1,
+    "COMBXYZ": 1,
+    "PRINCIPLED_VOLUME": 1
+   },
+   "images": [],
+   "emission_strength": null,
+   "groups": [],
+   "emission_sampling": "AUTO",
+   "users": 1
+  },
+  "FX_wash0_v451_mat": {
+   "nodes": 72,
+   "types": {
+    "MATH": 60,
+    "VALUE": 3,
+    "VECT_MATH": 2,
+    "TEX_NOISE": 2,
+    "OUTPUT_MATERIAL": 1,
+    "TEX_COORD": 1,
+    "SEPXYZ": 1,
+    "COMBXYZ": 1,
+    "PRINCIPLED_VOLUME": 1
+   },
+   "images": [],
+   "emission_strength": null,
+   "groups": [],
+   "emission_sampling": "AUTO",
+   "users": 1
+  },
+  "FX_wash1_leaf_mat": {
+   "nodes": 5,
+   "types": {
+    "OUTPUT_MATERIAL": 1,
+    "BSDF_PRINCIPLED": 1,
+    "TEX_COORD": 1,
+    "TEX_NOISE": 1,
+    "VALTORGB": 1
+   },
+   "images": [],
+   "emission_strength": 0.0,
+   "groups": [],
+   "emission_sampling": "AUTO",
+   "users": 1
+  },
+  "FX_wash1_paper_mat": {
+   "nodes": 5,
+   "types": {
+    "OUTPUT_MATERIAL": 1,
+    "BSDF_PRINCIPLED": 1,
+    "TEX_COORD": 1,
+    "TEX_NOISE": 1,
+    "VALTORGB": 1
+   },
+   "images": [],
+   "emission_strength": 0.0,
+   "groups": [],
+   "emission_sampling": "AUTO",
+   "users": 1
+  },
+  "FX_wash1_v543_mat": {
+   "nodes": 72,
+   "types": {
+    "MATH": 60,
+    "VALUE": 3,
+    "VECT_MATH": 2,
+    "TEX_NOISE": 2,
+    "OUTPUT_MATERIAL": 1,
+    "TEX_COORD": 1,
+    "SEPXYZ": 1,
+    "COMBXYZ": 1,
+    "PRINCIPLED_VOLUME": 1
+   },
+   "images": [],
+   "emission_strength": null,
+   "groups": [],
+   "emission_sampling": "AUTO",
+   "users": 1
+  },
+  "FX_wash1_v547_mat": {
+   "nodes": 72,
+   "types": {
+    "MATH": 60,
+    "VALUE": 3,
+    "VECT_MATH": 2,
+    "TEX_NOISE": 2,
+    "OUTPUT_MATERIAL": 1,
+    "TEX_COORD": 1,
+    "SEPXYZ": 1,
+    "COMBXYZ": 1,
+    "PRINCIPLED_VOLUME": 1
+   },
+   "images": [],
+   "emission_strength": null,
+   "groups": [],
+   "emission_sampling": "AUTO",
+   "users": 1
+  },
+  "FX_wash1_v551_mat": {
+   "nodes": 72,
+   "types": {
+    "MATH": 60,
+    "VALUE": 3,
+    "VECT_MATH": 2,
+    "TEX_NOISE": 2,
+    "OUTPUT_MATERIAL": 1,
+    "TEX_COORD": 1,
+    "SEPXYZ": 1,
+    "COMBXYZ": 1,
+    "PRINCIPLED_VOLUME": 1
+   },
+   "images": [],
+   "emission_strength": null,
+   "groups": [],
+   "emission_sampling": "AUTO",
+   "users": 1
+  },
+  "FX_wash1_v555_mat": {
+   "nodes": 72,
+   "types": {
+    "MATH": 60,
+    "VALUE": 3,
+    "VECT_MATH": 2,
+    "TEX_NOISE": 2,
+    "OUTPUT_MATERIAL": 1,
+    "TEX_COORD": 1,
+    "SEPXYZ": 1,
+    "COMBXYZ": 1,
+    "PRINCIPLED_VOLUME": 1
+   },
+   "images": [],
+   "emission_strength": null,
+   "groups": [],
+   "emission_sampling": "AUTO",
+   "users": 1
+  },
+  "FX_wash1_v559_mat": {
+   "nodes": 72,
+   "types": {
+    "MATH": 60,
+    "VALUE": 3,
+    "VECT_MATH": 2,
+    "TEX_NOISE": 2,
+    "OUTPUT_MATERIAL": 1,
+    "TEX_COORD": 1,
+    "SEPXYZ": 1,
+    "COMBXYZ": 1,
+    "PRINCIPLED_VOLUME": 1
+   },
+   "images": [],
+   "emission_strength": null,
+   "groups": [],
+   "emission_sampling": "AUTO",
+   "users": 1
+  },
+  "FX_wash1_v563_mat": {
+   "nodes": 72,
+   "types": {
+    "MATH": 60,
+    "VALUE": 3,
+    "VECT_MATH": 2,
+    "TEX_NOISE": 2,
+    "OUTPUT_MATERIAL": 1,
+    "TEX_COORD": 1,
+    "SEPXYZ": 1,
+    "COMBXYZ": 1,
+    "PRINCIPLED_VOLUME": 1
+   },
+   "images": [],
+   "emission_strength": null,
+   "groups": [],
+   "emission_sampling": "AUTO",
+   "users": 1
+  },
+  "FX_wash1_v567_mat": {
+   "nodes": 72,
+   "types": {
+    "MATH": 60,
+    "VALUE": 3,
+    "VECT_MATH": 2,
+    "TEX_NOISE": 2,
+    "OUTPUT_MATERIAL": 1,
+    "TEX_COORD": 1,
+    "SEPXYZ": 1,
+    "COMBXYZ": 1,
+    "PRINCIPLED_VOLUME": 1
+   },
+   "images": [],
+   "emission_strength": null,
+   "groups": [],
+   "emission_sampling": "AUTO",
+   "users": 1
+  },
+  "FX_wash1_v571_mat": {
+   "nodes": 72,
+   "types": {
+    "MATH": 60,
+    "VALUE": 3,
+    "VECT_MATH": 2,
+    "TEX_NOISE": 2,
+    "OUTPUT_MATERIAL": 1,
+    "TEX_COORD": 1,
+    "SEPXYZ": 1,
+    "COMBXYZ": 1,
+    "PRINCIPLED_VOLUME": 1
+   },
+   "images": [],
+   "emission_strength": null,
+   "groups": [],
+   "emission_sampling": "AUTO",
+   "users": 1
+  },
+  "PROP_lamp_glass": {
+   "nodes": 2,
+   "types": {
+    "OUTPUT_MATERIAL": 1,
+    "BSDF_PRINCIPLED": 1
+   },
+   "images": [],
+   "emission_strength": 2.0,
+   "groups": [],
+   "emission_sampling": "NONE",
+   "users": 1
+  },
+  "PROP_pole_paint": {
+   "nodes": 2,
+   "types": {
+    "OUTPUT_MATERIAL": 1,
+    "BSDF_PRINCIPLED": 1
+   },
+   "images": [],
+   "emission_strength": 0.0,
+   "groups": [],
+   "emission_sampling": "NONE",
+   "users": 2
+  },
+  "PROP_signal_green": {
+   "nodes": 2,
+   "types": {
+    "OUTPUT_MATERIAL": 1,
+    "BSDF_PRINCIPLED": 1
+   },
+   "images": [],
+   "emission_strength": 20.0,
+   "groups": [],
+   "emission_sampling": "NONE",
+   "users": 1
+  },
+  "RIVER_water": {
+   "nodes": 9,
+   "types": {
+    "MATH": 2,
+    "OUTPUT_MATERIAL": 1,
+    "TEX_COORD": 1,
+    "SEPXYZ": 1,
+    "COMBXYZ": 1,
+    "TEX_NOISE": 1,
+    "BUMP": 1,
+    "BSDF_PRINCIPLED": 1
+   },
+   "images": [],
+   "emission_strength": 0.0,
+   "groups": [],
+   "emission_sampling": "NONE",
+   "users": 2
+  },
+  "ROOF_bulkhead_brick": {
+   "nodes": 2,
+   "types": {
+    "OUTPUT_MATERIAL": 1,
+    "BSDF_PRINCIPLED": 1
+   },
+   "images": [],
+   "emission_strength": 0.0,
+   "groups": [],
+   "emission_sampling": "NONE",
+   "users": 10
+  },
+  "ROOF_dark_metal": {
+   "nodes": 2,
+   "types": {
+    "OUTPUT_MATERIAL": 1,
+    "BSDF_PRINCIPLED": 1
+   },
+   "images": [],
+   "emission_strength": 0.0,
+   "groups": [],
+   "emission_sampling": "NONE",
+   "users": 368
+  },
+  "ROOF_hvac_grime": {
+   "nodes": 29,
+   "types": {
+    "MATH": 14,
+    "MIX": 4,
+    "TEX_NOISE": 2,
+    "OUTPUT_MATERIAL": 1,
+    "TEX_COORD": 1,
+    "SEPXYZ": 1,
+    "OBJECT_INFO": 1,
+    "COMBXYZ": 1,
+    "VALTORGB": 1,
+    "MAP_RANGE": 1,
+    "BUMP": 1,
+    "BSDF_PRINCIPLED": 1
+   },
+   "images": [],
+   "emission_strength": 0.0,
+   "groups": [],
+   "emission_sampling": "NONE",
+   "users": 10
+  },
+  "ROOF_hvac_metal": {
+   "nodes": 2,
+   "types": {
+    "OUTPUT_MATERIAL": 1,
+    "BSDF_PRINCIPLED": 1
+   },
+   "images": [],
+   "emission_strength": 0.0,
+   "groups": [],
+   "emission_sampling": "NONE",
+   "users": 348
+  },
+  "ROOF_membrane": {
+   "nodes": 77,
+   "types": {
+    "MATH": 47,
+    "MIX": 7,
+    "TEX_NOISE": 5,
+    "VALTORGB": 4,
+    "MAP_RANGE": 4,
+    "COMBXYZ": 3,
+    "OUTPUT_MATERIAL": 1,
+    "TEX_COORD": 1,
+    "SEPXYZ": 1,
+    "ATTRIBUTE": 1,
+    "TEX_VORONOI": 1,
+    "BUMP": 1
+   },
+   "images": [],
+   "emission_strength": 0.0,
+   "groups": [],
+   "emission_sampling": "NONE",
+   "users": 347
+  },
+  "ROOF_solar_glass": {
+   "nodes": 2,
+   "types": {
+    "OUTPUT_MATERIAL": 1,
+    "BSDF_PRINCIPLED": 1
+   },
+   "images": [],
+   "emission_strength": 0.0,
+   "groups": [],
+   "emission_sampling": "NONE",
+   "users": 10
+  },
+  "ROOF_steel": {
+   "nodes": 2,
+   "types": {
+    "OUTPUT_MATERIAL": 1,
+    "BSDF_PRINCIPLED": 1
+   },
+   "images": [],
+   "emission_strength": 0.0,
+   "groups": [],
+   "emission_sampling": "NONE",
+   "users": 10
+  },
+  "ROOF_tank_staves": {
+   "nodes": 23,
+   "types": {
+    "MATH": 11,
+    "COMBXYZ": 2,
+    "MIX": 2,
+    "OUTPUT_MATERIAL": 1,
+    "TEX_COORD": 1,
+    "SEPXYZ": 1,
+    "TEX_WHITE_NOISE": 1,
+    "TEX_NOISE": 1,
+    "VALTORGB": 1,
+    "BUMP": 1,
+    "BSDF_PRINCIPLED": 1
+   },
+   "images": [],
+   "emission_strength": 0.0,
+   "groups": [],
+   "emission_sampling": "NONE",
+   "users": 10
+  },
+  "ROOF_tank_wood": {
+   "nodes": 2,
+   "types": {
+    "OUTPUT_MATERIAL": 1,
+    "BSDF_PRINCIPLED": 1
+   },
+   "images": [],
+   "emission_strength": 0.0,
+   "groups": [],
+   "emission_sampling": "NONE",
+   "users": 348
+  },
+  "SIGN_amber": {
+   "nodes": 44,
+   "types": {
+    "MATH": 34,
+    "TEX_WHITE_NOISE": 2,
+    "COMBXYZ": 2,
+    "MIX": 2,
+    "OUTPUT_MATERIAL": 1,
+    "TEX_COORD": 1,
+    "SEPXYZ": 1,
+    "BSDF_PRINCIPLED": 1
+   },
+   "images": [],
+   "emission_strength": "linked",
+   "groups": [],
+   "emission_sampling": "NONE",
+   "users": 1
+  },
+  "SIGN_black": {
+   "nodes": 44,
+   "types": {
+    "MATH": 34,
+    "TEX_WHITE_NOISE": 2,
+    "COMBXYZ": 2,
+    "MIX": 2,
+    "OUTPUT_MATERIAL": 1,
+    "TEX_COORD": 1,
+    "SEPXYZ": 1,
+    "BSDF_PRINCIPLED": 1
+   },
+   "images": [],
+   "emission_strength": "linked",
+   "groups": [],
+   "emission_sampling": "NONE",
+   "users": 1
+  },
+  "SIGN_blue": {
+   "nodes": 44,
+   "types": {
+    "MATH": 34,
+    "TEX_WHITE_NOISE": 2,
+    "COMBXYZ": 2,
+    "MIX": 2,
+    "OUTPUT_MATERIAL": 1,
+    "TEX_COORD": 1,
+    "SEPXYZ": 1,
+    "BSDF_PRINCIPLED": 1
+   },
+   "images": [],
+   "emission_strength": "linked",
+   "groups": [],
+   "emission_sampling": "NONE",
+   "users": 1
+  },
+  "SIGN_green": {
+   "nodes": 44,
+   "types": {
+    "MATH": 34,
+    "TEX_WHITE_NOISE": 2,
+    "COMBXYZ": 2,
+    "MIX": 2,
+    "OUTPUT_MATERIAL": 1,
+    "TEX_COORD": 1,
+    "SEPXYZ": 1,
+    "BSDF_PRINCIPLED": 1
+   },
+   "images": [],
+   "emission_strength": "linked",
+   "groups": [],
+   "emission_sampling": "NONE",
+   "users": 1
+  },
+  "SIGN_red": {
+   "nodes": 44,
+   "types": {
+    "MATH": 34,
+    "TEX_WHITE_NOISE": 2,
+    "COMBXYZ": 2,
+    "MIX": 2,
+    "OUTPUT_MATERIAL": 1,
+    "TEX_COORD": 1,
+    "SEPXYZ": 1,
+    "BSDF_PRINCIPLED": 1
+   },
+   "images": [],
+   "emission_strength": "linked",
+   "groups": [],
+   "emission_sampling": "NONE",
+   "users": 1
+  },
+  "SIGN_white": {
+   "nodes": 44,
+   "types": {
+    "MATH": 34,
+    "TEX_WHITE_NOISE": 2,
+    "COMBXYZ": 2,
+    "MIX": 2,
+    "OUTPUT_MATERIAL": 1,
+    "TEX_COORD": 1,
+    "SEPXYZ": 1,
+    "BSDF_PRINCIPLED": 1
+   },
+   "images": [],
+   "emission_strength": "linked",
+   "groups": [],
+   "emission_sampling": "NONE",
+   "users": 1
+  },
+  "STREET_asphalt": {
+   "nodes": 125,
+   "types": {
+    "MATH": 89,
+    "MIX": 8,
+    "TEX_NOISE": 7,
+    "COMBXYZ": 6,
+    "TEX_WHITE_NOISE": 5,
+    "MAP_RANGE": 4,
+    "OUTPUT_MATERIAL": 1,
+    "TEX_COORD": 1,
+    "SEPXYZ": 1,
+    "VALTORGB": 1,
+    "BUMP": 1,
+    "BSDF_PRINCIPLED": 1
+   },
+   "images": [],
+   "emission_strength": 0.0,
+   "groups": [],
+   "emission_sampling": "NONE",
+   "users": 1
+  },
+  "STREET_manhole": {
+   "nodes": 2,
+   "types": {
+    "OUTPUT_MATERIAL": 1,
+    "BSDF_PRINCIPLED": 1
+   },
+   "images": [],
+   "emission_strength": 0.0,
+   "groups": [],
+   "emission_sampling": "NONE",
+   "users": 1
+  },
+  "STREET_median_grass": {
+   "nodes": 8,
+   "types": {
+    "TEX_NOISE": 2,
+    "OUTPUT_MATERIAL": 1,
+    "TEX_COORD": 1,
+    "SEPXYZ": 1,
+    "VALTORGB": 1,
+    "BUMP": 1,
+    "BSDF_PRINCIPLED": 1
+   },
+   "images": [],
+   "emission_strength": 0.0,
+   "groups": [],
+   "emission_sampling": "NONE",
+   "users": 1
+  },
+  "STREET_paint_white": {
+   "nodes": 18,
+   "types": {
+    "MATH": 7,
+    "TEX_NOISE": 4,
+    "MIX": 2,
+    "OUTPUT_MATERIAL": 1,
+    "TEX_COORD": 1,
+    "SEPXYZ": 1,
+    "MAP_RANGE": 1,
+    "BSDF_PRINCIPLED": 1
+   },
+   "images": [],
+   "emission_strength": 0.0,
+   "groups": [],
+   "emission_sampling": "NONE",
+   "users": 1
+  },
+  "STREET_paint_yellow": {
+   "nodes": 18,
+   "types": {
+    "MATH": 7,
+    "TEX_NOISE": 4,
+    "MIX": 2,
+    "OUTPUT_MATERIAL": 1,
+    "TEX_COORD": 1,
+    "SEPXYZ": 1,
+    "MAP_RANGE": 1,
+    "BSDF_PRINCIPLED": 1
+   },
+   "images": [],
+   "emission_strength": 0.0,
+   "groups": [],
+   "emission_sampling": "NONE",
+   "users": 1
+  },
+  "STREET_sidewalk": {
+   "nodes": 51,
+   "types": {
+    "MATH": 33,
+    "MIX": 5,
+    "TEX_NOISE": 2,
+    "MAP_RANGE": 2,
+    "OUTPUT_MATERIAL": 1,
+    "TEX_COORD": 1,
+    "SEPXYZ": 1,
+    "TEX_WHITE_NOISE": 1,
+    "COMBXYZ": 1,
+    "VALTORGB": 1,
+    "TEX_VORONOI": 1,
+    "BUMP": 1
+   },
+   "images": [],
+   "emission_strength": 0.0,
+   "groups": [],
+   "emission_sampling": "NONE",
+   "users": 351
+  },
+  "TOWER_beacon": {
+   "nodes": 2,
+   "types": {
+    "OUTPUT_MATERIAL": 1,
+    "BSDF_PRINCIPLED": 1
+   },
+   "images": [],
+   "emission_strength": 30.0,
+   "groups": [],
+   "emission_sampling": "NONE",
+   "users": 1
+  },
+  "TOWER_fin_metal": {
+   "nodes": 2,
+   "types": {
+    "OUTPUT_MATERIAL": 1,
+    "BSDF_PRINCIPLED": 1
+   },
+   "images": [],
+   "emission_strength": 0.0,
+   "groups": [],
+   "emission_sampling": "NONE",
+   "users": 3
+  },
+  "TOWER_glass": {
+   "nodes": 202,
+   "types": {
+    "MATH": 151,
+    "MIX": 18,
+    "COMBXYZ": 10,
+    "VALTORGB": 6,
+    "TEX_WHITE_NOISE": 4,
+    "MAP_RANGE": 3,
+    "TEX_NOISE": 3,
+    "OUTPUT_MATERIAL": 1,
+    "TEX_COORD": 1,
+    "SEPXYZ": 1,
+    "ATTRIBUTE": 1,
+    "CAMERA": 1
+   },
+   "images": [],
+   "emission_strength": "linked",
+   "groups": [],
+   "emission_sampling": "NONE",
+   "users": 1
+  },
+  "TOWER_parapet": {
+   "nodes": 2,
+   "types": {
+    "OUTPUT_MATERIAL": 1,
+    "BSDF_PRINCIPLED": 1
+   },
+   "images": [],
+   "emission_strength": 0.0,
+   "groups": [],
+   "emission_sampling": "NONE",
+   "users": 3
+  },
+  "TOWER_roof_membrane": {
+   "nodes": 61,
+   "types": {
+    "MATH": 38,
+    "MIX": 7,
+    "TEX_NOISE": 4,
+    "MAP_RANGE": 3,
+    "OUTPUT_MATERIAL": 1,
+    "TEX_COORD": 1,
+    "SEPXYZ": 1,
+    "TEX_WHITE_NOISE": 1,
+    "COMBXYZ": 1,
+    "VALTORGB": 1,
+    "TEX_VORONOI": 1,
+    "BUMP": 1
+   },
+   "images": [],
+   "emission_strength": 0.0,
+   "groups": [],
+   "emission_sampling": "NONE",
+   "users": 1
+  },
+  "TREE_bark": {
+   "nodes": 14,
+   "types": {
+    "MATH": 4,
+    "TEX_NOISE": 2,
+    "OUTPUT_MATERIAL": 1,
+    "TEX_COORD": 1,
+    "SEPXYZ": 1,
+    "COMBXYZ": 1,
+    "VALTORGB": 1,
+    "MIX": 1,
+    "BUMP": 1,
+    "BSDF_PRINCIPLED": 1
+   },
+   "images": [],
+   "emission_strength": 0.0,
+   "groups": [],
+   "emission_sampling": "NONE",
+   "users": 4
+  },
+  "TREE_guard_iron": {
+   "nodes": 2,
+   "types": {
+    "OUTPUT_MATERIAL": 1,
+    "BSDF_PRINCIPLED": 1
+   },
+   "images": [],
+   "emission_strength": 0.0,
+   "groups": [],
+   "emission_sampling": "NONE",
+   "users": 4
+  },
+  "TREE_leaves": {
+   "nodes": 13,
+   "types": {
+    "MATH": 4,
+    "OUTPUT_MATERIAL": 1,
+    "OBJECT_INFO": 1,
+    "ATTRIBUTE": 1,
+    "VALTORGB": 1,
+    "HUE_SAT": 1,
+    "BSDF_PRINCIPLED": 1,
+    "BSDF_TRANSLUCENT": 1,
+    "MIX": 1,
+    "MIX_SHADER": 1
+   },
+   "images": [],
+   "emission_strength": 0.0,
+   "groups": [],
+   "emission_sampling": "NONE",
+   "users": 4
+  },
+  "TREE_pit_soil": {
+   "nodes": 2,
+   "types": {
+    "OUTPUT_MATERIAL": 1,
+    "BSDF_PRINCIPLED": 1
+   },
+   "images": [],
+   "emission_strength": 0.0,
+   "groups": [],
+   "emission_sampling": "NONE",
+   "users": 4
+  },
+  "tripo_node_52f58da8-29ea-4faf-84af-e9117fba3ac8_material": {
+   "nodes": 35,
+   "types": {
+    "MAP_RANGE": 9,
+    "MATH": 8,
+    "MIX": 4,
+    "TEX_IMAGE": 2,
+    "MAPPING": 2,
+    "TEX_NOISE": 2,
+    "BSDF_PRINCIPLED": 1,
+    "OUTPUT_MATERIAL": 1,
+    "NORMAL_MAP": 1,
+    "TEX_COORD": 1,
+    "ATTRIBUTE": 1,
+    "BSDF_TRANSPARENT": 1
+   },
+   "images": [
+    "a_high_poly_game_ready_humanoid_robot_f_32_basecolor",
+    "a_high_poly_game_ready_humanoid_robot_f_32_normal"
+   ],
+   "emission_strength": 1.0,
+   "groups": [],
+   "emission_sampling": "AUTO",
+   "users": 124
+  },
+  "tripo_node_99fd92b4-2bed-4e57-8167-ad045f994825_material": {
+   "nodes": 35,
+   "types": {
+    "MAP_RANGE": 9,
+    "MATH": 8,
+    "MIX": 4,
+    "TEX_IMAGE": 2,
+    "MAPPING": 2,
+    "TEX_NOISE": 2,
+    "BSDF_PRINCIPLED": 1,
+    "OUTPUT_MATERIAL": 1,
+    "NORMAL_MAP": 1,
+    "TEX_COORD": 1,
+    "SEPARATE_COLOR": 1,
+    "ATTRIBUTE": 1
+   },
+   "images": [
+    "a_high_poly_game_ready_humanoid_robot_f_41_basecolor",
+    "a_high_poly_game_ready_humanoid_robot_f_41_normal"
+   ],
+   "emission_strength": 1.0,
+   "groups": [],
+   "emission_sampling": "AUTO",
+   "users": 118
+  },
+  "tripo_node_9a9a0ed8-d3b8-4808-830e-ed5f2d48bd27_material": {
+   "nodes": 35,
+   "types": {
+    "MAP_RANGE": 9,
+    "MATH": 8,
+    "MIX": 4,
+    "TEX_IMAGE": 2,
+    "MAPPING": 2,
+    "TEX_NOISE": 2,
+    "BSDF_PRINCIPLED": 1,
+    "OUTPUT_MATERIAL": 1,
+    "NORMAL_MAP": 1,
+    "TEX_COORD": 1,
+    "SEPARATE_COLOR": 1,
+    "ATTRIBUTE": 1
+   },
+   "images": [
+    "a_high_poly_game_ready_humanoid_robot_f_42_basecolor",
+    "a_high_poly_game_ready_humanoid_robot_f_42_normal"
+   ],
+   "emission_strength": 1.0,
+   "groups": [],
+   "emission_sampling": "AUTO",
+   "users": 135
+  },
+  "tripo_node_ce3b152b-c87c-43c5-b94b-c75dbe57520d_material": {
+   "nodes": 35,
+   "types": {
+    "MAP_RANGE": 9,
+    "MATH": 8,
+    "MIX": 4,
+    "TEX_IMAGE": 2,
+    "MAPPING": 2,
+    "TEX_NOISE": 2,
+    "BSDF_PRINCIPLED": 1,
+    "OUTPUT_MATERIAL": 1,
+    "NORMAL_MAP": 1,
+    "TEX_COORD": 1,
+    "SEPARATE_COLOR": 1,
+    "ATTRIBUTE": 1
+   },
+   "images": [
+    "a_high_poly_game_ready_humanoid_robot_f_34_basecolor",
+    "a_high_poly_game_ready_humanoid_robot_f_34_normal"
+   ],
+   "emission_strength": 1.0,
+   "groups": [],
+   "emission_sampling": "AUTO",
+   "users": 128
+  },
+  "tripo_part_0_material": {
+   "nodes": 35,
+   "types": {
+    "MAP_RANGE": 9,
+    "MATH": 8,
+    "MIX": 4,
+    "TEX_IMAGE": 2,
+    "MAPPING": 2,
+    "TEX_NOISE": 2,
+    "BSDF_PRINCIPLED": 1,
+    "OUTPUT_MATERIAL": 1,
+    "NORMAL_MAP": 1,
+    "TEX_COORD": 1,
+    "ATTRIBUTE": 1,
+    "BSDF_TRANSPARENT": 1
+   },
+   "images": [
+    "a_high_poly_game_ready_humanoid_robot_f_43_tripo_part_0_0b0788d",
+    "a_high_poly_game_ready_humanoid_robot_f_43_tripo_part_0_normal"
+   ],
+   "emission_strength": 1.0,
+   "groups": [],
+   "emission_sampling": "AUTO",
+   "users": 170
+  },
+  "tripo_part_1_material": {
+   "nodes": 35,
+   "types": {
+    "MAP_RANGE": 9,
+    "MATH": 8,
+    "MIX": 4,
+    "TEX_IMAGE": 2,
+    "MAPPING": 2,
+    "TEX_NOISE": 2,
+    "BSDF_PRINCIPLED": 1,
+    "OUTPUT_MATERIAL": 1,
+    "NORMAL_MAP": 1,
+    "TEX_COORD": 1,
+    "ATTRIBUTE": 1,
+    "BSDF_TRANSPARENT": 1
+   },
+   "images": [
+    "a_high_poly_game_ready_humanoid_robot_f_43_tripo_part_1_afc4451",
+    "a_high_poly_game_ready_humanoid_robot_f_43_tripo_part_1_normal"
+   ],
+   "emission_strength": 1.0,
+   "groups": [],
+   "emission_sampling": "AUTO",
+   "users": 170
+  },
+  "tripo_part_2_material": {
+   "nodes": 35,
+   "types": {
+    "MAP_RANGE": 9,
+    "MATH": 8,
+    "MIX": 4,
+    "TEX_IMAGE": 2,
+    "MAPPING": 2,
+    "TEX_NOISE": 2,
+    "BSDF_PRINCIPLED": 1,
+    "OUTPUT_MATERIAL": 1,
+    "NORMAL_MAP": 1,
+    "TEX_COORD": 1,
+    "ATTRIBUTE": 1,
+    "BSDF_TRANSPARENT": 1
+   },
+   "images": [
+    "a_high_poly_game_ready_humanoid_robot_f_43_tripo_part_2_e2cb922",
+    "a_high_poly_game_ready_humanoid_robot_f_43_tripo_part_2_normal"
+   ],
+   "emission_strength": 1.0,
+   "groups": [],
+   "emission_sampling": "AUTO",
+   "users": 170
+  },
+  "tripo_part_3_material": {
+   "nodes": 35,
+   "types": {
+    "MAP_RANGE": 9,
+    "MATH": 8,
+    "MIX": 4,
+    "TEX_IMAGE": 2,
+    "MAPPING": 2,
+    "TEX_NOISE": 2,
+    "BSDF_PRINCIPLED": 1,
+    "OUTPUT_MATERIAL": 1,
+    "NORMAL_MAP": 1,
+    "TEX_COORD": 1,
+    "ATTRIBUTE": 1,
+    "BSDF_TRANSPARENT": 1
+   },
+   "images": [
+    "a_high_poly_game_ready_humanoid_robot_f_43_tripo_part_3_e4c59f8",
+    "a_high_poly_game_ready_humanoid_robot_f_43_tripo_part_3_normal"
+   ],
+   "emission_strength": 1.0,
+   "groups": [],
+   "emission_sampling": "AUTO",
+   "users": 170
+  },
+  "tripo_part_4_material": {
+   "nodes": 35,
+   "types": {
+    "MAP_RANGE": 9,
+    "MATH": 8,
+    "MIX": 4,
+    "TEX_IMAGE": 2,
+    "MAPPING": 2,
+    "TEX_NOISE": 2,
+    "BSDF_PRINCIPLED": 1,
+    "OUTPUT_MATERIAL": 1,
+    "NORMAL_MAP": 1,
+    "TEX_COORD": 1,
+    "ATTRIBUTE": 1,
+    "BSDF_TRANSPARENT": 1
+   },
+   "images": [
+    "a_high_poly_game_ready_humanoid_robot_f_43_tripo_part_4_2c3a9d2",
+    "a_high_poly_game_ready_humanoid_robot_f_43_tripo_part_4_normal"
+   ],
+   "emission_strength": 1.0,
+   "groups": [],
+   "emission_sampling": "AUTO",
+   "users": 170
+  },
+  "tripo_part_5_material": {
+   "nodes": 35,
+   "types": {
+    "MAP_RANGE": 9,
+    "MATH": 8,
+    "MIX": 4,
+    "TEX_IMAGE": 2,
+    "MAPPING": 2,
+    "TEX_NOISE": 2,
+    "BSDF_PRINCIPLED": 1,
+    "OUTPUT_MATERIAL": 1,
+    "NORMAL_MAP": 1,
+    "TEX_COORD": 1,
+    "ATTRIBUTE": 1,
+    "BSDF_TRANSPARENT": 1
+   },
+   "images": [
+    "a_high_poly_game_ready_humanoid_robot_f_43_tripo_part_5_79d1d40",
+    "a_high_poly_game_ready_humanoid_robot_f_43_tripo_part_5_normal"
+   ],
+   "emission_strength": 1.0,
+   "groups": [],
+   "emission_sampling": "AUTO",
+   "users": 170
+  },
+  "tripo_part_6_material": {
+   "nodes": 35,
+   "types": {
+    "MAP_RANGE": 9,
+    "MATH": 8,
+    "MIX": 4,
+    "TEX_IMAGE": 2,
+    "MAPPING": 2,
+    "TEX_NOISE": 2,
+    "BSDF_PRINCIPLED": 1,
+    "OUTPUT_MATERIAL": 1,
+    "NORMAL_MAP": 1,
+    "TEX_COORD": 1,
+    "ATTRIBUTE": 1,
+    "BSDF_TRANSPARENT": 1
+   },
+   "images": [
+    "a_high_poly_game_ready_humanoid_robot_f_43_tripo_part_6_2e2dde8",
+    "a_high_poly_game_ready_humanoid_robot_f_43_tripo_part_6_normal"
+   ],
+   "emission_strength": 1.0,
+   "groups": [],
+   "emission_sampling": "AUTO",
+   "users": 170
+  },
+  "tripo_part_7_material": {
+   "nodes": 35,
+   "types": {
+    "MAP_RANGE": 9,
+    "MATH": 8,
+    "MIX": 4,
+    "TEX_IMAGE": 2,
+    "MAPPING": 2,
+    "TEX_NOISE": 2,
+    "BSDF_PRINCIPLED": 1,
+    "OUTPUT_MATERIAL": 1,
+    "NORMAL_MAP": 1,
+    "TEX_COORD": 1,
+    "ATTRIBUTE": 1,
+    "BSDF_TRANSPARENT": 1
+   },
+   "images": [
+    "a_high_poly_game_ready_humanoid_robot_f_43_tripo_part_7_d57e491",
+    "a_high_poly_game_ready_humanoid_robot_f_43_tripo_part_7_normal"
+   ],
+   "emission_strength": 1.0,
+   "groups": [],
+   "emission_sampling": "AUTO",
+   "users": 170
+  }
+ },
+ "images": [
+  {
+   "name": "a_high_poly_game_ready_humanoid_robot_f_32_basecolor",
+   "filepath": "~/Desktop/BlenderProjects/RobotTransformation_ColorMatch/final_palette_A/32/a_high-poly_game-ready_humanoid_robot_f\u2026_#32.fbm/a_high-poly_game-ready_humanoid_robot_f\u2026_#32_basecolor.jpg",
+   "size": [
+    4096,
+    4096
+   ],
+   "packed": false,
+   "source": "FILE"
+  },
+  {
+   "name": "a_high_poly_game_ready_humanoid_robot_f_32_normal",
+   "filepath": "~/Desktop/BlenderProjects/RobotTransformation_ColorMatch/final_palette_A/32/a_high-poly_game-ready_humanoid_robot_f\u2026_#32.fbm/a_high-poly_game-ready_humanoid_robot_f\u2026_#32_normal.png",
+   "size": [
+    2048,
+    2048
+   ],
+   "packed": false,
+   "source": "FILE"
+  },
+  {
+   "name": "a_high_poly_game_ready_humanoid_robot_f_34_basecolor",
+   "filepath": "~/Desktop/BlenderProjects/RobotTransformation_ColorMatch/final_palette_A/34/a_high-poly_game-ready_humanoid_robot_f\u2026_#34.fbm/a_high-poly_game-ready_humanoid_robot_f\u2026_#34_basecolor.jpg",
+   "size": [
+    4096,
+    4096
+   ],
+   "packed": false,
+   "source": "FILE"
+  },
+  {
+   "name": "a_high_poly_game_ready_humanoid_robot_f_34_normal",
+   "filepath": "~/Desktop/BlenderProjects/RobotTransformation_ColorMatch/final_palette_A/34/a_high-poly_game-ready_humanoid_robot_f\u2026_#34.fbm/a_high-poly_game-ready_humanoid_robot_f\u2026_#34_normal.png",
+   "size": [
+    2048,
+    2048
+   ],
+   "packed": false,
+   "source": "FILE"
+  },
+  {
+   "name": "a_high_poly_game_ready_humanoid_robot_f_41_basecolor",
+   "filepath": "~/Desktop/BlenderProjects/RobotTransformation_ColorMatch/final_palette_A/41/a_high-poly_game-ready_humanoid_robot_f\u2026_#41.fbm/a_high-poly_game-ready_humanoid_robot_f\u2026_#41_basecolor.jpg",
+   "size": [
+    4096,
+    4096
+   ],
+   "packed": false,
+   "source": "FILE"
+  },
+  {
+   "name": "a_high_poly_game_ready_humanoid_robot_f_41_normal",
+   "filepath": "~/Desktop/BlenderProjects/RobotTransformation_ColorMatch/final_palette_A/41/a_high-poly_game-ready_humanoid_robot_f\u2026_#41.fbm/a_high-poly_game-ready_humanoid_robot_f\u2026_#41_normal.png",
+   "size": [
+    2048,
+    2048
+   ],
+   "packed": false,
+   "source": "FILE"
+  },
+  {
+   "name": "a_high_poly_game_ready_humanoid_robot_f_42_basecolor",
+   "filepath": "~/Desktop/BlenderProjects/RobotTransformation_ColorMatch/final_palette_A/42/a_high-poly_game-ready_humanoid_robot_f\u2026_#42.fbm/a_high-poly_game-ready_humanoid_robot_f\u2026_#42_basecolor.jpg",
+   "size": [
+    4096,
+    4096
+   ],
+   "packed": false,
+   "source": "FILE"
+  },
+  {
+   "name": "a_high_poly_game_ready_humanoid_robot_f_42_normal",
+   "filepath": "~/Desktop/BlenderProjects/RobotTransformation_ColorMatch/final_palette_A/42/a_high-poly_game-ready_humanoid_robot_f\u2026_#42.fbm/a_high-poly_game-ready_humanoid_robot_f\u2026_#42_normal.png",
+   "size": [
+    2048,
+    2048
+   ],
+   "packed": false,
+   "source": "FILE"
+  },
+  {
+   "name": "a_high_poly_game_ready_humanoid_robot_f_43_tripo_part_0_0b0788d",
+   "filepath": "~/Desktop/BlenderProjects/RobotTransformation_ColorMatch/final_palette_A/43/a_high-poly_game-ready_humanoid_robot_f\u2026_#43.fbm/a_high-poly_game-ready_humanoid_robot_f\u2026_#43_tripo_part_0_basecolor.jpg",
+   "size": [
+    1024,
+    1024
+   ],
+   "packed": false,
+   "source": "FILE"
+  },
+  {
+   "name": "a_high_poly_game_ready_humanoid_robot_f_43_tripo_part_0_normal",
+   "filepath": "~/Desktop/BlenderProjects/RobotTransformation_ColorMatch/final_palette_A/43/a_high-poly_game-ready_humanoid_robot_f\u2026_#43.fbm/a_high-poly_game-ready_humanoid_robot_f\u2026_#43_tripo_part_0_normal.jpg",
+   "size": [
+    1024,
+    1024
+   ],
+   "packed": false,
+   "source": "FILE"
+  },
+  {
+   "name": "a_high_poly_game_ready_humanoid_robot_f_43_tripo_part_1_afc4451",
+   "filepath": "~/Desktop/BlenderProjects/RobotTransformation_ColorMatch/final_palette_A/43/a_high-poly_game-ready_humanoid_robot_f\u2026_#43.fbm/a_high-poly_game-ready_humanoid_robot_f\u2026_#43_tripo_part_1_basecolor.jpg",
+   "size": [
+    1024,
+    1024
+   ],
+   "packed": false,
+   "source": "FILE"
+  },
+  {
+   "name": "a_high_poly_game_ready_humanoid_robot_f_43_tripo_part_1_normal",
+   "filepath": "~/Desktop/BlenderProjects/RobotTransformation_ColorMatch/final_palette_A/43/a_high-poly_game-ready_humanoid_robot_f\u2026_#43.fbm/a_high-poly_game-ready_humanoid_robot_f\u2026_#43_tripo_part_1_normal.jpg",
+   "size": [
+    1024,
+    1024
+   ],
+   "packed": false,
+   "source": "FILE"
+  },
+  {
+   "name": "a_high_poly_game_ready_humanoid_robot_f_43_tripo_part_2_e2cb922",
+   "filepath": "~/Desktop/BlenderProjects/RobotTransformation_ColorMatch/final_palette_A/43/a_high-poly_game-ready_humanoid_robot_f\u2026_#43.fbm/a_high-poly_game-ready_humanoid_robot_f\u2026_#43_tripo_part_2_basecolor.jpg",
+   "size": [
+    1024,
+    1024
+   ],
+   "packed": false,
+   "source": "FILE"
+  },
+  {
+   "name": "a_high_poly_game_ready_humanoid_robot_f_43_tripo_part_2_normal",
+   "filepath": "~/Desktop/BlenderProjects/RobotTransformation_ColorMatch/final_palette_A/43/a_high-poly_game-ready_humanoid_robot_f\u2026_#43.fbm/a_high-poly_game-ready_humanoid_robot_f\u2026_#43_tripo_part_2_normal.jpg",
+   "size": [
+    1024,
+    1024
+   ],
+   "packed": false,
+   "source": "FILE"
+  },
+  {
+   "name": "a_high_poly_game_ready_humanoid_robot_f_43_tripo_part_3_e4c59f8",
+   "filepath": "~/Desktop/BlenderProjects/RobotTransformation_ColorMatch/final_palette_A/43/a_high-poly_game-ready_humanoid_robot_f\u2026_#43.fbm/a_high-poly_game-ready_humanoid_robot_f\u2026_#43_tripo_part_3_basecolor.jpg",
+   "size": [
+    512,
+    512
+   ],
+   "packed": false,
+   "source": "FILE"
+  },
+  {
+   "name": "a_high_poly_game_ready_humanoid_robot_f_43_tripo_part_3_normal",
+   "filepath": "~/Desktop/BlenderProjects/RobotTransformation_ColorMatch/final_palette_A/43/a_high-poly_game-ready_humanoid_robot_f\u2026_#43.fbm/a_high-poly_game-ready_humanoid_robot_f\u2026_#43_tripo_part_3_normal.jpg",
+   "size": [
+    512,
+    512
+   ],
+   "packed": false,
+   "source": "FILE"
+  },
+  {
+   "name": "a_high_poly_game_ready_humanoid_robot_f_43_tripo_part_4_2c3a9d2",
+   "filepath": "~/Desktop/BlenderProjects/RobotTransformation_ColorMatch/final_palette_A/43/a_high-poly_game-ready_humanoid_robot_f\u2026_#43.fbm/a_high-poly_game-ready_humanoid_robot_f\u2026_#43_tripo_part_4_basecolor.jpg",
+   "size": [
+    512,
+    512
+   ],
+   "packed": false,
+   "source": "FILE"
+  },
+  {
+   "name": "a_high_poly_game_ready_humanoid_robot_f_43_tripo_part_4_normal",
+   "filepath": "~/Desktop/BlenderProjects/RobotTransformation_ColorMatch/final_palette_A/43/a_high-poly_game-ready_humanoid_robot_f\u2026_#43.fbm/a_high-poly_game-ready_humanoid_robot_f\u2026_#43_tripo_part_4_normal.jpg",
+   "size": [
+    512,
+    512
+   ],
+   "packed": false,
+   "source": "FILE"
+  },
+  {
+   "name": "a_high_poly_game_ready_humanoid_robot_f_43_tripo_part_5_79d1d40",
+   "filepath": "~/Desktop/BlenderProjects/RobotTransformation_ColorMatch/final_palette_A/43/a_high-poly_game-ready_humanoid_robot_f\u2026_#43.fbm/a_high-poly_game-ready_humanoid_robot_f\u2026_#43_tripo_part_5_basecolor.jpg",
+   "size": [
+    512,
+    512
+   ],
+   "packed": false,
+   "source": "FILE"
+  },
+  {
+   "name": "a_high_poly_game_ready_humanoid_robot_f_43_tripo_part_5_normal",
+   "filepath": "~/Desktop/BlenderProjects/RobotTransformation_ColorMatch/final_palette_A/43/a_high-poly_game-ready_humanoid_robot_f\u2026_#43.fbm/a_high-poly_game-ready_humanoid_robot_f\u2026_#43_tripo_part_5_normal.jpg",
+   "size": [
+    512,
+    512
+   ],
+   "packed": false,
+   "source": "FILE"
+  },
+  {
+   "name": "a_high_poly_game_ready_humanoid_robot_f_43_tripo_part_6_2e2dde8",
+   "filepath": "~/Desktop/BlenderProjects/RobotTransformation_ColorMatch/final_palette_A/43/a_high-poly_game-ready_humanoid_robot_f\u2026_#43.fbm/a_high-poly_game-ready_humanoid_robot_f\u2026_#43_tripo_part_6_basecolor.jpg",
+   "size": [
+    512,
+    512
+   ],
+   "packed": false,
+   "source": "FILE"
+  },
+  {
+   "name": "a_high_poly_game_ready_humanoid_robot_f_43_tripo_part_6_normal",
+   "filepath": "~/Desktop/BlenderProjects/RobotTransformation_ColorMatch/final_palette_A/43/a_high-poly_game-ready_humanoid_robot_f\u2026_#43.fbm/a_high-poly_game-ready_humanoid_robot_f\u2026_#43_tripo_part_6_normal.jpg",
+   "size": [
+    512,
+    512
+   ],
+   "packed": false,
+   "source": "FILE"
+  },
+  {
+   "name": "a_high_poly_game_ready_humanoid_robot_f_43_tripo_part_7_d57e491",
+   "filepath": "~/Desktop/BlenderProjects/RobotTransformation_ColorMatch/final_palette_A/43/a_high-poly_game-ready_humanoid_robot_f\u2026_#43.fbm/a_high-poly_game-ready_humanoid_robot_f\u2026_#43_tripo_part_7_basecolor.jpg",
+   "size": [
+    512,
+    512
+   ],
+   "packed": false,
+   "source": "FILE"
+  },
+  {
+   "name": "a_high_poly_game_ready_humanoid_robot_f_43_tripo_part_7_normal",
+   "filepath": "~/Desktop/BlenderProjects/RobotTransformation_ColorMatch/final_palette_A/43/a_high-poly_game-ready_humanoid_robot_f\u2026_#43.fbm/a_high-poly_game-ready_humanoid_robot_f\u2026_#43_tripo_part_7_normal.jpg",
+   "size": [
+    512,
+    512
+   ],
+   "packed": false,
+   "source": "FILE"
+  }
+ ],
+ "world": {
+  "name": "CITY_World",
+  "Sky Texture": {
+   "type": "TEX_SKY",
+   "sky_type": "MULTIPLE_SCATTERING",
+   "sun_elevation": 59.336,
+   "sun_rotation": -154.44,
+   "sun_disc": false,
+   "sun_size": 0.545,
+   "sun_intensity": 1.0,
+   "altitude": 300.0,
+   "air_density": 1.0,
+   "aerosol_density": 0.699999988079071,
+   "ozone_density": 1.0
+  },
+  "Background": {
+   "type": "BACKGROUND",
+   "strength": 0.30000001192092896
+  },
+  "World Output": {
+   "type": "OUTPUT_WORLD"
+  },
+  "Texture Coordinate": {
+   "type": "TEX_COORD"
+  },
+  "Separate XYZ": {
+   "type": "SEPXYZ"
+  },
+  "Math": {
+   "type": "MATH"
+  },
+  "Math.001": {
+   "type": "MATH"
+  },
+  "Math.002": {
+   "type": "MATH"
+  },
+  "Combine XYZ": {
+   "type": "COMBXYZ"
+  },
+  "Vector Math": {
+   "type": "VECT_MATH"
+  },
+  "Noise Texture": {
+   "type": "TEX_NOISE"
+  },
+  "Noise Texture.001": {
+   "type": "TEX_NOISE"
+  },
+  "Map Range": {
+   "type": "MAP_RANGE"
+  },
+  "Map Range.001": {
+   "type": "MAP_RANGE"
+  },
+  "Map Range.002": {
+   "type": "MAP_RANGE"
+  },
+  "Light Path": {
+   "type": "LIGHT_PATH"
+  },
+  "Math.003": {
+   "type": "MATH"
+  },
+  "Math.004": {
+   "type": "MATH"
+  },
+  "Math.005": {
+   "type": "MATH"
+  },
+  "Math.006": {
+   "type": "MATH"
+  },
+  "RGB to BW": {
+   "type": "RGBTOBW"
+  },
+  "Math.007": {
+   "type": "MATH"
+  },
+  "Map Range.003": {
+   "type": "MAP_RANGE"
+  },
+  "Math.008": {
+   "type": "MATH"
+  },
+  "Combine Color": {
+   "type": "COMBINE_COLOR"
+  },
+  "Mix": {
+   "type": "MIX"
+  },
+  "Mix.001": {
+   "type": "MIX"
+  },
+  "mist": {
+   "start": 120.0,
+   "depth": 3500.0,
+   "falloff": "QUADRATIC"
+  }
+ },
+ "lights": [
+  {
+   "name": "CITY_Sun",
+   "type": "SUN",
+   "energy": 4.599999904632568,
+   "color": [
+    1.0,
+    0.8999999761581421,
+    0.7599999904632568
+   ],
+   "angle_deg": 0.55,
+   "light_dir": [
+    0.22,
+    0.4601,
+    -0.8602
+   ],
+   "elev_deg": 59.34,
+   "users_collection": [
+    "CITY_SKY"
+   ]
+  },
+  {
+   "name": "FX_burner_C_light",
+   "type": "POINT",
+   "energy": 0.0,
+   "color": [
+    1.0,
+    0.5799999833106995,
+    0.2800000011920929
+   ],
+   "angle_deg": null,
+   "light_dir": [
+    -0.0,
+    -8.0,
+    0.0
+   ],
+   "elev_deg": -0.0,
+   "users_collection": [
+    "FX_FX_burner_C"
+   ]
+  },
+  {
+   "name": "FX_burner_L_light",
+   "type": "POINT",
+   "energy": 0.0,
+   "color": [
+    1.0,
+    0.5799999833106995,
+    0.2800000011920929
+   ],
+   "angle_deg": null,
+   "light_dir": [
+    -0.0,
+    -8.0,
+    0.0
+   ],
+   "elev_deg": -0.0,
+   "users_collection": [
+    "FX_FX_burner_L"
+   ]
+  },
+  {
+   "name": "FX_burner_R_light",
+   "type": "POINT",
+   "energy": 0.0,
+   "color": [
+    1.0,
+    0.5799999833106995,
+    0.2800000011920929
+   ],
+   "angle_deg": null,
+   "light_dir": [
+    -0.0,
+    -8.0,
+    0.0
+   ],
+   "elev_deg": -0.0,
+   "users_collection": [
+    "FX_FX_burner_R"
+   ]
+  },
+  {
+   "name": "FX_land_flash",
+   "type": "POINT",
+   "energy": 5000.0,
+   "color": [
+    1.0,
+    0.5199999809265137,
+    0.2199999988079071
+   ],
+   "angle_deg": null,
+   "light_dir": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "elev_deg": 90.0,
+   "users_collection": [
+    "FX_FX_land_flash"
+   ]
+  },
+  {
+   "name": "ULTRA_fill",
+   "type": "SUN",
+   "energy": 2.299999952316284,
+   "color": [
+    0.949999988079071,
+    0.9700000286102295,
+    1.0
+   ],
+   "angle_deg": 8.0,
+   "light_dir": [
+    -0.1582,
+    -0.8175,
+    -0.5538
+   ],
+   "elev_deg": 33.63,
+   "users_collection": [
+    "Scene Collection"
+   ]
+  },
+  {
+   "name": "ULTRA_kick",
+   "type": "SUN",
+   "energy": 1.399999976158142,
+   "color": [
+    1.0,
+    0.9300000071525574,
+    0.8399999737739563
+   ],
+   "angle_deg": 4.0,
+   "light_dir": [
+    0.6113,
+    -0.389,
+    -0.6891
+   ],
+   "elev_deg": 43.56,
+   "users_collection": [
+    "Scene Collection"
+   ]
+  }
+ ],
+ "look": {
+  "view_transform": "AgX",
+  "look": "AgX - Medium High Contrast",
+  "exposure_static": 0.0,
+  "gamma": 1.0,
+  "white_balance": true,
+  "wb_temp": 6800.0,
+  "wb_tint": 10.0,
+  "display": "sRGB",
+  "engine": "CYCLES",
+  "res": [
+   3840,
+   2160
+  ],
+  "fps": 24,
+  "motion_blur": true,
+  "shutter": 0.5,
+  "cycles": {
+   "samples": 64,
+   "max_bounces": 6
+  },
+  "scene_keys": []
+ },
+ "compositor": {
+  "name": "ULTRA_comp",
+  "nodes": [
+   [
+    "CompositorNodeRLayers",
+    "Render Layers"
+   ],
+   [
+    "NodeGroupOutput",
+    "Group Output"
+   ],
+   [
+    "ShaderNodeMath",
+    "Math"
+   ],
+   [
+    "ShaderNodeMath",
+    "Math.001"
+   ],
+   [
+    "ShaderNodeMath",
+    "Math.002"
+   ],
+   [
+    "ShaderNodeMath",
+    "Math.003"
+   ],
+   [
+    "ShaderNodeMath",
+    "Math.004"
+   ],
+   [
+    "ShaderNodeMath",
+    "Math.005"
+   ],
+   [
+    "ShaderNodeMath",
+    "Math.006"
+   ],
+   [
+    "ShaderNodeMath",
+    "Math.007"
+   ],
+   [
+    "ShaderNodeMath",
+    "Math.008"
+   ],
+   [
+    "ShaderNodeMath",
+    "Math.009"
+   ],
+   [
+    "CompositorNodeDilateErode",
+    "Dilate/Erode"
+   ],
+   [
+    "CompositorNodeBlur",
+    "Blur"
+   ],
+   [
+    "ShaderNodeMix",
+    "Mix"
+   ],
+   [
+    "CompositorNodeColorBalance",
+    "Color Balance"
+   ],
+   [
+    "CompositorNodeHueSat",
+    "Hue/Saturation/Value"
+   ],
+   [
+    "CompositorNodeGlare",
+    "Glare"
+   ],
+   [
+    "CompositorNodeLensdist",
+    "Lens Distortion"
+   ],
+   [
+    "CompositorNodeEllipseMask",
+    "Ellipse Mask"
+   ],
+   [
+    "CompositorNodeBlur",
+    "Blur.001"
+   ],
+   [
+    "ShaderNodeMapRange",
+    "Map Range"
+   ],
+   [
+    "ShaderNodeMix",
+    "Mix.001"
+   ]
+  ]
+ },
+ "fx_objects": {
+  "FX_land": 62,
+  "FX_step": 35,
+  "FX_wash0": 15,
+  "FX_burner": 12,
+  "FX_push": 12,
+  "FX_wash1": 10,
+  "FX_roll": 4,
+  "FX_haze": 2,
+  "FX_getup": 1
+ },
+ "counts": {
+  "objects": 2667,
+  "meshes": 1246,
+  "materials": 178,
+  "node_groups": 35,
+  "images": 24
+ },
+ "node_groups": [
+  [
+   "CITY_furniture_gn",
+   "GeometryNodeTree",
+   1
+  ],
+  [
+   "CITY_roofprops_gn",
+   "GeometryNodeTree",
+   2
+  ],
+  [
+   "FX_land_chips_asph_GN",
+   "GeometryNodeTree",
+   1
+  ],
+  [
+   "FX_land_chips_conc_GN",
+   "GeometryNodeTree",
+   1
+  ],
+  [
+   "FX_land_sparks_R_GN",
+   "GeometryNodeTree",
+   1
+  ],
+  [
+   "FX_push_005_chips_asph_GN",
+   "GeometryNodeTree",
+   1
+  ],
+  [
+   "FX_push_005_chips_conc_GN",
+   "GeometryNodeTree",
+   1
+  ],
+  [
+   "FX_push_012_chips_asph_GN",
+   "GeometryNodeTree",
+   1
+  ],
+  [
+   "FX_push_012_chips_conc_GN",
+   "GeometryNodeTree",
+   1
+  ],
+  [
+   "FX_roll_sparks_GN",
+   "GeometryNodeTree",
+   1
+  ],
+  [
+   "FX_step_000_chips_asph_GN",
+   "GeometryNodeTree",
+   1
+  ],
+  [
+   "FX_step_000_chips_conc_GN",
+   "GeometryNodeTree",
+   1
+  ],
+  [
+   "FX_step_001_chips_asph_GN",
+   "GeometryNodeTree",
+   1
+  ],
+  [
+   "FX_step_001_chips_conc_GN",
+   "GeometryNodeTree",
+   1
+  ],
+  [
+   "FX_step_002_chips_asph_GN",
+   "GeometryNodeTree",
+   1
+  ],
+  [
+   "FX_step_002_chips_conc_GN",
+   "GeometryNodeTree",
+   1
+  ],
+  [
+   "FX_step_003_chips_asph_GN",
+   "GeometryNodeTree",
+   1
+  ],
+  [
+   "FX_step_003_chips_conc_GN",
+   "GeometryNodeTree",
+   1
+  ],
+  [
+   "FX_step_004_chips_asph_GN",
+   "GeometryNodeTree",
+   1
+  ],
+  [
+   "FX_step_004_chips_conc_GN",
+   "GeometryNodeTree",
+   1
+  ],
+  [
+   "FX_step_006_chips_asph_GN",
+   "GeometryNodeTree",
+   1
+  ],
+  [
+   "FX_step_006_chips_conc_GN",
+   "GeometryNodeTree",
+   1
+  ],
+  [
+   "FX_step_007_chips_asph_GN",
+   "GeometryNodeTree",
+   1
+  ],
+  [
+   "FX_step_007_chips_conc_GN",
+   "GeometryNodeTree",
+   1
+  ],
+  [
+   "FX_step_008_chips_asph_GN",
+   "GeometryNodeTree",
+   1
+  ],
+  [
+   "FX_step_008_chips_conc_GN",
+   "GeometryNodeTree",
+   1
+  ],
+  [
+   "FX_step_009_chips_asph_GN",
+   "GeometryNodeTree",
+   1
+  ],
+  [
+   "FX_step_009_chips_conc_GN",
+   "GeometryNodeTree",
+   1
+  ],
+  [
+   "FX_step_010_chips_asph_GN",
+   "GeometryNodeTree",
+   1
+  ],
+  [
+   "FX_step_010_chips_conc_GN",
+   "GeometryNodeTree",
+   1
+  ],
+  [
+   "FX_wash0_leaf_GN",
+   "GeometryNodeTree",
+   1
+  ],
+  [
+   "FX_wash0_paper_GN",
+   "GeometryNodeTree",
+   1
+  ],
+  [
+   "FX_wash1_leaf_GN",
+   "GeometryNodeTree",
+   1
+  ],
+  [
+   "FX_wash1_paper_GN",
+   "GeometryNodeTree",
+   1
+  ],
+  [
+   "ULTRA_comp",
+   "CompositorNodeTree",
+   1
+  ]
+ ]
+}

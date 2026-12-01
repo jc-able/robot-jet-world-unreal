@@ -1,0 +1,199 @@
+{
+ "clip": "A_WheelSpinTest",
+ "keys": 121,
+ "limit_cm": 0.5,
+ "wheels": {
+  "FWHEEL_L": {
+   "master": {
+    "wobble_max_cm": 0.000104,
+    "angle_err_max_deg": 4e-05,
+    "angle_end_deg": 360.0,
+    "lowest_z_cm_frame0": -0.0,
+    "lowest_z_range_cm": [
+     -0.0,
+     0.1557
+    ]
+   },
+   "fbx": {
+    "wobble_max_cm": 0.000203,
+    "angle_err_max_deg": 6e-05,
+    "angle_end_deg": 360.0,
+    "lowest_z_cm_frame0": -0.0001,
+    "lowest_z_range_cm": [
+     -0.0001,
+     0.1558
+    ]
+   },
+   "negative_control_cm": 3.0268
+  },
+  "FWHEEL_R": {
+   "master": {
+    "wobble_max_cm": 0.000106,
+    "angle_err_max_deg": 5e-05,
+    "angle_end_deg": 360.0,
+    "lowest_z_cm_frame0": -0.0,
+    "lowest_z_range_cm": [
+     -0.0,
+     0.1557
+    ]
+   },
+   "fbx": {
+    "wobble_max_cm": 0.000191,
+    "angle_err_max_deg": 0.0001,
+    "angle_end_deg": 360.0,
+    "lowest_z_cm_frame0": -0.0,
+    "lowest_z_range_cm": [
+     -0.0001,
+     0.1558
+    ]
+   },
+   "negative_control_cm": 3.0268
+  },
+  "RWHEEL_L": {
+   "master": {
+    "wobble_max_cm": 6.1e-05,
+    "angle_err_max_deg": 6e-05,
+    "angle_end_deg": 360.0,
+    "lowest_z_cm_frame0": 0.0,
+    "lowest_z_range_cm": [
+     0.0,
+     0.1596
+    ]
+   },
+   "fbx": {
+    "wobble_max_cm": 0.000124,
+    "angle_err_max_deg": 8e-05,
+    "angle_end_deg": 360.0,
+    "lowest_z_cm_frame0": 0.0,
+    "lowest_z_range_cm": [
+     -0.0,
+     0.1596
+    ]
+   },
+   "negative_control_cm": 3.294
+  },
+  "RWHEEL_R": {
+   "master": {
+    "wobble_max_cm": 7.6e-05,
+    "angle_err_max_deg": 4e-05,
+    "angle_end_deg": 360.0,
+    "lowest_z_cm_frame0": 0.0,
+    "lowest_z_range_cm": [
+     0.0,
+     0.1596
+    ]
+   },
+   "fbx": {
+    "wobble_max_cm": 0.000109,
+    "angle_err_max_deg": 8e-05,
+    "angle_end_deg": 360.0,
+    "lowest_z_cm_frame0": 0.0,
+    "lowest_z_range_cm": [
+     -0.0,
+     0.1596
+    ]
+   },
+   "negative_control_cm": 3.294
+  }
+ },
+ "steer": {
+  "master": {
+   "FWHEEL_L": {
+    "hub_move_max_cm": 3.8e-05,
+    "angle_err_max_deg": 1.5e-05,
+    "tilt_max_deg": 2.5e-05,
+    "keyed_range_deg": [
+     -28.0,
+     28.0
+    ]
+   },
+   "FWHEEL_R": {
+    "hub_move_max_cm": 4.6e-05,
+    "angle_err_max_deg": 1.7e-05,
+    "tilt_max_deg": 2e-05,
+    "keyed_range_deg": [
+     -28.0,
+     28.0
+    ]
+   },
+   "RWHEEL_L": {
+    "hub_move_max_cm": 0.0,
+    "angle_err_max_deg": 0.0,
+    "tilt_max_deg": 0.0,
+    "keyed_range_deg": [
+     0.0,
+     0.0
+    ]
+   },
+   "RWHEEL_R": {
+    "hub_move_max_cm": 0.0,
+    "angle_err_max_deg": 0.0,
+    "tilt_max_deg": 0.0,
+    "keyed_range_deg": [
+     0.0,
+     0.0
+    ]
+   }
+  },
+  "fbx": {
+   "FWHEEL_L": {
+    "hub_move_max_cm": 0.000123,
+    "angle_err_max_deg": 2.4e-05,
+    "tilt_max_deg": 3.3e-05,
+    "keyed_range_deg": [
+     -28.0,
+     28.0
+    ]
+   },
+   "FWHEEL_R": {
+    "hub_move_max_cm": 9.6e-05,
+    "angle_err_max_deg": 3.1e-05,
+    "tilt_max_deg": 4.1e-05,
+    "keyed_range_deg": [
+     -28.0,
+     28.0
+    ]
+   },
+   "RWHEEL_L": {
+    "hub_move_max_cm": 0.0,
+    "angle_err_max_deg": 0.0,
+    "tilt_max_deg": 0.0,
+    "keyed_range_deg": [
+     0.0,
+     0.0
+    ]
+   },
+   "RWHEEL_R": {
+    "hub_move_max_cm": 0.0,
+    "angle_err_max_deg": 0.0,
+    "tilt_max_deg": 1e-06,
+    "keyed_range_deg": [
+     0.0,
+     0.0
+    ]
+   }
+  }
+ },
+ "carpose_contact_z_cm_master": {
+  "FWHEEL_L": -0.0,
+  "FWHEEL_R": -0.0,
+  "RWHEEL_L": 0.0,
+  "RWHEEL_R": 0.0
+ },
+ "fbx_unit_factor": 100.00000672735335,
+ "vertex_order_master_vs_fbx_cm": {
+  "FWHEEL_L": 0.0001,
+  "FWHEEL_R": 5e-05,
+  "RWHEEL_L": 6e-05,
+  "RWHEEL_R": 5e-05
+ },
+ "worst": {
+  "wobble_cm": 0.000203,
+  "angle_err_deg": 0.0001,
+  "contact_z_abs_cm": 0.0001,
+  "negative_control_min_cm": 3.0268,
+  "steer_hub_move_cm": 0.000123,
+  "steer_angle_err_deg": 3.1e-05
+ },
+ "pass": true
+}

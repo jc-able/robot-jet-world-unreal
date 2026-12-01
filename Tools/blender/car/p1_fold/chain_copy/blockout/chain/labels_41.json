@@ -1,0 +1,437 @@
+{
+ "C1_000": {
+  "group": "FWHEEL_L",
+  "dist": 0.0,
+  "second": "FOREARM_L",
+  "dist2": 0.0,
+  "forced": "wheel rule (FWHEEL_L measured, posed FWHEEL_L)"
+ },
+ "C1_001": {
+  "group": "ROOF",
+  "dist": 0.044,
+  "second": "UPPERARM_R",
+  "dist2": 0.0528
+ },
+ "C1_002": {
+  "group": "THIGH_R",
+  "dist": 0.012,
+  "second": "SHIN_R",
+  "dist2": 0.0513
+ },
+ "C1_003": {
+  "group": "SHIN_L",
+  "dist": 0.0124,
+  "second": "RWHEEL_L",
+  "dist2": 0.0432
+ },
+ "C1_004": {
+  "group": "FOREARM_L",
+  "dist": 0.0322,
+  "second": "HOOD",
+  "dist2": 0.038
+ },
+ "C1_005": {
+  "group": "SHIN_R",
+  "dist": 0.0107,
+  "second": "RWHEEL_R",
+  "dist2": 0.0395
+ },
+ "C1_006": {
+  "group": "FOREARM_R",
+  "dist": 0.0314,
+  "second": "HOOD",
+  "dist2": 0.0468
+ },
+ "C1_007": {
+  "group": "FOOT_R",
+  "dist": 0.0046,
+  "second": "SHIN_R",
+  "dist2": 0.0906
+ },
+ "C1_008": {
+  "group": "FOOT_L",
+  "dist": 0.0049,
+  "second": "SHIN_L",
+  "dist2": 0.0907
+ },
+ "C1_009": {
+  "group": "RWHEEL_L",
+  "dist": 0.004,
+  "second": "SHIN_L",
+  "dist2": 0.0322
+ },
+ "C1_010": {
+  "group": "ROOF",
+  "dist": 0.0137,
+  "second": "TORSO",
+  "dist2": 0.0356
+ },
+ "C1_011": {
+  "group": "SHIN_L",
+  "dist": 0.0134,
+  "second": "FOOT_L",
+  "dist2": 0.0271
+ },
+ "C1_012": {
+  "group": "FWHEEL_R",
+  "dist": 0.0148,
+  "second": "SHOULDER_R",
+  "dist2": 0.0221
+ },
+ "C1_013": {
+  "group": "HOOD",
+  "dist": 0.036,
+  "second": "ROOF",
+  "dist2": 0.043
+ },
+ "C1_014": {
+  "group": "THIGH_L",
+  "dist": 0.0101,
+  "second": "TORSO",
+  "dist2": 0.0362
+ },
+ "C1_015": {
+  "group": "FWHEEL_L",
+  "dist": 0.0179,
+  "second": "SHOULDER_L",
+  "dist2": 0.0209
+ },
+ "C1_016": {
+  "group": "FOOT_R",
+  "dist": 0.003,
+  "second": "SHIN_R",
+  "dist2": 0.033
+ },
+ "C1_017": {
+  "group": "TORSO",
+  "dist": 0.0125,
+  "second": "THIGH_R",
+  "dist2": 0.0636
+ },
+ "C1_018": {
+  "group": "HOOD",
+  "dist": 0.0288,
+  "second": "HAND_R",
+  "dist2": 0.0568
+ },
+ "C1_019": {
+  "group": "THIGH_L",
+  "dist": 0.0116,
+  "second": "SHIN_L",
+  "dist2": 0.0967
+ },
+ "C1_020": {
+  "group": "TORSO",
+  "dist": 0.0211,
+  "second": "THIGH_L",
+  "dist2": 0.0392
+ },
+ "C1_021": {
+  "group": "THIGH_R",
+  "dist": 0.0169,
+  "second": "TORSO",
+  "dist2": 0.0315
+ },
+ "C1_022": {
+  "group": "UPPERARM_L",
+  "dist": 0.0246,
+  "second": "ROOF",
+  "dist2": 0.0252
+ },
+ "C1_023": {
+  "group": "HOOD",
+  "dist": 0.0178,
+  "second": "TORSO",
+  "dist2": 0.0766
+ },
+ "C1_024": {
+  "group": "FWHEEL_R",
+  "dist": 0.0,
+  "second": "FWHEEL_R",
+  "dist2": 0.0,
+  "forced": "wheel rule (FWHEEL_R measured, posed FWHEEL_R)"
+ },
+ "C1_025": {
+  "group": "RWHEEL_R",
+  "dist": 0.0,
+  "second": "RWHEEL_R",
+  "dist2": 0.0,
+  "forced": "wheel rule (RWHEEL_R measured, posed RWHEEL_R)"
+ },
+ "C1_026": {
+  "group": "ROOF",
+  "dist": 0.0243,
+  "second": "UPPERARM_L",
+  "dist2": 0.0652
+ },
+ "C1_027": {
+  "group": "UPPERARM_R",
+  "dist": 0.033,
+  "second": "ROOF",
+  "dist2": 0.0448
+ },
+ "C1_028": {
+  "group": "THIGH_L",
+  "dist": 0.0128,
+  "second": "SHIN_L",
+  "dist2": 0.0795
+ },
+ "C1_029": {
+  "group": "TORSO",
+  "dist": 0.0434,
+  "second": "HOOD",
+  "dist2": 0.0531
+ },
+ "C1_030": {
+  "group": "UPPERARM_L",
+  "dist": 0.018,
+  "second": "HOOD",
+  "dist2": 0.0206
+ },
+ "C1_031": {
+  "group": "ROOF",
+  "dist": 0.0382,
+  "second": "SHOULDER_R",
+  "dist2": 0.0608
+ },
+ "C1_032": {
+  "group": "ROOF",
+  "dist": 0.0274,
+  "second": "UPPERARM_L",
+  "dist2": 0.0734
+ },
+ "C1_033": {
+  "group": "THIGH_L",
+  "dist": 0.0111,
+  "second": "SHIN_L",
+  "dist2": 0.0194
+ },
+ "C1_034": {
+  "group": "THIGH_L",
+  "dist": 0.011,
+  "second": "TORSO",
+  "dist2": 0.0791
+ },
+ "C1_035": {
+  "group": "UPPERARM_R",
+  "dist": 0.0181,
+  "second": "HOOD",
+  "dist2": 0.02
+ },
+ "C1_036": {
+  "group": "SHIN_R",
+  "dist": 0.0103,
+  "second": "THIGH_R",
+  "dist2": 0.0317
+ },
+ "C1_037": {
+  "group": "THIGH_R",
+  "dist": 0.0143,
+  "second": "TORSO",
+  "dist2": 0.0452
+ },
+ "C1_038": {
+  "group": "FOOT_R",
+  "dist": 0.0091,
+  "second": "SHIN_R",
+  "dist2": 0.0591
+ },
+ "C1_039": {
+  "group": "SHIN_L",
+  "dist": 0.0181,
+  "second": "THIGH_L",
+  "dist2": 0.0341
+ },
+ "C1_040": {
+  "group": "SHIN_L",
+  "dist": 0.0075,
+  "second": "THIGH_L",
+  "dist2": 0.0501
+ },
+ "C1_041": {
+  "group": "TORSO",
+  "dist": 0.0045,
+  "second": "THIGH_L",
+  "dist2": 0.0376
+ },
+ "C1_042": {
+  "group": "ROOF",
+  "dist": 0.0115,
+  "second": "TORSO",
+  "dist2": 0.0203
+ },
+ "C1_043": {
+  "group": "HOOD",
+  "dist": 0.024,
+  "second": "ROOF",
+  "dist2": 0.0921
+ },
+ "C1_044": {
+  "group": "THIGH_L",
+  "dist": 0.019,
+  "second": "SHIN_L",
+  "dist2": 0.0764
+ },
+ "C1_045": {
+  "group": "THIGH_R",
+  "dist": 0.0045,
+  "second": "TORSO",
+  "dist2": 0.0063
+ },
+ "C1_046": {
+  "group": "SHIN_R",
+  "dist": 0.0116,
+  "second": "FOOT_R",
+  "dist2": 0.0493
+ },
+ "C1_047": {
+  "group": "SHIN_R",
+  "dist": 0.0074,
+  "second": "THIGH_R",
+  "dist2": 0.0288
+ },
+ "C1_048": {
+  "group": "UPPERARM_R",
+  "dist": 0.0104,
+  "second": "ROOF",
+  "dist2": 0.051
+ },
+ "C1_049": {
+  "group": "ROOF",
+  "dist": 0.0342,
+  "second": "UPPERARM_L",
+  "dist2": 0.0729
+ },
+ "C1_050": {
+  "group": "TORSO",
+  "dist": 0.0264,
+  "second": "THIGH_R",
+  "dist2": 0.033
+ },
+ "C1_051": {
+  "group": "TORSO",
+  "dist": 0.0087,
+  "second": "HOOD",
+  "dist2": 0.0549
+ },
+ "C1_052": {
+  "group": "HOOD",
+  "dist": 0.0195,
+  "second": "THIGH_R",
+  "dist2": 0.0471
+ },
+ "C1_053": {
+  "group": "HOOD",
+  "dist": 0.0228,
+  "second": "ROOF",
+  "dist2": 0.048
+ },
+ "C1_054": {
+  "group": "HOOD",
+  "dist": 0.026,
+  "second": "ROOF",
+  "dist2": 0.0405
+ },
+ "C1_055": {
+  "group": "SHIN_R",
+  "dist": 0.0072,
+  "second": "THIGH_R",
+  "dist2": 0.0433
+ },
+ "C1_056": {
+  "group": "THIGH_L",
+  "dist": 0.0112,
+  "second": "TORSO",
+  "dist2": 0.0635
+ },
+ "C1_057": {
+  "group": "THIGH_R",
+  "dist": 0.0102,
+  "second": "TORSO",
+  "dist2": 0.0304
+ },
+ "C1_058": {
+  "group": "HOOD",
+  "dist": 0.0143,
+  "second": "THIGH_R",
+  "dist2": 0.0171
+ },
+ "C1_059": {
+  "group": "SHIN_L",
+  "dist": 0.0073,
+  "second": "THIGH_L",
+  "dist2": 0.0346
+ },
+ "C1_060": {
+  "group": "TORSO",
+  "dist": 0.0037,
+  "second": "THIGH_R",
+  "dist2": 0.0056
+ },
+ "C1_061": {
+  "group": "TORSO",
+  "dist": 0.0038,
+  "second": "THIGH_L",
+  "dist2": 0.0636
+ },
+ "C1_062": {
+  "group": "UPPERARM_R",
+  "dist": 0.0115,
+  "second": "SHOULDER_R",
+  "dist2": 0.057
+ },
+ "C1_063": {
+  "group": "THIGH_R",
+  "dist": 0.0174,
+  "second": "TORSO",
+  "dist2": 0.0398
+ },
+ "C1_064": {
+  "group": "HAND_L",
+  "dist": 0.0055,
+  "second": "FOREARM_L",
+  "dist2": 0.0122
+ },
+ "C1_065": {
+  "group": "TORSO",
+  "dist": 0.0176,
+  "second": "HOOD",
+  "dist2": 0.0549
+ },
+ "C1_066": {
+  "group": "UPPERARM_L",
+  "dist": 0.0288,
+  "second": "ROOF",
+  "dist2": 0.0423
+ },
+ "C1_067": {
+  "group": "THIGH_R",
+  "dist": 0.0167,
+  "second": "HOOD",
+  "dist2": 0.0497
+ },
+ "C1_068": {
+  "group": "RWHEEL_R",
+  "dist": 0.0088,
+  "second": "SHIN_R",
+  "dist2": 0.038
+ },
+ "C1_069": {
+  "group": "HOOD",
+  "dist": 0.0229,
+  "second": "THIGH_R",
+  "dist2": 0.0278
+ },
+ "C1_070": {
+  "group": "FOREARM_L",
+  "dist": 0.0146,
+  "second": "HAND_L",
+  "dist2": 0.0225
+ },
+ "C1_071": {
+  "group": "UPPERARM_R",
+  "dist": 0.0196,
+  "second": "HOOD",
+  "dist2": 0.028
+ }
+}

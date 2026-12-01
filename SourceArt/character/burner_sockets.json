@@ -1,0 +1,84 @@
+{
+ "frame": 300,
+ "space": "UE bone space of the named part bone (Blender bone space with Y negated), cm; rotation = UE FRotator (pitch, yaw, roll) deg of the socket, socket +X along the exhaust",
+ "sockets": {
+  "Burner_L": {
+   "bone": "J_036",
+   "group": "FOOT_L",
+   "dist_to_part_cm": 3.08,
+   "location_cm": [
+    -23.066,
+    -22.275,
+    19.464
+   ],
+   "rotation_deg": {
+    "pitch": -0.0,
+    "yaw": -90.0,
+    "roll": 0.0
+   },
+   "exhaust_axis_ue_bone": [
+    0.0,
+    -1.0,
+    -0.0
+   ],
+   "nozzle_radius_m": 0.4279,
+   "body_frame_cm_blender": [
+    48.18,
+    392.54,
+    -47.2
+   ]
+  },
+  "Burner_R": {
+   "bone": "J_017",
+   "group": "FOOT_R",
+   "dist_to_part_cm": 1.98,
+   "location_cm": [
+    23.763,
+    -30.689,
+    13.784
+   ],
+   "rotation_deg": {
+    "pitch": 0.0,
+    "yaw": -90.0,
+    "roll": 0.0
+   },
+   "exhaust_axis_ue_bone": [
+    -0.0,
+    -1.0,
+    0.0
+   ],
+   "nozzle_radius_m": 0.4179,
+   "body_frame_cm_blender": [
+    -48.24,
+    392.77,
+    -29.35
+   ]
+  },
+  "Burner_C": {
+   "bone": "J_001",
+   "group": "FOOT_L",
+   "dist_to_part_cm": 28.44,
+   "location_cm": [
+    -34.977,
+    -32.447,
+    20.485
+   ],
+   "rotation_deg": {
+    "pitch": -0.0,
+    "yaw": -90.0,
+    "roll": 0.0
+   },
+   "exhaust_axis_ue_bone": [
+    0.0,
+    -1.0,
+    -0.0
+   ],
+   "nozzle_radius_m": 0.2843,
+   "body_frame_cm_blender": [
+    0.64,
+    396.77,
+    -35.19
+   ]
+  }
+ }
+}

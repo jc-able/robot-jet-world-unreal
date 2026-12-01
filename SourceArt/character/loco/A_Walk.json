@@ -1,0 +1,447 @@
+{
+ "clip": "A_Walk",
+ "fps": 120,
+ "duration": 2.35,
+ "frames_film": null,
+ "keys": 283,
+ "carrier_speed": 3.5,
+ "loop": true,
+ "push_foot": null,
+ "takeoff_time": null,
+ "switch_t": null,
+ "phases": [
+  {
+   "t0": 0.0,
+   "t1": 2.35,
+   "kind": "ground"
+  }
+ ],
+ "boundaries": [],
+ "end_body": null,
+ "stages": {
+  "43": [
+   [
+    0.0,
+    2.35
+   ]
+  ],
+  "41": [],
+  "42": [],
+  "34": [],
+  "32": []
+ },
+ "events": [
+  {
+   "t": 0.0,
+   "name": "footstep",
+   "side": "L"
+  },
+  {
+   "t": 1.175,
+   "name": "footstep",
+   "side": "R"
+  }
+ ],
+ "morph": {
+  "NoseBend": [
+   [
+    0.0,
+    0.0
+   ],
+   [
+    2.35,
+    0.0
+   ]
+  ]
+ },
+ "centroid": [
+  [
+   0.0,
+   -4.16,
+   8.08,
+   390.59
+  ],
+  [
+   0.04167,
+   -2.86,
+   4.57,
+   393.32
+  ],
+  [
+   0.08333,
+   -1.52,
+   0.99,
+   395.03
+  ],
+  [
+   0.125,
+   -0.17,
+   -2.94,
+   396.55
+  ],
+  [
+   0.16667,
+   1.22,
+   -6.63,
+   399.13
+  ],
+  [
+   0.20833,
+   2.57,
+   -10.52,
+   401.11
+  ],
+  [
+   0.25,
+   3.81,
+   -14.59,
+   402.66
+  ],
+  [
+   0.29167,
+   4.84,
+   -18.24,
+   404.39
+  ],
+  [
+   0.33333,
+   5.75,
+   -20.96,
+   406.12
+  ],
+  [
+   0.375,
+   6.53,
+   -22.32,
+   407.66
+  ],
+  [
+   0.41667,
+   7.23,
+   -22.16,
+   408.78
+  ],
+  [
+   0.45833,
+   7.85,
+   -20.46,
+   409.38
+  ],
+  [
+   0.5,
+   8.43,
+   -17.4,
+   409.59
+  ],
+  [
+   0.54167,
+   8.92,
+   -13.27,
+   409.74
+  ],
+  [
+   0.58333,
+   9.2,
+   -8.53,
+   410.21
+  ],
+  [
+   0.625,
+   9.37,
+   -3.55,
+   411.41
+  ],
+  [
+   0.66667,
+   9.45,
+   1.23,
+   413.22
+  ],
+  [
+   0.70833,
+   9.49,
+   5.55,
+   415.14
+  ],
+  [
+   0.75,
+   9.46,
+   9.39,
+   416.43
+  ],
+  [
+   0.79167,
+   9.38,
+   12.73,
+   416.42
+  ],
+  [
+   0.83333,
+   9.21,
+   15.5,
+   414.57
+  ],
+  [
+   0.875,
+   8.94,
+   17.56,
+   410.7
+  ],
+  [
+   0.91667,
+   8.53,
+   18.78,
+   405.21
+  ],
+  [
+   0.95833,
+   8.03,
+   19.17,
+   398.99
+  ],
+  [
+   1.0,
+   7.43,
+   18.59,
+   393.07
+  ],
+  [
+   1.04167,
+   6.74,
+   17.07,
+   388.61
+  ],
+  [
+   1.08333,
+   5.93,
+   14.83,
+   386.62
+  ],
+  [
+   1.125,
+   5.0,
+   11.98,
+   387.51
+  ],
+  [
+   1.16667,
+   3.98,
+   8.51,
+   390.3
+  ],
+  [
+   1.20833,
+   2.8,
+   4.85,
+   393.3
+  ],
+  [
+   1.25,
+   1.6,
+   1.36,
+   395.17
+  ],
+  [
+   1.29167,
+   0.4,
+   -2.49,
+   396.55
+  ],
+  [
+   1.33333,
+   -0.8,
+   -6.15,
+   398.97
+  ],
+  [
+   1.375,
+   -1.98,
+   -9.83,
+   401.03
+  ],
+  [
+   1.41667,
+   -3.17,
+   -13.76,
+   402.5
+  ],
+  [
+   1.45833,
+   -4.22,
+   -17.35,
+   404.15
+  ],
+  [
+   1.5,
+   -5.19,
+   -20.13,
+   405.84
+  ],
+  [
+   1.54167,
+   -6.09,
+   -21.68,
+   407.41
+  ],
+  [
+   1.58333,
+   -6.84,
+   -21.8,
+   408.63
+  ],
+  [
+   1.625,
+   -7.49,
+   -20.42,
+   409.33
+  ],
+  [
+   1.66667,
+   -8.04,
+   -17.65,
+   409.61
+  ],
+  [
+   1.70833,
+   -8.48,
+   -13.76,
+   409.73
+  ],
+  [
+   1.75,
+   -8.83,
+   -9.11,
+   410.12
+  ],
+  [
+   1.79167,
+   -9.06,
+   -4.13,
+   411.18
+  ],
+  [
+   1.83333,
+   -9.22,
+   0.7,
+   412.91
+  ],
+  [
+   1.875,
+   -9.3,
+   5.13,
+   414.9
+  ],
+  [
+   1.91667,
+   -9.37,
+   9.04,
+   416.4
+  ],
+  [
+   1.95833,
+   -9.36,
+   12.48,
+   416.75
+  ],
+  [
+   2.0,
+   -9.27,
+   15.35,
+   415.34
+  ],
+  [
+   2.04167,
+   -9.07,
+   17.5,
+   411.88
+  ],
+  [
+   2.08333,
+   -8.79,
+   18.85,
+   406.68
+  ],
+  [
+   2.125,
+   -8.41,
+   19.36,
+   400.49
+  ],
+  [
+   2.16667,
+   -7.94,
+   18.93,
+   394.31
+  ],
+  [
+   2.20833,
+   -7.36,
+   17.58,
+   389.37
+  ],
+  [
+   2.25,
+   -6.6,
+   15.5,
+   386.68
+  ],
+  [
+   2.29167,
+   -5.68,
+   12.83,
+   386.85
+  ],
+  [
+   2.33333,
+   -4.6,
+   9.54,
+   389.28
+  ]
+ ],
+ "centroid_space": "cm relative to root, UE component space (Blender x, -y, z): +Y = forward (the leader mesh has yaw -90, so actor +X)",
+ "foot_flat": {
+  "L": [
+   [
+    0.14167,
+    0.86667
+   ]
+  ],
+  "R": [
+   [
+    1.31667,
+    2.04167
+   ]
+  ]
+ },
+ "foot_contact": {
+  "L": [
+   [
+    0.0,
+    1.40833
+   ],
+   [
+    2.35,
+    2.35
+   ]
+  ],
+  "R": [
+   [
+    0.0,
+    0.23333
+   ],
+   [
+    1.175,
+    2.35
+   ]
+  ]
+ },
+ "foot_contact_note": "foot_flat = sole flat on the ground (lock the foot); foot_contact = heel strike -> toe-off (includes the heel rocker and the heel rise, where the foot pivots about its heel / toe)",
+ "ground_cm": 0.0,
+ "fixes": [],
+ "derived_from": "Tripo rig 91578ad7 presets + film IK (char_locomotion)",
+ "notes": "Seamless walk loop: one stride cycle 2.35 s (0.851 steps/s), 3.5 m/s, stride 8.225 m, duty 0.6 (double support 0.235 s x2), heel strike -15.0 deg -> flat -> heel rise from 0.62 of stance to 30.0 deg toe-off about the toe; feet at x +-0.82 m. Pendulum root: body z 3.176-3.478 m from the stance legs' reach (<= 0.985), sway 0.1 m over the stance foot. Upper body = Tripo preset:walk on the walk phase (chest turn x1.25 / rock x0.8 / pitch x0.3 on TORSO, arm swing x1.6, preset period 1.1666 s native -> 2.35 s). Legs = film IK (planted-knee pole rule). Play rate = speed / 3.5. Frame 282 == frame 0 shifted by one stride. Loop: the last key equals the first (keys - 1 = one cycle), like A_Run. root is keyed identity (in place); move the actor at carrier_speed (play rate = v / carrier_speed on ground). Only stage 43 (the robot) is visible. Upper-body motion source: Tripo presets retargeted on rig task 91578ad7 (task 4198eeab: idle, walk, fall, jump).",
+ "loop_seam": {
+  "max_group_deg": 0.0,
+  "body_m": 0.0
+ }
+}

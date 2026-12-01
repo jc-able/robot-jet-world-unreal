@@ -1,0 +1,227 @@
+{
+ "clip": "A_PunchCross_R",
+ "version": "r8B",
+ "pod_mode": "hinge",
+ "keys_jet": 74,
+ "keys_car": 57,
+ "dur_jet": 0.6083333333333333,
+ "dur_car": 0.46667,
+ "k_eff": 0.76712,
+ "k_sqrt_sr": 0.76927,
+ "carrier_jet": 0.0,
+ "carrier_car": 0.0,
+ "loop": false,
+ "supine": false,
+ "ik_clamps": 0,
+ "ik_clamp_worst_ratio": null,
+ "ik_err_max_mm": 0.996,
+ "knee_pole": {
+  "n": 456,
+  "jet_pole": 456
+ },
+ "junction_blend": null,
+ "lift_max_cm": 0.0,
+ "lift_min_cm": 0.0,
+ "reach_drop_max_cm": 0.0,
+ "arm_dir_dev_deg": {
+  "UPPERARM_L": 12.622,
+  "FOREARM_L": 14.13,
+  "HAND_L": 13.654,
+  "UPPERARM_R": 0.0,
+  "FOREARM_R": 0.0,
+  "HAND_R": 0.0
+ },
+ "arm_dir_max_deg": 14.13,
+ "arm_dir_dev_deg_outside_hand_ground_fix": {
+  "UPPERARM_L": 12.622,
+  "FOREARM_L": 14.13,
+  "HAND_L": 13.654,
+  "UPPERARM_R": 0.0,
+  "FOREARM_R": 0.0,
+  "HAND_R": 0.0
+ },
+ "hand_ground_fix": {
+  "L": {
+   "keys": 0,
+   "max_dz_cm": 0.0
+  },
+  "R": {
+   "keys": 0,
+   "max_dz_cm": 0.0
+  }
+ },
+ "arm_dir_max_deg_outside_fix": 14.13,
+ "arm_dir_max_deg_outside_fix_and_pod_correction": 0.04,
+ "pods": {
+  "L": {
+   "hinge_max_deg": 48.0,
+   "hinge_keys_nonzero": 57,
+   "abduct_max_deg": 15.0,
+   "flex_max_abs_deg": 2.4,
+   "arm_correction_keys": 27,
+   "slide_max_cm": 25.0,
+   "slide_keys_nonzero": 57,
+   "solver_residual_max_cm": 4.26,
+   "solver_residual_worst": "SHOULDER_L in UPPERARM_L",
+   "hinge_only_residual_max_cm": 1.49,
+   "keys_unsolved_over_clear": 4,
+   "keys_no_solution": 0,
+   "repaired_key_sides": 28
+  },
+  "R": {
+   "hinge_max_deg": 47.7,
+   "hinge_keys_nonzero": 57,
+   "abduct_max_deg": 0.0,
+   "flex_max_abs_deg": 0.0,
+   "arm_correction_keys": 0,
+   "slide_max_cm": 25.0,
+   "slide_keys_nonzero": 57,
+   "solver_residual_max_cm": 0.73,
+   "solver_residual_worst": null,
+   "hinge_only_residual_max_cm": 1.48,
+   "keys_unsolved_over_clear": 0,
+   "keys_no_solution": 0,
+   "repaired_key_sides": 20
+  },
+  "seconds": 18.5,
+  "clip_options": {
+   "rot_grid_abd": [
+    0,
+    3,
+    6,
+    10,
+    15,
+    20,
+    25,
+    30,
+    40
+   ],
+   "rot_grid_flex": [
+    -30,
+    -20,
+    -15,
+    -10,
+    -5,
+    0,
+    5,
+    10,
+    15,
+    20,
+    30
+   ],
+   "c_max": 8
+  }
+ },
+ "foot_flat_car": {
+  "L": [
+   [
+    0.14167,
+    0.2
+   ]
+  ],
+  "R": []
+ },
+ "foot_slide_cm": {
+  "L": 0.007,
+  "R": 0.0
+ },
+ "foot_slide_cm_on_jet_flat_xk": {
+  "L": 0.008,
+  "R": 0.0
+ },
+ "foot_flat_car_5cm_only": {
+  "L": [
+   [
+    0.0,
+    0.46667
+   ]
+  ],
+  "R": [
+   [
+    0.0,
+    0.46667
+   ]
+  ]
+ },
+ "foot_slide_cm_5cm_only": {
+  "L": 35.963,
+  "R": 54.122
+ },
+ "jet_foot_slide_cm_5cm_rule": {
+  "L": 44.437,
+  "R": 89.251
+ },
+ "jet_foot_slide_cm_shipped_flat": {
+  "L": 0.007,
+  "R": 0.0
+ },
+ "lowest_sole_cm": -0.0,
+ "lowest_vertex_cm": -0.0,
+ "lowest_vertex_t": 0.2,
+ "ground_keys": 57,
+ "knee_continuity": {
+  "L": {
+   "kink_max_cm": 35.43,
+   "kink_max_key": 7,
+   "jet_kink_max_cm": 29.7,
+   "turn_rate_max_dps": 3950.0,
+   "jet_turn_rate_max_dps": 3958.0,
+   "turn_rate_max_key": 7
+  },
+  "R": {
+   "kink_max_cm": 5.55,
+   "kink_max_key": 54,
+   "jet_kink_max_cm": 3.78,
+   "turn_rate_max_dps": 1086.0,
+   "jet_turn_rate_max_dps": 1098.0,
+   "turn_rate_max_key": 54
+  }
+ },
+ "ground_contact": {
+  "jet_touch_keys": 55,
+  "car_float_max_cm": 0.99,
+  "car_float_max_t": 0.45,
+  "keys_car_airborne_while_jet_touches": 0,
+  "keys_airborne_pm1key": 0,
+  "jet_body_contact_keys": 0
+ },
+ "air_keys": 0,
+ "air_hold": null,
+ "pods_off": null,
+ "ramp_repair": {
+  "keys": 0,
+  "raised": 0
+ },
+ "punch": {
+  "hit_reach_m_car": 1.788,
+  "hit_t_car": 0.2,
+  "hit_reach_m_jet_sidecar": 2.96,
+  "hit_reach_m_jet_remeasured": 2.958,
+  "hit_t_jet": 0.2607,
+  "expected_car_reach_m": 1.75,
+  "ratio_vs_expected": 1.021,
+  "hit_t_expected": 0.1981
+ },
+ "hand_plants": [],
+ "ankle_step_cm_per_key_max": {
+  "L": 5.37,
+  "R": 2.81
+ },
+ "foot_roll": {
+  "ramp_keys": 14,
+  "sigma_keys": 0.0,
+  "windows": {
+   "L": [
+    [
+     3,
+     17,
+     24,
+     38
+    ]
+   ],
+   "R": []
+  },
+  "xy_retimed": true
+ },
+ "seconds": 19.0
+}

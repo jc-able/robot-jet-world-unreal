@@ -1,0 +1,75 @@
+{
+ "checks": {
+  "lamp_arm_over_road": {
+   "ok": 4576,
+   "bad": 0,
+   "bad_examples": [],
+   "film_sample": {
+    "base": [
+     18.6,
+     -909.98,
+     0.15
+    ],
+    "arm_tip": [
+     15.6,
+     -909.98,
+     9.15
+    ]
+   }
+  },
+  "tower_footprint": {
+   "ue_rect_m": [
+    -32.0,
+    32.0,
+    -1028.0,
+    -938.0
+   ],
+   "terrain_z": [
+    -0.049999237060546875,
+    -0.049999237060546875
+   ],
+   "tower_bounds_min": [
+    -33.0,
+    -1029.0,
+    0.0
+   ],
+   "tower_bounds_max": [
+    33.0,
+    -937.0,
+    285.0
+   ],
+   "ok": true
+  },
+  "street_instances_on_ground": {
+   "n": 15266,
+   "buried(terrain above base+0.01)": 0,
+   "floating(base more than 0.4 m above terrain)": 0,
+   "in_water": 0
+  },
+  "static_low_vertices_terrain_above": {
+   "meshes_checked": 314,
+   "bad": [],
+   "n_bad_meshes": 0
+  },
+  "protos": {
+   "exported": 40,
+   "instanced": 40,
+   "unused": [],
+   "unknown_in_json": []
+  }
+ },
+ "counts": {
+  "dress_parked_cars": 6028,
+  "film_traffic_f1": 566,
+  "film_parked_cars": 426,
+  "film_furniture": 132,
+  "film_roof_props": 17633,
+  "film_tower_roof_props": 16,
+  "dress_lamps": 4416,
+  "film_lamps": 160,
+  "film_signals": 160,
+  "dress_trees": 1692,
+  "film_trees": 1686,
+  "total": 32915
+ }
+}

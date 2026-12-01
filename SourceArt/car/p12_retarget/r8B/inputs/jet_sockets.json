@@ -1,0 +1,104 @@
+{
+ "space": "UE bone space of the named bone (Blender bone space with Y negated), cm; rotation = UE FRotator (pitch, yaw, roll) deg; socket +X = the firing direction",
+ "sockets": {
+  "Muzzle_R": {
+   "bone": "FOREARM_R",
+   "location_cm": [
+    -39.63,
+    84.89,
+    -222.61
+   ],
+   "rotation_deg": {
+    "pitch": -68.573,
+    "yaw": 80.538,
+    "roll": 0.0
+   },
+   "firing_axis_ue_bone": [
+    0.06,
+    0.36,
+    -0.93
+   ],
+   "notes": "fist end 210.3 cm along the forearm axis from the elbow pivot; the barrel axis 54.6 cm outside the forearm axis on the robot's right; muzzle 25 cm past the fist. SM_ArmBlaster's origin is its muzzle tip and its +X the firing direction: attach it to this socket with no offset."
+  },
+  "Gun_Nose": {
+   "bone": "body",
+   "location_cm": [
+    -0.16,
+    391.61,
+    -71.28
+   ],
+   "rotation_deg": {
+    "pitch": 0.0,
+    "yaw": 90.0,
+    "roll": 0.0
+   }
+  },
+  "Gun_L": {
+   "bone": "body",
+   "location_cm": [
+    38.54,
+    190.46,
+    -72.89
+   ],
+   "rotation_deg": {
+    "pitch": 0.0,
+    "yaw": 90.0,
+    "roll": 0.0
+   }
+  },
+  "Missile_L": {
+   "bone": "body",
+   "location_cm": [
+    212.44,
+    -145.45,
+    -93.58
+   ],
+   "rotation_deg": {
+    "pitch": 0.0,
+    "yaw": 90.0,
+    "roll": 0.0
+   },
+   "notes": "SM_Missile hangs here (its origin = its centre, +X = nose); launch along +X"
+  },
+  "Gun_R": {
+   "bone": "body",
+   "location_cm": [
+    -38.85,
+    190.46,
+    -77.74
+   ],
+   "rotation_deg": {
+    "pitch": 0.0,
+    "yaw": 90.0,
+    "roll": 0.0
+   }
+  },
+  "Missile_R": {
+   "bone": "body",
+   "location_cm": [
+    -212.44,
+    -145.44,
+    -93.58
+   ],
+   "rotation_deg": {
+    "pitch": 0.0,
+    "yaw": 90.0,
+    "roll": 0.0
+   },
+   "notes": "SM_Missile hangs here (its origin = its centre, +X = nose); launch along +X"
+  }
+ },
+ "jet_extent_body_cm": {
+  "min": [
+   -386.3,
+   -421.6,
+   -119.7
+  ],
+  "max": [
+   384.3,
+   403.9,
+   133.9
+  ]
+ },
+ "jet_notes": "Jet sockets are on bone `body`, measured in the jet pose (A_JetPose = film frame 300), where the body frame is the jet's: nose = UE +Y of the body bone. Valid in jet form only (the guns fire in jet form). Jet length 826 cm, span 773 cm."
+}

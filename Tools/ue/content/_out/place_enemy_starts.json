@@ -1,0 +1,213 @@
+{
+ "script": "place_enemy_starts",
+ "started": "2026-11-27 11:31:14",
+ "log": [
+  "    0.8 loaded actor descs 602",
+  "    0.8 removed previous enemy starts 4",
+  "    2.4 saved True"
+ ],
+ "errors": [],
+ "checks": {
+  "placed": [
+   [
+    "EnemyRoof",
+    "PlayerStart_EnemyRoof_1",
+    [
+     -6000.0,
+     104500.0,
+     6627.0
+    ],
+    -88.3
+   ],
+   [
+    "EnemyRoof",
+    "PlayerStart_EnemyRoof_2",
+    [
+     -1500.0,
+     -286500.0,
+     6172.9
+    ],
+    89.5
+   ],
+   [
+    "EnemyStreet",
+    "PlayerStart_EnemyStreet_1",
+    [
+     1000.0,
+     91000.0,
+     405.0
+    ],
+    -90.3
+   ],
+   [
+    "EnemyStreet",
+    "PlayerStart_EnemyStreet_2",
+    [
+     0.0,
+     -280000.0,
+     405.0
+    ],
+    90.0
+   ],
+   [
+    "EnemyAir",
+    "PlayerStart_EnemyAir_1",
+    [
+     25000.0,
+     130000.0,
+     50305.0
+    ],
+    -96.2
+   ],
+   [
+    "EnemyAir",
+    "PlayerStart_EnemyAir_2",
+    [
+     -25000.0,
+     -300000.0,
+     48808.0
+    ],
+    82.9
+   ]
+  ],
+  "counts": {
+   "EnemyAir": 2,
+   "EnemyRoof": 2,
+   "EnemyStreet": 2
+  },
+  "player_starts": {
+   "PlayerStart_Mountain": {
+    "tag": "Mountain",
+    "loc_m": [
+     -4496.0,
+     -1638.3,
+     763.8
+    ],
+    "dist_spawn_km": 4.54,
+    "spatially_loaded": false
+   },
+   "PlayerStart_Forest": {
+    "tag": "Forest",
+    "loc_m": [
+     5233.8,
+     -3952.8,
+     171.0
+    ],
+    "dist_spawn_km": 6.01,
+    "spatially_loaded": false
+   },
+   "PlayerStart_Canyon": {
+    "tag": "Canyon",
+    "loc_m": [
+     -3000.0,
+     -901.0,
+     97.2
+    ],
+    "dist_spawn_km": 3.0,
+    "spatially_loaded": false
+   },
+   "PlayerStart_Coast": {
+    "tag": "Coast",
+    "loc_m": [
+     3600.0,
+     4684.5,
+     4.9
+    ],
+    "dist_spawn_km": 6.73,
+    "spatially_loaded": false
+   },
+   "PlayerStart_Roof": {
+    "tag": "Roof",
+    "loc_m": [
+     0.0,
+     -1000.0,
+     244.1
+    ],
+    "dist_spawn_km": 0.0,
+    "spatially_loaded": false
+   },
+   "PlayerStart_Vista": {
+    "tag": "Vista",
+    "loc_m": [
+     2600.0,
+     2400.0,
+     900.0
+    ],
+    "dist_spawn_km": 4.28,
+    "spatially_loaded": false
+   },
+   "PlayerStart_Street": {
+    "tag": "Street",
+    "loc_m": [
+     7.8,
+     -913.0,
+     4.0
+    ],
+    "dist_spawn_km": 0.09,
+    "spatially_loaded": false
+   },
+   "PlayerStart_EnemyRoof_1": {
+    "tag": "EnemyRoof",
+    "loc_m": [
+     -60.0,
+     1045.0,
+     66.3
+    ],
+    "dist_spawn_km": 2.05,
+    "spatially_loaded": false
+   },
+   "PlayerStart_EnemyRoof_2": {
+    "tag": "EnemyRoof",
+    "loc_m": [
+     -15.0,
+     -2865.0,
+     61.7
+    ],
+    "dist_spawn_km": 1.87,
+    "spatially_loaded": false
+   },
+   "PlayerStart_EnemyStreet_1": {
+    "tag": "EnemyStreet",
+    "loc_m": [
+     10.0,
+     910.0,
+     4.0
+    ],
+    "dist_spawn_km": 1.91,
+    "spatially_loaded": false
+   },
+   "PlayerStart_EnemyStreet_2": {
+    "tag": "EnemyStreet",
+    "loc_m": [
+     0.0,
+     -2800.0,
+     4.0
+    ],
+    "dist_spawn_km": 1.8,
+    "spatially_loaded": false
+   },
+   "PlayerStart_EnemyAir_1": {
+    "tag": "EnemyAir",
+    "loc_m": [
+     250.0,
+     1300.0,
+     503.1
+    ],
+    "dist_spawn_km": 2.31,
+    "spatially_loaded": false
+   },
+   "PlayerStart_EnemyAir_2": {
+    "tag": "EnemyAir",
+    "loc_m": [
+     -250.0,
+     -3000.0,
+     488.1
+    ],
+    "dist_spawn_km": 2.02,
+    "spatially_loaded": false
+   }
+  }
+ },
+ "seconds": 2.4,
+ "ok": true
+}

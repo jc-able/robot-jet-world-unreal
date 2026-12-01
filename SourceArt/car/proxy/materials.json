@@ -1,0 +1,129 @@
+{
+ "normal_convention": "OpenGL (+Y green) as authored; UE expects DirectX: flip green (verify on one stage under raking light)",
+ "mask": "R roughness, G metallic, B coat weight (linear, 8-bit PNG); object-space roughness noise of ultra_shading NOT baked",
+ "constants": {
+  "specular": 0.5,
+  "metal_roughness": 0.5,
+  "canopy_roughness": 0.08,
+  "canopy_coat": 1.0,
+  "canopy_coat_roughness": 0.03,
+  "paint_coat_roughness": 0.14,
+  "noise_film": "roughness += noise(scale 3) * +-0.07 + noise(scale 60) * +-0.05 (object space)"
+ },
+ "slots": {
+  "MS_ProxyCar_0": {
+   "mesh": "SK_ProxyCar32",
+   "jet_skin": false,
+   "paint_roughness": 0.4,
+   "paint_coat": 0.22,
+   "normal_strength": 0.45,
+   "basecolor": {
+    "file": "MS_ProxyCar_0_basecolor.png",
+    "size": [
+     8,
+     8
+    ],
+    "colorspace": "sRGB"
+   },
+   "normal": {
+    "file": "MS_ProxyCar_0_normal.png",
+    "size": [
+     8,
+     8
+    ],
+    "colorspace": "Non-Color"
+   },
+   "mask": {
+    "file": "MS_ProxyCar_0_mask.png",
+    "size": [
+     8,
+     8
+    ],
+    "colorspace": "Non-Color",
+    "mean_rgb": [
+     0.4,
+     0.0,
+     0.22
+    ],
+    "metal_texels_pct": 0.0,
+    "accent_texels_pct": 0.0
+   }
+  },
+  "MS_ProxyCar_1": {
+   "mesh": "SK_ProxyCar32",
+   "jet_skin": false,
+   "paint_roughness": 0.4,
+   "paint_coat": 0.22,
+   "normal_strength": 0.45,
+   "basecolor": {
+    "file": "MS_ProxyCar_1_basecolor.png",
+    "size": [
+     8,
+     8
+    ],
+    "colorspace": "sRGB"
+   },
+   "normal": {
+    "file": "MS_ProxyCar_1_normal.png",
+    "size": [
+     8,
+     8
+    ],
+    "colorspace": "Non-Color"
+   },
+   "mask": {
+    "file": "MS_ProxyCar_1_mask.png",
+    "size": [
+     8,
+     8
+    ],
+    "colorspace": "Non-Color",
+    "mean_rgb": [
+     0.4,
+     0.0,
+     0.22
+    ],
+    "metal_texels_pct": 0.0,
+    "accent_texels_pct": 0.0
+   }
+  },
+  "MS_ProxyCar_2": {
+   "mesh": "SK_ProxyCar32",
+   "jet_skin": false,
+   "paint_roughness": 0.4,
+   "paint_coat": 0.22,
+   "normal_strength": 0.45,
+   "basecolor": {
+    "file": "MS_ProxyCar_2_basecolor.png",
+    "size": [
+     8,
+     8
+    ],
+    "colorspace": "sRGB"
+   },
+   "normal": {
+    "file": "MS_ProxyCar_2_normal.png",
+    "size": [
+     8,
+     8
+    ],
+    "colorspace": "Non-Color"
+   },
+   "mask": {
+    "file": "MS_ProxyCar_2_mask.png",
+    "size": [
+     8,
+     8
+    ],
+    "colorspace": "Non-Color",
+    "mean_rgb": [
+     0.4,
+     0.0,
+     0.22
+    ],
+    "metal_texels_pct": 0.0,
+    "accent_texels_pct": 0.0
+   }
+  }
+ }
+}

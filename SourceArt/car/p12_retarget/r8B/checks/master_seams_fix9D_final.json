@@ -1,0 +1,29 @@
+{
+ "master": "~/RobotJetWorld/SourceArt/car/master/fix9D_final",
+ "master_seams": {
+  "A_Run key 80 -> A_FoldDrive_L key 0": {
+   "car_cm": 0.0,
+   "nearest_run_key": 80,
+   "nearest_cm": 0.0,
+   "master": "~/RobotJetWorld/SourceArt/car/master/fix9D_final/clips",
+   "note": "the r8B master starts its fold on P2's A_Run key verbatim"
+  },
+  "A_Run key 34 -> A_FoldDrive_R key 0": {
+   "car_cm": 0.0,
+   "nearest_run_key": 34,
+   "nearest_cm": 0.0,
+   "master": "~/RobotJetWorld/SourceArt/car/master/fix9D_final/clips",
+   "note": "the r8B master starts its fold on P2's A_Run key verbatim"
+  },
+  "A_UnfoldRun_R last key -> A_Run": {
+   "car_cm": 0.0,
+   "nearest_run_key": 28,
+   "master": "~/RobotJetWorld/SourceArt/car/master/fix9D_final/clips"
+  },
+  "A_UnfoldRun_L last key -> A_Run": {
+   "car_cm": 0.0,
+   "nearest_run_key": 74,
+   "master": "~/RobotJetWorld/SourceArt/car/master/fix9D_final/clips"
+  }
+ }
+}

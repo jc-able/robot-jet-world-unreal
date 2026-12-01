@@ -1,0 +1,92 @@
+{
+ "events": {
+  "blaster_fire": [
+   {
+    "wav": "blaster_fire_01_plasma_shot_v1.wav",
+    "delay": 0.0,
+    "gain_db": -8.4,
+    "pitch": 1.0,
+    "variants": [
+     "blaster_fire_01_plasma_shot_v1.wav",
+     "blaster_fire_01_plasma_shot_v2.wav",
+     "blaster_fire_01_plasma_shot_v3.wav"
+    ],
+    "tag": "plasma shot (generated, 3 rotating)"
+   },
+   {
+    "wav": "blaster_fire_02_plasma_zap_falling_chirp_cra_v1.wav",
+    "delay": 0.0,
+    "gain_db": -9.6,
+    "pitch": 1.0,
+    "variants": [
+     "blaster_fire_02_plasma_zap_falling_chirp_cra_v1.wav",
+     "blaster_fire_02_plasma_zap_falling_chirp_cra_v2.wav",
+     "blaster_fire_02_plasma_zap_falling_chirp_cra_v3.wav"
+    ],
+    "tag": "plasma zap, falling chirp + crackle (synthesised, 3 rotating; carries the shot on a phone)"
+   },
+   {
+    "wav": "blaster_fire_03_arm_cannon_mechanism_tick.wav",
+    "delay": 0.0,
+    "gain_db": -17.9,
+    "pitch": 1.0,
+    "tag": "arm cannon mechanism tick (original lock_5 first hit, high-passed)"
+   }
+  ],
+  "blaster_impact": [
+   {
+    "wav": "blaster_impact_01_plasma_bolt_impact_v1.wav",
+    "delay": 0.0,
+    "gain_db": -9.1,
+    "pitch": 1.0,
+    "variants": [
+     "blaster_impact_01_plasma_bolt_impact_v1.wav",
+     "blaster_impact_01_plasma_bolt_impact_v2.wav",
+     "blaster_impact_01_plasma_bolt_impact_v3.wav"
+    ],
+    "tag": "plasma bolt impact (generated, 3 rotating)"
+   },
+   {
+    "wav": "blaster_impact_02_debris_crumble.wav",
+    "delay": 0.01,
+    "gain_db": -12.5,
+    "pitch": 1.0,
+    "tag": "debris crumble (original impact_3 tail)"
+   }
+  ],
+  "jet_guns_tail": [
+   {
+    "wav": "jet_guns_tail_01_last_rounds_barrels_spinning.wav",
+    "delay": 0.0,
+    "gain_db": -11.5,
+    "pitch": 1.0,
+    "tag": "last rounds + barrels spinning down + echo (generated)"
+   }
+  ],
+  "gun_impact": [
+   {
+    "wav": "gun_impact_01_cannon_round_impacts_v1.wav",
+    "delay": 0.0,
+    "gain_db": -5.3,
+    "pitch": 1.0,
+    "variants": [
+     "gun_impact_01_cannon_round_impacts_v1.wav",
+     "gun_impact_01_cannon_round_impacts_v2.wav",
+     "gun_impact_01_cannon_round_impacts_v3.wav",
+     "gun_impact_01_cannon_round_impacts_v4.wav"
+    ],
+    "tag": "cannon round impacts (generated, 4 rotating)"
+   }
+  ]
+ },
+ "loops": {
+  "jet_guns": {
+   "wav": "loop_jet_guns.wav",
+   "gain_db": -10.5,
+   "drive": "P44 jet guns firing (pad X / LMB held): start with a 0.04 s fade-in after the 0.12 s spin-up, stop with a 0.03 s fade-out + the jet_guns_tail cue; 3D on the shooter, pitch x doppler",
+   "lufs_file": -9.0,
+   "lufs_at_gain": -19.5
+  }
+ },
+ "about": "P44 gun sounds before P48 (cues.json built 2026-11-27 11:00), kept for the P48 A/B demo (Tools/audio/build_demo_p48.py). The WAVs here are git-ignored copies of that build's files; rebuild them from commit e011705 if missing."
+}

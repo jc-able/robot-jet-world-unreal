@@ -1,0 +1,351 @@
+{
+ "script": "look_car",
+ "started": "2026-11-30 18:02:52",
+ "log": [
+  "    0.0 step mid34",
+  "    0.5 step verify"
+ ],
+ "errors": [],
+ "checks": {
+  "mid34_applied": {
+   "textures": {
+    "basecolor": "/Game/RobotJet/Car/Materials/Textures/T_CarLook34_mid_basecolor.T_CarLook34_mid_basecolor",
+    "mask": "/Game/RobotJet/Car/Materials/Textures/T_CarLook34_mid_mask.T_CarLook34_mid_mask"
+   },
+   "mis_parents": {
+    "MI_Car34": "/Game/RobotJet/Car/Materials/M_CarRobotMaster.M_CarRobotMaster",
+    "MI_Graphite34": "/Game/RobotJet/Car/Materials/M_CarRobotMaster.M_CarRobotMaster"
+   }
+  },
+  "jet_master_signature_after": {
+   "n_expr": 15,
+   "scalars": [
+    "CoatRoughness",
+    "NormalStrength",
+    "RoughnessScale",
+    "Specular",
+    "TintAmount"
+   ],
+   "vectors": [
+    "AccentTint",
+    "EyeGlow",
+    "PaintTint"
+   ],
+   "textures": [
+    "BaseColorTex",
+    "MaskTex",
+    "NormalTex"
+   ],
+   "custom_sha": "1e97388746018aa7",
+   "blend": "<BlendMode.BLEND_OPAQUE: 0>",
+   "shading": "<MaterialShadingModel.MSM_CLEAR_COAT: 4>"
+  },
+  "car_master": {
+   "blend": "<BlendMode.BLEND_MASKED: 1>",
+   "clip": 0.5,
+   "scalars": [
+    "CoatRoughness",
+    "LampOn",
+    "NormalStrength",
+    "RoughnessScale",
+    "Specular",
+    "StageFade",
+    "TintAmount"
+   ],
+   "vectors": [
+    "AccentTint",
+    "EyeGlow",
+    "LampColor",
+    "PaintTint"
+   ],
+   "textures": [
+    "BaseColorTex",
+    "LampMaskTex",
+    "MaskTex",
+    "NormalTex"
+   ]
+  },
+  "mis": {
+   "MI_Car43": {
+    "parent": "/Game/RobotJet/Car/Materials/M_CarRobotMaster.M_CarRobotMaster",
+    "scalars": {
+     "NormalStrength": 0.45,
+     "Specular": 0.5,
+     "CoatRoughness": 0.14,
+     "RoughnessScale": 1.0,
+     "StageFade": 1.0,
+     "LampOn": 1.0
+    },
+    "vectors": {
+     "LampColor": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    "textures": {
+     "BaseColorTex": "T_MS_Car43_basecolor",
+     "MaskTex": "T_MS_Car43_mask",
+     "NormalTex": "T_MS_Car43_normal",
+     "LampMaskTex": "T_CarLook_Black_mask"
+    }
+   },
+   "MI_Car34": {
+    "parent": "/Game/RobotJet/Car/Materials/M_CarRobotMaster.M_CarRobotMaster",
+    "scalars": {
+     "NormalStrength": 0.45,
+     "Specular": 0.5,
+     "CoatRoughness": 0.14,
+     "RoughnessScale": 1.0,
+     "StageFade": 1.0,
+     "LampOn": 1.0
+    },
+    "vectors": {
+     "LampColor": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    "textures": {
+     "BaseColorTex": "T_CarLook34_mid_basecolor",
+     "MaskTex": "T_CarLook34_mid_mask",
+     "NormalTex": "T_MS_Car34_normal",
+     "LampMaskTex": "T_CarLook_Black_mask"
+    }
+   },
+   "MI_Car32": {
+    "parent": "/Game/RobotJet/Car/Materials/M_CarRobotMaster.M_CarRobotMaster",
+    "scalars": {
+     "NormalStrength": 0.45,
+     "Specular": 0.5,
+     "CoatRoughness": 0.14,
+     "RoughnessScale": 1.0,
+     "StageFade": 1.0,
+     "LampOn": 1.0
+    },
+    "vectors": {
+     "LampColor": [
+      4.0,
+      0.12,
+      0.06
+     ]
+    },
+    "textures": {
+     "BaseColorTex": "T_MS_Car32_basecolor",
+     "MaskTex": "T_MS_Car32_mask",
+     "NormalTex": "T_MS_Car32_normal",
+     "LampMaskTex": "T_CarLook32_lamp"
+    }
+   },
+   "MI_Graphite34": {
+    "parent": "/Game/RobotJet/Car/Materials/M_CarRobotMaster.M_CarRobotMaster",
+    "scalars": {
+     "NormalStrength": 0.45,
+     "Specular": 0.5,
+     "CoatRoughness": 0.14,
+     "RoughnessScale": 1.0,
+     "StageFade": 1.0,
+     "LampOn": 1.0
+    },
+    "vectors": {
+     "LampColor": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    "textures": {
+     "BaseColorTex": "T_CarLook34_mid_basecolor",
+     "MaskTex": "T_CarLook34_mid_mask",
+     "NormalTex": "T_MS_Car34_normal",
+     "LampMaskTex": "T_CarLook_Black_mask"
+    }
+   },
+   "MI_CarLamp": {
+    "parent": "/Game/RobotJet/Car/Materials/M_CarRobotMaster.M_CarRobotMaster",
+    "scalars": {
+     "NormalStrength": 0.45,
+     "Specular": 0.5,
+     "CoatRoughness": 0.14,
+     "RoughnessScale": 1.0,
+     "StageFade": 1.0,
+     "LampOn": 1.0
+    },
+    "vectors": {
+     "EyeGlow": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "LampColor": [
+      6.0,
+      6.0,
+      5.6
+     ]
+    },
+    "textures": {
+     "BaseColorTex": "T_CarLamp_basecolor",
+     "MaskTex": "T_CarLamp_mask",
+     "NormalTex": "T_MS_Car43_normal",
+     "LampMaskTex": "T_CarLook_White_mask"
+    }
+   },
+   "MI_CarGlass": {
+    "parent": "/Game/RobotJet/Car/Materials/M_CarRobotMaster.M_CarRobotMaster",
+    "scalars": {
+     "NormalStrength": 0.0,
+     "CoatRoughness": 0.05,
+     "Specular": 0.1,
+     "RoughnessScale": 1.0,
+     "StageFade": 1.0,
+     "LampOn": 1.0
+    },
+    "vectors": {
+     "LampColor": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "EyeGlow": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    "textures": {
+     "BaseColorTex": "T_CarLook_Glass_basecolor",
+     "MaskTex": "T_CarLook_Glass_mask",
+     "NormalTex": "T_MS_Car32_normal",
+     "LampMaskTex": "T_CarLook_Black_mask"
+    }
+   },
+   "MI_CarTyre": {
+    "parent": "/Game/RobotJet/Car/Materials/M_CarRobotMaster.M_CarRobotMaster",
+    "scalars": {
+     "NormalStrength": 0.0,
+     "CoatRoughness": 0.14,
+     "Specular": 0.5,
+     "RoughnessScale": 1.0,
+     "StageFade": 1.0,
+     "LampOn": 1.0
+    },
+    "vectors": {
+     "LampColor": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "EyeGlow": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    "textures": {
+     "BaseColorTex": "T_CarLook_Tyre_basecolor",
+     "MaskTex": "T_CarLook_Tyre_mask",
+     "NormalTex": "T_MS_Car32_normal",
+     "LampMaskTex": "T_CarLook_Black_mask"
+    }
+   }
+  },
+  "stagefade_on_every_slot": {
+   "all": true,
+   "slots": {
+    "SK_CarRobot43/MS_Car43": true,
+    "SK_CarRobot43/MS_CarLamp": true,
+    "SK_CarStage34/MS_Car34": true,
+    "SK_CarStage34/M_Graphite_Mech_34": true,
+    "SK_Car32/MS_Car32": true,
+    "SK_Car32/MS_CarLamp": true,
+    "SK_Car32/MS_CarGlass": true,
+    "SK_Car32/MS_CarTyre": true
+   }
+  },
+  "jet_mi_parents": {
+   "MI_Jet32": "M_RobotMaster",
+   "MI_Robot_0": "M_RobotMaster",
+   "MI_Robot_1": "M_RobotMaster",
+   "MI_Robot_2": "M_RobotMaster",
+   "MI_Robot_3": "M_RobotMaster",
+   "MI_Robot_4": "M_RobotMaster",
+   "MI_Robot_5": "M_RobotMaster",
+   "MI_Robot_6": "M_RobotMaster",
+   "MI_Robot_7": "M_RobotMaster",
+   "MI_S34": "M_RobotMaster",
+   "MI_S41": "M_RobotMaster",
+   "MI_S42": "M_RobotMaster"
+  },
+  "mesh_slots": {
+   "SK_CarRobot43": [
+    [
+     "MS_Car43",
+     "MI_Car43"
+    ],
+    [
+     "MS_CarLamp",
+     "MI_CarLamp"
+    ]
+   ],
+   "SK_CarStage34": [
+    [
+     "MS_Car34",
+     "MI_Car34"
+    ],
+    [
+     "M_Graphite_Mech_34",
+     "MI_Graphite34"
+    ]
+   ],
+   "SK_Car32": [
+    [
+     "MS_Car32",
+     "MI_Car32"
+    ],
+    [
+     "MS_CarLamp",
+     "MI_CarLamp"
+    ],
+    [
+     "MS_CarGlass",
+     "MI_CarGlass"
+    ],
+    [
+     "MS_CarTyre",
+     "MI_CarTyre"
+    ]
+   ]
+  },
+  "mid34": {
+   "patch": true,
+   "texels": {
+    "covered": 8739228,
+    "to_paint": 1982308,
+    "to_dark": 5942850,
+    "skin_paint": 3047664,
+    "skin_dark": 4121836,
+    "pale_before": 888548,
+    "graphite_slot": 3057148,
+    "gutter_filled": 2137229,
+    "pale_after": 18049
+   },
+   "mis": {
+    "MI_Car34": {
+     "BaseColorTex": "T_CarLook34_mid_basecolor",
+     "MaskTex": "T_CarLook34_mid_mask",
+     "NormalTex": "T_MS_Car34_normal",
+     "LampMaskTex": "T_CarLook_Black_mask"
+    },
+    "MI_Graphite34": {
+     "BaseColorTex": "T_CarLook34_mid_basecolor",
+     "MaskTex": "T_CarLook34_mid_mask",
+     "NormalTex": "T_MS_Car34_normal",
+     "LampMaskTex": "T_CarLook_Black_mask"
+    }
+   }
+  }
+ },
+ "seconds": 0.5,
+ "ok": true
+}

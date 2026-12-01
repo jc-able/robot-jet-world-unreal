@@ -1,0 +1,133 @@
+memgate: granted 6 GB (budget was 89.6 GB, available 115.2, reserve 25.6)
+FBX version: 7400
+[    0.4s] character imported
+00:02.255  render           | Saved: '~/RobotJetWorld/SourceArt/character/verify/_render/A_Run_0_ref.png'
+00:02.286  render           | Saved: '~/RobotJetWorld/SourceArt/character/verify/_render/A_Run_0_fbx.png'
+00:02.333  render           | Saved: '~/RobotJetWorld/SourceArt/character/verify/_render/A_Run_24_ref.png'
+00:02.357  render           | Saved: '~/RobotJetWorld/SourceArt/character/verify/_render/A_Run_24_fbx.png'
+00:02.404  render           | Saved: '~/RobotJetWorld/SourceArt/character/verify/_render/A_Run_48_ref.png'
+00:02.429  render           | Saved: '~/RobotJetWorld/SourceArt/character/verify/_render/A_Run_48_fbx.png'
+00:02.475  render           | Saved: '~/RobotJetWorld/SourceArt/character/verify/_render/A_Run_72_ref.png'
+00:02.499  render           | Saved: '~/RobotJetWorld/SourceArt/character/verify/_render/A_Run_72_fbx.png'
+00:02.545  render           | Saved: '~/RobotJetWorld/SourceArt/character/verify/_render/A_Run_96_ref.png'
+00:02.568  render           | Saved: '~/RobotJetWorld/SourceArt/character/verify/_render/A_Run_96_fbx.png'
+00:02.613  render           | Saved: '~/RobotJetWorld/SourceArt/character/verify/_render/A_Run_120_ref.png'
+00:02.636  render           | Saved: '~/RobotJetWorld/SourceArt/character/verify/_render/A_Run_120_fbx.png'
+FBX version: 7400
+[    2.4s] A_Run: max err 0.001 cm, frames_ok True, vis True
+00:04.194  render           | Saved: '~/RobotJetWorld/SourceArt/character/verify/_render/A_FoldLevel_L_0_ref.png'
+00:04.216  render           | Saved: '~/RobotJetWorld/SourceArt/character/verify/_render/A_FoldLevel_L_0_fbx.png'
+00:04.262  render           | Saved: '~/RobotJetWorld/SourceArt/character/verify/_render/A_FoldLevel_L_23_ref.png'
+00:04.286  render           | Saved: '~/RobotJetWorld/SourceArt/character/verify/_render/A_FoldLevel_L_23_fbx.png'
+00:04.332  render           | Saved: '~/RobotJetWorld/SourceArt/character/verify/_render/A_FoldLevel_L_46_ref.png'
+00:04.357  render           | Saved: '~/RobotJetWorld/SourceArt/character/verify/_render/A_FoldLevel_L_46_fbx.png'
+00:04.414  render           | Saved: '~/RobotJetWorld/SourceArt/character/verify/_render/A_FoldLevel_L_69_ref.png'
+00:04.439  render           | Saved: '~/RobotJetWorld/SourceArt/character/verify/_render/A_FoldLevel_L_69_fbx.png'
+00:04.493  render           | Saved: '~/RobotJetWorld/SourceArt/character/verify/_render/A_FoldLevel_L_92_ref.png'
+00:04.518  render           | Saved: '~/RobotJetWorld/SourceArt/character/verify/_render/A_FoldLevel_L_92_fbx.png'
+00:04.560  render           | Saved: '~/RobotJetWorld/SourceArt/character/verify/_render/A_FoldLevel_L_115_ref.png'
+00:04.581  render           | Saved: '~/RobotJetWorld/SourceArt/character/verify/_render/A_FoldLevel_L_115_fbx.png'
+FBX version: 7400
+[    4.3s] A_FoldLevel_L: max err 0.008 cm, frames_ok True, vis True
+00:05.889  render           | Saved: '~/RobotJetWorld/SourceArt/character/verify/_render/A_JetPose_0_ref.png'
+00:05.910  render           | Saved: '~/RobotJetWorld/SourceArt/character/verify/_render/A_JetPose_0_fbx.png'
+00:05.951  render           | Saved: '~/RobotJetWorld/SourceArt/character/verify/_render/A_JetPose_12_ref.png'
+00:05.972  render           | Saved: '~/RobotJetWorld/SourceArt/character/verify/_render/A_JetPose_12_fbx.png'
+00:06.014  render           | Saved: '~/RobotJetWorld/SourceArt/character/verify/_render/A_JetPose_24_ref.png'
+00:06.035  render           | Saved: '~/RobotJetWorld/SourceArt/character/verify/_render/A_JetPose_24_fbx.png'
+00:06.076  render           | Saved: '~/RobotJetWorld/SourceArt/character/verify/_render/A_JetPose_36_ref.png'
+00:06.098  render           | Saved: '~/RobotJetWorld/SourceArt/character/verify/_render/A_JetPose_36_fbx.png'
+00:06.139  render           | Saved: '~/RobotJetWorld/SourceArt/character/verify/_render/A_JetPose_48_ref.png'
+00:06.160  render           | Saved: '~/RobotJetWorld/SourceArt/character/verify/_render/A_JetPose_48_fbx.png'
+00:06.200  render           | Saved: '~/RobotJetWorld/SourceArt/character/verify/_render/A_JetPose_60_ref.png'
+00:06.221  render           | Saved: '~/RobotJetWorld/SourceArt/character/verify/_render/A_JetPose_60_fbx.png'
+FBX version: 7400
+[    5.9s] A_JetPose: max err 0.003 cm, frames_ok True, vis True
+00:07.647  render           | Saved: '~/RobotJetWorld/SourceArt/character/verify/_render/A_UnfoldFall_0_ref.png'
+00:07.669  render           | Saved: '~/RobotJetWorld/SourceArt/character/verify/_render/A_UnfoldFall_0_fbx.png'
+00:07.722  render           | Saved: '~/RobotJetWorld/SourceArt/character/verify/_render/A_UnfoldFall_19_ref.png'
+00:07.746  render           | Saved: '~/RobotJetWorld/SourceArt/character/verify/_render/A_UnfoldFall_19_fbx.png'
+00:07.802  render           | Saved: '~/RobotJetWorld/SourceArt/character/verify/_render/A_UnfoldFall_38_ref.png'
+00:07.825  render           | Saved: '~/RobotJetWorld/SourceArt/character/verify/_render/A_UnfoldFall_38_fbx.png'
+00:07.870  render           | Saved: '~/RobotJetWorld/SourceArt/character/verify/_render/A_UnfoldFall_57_ref.png'
+00:07.892  render           | Saved: '~/RobotJetWorld/SourceArt/character/verify/_render/A_UnfoldFall_57_fbx.png'
+00:07.936  render           | Saved: '~/RobotJetWorld/SourceArt/character/verify/_render/A_UnfoldFall_76_ref.png'
+00:07.960  render           | Saved: '~/RobotJetWorld/SourceArt/character/verify/_render/A_UnfoldFall_76_fbx.png'
+00:08.003  render           | Saved: '~/RobotJetWorld/SourceArt/character/verify/_render/A_UnfoldFall_95_ref.png'
+00:08.025  render           | Saved: '~/RobotJetWorld/SourceArt/character/verify/_render/A_UnfoldFall_95_fbx.png'
+FBX version: 7400
+[    7.7s] A_UnfoldFall: max err 0.010 cm, frames_ok True, vis True
+00:09.327  render           | Saved: '~/RobotJetWorld/SourceArt/character/verify/_render/A_FallPose_0_ref.png'
+00:09.348  render           | Saved: '~/RobotJetWorld/SourceArt/character/verify/_render/A_FallPose_0_fbx.png'
+00:09.392  render           | Saved: '~/RobotJetWorld/SourceArt/character/verify/_render/A_FallPose_12_ref.png'
+00:09.415  render           | Saved: '~/RobotJetWorld/SourceArt/character/verify/_render/A_FallPose_12_fbx.png'
+00:09.458  render           | Saved: '~/RobotJetWorld/SourceArt/character/verify/_render/A_FallPose_24_ref.png'
+00:09.481  render           | Saved: '~/RobotJetWorld/SourceArt/character/verify/_render/A_FallPose_24_fbx.png'
+00:09.524  render           | Saved: '~/RobotJetWorld/SourceArt/character/verify/_render/A_FallPose_36_ref.png'
+00:09.547  render           | Saved: '~/RobotJetWorld/SourceArt/character/verify/_render/A_FallPose_36_fbx.png'
+00:09.592  render           | Saved: '~/RobotJetWorld/SourceArt/character/verify/_render/A_FallPose_48_ref.png'
+00:09.614  render           | Saved: '~/RobotJetWorld/SourceArt/character/verify/_render/A_FallPose_48_fbx.png'
+00:09.658  render           | Saved: '~/RobotJetWorld/SourceArt/character/verify/_render/A_FallPose_60_ref.png'
+00:09.681  render           | Saved: '~/RobotJetWorld/SourceArt/character/verify/_render/A_FallPose_60_fbx.png'
+FBX version: 7400
+[    9.4s] A_FallPose: max err 0.004 cm, frames_ok True, vis True
+00:11.426  render           | Saved: '~/RobotJetWorld/SourceArt/character/verify/_render/A_LandRoll_0_ref.png'
+00:11.450  render           | Saved: '~/RobotJetWorld/SourceArt/character/verify/_render/A_LandRoll_0_fbx.png'
+00:11.498  render           | Saved: '~/RobotJetWorld/SourceArt/character/verify/_render/A_LandRoll_57_ref.png'
+00:11.523  render           | Saved: '~/RobotJetWorld/SourceArt/character/verify/_render/A_LandRoll_57_fbx.png'
+00:11.582  render           | Saved: '~/RobotJetWorld/SourceArt/character/verify/_render/A_LandRoll_114_ref.png'
+00:11.609  render           | Saved: '~/RobotJetWorld/SourceArt/character/verify/_render/A_LandRoll_114_fbx.png'
+00:11.660  render           | Saved: '~/RobotJetWorld/SourceArt/character/verify/_render/A_LandRoll_171_ref.png'
+00:11.685  render           | Saved: '~/RobotJetWorld/SourceArt/character/verify/_render/A_LandRoll_171_fbx.png'
+00:11.734  render           | Saved: '~/RobotJetWorld/SourceArt/character/verify/_render/A_LandRoll_228_ref.png'
+00:11.760  render           | Saved: '~/RobotJetWorld/SourceArt/character/verify/_render/A_LandRoll_228_fbx.png'
+00:11.807  render           | Saved: '~/RobotJetWorld/SourceArt/character/verify/_render/A_LandRoll_285_ref.png'
+00:11.831  render           | Saved: '~/RobotJetWorld/SourceArt/character/verify/_render/A_LandRoll_285_fbx.png'
+FBX version: 7400
+[   11.6s] A_LandRoll: max err 0.010 cm, frames_ok True, vis True
+00:13.488  render           | Saved: '~/RobotJetWorld/SourceArt/character/verify/_render/A_FoldDive_R_0_ref.png'
+00:13.512  render           | Saved: '~/RobotJetWorld/SourceArt/character/verify/_render/A_FoldDive_R_0_fbx.png'
+00:13.558  render           | Saved: '~/RobotJetWorld/SourceArt/character/verify/_render/A_FoldDive_R_26_ref.png'
+00:13.581  render           | Saved: '~/RobotJetWorld/SourceArt/character/verify/_render/A_FoldDive_R_26_fbx.png'
+00:13.628  render           | Saved: '~/RobotJetWorld/SourceArt/character/verify/_render/A_FoldDive_R_52_ref.png'
+00:13.651  render           | Saved: '~/RobotJetWorld/SourceArt/character/verify/_render/A_FoldDive_R_52_fbx.png'
+00:13.697  render           | Saved: '~/RobotJetWorld/SourceArt/character/verify/_render/A_FoldDive_R_78_ref.png'
+00:13.721  render           | Saved: '~/RobotJetWorld/SourceArt/character/verify/_render/A_FoldDive_R_78_fbx.png'
+00:13.765  render           | Saved: '~/RobotJetWorld/SourceArt/character/verify/_render/A_FoldDive_R_104_ref.png'
+00:13.788  render           | Saved: '~/RobotJetWorld/SourceArt/character/verify/_render/A_FoldDive_R_104_fbx.png'
+00:13.831  render           | Saved: '~/RobotJetWorld/SourceArt/character/verify/_render/A_FoldDive_R_130_ref.png'
+00:13.854  render           | Saved: '~/RobotJetWorld/SourceArt/character/verify/_render/A_FoldDive_R_130_fbx.png'
+FBX version: 7400
+[   13.6s] A_FoldDive_R: max err 0.002 cm, frames_ok True, vis True
+00:15.420  render           | Saved: '~/RobotJetWorld/SourceArt/character/verify/_render/A_FoldLevel_R_0_ref.png'
+00:15.444  render           | Saved: '~/RobotJetWorld/SourceArt/character/verify/_render/A_FoldLevel_R_0_fbx.png'
+00:15.489  render           | Saved: '~/RobotJetWorld/SourceArt/character/verify/_render/A_FoldLevel_R_26_ref.png'
+00:15.512  render           | Saved: '~/RobotJetWorld/SourceArt/character/verify/_render/A_FoldLevel_R_26_fbx.png'
+00:15.558  render           | Saved: '~/RobotJetWorld/SourceArt/character/verify/_render/A_FoldLevel_R_52_ref.png'
+00:15.582  render           | Saved: '~/RobotJetWorld/SourceArt/character/verify/_render/A_FoldLevel_R_52_fbx.png'
+00:15.629  render           | Saved: '~/RobotJetWorld/SourceArt/character/verify/_render/A_FoldLevel_R_78_ref.png'
+00:15.652  render           | Saved: '~/RobotJetWorld/SourceArt/character/verify/_render/A_FoldLevel_R_78_fbx.png'
+00:15.696  render           | Saved: '~/RobotJetWorld/SourceArt/character/verify/_render/A_FoldLevel_R_104_ref.png'
+00:15.720  render           | Saved: '~/RobotJetWorld/SourceArt/character/verify/_render/A_FoldLevel_R_104_fbx.png'
+00:15.763  render           | Saved: '~/RobotJetWorld/SourceArt/character/verify/_render/A_FoldLevel_R_130_ref.png'
+00:15.785  render           | Saved: '~/RobotJetWorld/SourceArt/character/verify/_render/A_FoldLevel_R_130_fbx.png'
+FBX version: 7400
+[   15.5s] A_FoldLevel_R: max err 0.003 cm, frames_ok True, vis True
+00:17.309  render           | Saved: '~/RobotJetWorld/SourceArt/character/verify/_render/A_FoldDive_L_0_ref.png'
+00:17.332  render           | Saved: '~/RobotJetWorld/SourceArt/character/verify/_render/A_FoldDive_L_0_fbx.png'
+00:17.377  render           | Saved: '~/RobotJetWorld/SourceArt/character/verify/_render/A_FoldDive_L_24_ref.png'
+00:17.400  render           | Saved: '~/RobotJetWorld/SourceArt/character/verify/_render/A_FoldDive_L_24_fbx.png'
+00:17.446  render           | Saved: '~/RobotJetWorld/SourceArt/character/verify/_render/A_FoldDive_L_48_ref.png'
+00:17.468  render           | Saved: '~/RobotJetWorld/SourceArt/character/verify/_render/A_FoldDive_L_48_fbx.png'
+00:17.524  render           | Saved: '~/RobotJetWorld/SourceArt/character/verify/_render/A_FoldDive_L_72_ref.png'
+00:17.549  render           | Saved: '~/RobotJetWorld/SourceArt/character/verify/_render/A_FoldDive_L_72_fbx.png'
+00:17.606  render           | Saved: '~/RobotJetWorld/SourceArt/character/verify/_render/A_FoldDive_L_96_ref.png'
+00:17.628  render           | Saved: '~/RobotJetWorld/SourceArt/character/verify/_render/A_FoldDive_L_96_fbx.png'
+00:17.670  render           | Saved: '~/RobotJetWorld/SourceArt/character/verify/_render/A_FoldDive_L_120_ref.png'
+00:17.692  render           | Saved: '~/RobotJetWorld/SourceArt/character/verify/_render/A_FoldDive_L_120_fbx.png'
+FBX version: 7400
+[   17.4s] A_FoldDive_L: max err 0.011 cm, frames_ok True, vis True
+VERIFY_DONE 17.4
+Blender 5.2.2 LTS (hash d13f752e3b9c built 2026-09-15 01:49:19)
+
+Blender quit

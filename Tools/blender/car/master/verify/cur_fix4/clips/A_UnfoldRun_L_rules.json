@@ -1,0 +1,242 @@
+{
+ "F1": {
+  "pass_": true,
+  "root_speed_max_dev": 9.823253321883385e-13
+ },
+ "F2": {
+  "pass_": true,
+  "first_vs_carpose_cm": 0.0,
+  "last_vs_run_cm": 0.0,
+  "run_key": 74
+ },
+ "F3": {
+  "pass_": true,
+  "az_min_g": -1.0,
+  "az_max_g": 6.17,
+  "a_up_g": 6.5,
+  "keys_judged": [
+   0,
+   232
+  ],
+  "unsupported_push": [],
+  "n_unsupported": 0,
+  "support_ik_deficit_cm": 0.0
+ },
+ "SOLE": {
+  "pass_": false,
+  "strike_sole_drift_cm": 2.99,
+  "strike_t": 1.375
+ },
+ "F11": {
+  "pass_": false,
+  "rot_worst": {
+   "ratio": 1.267,
+   "k": 93,
+   "group": "HAND_L"
+  },
+  "vert_worst": {
+   "ratio": 1.256,
+   "k": 119,
+   "group": "UPPERARM_L"
+  },
+  "n_over": 166,
+  "over": [
+   [
+    40,
+    "FOREARM_L",
+    "rot",
+    1.02
+   ],
+   [
+    40,
+    "FOREARM_R",
+    "rot",
+    1.02
+   ],
+   [
+    40,
+    "HAND_L",
+    "rot",
+    1.17
+   ],
+   [
+    40,
+    "HAND_R",
+    "rot",
+    1.17
+   ],
+   [
+    41,
+    "HAND_L",
+    "rot",
+    1.02
+   ],
+   [
+    41,
+    "HAND_R",
+    "rot",
+    1.02
+   ],
+   [
+    42,
+    "HAND_L",
+    "rot",
+    1.15
+   ],
+   [
+    42,
+    "HAND_R",
+    "rot",
+    1.15
+   ],
+   [
+    43,
+    "HAND_L",
+    "rot",
+    1.05
+   ],
+   [
+    43,
+    "HAND_R",
+    "rot",
+    1.05
+   ],
+   [
+    44,
+    "FOREARM_L",
+    "rot",
+    1.0
+   ],
+   [
+    44,
+    "FOREARM_R",
+    "rot",
+    1.0
+   ],
+   [
+    44,
+    "HAND_L",
+    "rot",
+    1.15
+   ],
+   [
+    44,
+    "HAND_R",
+    "rot",
+    1.15
+   ],
+   [
+    45,
+    "HAND_L",
+    "rot",
+    1.09
+   ],
+   [
+    45,
+    "HAND_R",
+    "rot",
+    1.09
+   ],
+   [
+    46,
+    "HAND_L",
+    "rot",
+    1.1
+   ],
+   [
+    46,
+    "HAND_R",
+    "rot",
+    1.1
+   ],
+   [
+    47,
+    "FOREARM_L",
+    "rot",
+    1.02
+   ],
+   [
+    47,
+    "FOREARM_R",
+    "rot",
+    1.02
+   ]
+  ],
+  "allow_note": "from the strike on a key may step as fast as A_Run itself at the same run key (+0.02); A_Run own max 1.060"
+ },
+ "SWAP": {
+  "pass_": true,
+  "overlaps_keys": [
+   5,
+   5,
+   5,
+   5
+  ],
+  "bad_keys": []
+ },
+ "GROUND": {
+  "pass_": false,
+  "min_z_cm": -12.76,
+  "k": 145
+ },
+ "COMP": {
+  "pass_": true,
+  "n_fail": 0,
+  "worst_added": {
+   "k": 45,
+   "stage": 34,
+   "groups": [
+    "TORSO"
+   ],
+   "parts": [
+    "C3_045"
+   ],
+   "gap_cm": 2.6,
+   "key_gap_cm": 0.0,
+   "excess_cm": 2.6,
+   "chain_excess_cm": 2.6,
+   "added_cm": 0.0
+  },
+  "fails": [],
+  "chain_own_fails": 58,
+  "chain_own_worst_cm": 20.4,
+  "limit_cm": 2.0,
+  "keys": 57
+ },
+ "NUMBERS": {
+  "unfold_s": 1.3333,
+  "t_strike": 1.375,
+  "liftoff_t": 0.325,
+  "switch_t": 1.1
+ },
+ "swap_steps_cm": [
+  [
+   0.48,
+   10.18,
+   2.42
+  ],
+  [
+   -11.7,
+   -37.01,
+   -2.6
+  ],
+  [
+   9.12,
+   -1.76,
+   -4.07
+  ],
+  [
+   -0.92,
+   -1.47,
+   -5.01
+  ]
+ ],
+ "summary": {
+  "failed": [
+   "SOLE",
+   "F11",
+   "GROUND"
+  ],
+  "pass": false
+ }
+}

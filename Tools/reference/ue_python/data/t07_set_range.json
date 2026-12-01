@@ -1,0 +1,16 @@
+{
+ "empties_set_range_1_25": {
+  "ok": true,
+  "sec": 0.038,
+  "result": {
+   "frames": 24,
+   "length": 1.0,
+   "RIG_WORLD_y_f0_1_2_last": [
+    0.0,
+    0.0,
+    8.33,
+    191.67
+   ]
+  }
+ }
+}

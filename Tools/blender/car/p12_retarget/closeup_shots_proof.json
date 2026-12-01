@@ -1,0 +1,74 @@
+[
+ {
+  "name": "A_PunchCross_R_HOOD_UPPERARM_R_before",
+  "clip": "A_PunchCross_R",
+  "tag": "_rest",
+  "t": 0.2083,
+  "focus": "chest",
+  "side": "R",
+  "label": "A_PunchCross_R 0.208 s BEFORE (P2 mapping, pods at rest): HOOD|UPPERARM_R 19.55 cm"
+ },
+ {
+  "name": "A_PunchCross_R_HOOD_UPPERARM_R_after",
+  "clip": "A_PunchCross_R",
+  "tag": "",
+  "t": 0.2083,
+  "focus": "chest",
+  "side": "R",
+  "label": "A_PunchCross_R 0.208 s AFTER (P12 pod hinge + shoulder slide), same key"
+ },
+ {
+  "name": "A_PunchCross_R_FWHEEL_L_UPPERARM_L_before",
+  "clip": "A_PunchCross_R",
+  "tag": "_rest",
+  "t": 0.4167,
+  "focus": "shoulder",
+  "side": "L",
+  "label": "A_PunchCross_R 0.417 s BEFORE (P2 mapping, pods at rest): FWHEEL_L|UPPERARM_L 16.19 cm"
+ },
+ {
+  "name": "A_PunchCross_R_FWHEEL_L_UPPERARM_L_after",
+  "clip": "A_PunchCross_R",
+  "tag": "",
+  "t": 0.4167,
+  "focus": "shoulder",
+  "side": "L",
+  "label": "A_PunchCross_R 0.417 s AFTER (P12 pod hinge + shoulder slide), same key"
+ },
+ {
+  "name": "A_Walk_FWHEEL_L_UPPERARM_L_before",
+  "clip": "A_Walk",
+  "tag": "_rest",
+  "t": 0.8583,
+  "focus": "shoulder",
+  "side": "L",
+  "label": "A_Walk 0.858 s BEFORE (P2 mapping, pods at rest): FWHEEL_L|UPPERARM_L 15.91 cm"
+ },
+ {
+  "name": "A_Walk_FWHEEL_L_UPPERARM_L_after",
+  "clip": "A_Walk",
+  "tag": "",
+  "t": 0.8583,
+  "focus": "shoulder",
+  "side": "L",
+  "label": "A_Walk 0.858 s AFTER (P12 pod hinge + shoulder slide), same key"
+ },
+ {
+  "name": "A_Run_FWHEEL_R_UPPERARM_R_before",
+  "clip": "A_Run",
+  "tag": "_rest",
+  "t": 0.6,
+  "focus": "shoulder",
+  "side": "R",
+  "label": "A_Run 0.600 s BEFORE (P2 mapping, pods at rest): FWHEEL_R|UPPERARM_R 13.55 cm"
+ },
+ {
+  "name": "A_Run_FWHEEL_R_UPPERARM_R_after",
+  "clip": "A_Run",
+  "tag": "",
+  "t": 0.6,
+  "focus": "shoulder",
+  "side": "R",
+  "label": "A_Run 0.600 s AFTER (P12 pod hinge + shoulder slide), same key"
+ }
+]

@@ -1,0 +1,1665 @@
+{
+ "source": "FACADE_STYLES from build_city.py (parsed) (~/Desktop/BlenderProjects/RobotTransformation_ColorMatch/blender_ultra/build_city.py); TOWER_glass from build_city.py:1105-1106",
+ "facade_material": {
+  "slot": "M_Facade",
+  "vertex_color": "LINEAR. R = 'brand' (per building 0..1), G = style index / 10 (decode round(G * 10); 0..9), B = 0, A = 1. Non-facade slots carry R = brand, G = 0.",
+  "coordinates": "The film's facade math runs in Blender object space = Blender world (block objects at the origin). From UE world metres: x_bl = X, y_bl = -(Y + 950), z = Z. So h = x_bl + y_bl = X - Y - 950.",
+  "grid": "gsc = 0.88 + 0.3 * brand; u = h / (gsc * bay); v = z / (gsc * floor); fu = frac(u), fv = frac(v); window = band(fu, win_u, 1 - win_u) * band(fv, win_v0, 1 - win_v1)",
+  "ground_floor": "z < 4.6 m: storefront bays 4 m: band(frac(h / 4), 0.05, 0.95) * band(z, 0.35, 3.9); shop interiors emissive (strip 2.5 at z 3.25-3.45; ~85 % of shops lit, 0.25-0.4 elsewhere), emission colour (1.0, 0.82, 0.6)",
+  "wall_tint_by_brand": "ramp brand 0 -> (0.85, 0.85, 0.85), 0.5 -> (1, 1, 1), 1 -> (1.12, 1.08, 1.02) multiplied on wall_rgb",
+  "punched": "brick (names *brick*: width 0.223, row 0.073, mortar 0.008, mortar colour (0.42, 0.40, 0.37)) or ashlar (width 1.20, row 0.60, mortar 0.006, (0.40, 0.39, 0.36)) in (h, z) space, faded to the flat colour between 45 and 75 m view distance; window frame colour by brand < 0.455 -> (0.70, 0.69, 0.66) else (0.06, 0.055, 0.05); glass (0.10, 0.13, 0.17) mixed with a dark interior; sills/lintels (0.66, 0.64, 0.60), string course every 4 floors; wall roughness 0.8, metal 0 (glass 0.57-0.63)",
+  "curtain": "mullion frame = 1 - band(fu, win_u, 1 - win_u) plus transoms at fv = win_v0 and fv > 0.988, frame colour = wall_rgb; glass = mix(glass_rgb, interior x 0.35, 0.45); spandrel fv < win_v0 darker; glass metallic = metal - 0.03 + 0.06 rnd, roughness 0.06-0.10; frame roughness 0.35, metal 0.6",
+  "interior": "per window cell white noise: dark (0.027-0.033), blinds on ~8 % (greys 0.35-0.55), curtains ~4 % (0.36-0.50); no lit windows in daylight (v7)",
+  "grime": "vertical streaks (noise of (3h, 13 brand, 0.06 z)) darken up to 16 % punched / 8 % curtain; base band darker up to 30 % below ~3.5-7.5 m",
+  "bump": "0.6 punched / 0.25 curtain, distance 0.08 (windows recessed)"
+ },
+ "styles": [
+  {
+   "index": 0,
+   "g_value": 0.0,
+   "name": "FAC_glass_blue",
+   "kind": "curtain",
+   "wall_rgb": [
+    0.16,
+    0.18,
+    0.2
+   ],
+   "glass_rgb": [
+    0.2,
+    0.3,
+    0.4
+   ],
+   "bay_m": 1.5,
+   "floor_m": 4.0,
+   "win_u": 0.05,
+   "win_v0": 0.24,
+   "win_v1": 0.02,
+   "metal": 0.85
+  },
+  {
+   "index": 1,
+   "g_value": 0.1,
+   "name": "FAC_glass_teal",
+   "kind": "curtain",
+   "wall_rgb": [
+    0.2,
+    0.22,
+    0.22
+   ],
+   "glass_rgb": [
+    0.18,
+    0.32,
+    0.32
+   ],
+   "bay_m": 1.6,
+   "floor_m": 3.9,
+   "win_u": 0.06,
+   "win_v0": 0.2,
+   "win_v1": 0.03,
+   "metal": 0.8
+  },
+  {
+   "index": 2,
+   "g_value": 0.2,
+   "name": "FAC_glass_dark",
+   "kind": "curtain",
+   "wall_rgb": [
+    0.06,
+    0.06,
+    0.07
+   ],
+   "glass_rgb": [
+    0.1,
+    0.12,
+    0.15
+   ],
+   "bay_m": 1.5,
+   "floor_m": 4.2,
+   "win_u": 0.04,
+   "win_v0": 0.26,
+   "win_v1": 0.02,
+   "metal": 0.9
+  },
+  {
+   "index": 3,
+   "g_value": 0.3,
+   "name": "FAC_glass_silver",
+   "kind": "curtain",
+   "wall_rgb": [
+    0.55,
+    0.56,
+    0.57
+   ],
+   "glass_rgb": [
+    0.3,
+    0.34,
+    0.38
+   ],
+   "bay_m": 3.0,
+   "floor_m": 4.0,
+   "win_u": 0.06,
+   "win_v0": 0.3,
+   "win_v1": 0.05,
+   "metal": 0.75
+  },
+  {
+   "index": 4,
+   "g_value": 0.4,
+   "name": "FAC_stone_beige",
+   "kind": "punched",
+   "wall_rgb": [
+    0.62,
+    0.55,
+    0.45
+   ],
+   "glass_rgb": [
+    0.06,
+    0.07,
+    0.08
+   ],
+   "bay_m": 3.2,
+   "floor_m": 3.6,
+   "win_u": 0.27,
+   "win_v0": 0.22,
+   "win_v1": 0.18,
+   "metal": 0.35
+  },
+  {
+   "index": 5,
+   "g_value": 0.5,
+   "name": "FAC_stone_grey",
+   "kind": "punched",
+   "wall_rgb": [
+    0.5,
+    0.5,
+    0.48
+   ],
+   "glass_rgb": [
+    0.06,
+    0.07,
+    0.08
+   ],
+   "bay_m": 2.8,
+   "floor_m": 3.5,
+   "win_u": 0.25,
+   "win_v0": 0.25,
+   "win_v1": 0.17,
+   "metal": 0.35
+  },
+  {
+   "index": 6,
+   "g_value": 0.6,
+   "name": "FAC_brick_red",
+   "kind": "punched",
+   "wall_rgb": [
+    0.36,
+    0.17,
+    0.11
+   ],
+   "glass_rgb": [
+    0.05,
+    0.06,
+    0.07
+   ],
+   "bay_m": 2.6,
+   "floor_m": 3.3,
+   "win_u": 0.28,
+   "win_v0": 0.25,
+   "win_v1": 0.2,
+   "metal": 0.3
+  },
+  {
+   "index": 7,
+   "g_value": 0.7,
+   "name": "FAC_brick_brown",
+   "kind": "punched",
+   "wall_rgb": [
+    0.3,
+    0.21,
+    0.15
+   ],
+   "glass_rgb": [
+    0.05,
+    0.06,
+    0.07
+   ],
+   "bay_m": 2.7,
+   "floor_m": 3.4,
+   "win_u": 0.27,
+   "win_v0": 0.25,
+   "win_v1": 0.2,
+   "metal": 0.3
+  },
+  {
+   "index": 8,
+   "g_value": 0.8,
+   "name": "FAC_concrete_white",
+   "kind": "punched",
+   "wall_rgb": [
+    0.72,
+    0.71,
+    0.68
+   ],
+   "glass_rgb": [
+    0.07,
+    0.08,
+    0.1
+   ],
+   "bay_m": 2.4,
+   "floor_m": 3.6,
+   "win_u": 0.15,
+   "win_v0": 0.18,
+   "win_v1": 0.1,
+   "metal": 0.45
+  },
+  {
+   "index": 9,
+   "g_value": 0.9,
+   "name": "TOWER_glass",
+   "kind": "curtain",
+   "wall_rgb": [
+    0.1,
+    0.11,
+    0.12
+   ],
+   "glass_rgb": [
+    0.16,
+    0.24,
+    0.32
+   ],
+   "bay_m": 3.0,
+   "floor_m": 4.0,
+   "win_u": 0.06,
+   "win_v0": 0.24,
+   "win_v1": 0.02,
+   "metal": 0.88
+  }
+ ],
+ "materials": {
+  "AWNING_black": {
+   "viewport_color": [
+    0.03,
+    0.03,
+    0.03
+   ],
+   "base_color": "procedural",
+   "roughness": 0.85,
+   "metallic": 0.0,
+   "emission_color": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "emission_strength": 0.0,
+   "coat": 0.0,
+   "alpha": 1.0,
+   "ior": 1.5,
+   "node_count": 8,
+   "base_color_fallback": [
+    0.03,
+    0.03,
+    0.03
+   ]
+  },
+  "AWNING_green": {
+   "viewport_color": [
+    0.05,
+    0.16,
+    0.08
+   ],
+   "base_color": "procedural",
+   "roughness": 0.85,
+   "metallic": 0.0,
+   "emission_color": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "emission_strength": 0.0,
+   "coat": 0.0,
+   "alpha": 1.0,
+   "ior": 1.5,
+   "node_count": 8,
+   "base_color_fallback": [
+    0.05,
+    0.16,
+    0.08
+   ]
+  },
+  "AWNING_red": {
+   "viewport_color": [
+    0.32,
+    0.04,
+    0.04
+   ],
+   "base_color": "procedural",
+   "roughness": 0.85,
+   "metallic": 0.0,
+   "emission_color": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "emission_strength": 0.0,
+   "coat": 0.0,
+   "alpha": 1.0,
+   "ior": 1.5,
+   "node_count": 12,
+   "base_color_fallback": [
+    0.32,
+    0.04,
+    0.04
+   ]
+  },
+  "BILLBOARD_0": {
+   "viewport_color": [
+    0.5,
+    0.4,
+    0.3
+   ],
+   "base_color": "procedural",
+   "roughness": 0.4,
+   "metallic": 0.0,
+   "emission_color": "procedural",
+   "emission_strength": 0.22,
+   "coat": 0.3,
+   "alpha": 1.0,
+   "ior": 1.5,
+   "node_count": 125,
+   "base_color_fallback": [
+    0.5,
+    0.4,
+    0.3
+   ]
+  },
+  "BILLBOARD_1": {
+   "viewport_color": [
+    0.5,
+    0.4,
+    0.3
+   ],
+   "base_color": "procedural",
+   "roughness": 0.4,
+   "metallic": 0.0,
+   "emission_color": "procedural",
+   "emission_strength": 0.22,
+   "coat": 0.3,
+   "alpha": 1.0,
+   "ior": 1.5,
+   "node_count": 158,
+   "base_color_fallback": [
+    0.5,
+    0.4,
+    0.3
+   ]
+  },
+  "BILLBOARD_2": {
+   "viewport_color": [
+    0.5,
+    0.4,
+    0.3
+   ],
+   "base_color": "procedural",
+   "roughness": 0.4,
+   "metallic": 0.0,
+   "emission_color": "procedural",
+   "emission_strength": 0.22,
+   "coat": 0.3,
+   "alpha": 1.0,
+   "ior": 1.5,
+   "node_count": 125,
+   "base_color_fallback": [
+    0.5,
+    0.4,
+    0.3
+   ]
+  },
+  "BILLBOARD_3": {
+   "viewport_color": [
+    0.5,
+    0.4,
+    0.3
+   ],
+   "base_color": "procedural",
+   "roughness": 0.4,
+   "metallic": 0.0,
+   "emission_color": "procedural",
+   "emission_strength": 0.22,
+   "coat": 0.3,
+   "alpha": 1.0,
+   "ior": 1.5,
+   "node_count": 70,
+   "base_color_fallback": [
+    0.5,
+    0.4,
+    0.3
+   ]
+  },
+  "CAR_bus_paint": {
+   "viewport_color": [
+    0.3,
+    0.3,
+    0.3
+   ],
+   "base_color": "procedural",
+   "roughness": "procedural",
+   "metallic": 0.15,
+   "emission_color": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "emission_strength": 0.0,
+   "coat": 1.0,
+   "alpha": 1.0,
+   "ior": 1.5,
+   "node_count": 18,
+   "base_color_fallback": [
+    0.3,
+    0.3,
+    0.3
+   ]
+  },
+  "CAR_glass": {
+   "viewport_color": [
+    0.02,
+    0.025,
+    0.03
+   ],
+   "base_color": [
+    0.02,
+    0.025,
+    0.03
+   ],
+   "roughness": 0.02,
+   "metallic": 0.0,
+   "emission_color": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "emission_strength": 0.0,
+   "coat": 0.0,
+   "alpha": 1.0,
+   "ior": 1.5,
+   "node_count": 2
+  },
+  "CAR_headlight": {
+   "viewport_color": [
+    0.75,
+    0.76,
+    0.78
+   ],
+   "base_color": [
+    0.75,
+    0.76,
+    0.78
+   ],
+   "roughness": 0.06,
+   "metallic": 0.8,
+   "emission_color": [
+    1.0,
+    0.95,
+    0.9
+   ],
+   "emission_strength": 0.6,
+   "coat": 0.0,
+   "alpha": 1.0,
+   "ior": 1.5,
+   "node_count": 2
+  },
+  "CAR_paint": {
+   "viewport_color": [
+    0.3,
+    0.3,
+    0.3
+   ],
+   "base_color": "procedural",
+   "roughness": "procedural",
+   "metallic": "procedural",
+   "emission_color": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "emission_strength": 0.0,
+   "coat": 1.0,
+   "alpha": 1.0,
+   "ior": 1.5,
+   "node_count": 16,
+   "base_color_fallback": [
+    0.3,
+    0.3,
+    0.3
+   ]
+  },
+  "CAR_plate": {
+   "viewport_color": [
+    0.7,
+    0.7,
+    0.66
+   ],
+   "base_color": [
+    0.7,
+    0.7,
+    0.66
+   ],
+   "roughness": 0.35,
+   "metallic": 0.0,
+   "emission_color": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "emission_strength": 0.0,
+   "coat": 0.0,
+   "alpha": 1.0,
+   "ior": 1.5,
+   "node_count": 2
+  },
+  "CAR_rim": {
+   "viewport_color": [
+    0.55,
+    0.56,
+    0.58
+   ],
+   "base_color": [
+    0.55,
+    0.56,
+    0.58
+   ],
+   "roughness": 0.3,
+   "metallic": 1.0,
+   "emission_color": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "emission_strength": 0.0,
+   "coat": 0.0,
+   "alpha": 1.0,
+   "ior": 1.5,
+   "node_count": 2
+  },
+  "CAR_taillight": {
+   "viewport_color": [
+    0.35,
+    0.01,
+    0.01
+   ],
+   "base_color": [
+    0.35,
+    0.01,
+    0.01
+   ],
+   "roughness": 0.08,
+   "metallic": 0.0,
+   "emission_color": [
+    1.0,
+    0.03,
+    0.02
+   ],
+   "emission_strength": 1.5,
+   "coat": 0.0,
+   "alpha": 1.0,
+   "ior": 1.5,
+   "node_count": 2
+  },
+  "CAR_taxi_sign": {
+   "viewport_color": [
+    0.9,
+    0.9,
+    0.85
+   ],
+   "base_color": [
+    0.9,
+    0.9,
+    0.85
+   ],
+   "roughness": 0.4,
+   "metallic": 0.0,
+   "emission_color": [
+    1.0,
+    0.9,
+    0.7
+   ],
+   "emission_strength": 1.5,
+   "coat": 0.0,
+   "alpha": 1.0,
+   "ior": 1.5,
+   "node_count": 2
+  },
+  "CAR_taxi_yellow": {
+   "viewport_color": [
+    0.3,
+    0.3,
+    0.3
+   ],
+   "base_color": "procedural",
+   "roughness": "procedural",
+   "metallic": 0.15,
+   "emission_color": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "emission_strength": 0.0,
+   "coat": 1.0,
+   "alpha": 1.0,
+   "ior": 1.5,
+   "node_count": 14,
+   "base_color_fallback": [
+    0.3,
+    0.3,
+    0.3
+   ]
+  },
+  "CAR_trim_black": {
+   "viewport_color": [
+    0.018,
+    0.018,
+    0.02
+   ],
+   "base_color": [
+    0.018,
+    0.018,
+    0.02
+   ],
+   "roughness": 0.45,
+   "metallic": 0.0,
+   "emission_color": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "emission_strength": 0.0,
+   "coat": 0.0,
+   "alpha": 1.0,
+   "ior": 1.5,
+   "node_count": 2
+  },
+  "CAR_tyre": {
+   "viewport_color": [
+    0.02,
+    0.02,
+    0.02
+   ],
+   "base_color": [
+    0.02,
+    0.02,
+    0.02
+   ],
+   "roughness": 0.8,
+   "metallic": 0.0,
+   "emission_color": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "emission_strength": 0.0,
+   "coat": 0.0,
+   "alpha": 1.0,
+   "ior": 1.5,
+   "node_count": 2
+  },
+  "FURN_ad_panel": {
+   "viewport_color": [
+    0.5,
+    0.4,
+    0.3
+   ],
+   "base_color": "procedural",
+   "roughness": 0.4,
+   "metallic": 0.0,
+   "emission_color": "procedural",
+   "emission_strength": 0.22,
+   "coat": 0.3,
+   "alpha": 1.0,
+   "ior": 1.5,
+   "node_count": 125,
+   "base_color_fallback": [
+    0.5,
+    0.4,
+    0.3
+   ]
+  },
+  "FURN_bin": {
+   "viewport_color": [
+    0.04,
+    0.075,
+    0.05
+   ],
+   "base_color": [
+    0.04,
+    0.075,
+    0.05
+   ],
+   "roughness": 0.6,
+   "metallic": 0.4,
+   "emission_color": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "emission_strength": 0.0,
+   "coat": 0.0,
+   "alpha": 1.0,
+   "ior": 1.5,
+   "node_count": 2
+  },
+  "FURN_hydrant": {
+   "viewport_color": [
+    0.42,
+    0.06,
+    0.04
+   ],
+   "base_color": [
+    0.42,
+    0.06,
+    0.04
+   ],
+   "roughness": 0.55,
+   "metallic": 0.0,
+   "emission_color": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "emission_strength": 0.0,
+   "coat": 0.0,
+   "alpha": 1.0,
+   "ior": 1.5,
+   "node_count": 2
+  },
+  "FURN_iron": {
+   "viewport_color": [
+    0.03,
+    0.035,
+    0.03
+   ],
+   "base_color": [
+    0.03,
+    0.035,
+    0.03
+   ],
+   "roughness": 0.5,
+   "metallic": 0.6,
+   "emission_color": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "emission_strength": 0.0,
+   "coat": 0.0,
+   "alpha": 1.0,
+   "ior": 1.5,
+   "node_count": 2
+  },
+  "FURN_news_blue": {
+   "viewport_color": [
+    0.04,
+    0.12,
+    0.35
+   ],
+   "base_color": [
+    0.04,
+    0.12,
+    0.35
+   ],
+   "roughness": 0.4,
+   "metallic": 0.0,
+   "emission_color": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "emission_strength": 0.0,
+   "coat": 0.0,
+   "alpha": 1.0,
+   "ior": 1.5,
+   "node_count": 2
+  },
+  "FURN_news_red": {
+   "viewport_color": [
+    0.4,
+    0.04,
+    0.04
+   ],
+   "base_color": [
+    0.4,
+    0.04,
+    0.04
+   ],
+   "roughness": 0.4,
+   "metallic": 0.0,
+   "emission_color": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "emission_strength": 0.0,
+   "coat": 0.0,
+   "alpha": 1.0,
+   "ior": 1.5,
+   "node_count": 2
+  },
+  "FURN_news_yellow": {
+   "viewport_color": [
+    0.65,
+    0.48,
+    0.06
+   ],
+   "base_color": [
+    0.65,
+    0.48,
+    0.06
+   ],
+   "roughness": 0.4,
+   "metallic": 0.0,
+   "emission_color": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "emission_strength": 0.0,
+   "coat": 0.0,
+   "alpha": 1.0,
+   "ior": 1.5,
+   "node_count": 2
+  },
+  "FURN_shelter_glass": {
+   "viewport_color": [
+    0.8,
+    0.8,
+    0.8
+   ],
+   "base_color": [
+    0.85,
+    0.9,
+    0.9
+   ],
+   "roughness": 0.02,
+   "metallic": 0.0,
+   "emission_color": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "emission_strength": 0.0,
+   "coat": 0.0,
+   "alpha": 1.0,
+   "ior": 1.5,
+   "node_count": 2
+  },
+  "FURN_steel": {
+   "viewport_color": [
+    0.3,
+    0.31,
+    0.32
+   ],
+   "base_color": [
+    0.3,
+    0.31,
+    0.32
+   ],
+   "roughness": 0.4,
+   "metallic": 0.8,
+   "emission_color": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "emission_strength": 0.0,
+   "coat": 0.0,
+   "alpha": 1.0,
+   "ior": 1.5,
+   "node_count": 2
+  },
+  "FURN_wood": {
+   "viewport_color": [
+    0.22,
+    0.14,
+    0.08
+   ],
+   "base_color": [
+    0.22,
+    0.14,
+    0.08
+   ],
+   "roughness": 0.75,
+   "metallic": 0.0,
+   "emission_color": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "emission_strength": 0.0,
+   "coat": 0.0,
+   "alpha": 1.0,
+   "ior": 1.5,
+   "node_count": 2
+  },
+  "PROP_lamp_glass": {
+   "viewport_color": [
+    0.9,
+    0.9,
+    0.85
+   ],
+   "base_color": [
+    0.9,
+    0.9,
+    0.85
+   ],
+   "roughness": 0.2,
+   "metallic": 0.0,
+   "emission_color": [
+    1.0,
+    0.92,
+    0.8
+   ],
+   "emission_strength": 2.0,
+   "coat": 0.0,
+   "alpha": 1.0,
+   "ior": 1.5,
+   "node_count": 2
+  },
+  "PROP_pole_paint": {
+   "viewport_color": [
+    0.07,
+    0.08,
+    0.08
+   ],
+   "base_color": [
+    0.07,
+    0.08,
+    0.08
+   ],
+   "roughness": 0.45,
+   "metallic": 0.6,
+   "emission_color": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "emission_strength": 0.0,
+   "coat": 0.0,
+   "alpha": 1.0,
+   "ior": 1.5,
+   "node_count": 2
+  },
+  "PROP_signal_green": {
+   "viewport_color": [
+    0.1,
+    1.0,
+    0.4
+   ],
+   "base_color": [
+    0.1,
+    1.0,
+    0.4
+   ],
+   "roughness": 0.3,
+   "metallic": 0.0,
+   "emission_color": [
+    0.1,
+    1.0,
+    0.45
+   ],
+   "emission_strength": 20.0,
+   "coat": 0.0,
+   "alpha": 1.0,
+   "ior": 1.5,
+   "node_count": 2
+  },
+  "ROOF_bulkhead_brick": {
+   "viewport_color": [
+    0.3,
+    0.17,
+    0.12
+   ],
+   "base_color": [
+    0.3,
+    0.17,
+    0.12
+   ],
+   "roughness": 0.85,
+   "metallic": 0.0,
+   "emission_color": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "emission_strength": 0.0,
+   "coat": 0.0,
+   "alpha": 1.0,
+   "ior": 1.5,
+   "node_count": 2
+  },
+  "ROOF_dark_metal": {
+   "viewport_color": [
+    0.12,
+    0.12,
+    0.13
+   ],
+   "base_color": [
+    0.12,
+    0.12,
+    0.13
+   ],
+   "roughness": 0.5,
+   "metallic": 0.5,
+   "emission_color": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "emission_strength": 0.0,
+   "coat": 0.0,
+   "alpha": 1.0,
+   "ior": 1.5,
+   "node_count": 2
+  },
+  "ROOF_hvac_grime": {
+   "viewport_color": [
+    0.45,
+    0.45,
+    0.44
+   ],
+   "base_color": "procedural",
+   "roughness": "procedural",
+   "metallic": 0.5,
+   "emission_color": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "emission_strength": 0.0,
+   "coat": 0.0,
+   "alpha": 1.0,
+   "ior": 1.5,
+   "node_count": 28,
+   "base_color_fallback": [
+    0.45,
+    0.45,
+    0.44
+   ]
+  },
+  "ROOF_hvac_metal": {
+   "viewport_color": [
+    0.55,
+    0.56,
+    0.56
+   ],
+   "base_color": [
+    0.55,
+    0.56,
+    0.56
+   ],
+   "roughness": 0.45,
+   "metallic": 0.6,
+   "emission_color": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "emission_strength": 0.0,
+   "coat": 0.0,
+   "alpha": 1.0,
+   "ior": 1.5,
+   "node_count": 2
+  },
+  "ROOF_membrane": {
+   "viewport_color": [
+    0.18,
+    0.18,
+    0.17
+   ],
+   "base_color": "procedural",
+   "roughness": "procedural",
+   "metallic": 0.0,
+   "emission_color": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "emission_strength": 0.0,
+   "coat": 0.0,
+   "alpha": 1.0,
+   "ior": 1.5,
+   "node_count": 77,
+   "base_color_fallback": [
+    0.18,
+    0.18,
+    0.17
+   ]
+  },
+  "ROOF_solar_glass": {
+   "viewport_color": [
+    0.015,
+    0.02,
+    0.045
+   ],
+   "base_color": [
+    0.015,
+    0.02,
+    0.045
+   ],
+   "roughness": 0.06,
+   "metallic": 0.3,
+   "emission_color": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "emission_strength": 0.0,
+   "coat": 0.0,
+   "alpha": 1.0,
+   "ior": 1.5,
+   "node_count": 2
+  },
+  "ROOF_steel": {
+   "viewport_color": [
+    0.1,
+    0.1,
+    0.1
+   ],
+   "base_color": [
+    0.1,
+    0.1,
+    0.1
+   ],
+   "roughness": 0.55,
+   "metallic": 0.7,
+   "emission_color": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "emission_strength": 0.0,
+   "coat": 0.0,
+   "alpha": 1.0,
+   "ior": 1.5,
+   "node_count": 2
+  },
+  "ROOF_tank_staves": {
+   "viewport_color": [
+    0.22,
+    0.17,
+    0.13
+   ],
+   "base_color": "procedural",
+   "roughness": 0.85,
+   "metallic": 0.0,
+   "emission_color": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "emission_strength": 0.0,
+   "coat": 0.0,
+   "alpha": 1.0,
+   "ior": 1.5,
+   "node_count": 23,
+   "base_color_fallback": [
+    0.22,
+    0.17,
+    0.13
+   ]
+  },
+  "ROOF_tank_wood": {
+   "viewport_color": [
+    0.28,
+    0.2,
+    0.14
+   ],
+   "base_color": [
+    0.28,
+    0.2,
+    0.14
+   ],
+   "roughness": 0.85,
+   "metallic": 0.0,
+   "emission_color": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "emission_strength": 0.0,
+   "coat": 0.0,
+   "alpha": 1.0,
+   "ior": 1.5,
+   "node_count": 2
+  },
+  "SIGN_amber": {
+   "viewport_color": [
+    0.6,
+    0.32,
+    0.04
+   ],
+   "base_color": "procedural",
+   "roughness": 0.35,
+   "metallic": 0.0,
+   "emission_color": "procedural",
+   "emission_strength": "procedural",
+   "coat": 0.0,
+   "alpha": 1.0,
+   "ior": 1.5,
+   "node_count": 44,
+   "base_color_fallback": [
+    0.6,
+    0.32,
+    0.04
+   ]
+  },
+  "SIGN_black": {
+   "viewport_color": [
+    0.025,
+    0.025,
+    0.028
+   ],
+   "base_color": "procedural",
+   "roughness": 0.35,
+   "metallic": 0.0,
+   "emission_color": "procedural",
+   "emission_strength": "procedural",
+   "coat": 0.0,
+   "alpha": 1.0,
+   "ior": 1.5,
+   "node_count": 44,
+   "base_color_fallback": [
+    0.025,
+    0.025,
+    0.028
+   ]
+  },
+  "SIGN_blue": {
+   "viewport_color": [
+    0.04,
+    0.1,
+    0.35
+   ],
+   "base_color": "procedural",
+   "roughness": 0.35,
+   "metallic": 0.0,
+   "emission_color": "procedural",
+   "emission_strength": "procedural",
+   "coat": 0.0,
+   "alpha": 1.0,
+   "ior": 1.5,
+   "node_count": 44,
+   "base_color_fallback": [
+    0.04,
+    0.1,
+    0.35
+   ]
+  },
+  "SIGN_green": {
+   "viewport_color": [
+    0.04,
+    0.22,
+    0.1
+   ],
+   "base_color": "procedural",
+   "roughness": 0.35,
+   "metallic": 0.0,
+   "emission_color": "procedural",
+   "emission_strength": "procedural",
+   "coat": 0.0,
+   "alpha": 1.0,
+   "ior": 1.5,
+   "node_count": 44,
+   "base_color_fallback": [
+    0.04,
+    0.22,
+    0.1
+   ]
+  },
+  "SIGN_red": {
+   "viewport_color": [
+    0.45,
+    0.04,
+    0.03
+   ],
+   "base_color": "procedural",
+   "roughness": 0.35,
+   "metallic": 0.0,
+   "emission_color": "procedural",
+   "emission_strength": "procedural",
+   "coat": 0.0,
+   "alpha": 1.0,
+   "ior": 1.5,
+   "node_count": 44,
+   "base_color_fallback": [
+    0.45,
+    0.04,
+    0.03
+   ]
+  },
+  "SIGN_white": {
+   "viewport_color": [
+    0.8,
+    0.8,
+    0.77
+   ],
+   "base_color": "procedural",
+   "roughness": 0.35,
+   "metallic": 0.0,
+   "emission_color": "procedural",
+   "emission_strength": "procedural",
+   "coat": 0.0,
+   "alpha": 1.0,
+   "ior": 1.5,
+   "node_count": 44,
+   "base_color_fallback": [
+    0.8,
+    0.8,
+    0.77
+   ]
+  },
+  "STREET_asphalt": {
+   "viewport_color": [
+    0.06,
+    0.06,
+    0.06
+   ],
+   "base_color": "procedural",
+   "roughness": "procedural",
+   "metallic": 0.0,
+   "emission_color": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "emission_strength": 0.0,
+   "coat": 0.0,
+   "alpha": 1.0,
+   "ior": 1.5,
+   "node_count": 125,
+   "base_color_fallback": [
+    0.06,
+    0.06,
+    0.06
+   ]
+  },
+  "STREET_manhole": {
+   "viewport_color": [
+    0.05,
+    0.05,
+    0.05
+   ],
+   "base_color": [
+    0.05,
+    0.05,
+    0.05
+   ],
+   "roughness": 0.5,
+   "metallic": 0.7,
+   "emission_color": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "emission_strength": 0.0,
+   "coat": 0.0,
+   "alpha": 1.0,
+   "ior": 1.5,
+   "node_count": 2
+  },
+  "STREET_median_grass": {
+   "viewport_color": [
+    0.13,
+    0.17,
+    0.06
+   ],
+   "base_color": "procedural",
+   "roughness": 0.6,
+   "metallic": 0.0,
+   "emission_color": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "emission_strength": 0.0,
+   "coat": 0.0,
+   "alpha": 1.0,
+   "ior": 1.5,
+   "node_count": 8,
+   "base_color_fallback": [
+    0.13,
+    0.17,
+    0.06
+   ]
+  },
+  "STREET_paint_white": {
+   "viewport_color": [
+    0.52,
+    0.52,
+    0.5
+   ],
+   "base_color": "procedural",
+   "roughness": "procedural",
+   "metallic": 0.0,
+   "emission_color": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "emission_strength": 0.0,
+   "coat": 0.0,
+   "alpha": 1.0,
+   "ior": 1.5,
+   "node_count": 18,
+   "base_color_fallback": [
+    0.52,
+    0.52,
+    0.5
+   ]
+  },
+  "STREET_paint_yellow": {
+   "viewport_color": [
+    0.58,
+    0.4,
+    0.05
+   ],
+   "base_color": "procedural",
+   "roughness": "procedural",
+   "metallic": 0.0,
+   "emission_color": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "emission_strength": 0.0,
+   "coat": 0.0,
+   "alpha": 1.0,
+   "ior": 1.5,
+   "node_count": 18,
+   "base_color_fallback": [
+    0.58,
+    0.4,
+    0.05
+   ]
+  },
+  "STREET_sidewalk": {
+   "viewport_color": [
+    0.28,
+    0.28,
+    0.27
+   ],
+   "base_color": "procedural",
+   "roughness": "procedural",
+   "metallic": 0.0,
+   "emission_color": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "emission_strength": 0.0,
+   "coat": 0.0,
+   "alpha": 1.0,
+   "ior": 1.5,
+   "node_count": 51,
+   "base_color_fallback": [
+    0.28,
+    0.28,
+    0.27
+   ]
+  },
+  "TOWER_beacon": {
+   "viewport_color": [
+    1.0,
+    0.05,
+    0.03
+   ],
+   "base_color": [
+    1.0,
+    0.05,
+    0.03
+   ],
+   "roughness": 0.4,
+   "metallic": 0.0,
+   "emission_color": [
+    1.0,
+    0.05,
+    0.02
+   ],
+   "emission_strength": 30.0,
+   "coat": 0.0,
+   "alpha": 1.0,
+   "ior": 1.5,
+   "node_count": 2
+  },
+  "TOWER_fin_metal": {
+   "viewport_color": [
+    0.42,
+    0.44,
+    0.46
+   ],
+   "base_color": [
+    0.42,
+    0.44,
+    0.46
+   ],
+   "roughness": 0.35,
+   "metallic": 0.9,
+   "emission_color": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "emission_strength": 0.0,
+   "coat": 0.0,
+   "alpha": 1.0,
+   "ior": 1.5,
+   "node_count": 2
+  },
+  "TOWER_parapet": {
+   "viewport_color": [
+    0.55,
+    0.55,
+    0.54
+   ],
+   "base_color": [
+    0.55,
+    0.55,
+    0.54
+   ],
+   "roughness": 0.6,
+   "metallic": 0.2,
+   "emission_color": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "emission_strength": 0.0,
+   "coat": 0.0,
+   "alpha": 1.0,
+   "ior": 1.5,
+   "node_count": 2
+  },
+  "TOWER_roof_membrane": {
+   "viewport_color": [
+    0.3,
+    0.3,
+    0.3
+   ],
+   "base_color": "procedural",
+   "roughness": "procedural",
+   "metallic": 0.0,
+   "emission_color": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "emission_strength": 0.0,
+   "coat": 0.0,
+   "alpha": 1.0,
+   "ior": 1.5,
+   "node_count": 60,
+   "base_color_fallback": [
+    0.3,
+    0.3,
+    0.3
+   ]
+  },
+  "TREE_bark": {
+   "viewport_color": [
+    0.1,
+    0.09,
+    0.08
+   ],
+   "base_color": "procedural",
+   "roughness": 0.85,
+   "metallic": 0.0,
+   "emission_color": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "emission_strength": 0.0,
+   "coat": 0.0,
+   "alpha": 1.0,
+   "ior": 1.5,
+   "node_count": 14,
+   "base_color_fallback": [
+    0.1,
+    0.09,
+    0.08
+   ]
+  },
+  "TREE_guard_iron": {
+   "viewport_color": [
+    0.03,
+    0.03,
+    0.03
+   ],
+   "base_color": [
+    0.03,
+    0.03,
+    0.03
+   ],
+   "roughness": 0.5,
+   "metallic": 0.6,
+   "emission_color": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "emission_strength": 0.0,
+   "coat": 0.0,
+   "alpha": 1.0,
+   "ior": 1.5,
+   "node_count": 2
+  },
+  "TREE_leaves": {
+   "viewport_color": [
+    0.08,
+    0.13,
+    0.03
+   ],
+   "base_color": "procedural",
+   "roughness": 0.55,
+   "metallic": 0.0,
+   "emission_color": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "emission_strength": 0.0,
+   "coat": 0.0,
+   "alpha": 1.0,
+   "ior": 1.5,
+   "node_count": 13,
+   "base_color_fallback": [
+    0.08,
+    0.13,
+    0.03
+   ]
+  },
+  "TREE_pit_soil": {
+   "viewport_color": [
+    0.05,
+    0.04,
+    0.03
+   ],
+   "base_color": [
+    0.05,
+    0.04,
+    0.03
+   ],
+   "roughness": 0.95,
+   "metallic": 0.0,
+   "emission_color": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "emission_strength": 0.0,
+   "coat": 0.0,
+   "alpha": 1.0,
+   "ior": 1.5,
+   "node_count": 2
+  }
+ },
+ "notes": "All city materials in Blender are procedural (no images, no UVs). Use world-aligned CC0 textures (SourceArt/world/textures) for asphalt / sidewalk / roofs; car paint colour from PerInstanceRandom (8 film paints, build_city.py CAR_COLOURS); leaves hue +-0.04 from vertex R (leafrand)."
+}

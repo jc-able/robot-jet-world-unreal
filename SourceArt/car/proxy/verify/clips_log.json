@@ -1,0 +1,189 @@
+{
+ "rj_skeleton": "1.0",
+ "clips": {
+  "A_CarPose": {
+   "keys": 61,
+   "duration": 0.5,
+   "export": {
+    "result": [
+     "FINISHED"
+    ],
+    "seconds": 0.03,
+    "bytes": 179404
+   },
+   "fixes": [],
+   "pitch": null,
+   "nonrigid": 3.5762786865234375e-07,
+   "foot_min_height_cm_ground": {
+    "L": 0.0,
+    "R": 0.0
+   },
+   "rel_centroid_start_cm": [
+    0.0,
+    0.0,
+    55.66
+   ],
+   "rel_centroid_end_cm": [
+    0.0,
+    0.0,
+    55.66
+   ],
+   "lift": null,
+   "junctions_vs_run": {},
+   "seconds": 0.0
+  },
+  "A_WheelSpinTest": {
+   "keys": 121,
+   "duration": 1.0,
+   "export": {
+    "result": [
+     "FINISHED"
+    ],
+    "seconds": 0.03,
+    "bytes": 242956
+   },
+   "fixes": [],
+   "pitch": null,
+   "nonrigid": 5.960464477539062e-07,
+   "foot_min_height_cm_ground": {
+    "L": 0.0,
+    "R": 0.0
+   },
+   "rel_centroid_start_cm": [
+    0.0,
+    0.0,
+    55.66
+   ],
+   "rel_centroid_end_cm": [
+    -0.0,
+    0.0,
+    55.66
+   ],
+   "lift": null,
+   "junctions_vs_run": {},
+   "seconds": 0.1
+  },
+  "A_WheelSteerTest": {
+   "keys": 241,
+   "duration": 2.0,
+   "export": {
+    "result": [
+     "FINISHED"
+    ],
+    "seconds": 0.06,
+    "bytes": 343756
+   },
+   "fixes": [],
+   "pitch": null,
+   "nonrigid": 3.5762786865234375e-07,
+   "foot_min_height_cm_ground": {
+    "L": 0.0,
+    "R": 0.0
+   },
+   "rel_centroid_start_cm": [
+    0.0,
+    0.0,
+    55.66
+   ],
+   "rel_centroid_end_cm": [
+    0.0,
+    0.0,
+    55.66
+   ],
+   "lift": null,
+   "junctions_vs_run": {},
+   "seconds": 0.1
+  },
+  "A_CarPoseOffsetY": {
+   "keys": 61,
+   "duration": 0.5,
+   "export": {
+    "result": [
+     "FINISHED"
+    ],
+    "seconds": 0.02,
+    "bytes": 179404
+   },
+   "fixes": [],
+   "pitch": null,
+   "nonrigid": 3.5762786865234375e-07,
+   "foot_min_height_cm_ground": {
+    "L": 0.0,
+    "R": 0.0
+   },
+   "rel_centroid_start_cm": [
+    0.0,
+    -60.0,
+    55.66
+   ],
+   "rel_centroid_end_cm": [
+    0.0,
+    -60.0,
+    55.66
+   ],
+   "lift": null,
+   "junctions_vs_run": {},
+   "seconds": 0.0
+  }
+ },
+ "fade_edges": {
+  "32": [
+   [
+    -100.0,
+    1
+   ]
+  ]
+ },
+ "foot_penetration": {
+  "A_CarPose_L": {
+   "min_cm": 0.0,
+   "at_t": 0.0,
+   "film_min_cm": 0.0,
+   "film_at_t": 0.0
+  },
+  "A_CarPose_R": {
+   "min_cm": 0.0,
+   "at_t": 0.0,
+   "film_min_cm": 0.0,
+   "film_at_t": 0.0
+  },
+  "A_WheelSpinTest_L": {
+   "min_cm": 0.0,
+   "at_t": 0.625,
+   "film_min_cm": 0.0,
+   "film_at_t": 0.625
+  },
+  "A_WheelSpinTest_R": {
+   "min_cm": 0.0,
+   "at_t": 0.5,
+   "film_min_cm": 0.0,
+   "film_at_t": 0.5
+  },
+  "A_WheelSteerTest_L": {
+   "min_cm": 0.0,
+   "at_t": 0.0,
+   "film_min_cm": 0.0,
+   "film_at_t": 0.0
+  },
+  "A_WheelSteerTest_R": {
+   "min_cm": 0.0,
+   "at_t": 0.0,
+   "film_min_cm": 0.0,
+   "film_at_t": 0.0
+  },
+  "A_CarPoseOffsetY_L": {
+   "min_cm": 0.0,
+   "at_t": 0.0,
+   "film_min_cm": 0.0,
+   "film_at_t": 0.0
+  },
+  "A_CarPoseOffsetY_R": {
+   "min_cm": 0.0,
+   "at_t": 0.0,
+   "film_min_cm": 0.0,
+   "film_at_t": 0.0
+  }
+ },
+ "total_s": 0.2,
+ "config": "~/RobotJetWorld/Tools/blender/car/proxy_car/configs/proxy_car.json"
+}

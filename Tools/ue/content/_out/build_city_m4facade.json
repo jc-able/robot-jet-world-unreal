@@ -1,0 +1,13 @@
+{
+ "script": "build_city_m4facade",
+ "started": "2026-11-27 04:36:30",
+ "log": [
+  "    0.0 steps ['facade']"
+ ],
+ "errors": [],
+ "checks": {
+  "facade_errors": []
+ },
+ "seconds": 1.1,
+ "ok": true
+}

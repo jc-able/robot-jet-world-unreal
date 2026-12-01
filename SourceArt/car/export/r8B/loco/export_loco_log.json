@@ -1,0 +1,564 @@
+{
+ "config": "~/MiamiBlueTransformer/07_chain/export_tools/configs/car_r8B.json",
+ "source": "p12",
+ "source_dir": "~/RobotJetWorld/SourceArt/car/p12_retarget/r8B/clips",
+ "p12_version": "r8B",
+ "gpar_vs_rigjson": {},
+ "clips": {
+  "A_CrashFallBack": {
+   "keys": 555,
+   "duration": 4.61667,
+   "export": {
+    "result": [
+     "FINISHED"
+    ],
+    "seconds": 12.51,
+    "bytes": 15536524
+   },
+   "nonrigid": 4.76837158203125e-07,
+   "centroid_z_t0": 89.01,
+   "centroid_z_range": [
+    76.12,
+    112.37
+   ],
+   "boundaries": [],
+   "seconds": 14.3
+  },
+  "A_FallLoop": {
+   "keys": 555,
+   "duration": 4.61667,
+   "export": {
+    "result": [
+     "FINISHED"
+    ],
+    "seconds": 12.11,
+    "bytes": 15538716
+   },
+   "nonrigid": 3.5762786865234375e-07,
+   "centroid_z_t0": 244.55,
+   "centroid_z_range": [
+    244.55,
+    244.55
+   ],
+   "boundaries": [],
+   "seconds": 13.7
+  },
+  "A_GetUpBack": {
+   "keys": 186,
+   "duration": 1.54167,
+   "export": {
+    "result": [
+     "FINISHED"
+    ],
+    "seconds": 4.04,
+    "bytes": 7099084
+   },
+   "nonrigid": 3.5762786865234375e-07,
+   "centroid_z_t0": 64.92,
+   "centroid_z_range": [
+    64.92,
+    254.73
+   ],
+   "boundaries": [],
+   "seconds": 4.7
+  },
+  "A_HurtFlinch_F": {
+   "keys": 159,
+   "duration": 1.31667,
+   "export": {
+    "result": [
+     "FINISHED"
+    ],
+    "seconds": 4.15,
+    "bytes": 6479420
+   },
+   "nonrigid": 3.5762786865234375e-07,
+   "centroid_z_t0": 254.26,
+   "centroid_z_range": [
+    248.31,
+    257.49
+   ],
+   "boundaries": [],
+   "seconds": 4.8
+  },
+  "A_HurtFlinch_L": {
+   "keys": 151,
+   "duration": 1.25,
+   "export": {
+    "result": [
+     "FINISHED"
+    ],
+    "seconds": 4.65,
+    "bytes": 6281980
+   },
+   "nonrigid": 2.980232238769531e-07,
+   "centroid_z_t0": 254.24,
+   "centroid_z_range": [
+    254.12,
+    259.88
+   ],
+   "boundaries": [],
+   "seconds": 5.2
+  },
+  "A_HurtFlinch_R": {
+   "keys": 151,
+   "duration": 1.25,
+   "export": {
+    "result": [
+     "FINISHED"
+    ],
+    "seconds": 4.37,
+    "bytes": 6277676
+   },
+   "nonrigid": 3.5762786865234375e-07,
+   "centroid_z_t0": 254.24,
+   "centroid_z_range": [
+    254.16,
+    258.94
+   ],
+   "boundaries": [],
+   "seconds": 5.1
+  },
+  "A_Idle": {
+   "keys": 739,
+   "duration": 6.15,
+   "export": {
+    "result": [
+     "FINISHED"
+    ],
+    "seconds": 22.75,
+    "bytes": 19598524
+   },
+   "nonrigid": 3.5762786865234375e-07,
+   "centroid_z_t0": 254.24,
+   "centroid_z_range": [
+    253.89,
+    255.53
+   ],
+   "boundaries": [],
+   "seconds": 25.5
+  },
+  "A_KnockBack": {
+   "keys": 112,
+   "duration": 0.925,
+   "export": {
+    "result": [
+     "FINISHED"
+    ],
+    "seconds": 3.87,
+    "bytes": 5361980
+   },
+   "nonrigid": 4.172325134277344e-07,
+   "centroid_z_t0": 254.24,
+   "centroid_z_range": [
+    77.37,
+    273.55
+   ],
+   "boundaries": [],
+   "seconds": 4.4
+  },
+  "A_LandBack": {
+   "keys": 84,
+   "duration": 0.69167,
+   "export": {
+    "result": [
+     "FINISHED"
+    ],
+    "seconds": 4.19,
+    "bytes": 4507308
+   },
+   "nonrigid": 3.5762786865234375e-07,
+   "centroid_z_t0": 77.36,
+   "centroid_z_range": [
+    64.07,
+    101.57
+   ],
+   "boundaries": [
+    {
+     "t": 0.0,
+     "kind": "touchdown",
+     "centroid_above_root_cm": [
+      77.36,
+      77.36
+     ],
+     "note": "continuous: the same root plane and body height on both sides (as the jet's) (jet: [125.2, 125.2])"
+    }
+   ],
+   "seconds": 4.9
+  },
+  "A_LandHeavy": {
+   "keys": 139,
+   "duration": 1.15,
+   "export": {
+    "result": [
+     "FINISHED"
+    ],
+    "seconds": 5.86,
+    "bytes": 5977244
+   },
+   "nonrigid": 3.5762786865234375e-07,
+   "centroid_z_t0": 265.92,
+   "centroid_z_range": [
+    155.93,
+    265.92
+   ],
+   "boundaries": [
+    {
+     "t": 0.0,
+     "kind": "touchdown",
+     "centroid_above_root_cm": [
+      244.55,
+      265.92
+     ],
+     "note": "from an air clip (the car's air centroid AirCentroidZ above root) into this ground clip (jet: [400.0, 437.68])"
+    }
+   ],
+   "seconds": 7.0
+  },
+  "A_LandLight": {
+   "keys": 47,
+   "duration": 0.38333,
+   "export": {
+    "result": [
+     "FINISHED"
+    ],
+    "seconds": 4.14,
+    "bytes": 3733260
+   },
+   "nonrigid": 3.5762786865234375e-07,
+   "centroid_z_t0": 263.85,
+   "centroid_z_range": [
+    240.0,
+    263.85
+   ],
+   "boundaries": [
+    {
+     "t": 0.0,
+     "kind": "touchdown",
+     "centroid_above_root_cm": [
+      244.55,
+      263.85
+     ],
+     "note": "from an air clip (the car's air centroid AirCentroidZ above root) into this ground clip (jet: [400.0, 435.89])"
+    }
+   ],
+   "seconds": 4.7
+  },
+  "A_LandRoll_Mirror": {
+   "keys": 220,
+   "duration": 1.825,
+   "export": {
+    "result": [
+     "FINISHED"
+    ],
+    "seconds": 10.58,
+    "bytes": 7836860
+   },
+   "nonrigid": 4.76837158203125e-07,
+   "centroid_z_t0": 292.5,
+   "centroid_z_range": [
+    111.39,
+    292.5
+   ],
+   "boundaries": [
+    {
+     "t": 0.0,
+     "kind": "touchdown",
+     "centroid_above_root_cm": [
+      244.55,
+      292.5
+     ],
+     "note": "from an air clip (the car's air centroid AirCentroidZ above root) into this ground clip (jet: [400.0, 489.62])"
+    }
+   ],
+   "seconds": 12.0
+  },
+  "A_LandRoll_Tuck": {
+   "keys": 253,
+   "duration": 2.1,
+   "export": {
+    "result": [
+     "FINISHED"
+    ],
+    "seconds": 7.24,
+    "bytes": 8619580
+   },
+   "nonrigid": 3.5762786865234375e-07,
+   "centroid_z_t0": 298.19,
+   "centroid_z_range": [
+    93.33,
+    298.19
+   ],
+   "boundaries": [
+    {
+     "t": 0.0,
+     "kind": "touchdown",
+     "centroid_above_root_cm": [
+      244.55,
+      298.19
+     ],
+     "note": "from an air clip (the car's air centroid AirCentroidZ above root) into this ground clip (jet: [400.0, 489.67])"
+    }
+   ],
+   "seconds": 8.4
+  },
+  "A_PunchCross_R": {
+   "keys": 57,
+   "duration": 0.46667,
+   "export": {
+    "result": [
+     "FINISHED"
+    ],
+    "seconds": 1.94,
+    "bytes": 4045788
+   },
+   "nonrigid": 2.980232238769531e-07,
+   "centroid_z_t0": 280.3,
+   "centroid_z_range": [
+    271.41,
+    291.67
+   ],
+   "boundaries": [],
+   "seconds": 2.3
+  },
+  "A_PunchHook_R": {
+   "keys": 76,
+   "duration": 0.625,
+   "export": {
+    "result": [
+     "FINISHED"
+    ],
+    "seconds": 2.67,
+    "bytes": 4526508
+   },
+   "nonrigid": 4.172325134277344e-07,
+   "centroid_z_t0": 271.62,
+   "centroid_z_range": [
+    271.23,
+    294.15
+   ],
+   "boundaries": [],
+   "seconds": 3.1
+  },
+  "A_PunchJab_L": {
+   "keys": 89,
+   "duration": 0.73333,
+   "export": {
+    "result": [
+     "FINISHED"
+    ],
+    "seconds": 4.01,
+    "bytes": 4829116
+   },
+   "nonrigid": 3.5762786865234375e-07,
+   "centroid_z_t0": 257.07,
+   "centroid_z_range": [
+    242.92,
+    264.84
+   ],
+   "boundaries": [],
+   "seconds": 4.5
+  },
+  "A_ShootAim_R": {
+   "keys": 186,
+   "duration": 1.54167,
+   "export": {
+    "result": [
+     "FINISHED"
+    ],
+    "seconds": 9.68,
+    "bytes": 7070380
+   },
+   "nonrigid": 3.5762786865234375e-07,
+   "centroid_z_t0": 266.33,
+   "centroid_z_range": [
+    265.98,
+    267.88
+   ],
+   "boundaries": [],
+   "seconds": 10.9
+  },
+  "A_ShootRecoil_R": {
+   "keys": 29,
+   "duration": 0.23333,
+   "export": {
+    "result": [
+     "FINISHED"
+    ],
+    "seconds": 2.25,
+    "bytes": 3486252
+   },
+   "nonrigid": 2.980232238769531e-07,
+   "centroid_z_t0": 266.33,
+   "centroid_z_range": [
+    265.88,
+    266.48
+   ],
+   "boundaries": [],
+   "seconds": 2.8
+  },
+  "A_TurnInPlace_L180": {
+   "keys": 159,
+   "duration": 1.31667,
+   "export": {
+    "result": [
+     "FINISHED"
+    ],
+    "seconds": 5.81,
+    "bytes": 6500604
+   },
+   "nonrigid": 4.172325134277344e-07,
+   "centroid_z_t0": 260.12,
+   "centroid_z_range": [
+    250.68,
+    277.43
+   ],
+   "boundaries": [],
+   "seconds": 7.2
+  },
+  "A_TurnInPlace_L90": {
+   "keys": 159,
+   "duration": 1.31667,
+   "export": {
+    "result": [
+     "FINISHED"
+    ],
+    "seconds": 4.59,
+    "bytes": 6496444
+   },
+   "nonrigid": 2.980232238769531e-07,
+   "centroid_z_t0": 260.12,
+   "centroid_z_range": [
+    253.45,
+    277.02
+   ],
+   "boundaries": [],
+   "seconds": 5.3
+  },
+  "A_TurnInPlace_R180": {
+   "keys": 159,
+   "duration": 1.31667,
+   "export": {
+    "result": [
+     "FINISHED"
+    ],
+    "seconds": 4.35,
+    "bytes": 6501564
+   },
+   "nonrigid": 4.172325134277344e-07,
+   "centroid_z_t0": 260.21,
+   "centroid_z_range": [
+    250.64,
+    277.56
+   ],
+   "boundaries": [],
+   "seconds": 5.0
+  },
+  "A_TurnInPlace_R90": {
+   "keys": 159,
+   "duration": 1.31667,
+   "export": {
+    "result": [
+     "FINISHED"
+    ],
+    "seconds": 5.75,
+    "bytes": 6495612
+   },
+   "nonrigid": 3.5762786865234375e-07,
+   "centroid_z_t0": 260.21,
+   "centroid_z_range": [
+    253.39,
+    277.12
+   ],
+   "boundaries": [],
+   "seconds": 6.6
+  },
+  "A_Walk": {
+   "keys": 218,
+   "duration": 1.80833,
+   "export": {
+    "result": [
+     "FINISHED"
+    ],
+    "seconds": 3.53,
+    "bytes": 7795756
+   },
+   "nonrigid": 3.5762786865234375e-07,
+   "centroid_z_t0": 233.17,
+   "centroid_z_range": [
+    230.25,
+    251.64
+   ],
+   "boundaries": [],
+   "seconds": 4.4
+  },
+  "A_FallPose": {
+   "keys": 47,
+   "duration": 0.38333,
+   "export": {
+    "result": [
+     "FINISHED"
+    ],
+    "seconds": 1.09,
+    "bytes": 3559932
+   },
+   "nonrigid": 2.384185791015625e-07,
+   "centroid_z_t0": 244.55,
+   "centroid_z_range": [
+    244.55,
+    244.55
+   ],
+   "boundaries": [],
+   "seconds": 1.3
+  },
+  "A_LandRoll": {
+   "keys": 220,
+   "duration": 1.825,
+   "export": {
+    "result": [
+     "FINISHED"
+    ],
+    "seconds": 3.47,
+    "bytes": 7837756
+   },
+   "nonrigid": 4.172325134277344e-07,
+   "centroid_z_t0": 298.11,
+   "centroid_z_range": [
+    110.03,
+    298.11
+   ],
+   "boundaries": [
+    {
+     "t": 0.0,
+     "kind": "touchdown",
+     "centroid_above_root_cm": [
+      244.55,
+      298.11
+     ],
+     "note": "from an air clip (the car's air centroid AirCentroidZ above root) into this ground clip (jet: [400.0, 489.54])"
+    }
+   ],
+   "seconds": 4.1
+  },
+  "A_Run": {
+   "keys": 93,
+   "duration": 0.76667,
+   "export": {
+    "result": [
+     "FINISHED"
+    ],
+    "seconds": 1.95,
+    "bytes": 4940588
+   },
+   "nonrigid": 3.5762786865234375e-07,
+   "centroid_z_t0": 254.97,
+   "centroid_z_range": [
+    244.62,
+    264.41
+   ],
+   "boundaries": [],
+   "seconds": 2.3
+  }
+ },
+ "p12_rig_vs_export_rig_max_pivot_diff": 0.0
+}

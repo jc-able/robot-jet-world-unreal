@@ -1,0 +1,321 @@
+{
+ "clip": "A_ShootAim_R",
+ "char": "car",
+ "fps": 120,
+ "duration": 1.54167,
+ "frames_film": null,
+ "keys": 186,
+ "carrier_speed": 0.0,
+ "loop": true,
+ "push_foot": null,
+ "takeoff_time": null,
+ "switch_t": null,
+ "phases": [
+  {
+   "t0": 0.0,
+   "t1": 1.54167,
+   "kind": "ground"
+  }
+ ],
+ "boundaries": [],
+ "end_body": null,
+ "stages": {
+  "43": [
+   [
+    0.0,
+    1.54167
+   ]
+  ],
+  "41": [],
+  "34": [],
+  "32": []
+ },
+ "events": [],
+ "morph": {},
+ "centroid": [
+  [
+   0.0,
+   -1.74,
+   2.7,
+   266.33
+  ],
+  [
+   0.04167,
+   -1.65,
+   2.79,
+   266.61
+  ],
+  [
+   0.08333,
+   -1.52,
+   2.84,
+   267.36
+  ],
+  [
+   0.125,
+   -1.21,
+   2.79,
+   267.8
+  ],
+  [
+   0.16667,
+   -0.79,
+   2.73,
+   267.87
+  ],
+  [
+   0.20833,
+   -0.69,
+   2.71,
+   267.88
+  ],
+  [
+   0.25,
+   -0.7,
+   2.67,
+   267.85
+  ],
+  [
+   0.29167,
+   -0.72,
+   2.61,
+   267.77
+  ],
+  [
+   0.33333,
+   -0.77,
+   2.53,
+   267.65
+  ],
+  [
+   0.375,
+   -0.84,
+   2.44,
+   267.5
+  ],
+  [
+   0.41667,
+   -0.92,
+   2.35,
+   267.35
+  ],
+  [
+   0.45833,
+   -1.02,
+   2.27,
+   267.2
+  ],
+  [
+   0.5,
+   -1.3,
+   2.26,
+   267.09
+  ],
+  [
+   0.54167,
+   -1.75,
+   2.33,
+   267.01
+  ],
+  [
+   0.58333,
+   -1.98,
+   2.43,
+   266.39
+  ],
+  [
+   0.625,
+   -2.06,
+   2.48,
+   265.98
+  ],
+  [
+   0.66667,
+   -2.12,
+   2.55,
+   266.02
+  ],
+  [
+   0.70833,
+   -2.17,
+   2.65,
+   266.12
+  ],
+  [
+   0.75,
+   -2.21,
+   2.76,
+   266.25
+  ],
+  [
+   0.79167,
+   -2.24,
+   2.88,
+   266.38
+  ],
+  [
+   0.83333,
+   -2.27,
+   2.99,
+   266.51
+  ],
+  [
+   0.875,
+   -2.29,
+   3.08,
+   266.61
+  ],
+  [
+   0.91667,
+   -2.31,
+   3.14,
+   266.68
+  ],
+  [
+   0.95833,
+   -2.33,
+   3.17,
+   266.7
+  ],
+  [
+   1.0,
+   -2.34,
+   3.16,
+   266.79
+  ],
+  [
+   1.04167,
+   -2.32,
+   3.1,
+   267.32
+  ],
+  [
+   1.08333,
+   -2.04,
+   2.92,
+   267.52
+  ],
+  [
+   1.125,
+   -1.58,
+   2.7,
+   267.38
+  ],
+  [
+   1.16667,
+   -1.48,
+   2.57,
+   267.23
+  ],
+  [
+   1.20833,
+   -1.46,
+   2.46,
+   267.08
+  ],
+  [
+   1.25,
+   -1.43,
+   2.35,
+   266.95
+  ],
+  [
+   1.29167,
+   -1.38,
+   2.28,
+   266.87
+  ],
+  [
+   1.33333,
+   -1.32,
+   2.23,
+   266.83
+  ],
+  [
+   1.375,
+   -1.27,
+   2.22,
+   266.85
+  ],
+  [
+   1.41667,
+   -1.5,
+   2.31,
+   266.92
+  ],
+  [
+   1.45833,
+   -1.88,
+   2.5,
+   266.91
+  ],
+  [
+   1.5,
+   -1.84,
+   2.62,
+   266.47
+  ],
+  [
+   1.54167,
+   -1.74,
+   2.7,
+   266.33
+  ]
+ ],
+ "centroid_space": "cm relative to root, UE component space (Blender x, -y, z): +Y = forward (read as is: DA_Car.bSidecarYIsUE = true)",
+ "foot_flat": {
+  "L": [
+   [
+    0.0,
+    1.54167
+   ]
+  ],
+  "R": [
+   [
+    0.0,
+    1.54167
+   ]
+  ]
+ },
+ "foot_contact": {
+  "L": [
+   [
+    0.0,
+    1.54167
+   ]
+  ],
+  "R": [
+   [
+    0.0,
+    1.54167
+   ]
+  ]
+ },
+ "ground_cm": 0.0,
+ "fixes": [],
+ "derived_from": "jet A_ShootAim_R (SourceArt/character/loco/A_ShootAim_R.fbx) via p12_retarget/retarget_groups.py (r8B), s_r 0.59177, k' 0.77083",
+ "layer": "upper",
+ "aim_axis": "the right forearm / hand point along the actor forward (+X in UE)",
+ "loop_seam": {
+  "note": "the last key repeats key 0 (keys - 1 = one cycle), as the jet's loops"
+ },
+ "notes": "car robot A_ShootAim_R (P12 group-level retarget of the jet's A_ShootAim_R, lambo_p12 / lambo_moves; s_r 0.59177, time x k' 0.77083) on the r8B skeleton (export_loco_car.py). root is keyed identity (in place); move the actor at carrier_speed (play rate = v / carrier_speed on ground). Only stage 43 (the robot) is visible. Loop: the last key equals the first.",
+ "export": {
+  "tag": "r8B",
+  "tool": "Tools/blender/car/export/export_loco_car.py",
+  "source": "~/RobotJetWorld/SourceArt/car/p12_retarget/r8B/clips/A_ShootAim_R.json",
+  "source_kind": "p12",
+  "source_sha256": "30f9f5626ea822893c479e470a89f6cb9609bde99439813d5d304be25b6784bf",
+  "keys": 186,
+  "bones": 424,
+  "body_bone": "RIG_WORLD = the chain origin",
+  "nonrigid": 3.5762786865234375e-07,
+  "loc_offsets": [
+   "SHOULDER_L",
+   "SHOULDER_R",
+   "UPPERARM_L",
+   "UPPERARM_R"
+  ],
+  "pods_off": null
+ }
+}

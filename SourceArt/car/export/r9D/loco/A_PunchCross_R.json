@@ -1,0 +1,185 @@
+{
+ "clip": "A_PunchCross_R",
+ "char": "car",
+ "fps": 120,
+ "duration": 0.46667,
+ "frames_film": null,
+ "keys": 57,
+ "carrier_speed": 0.0,
+ "loop": false,
+ "push_foot": null,
+ "takeoff_time": null,
+ "switch_t": null,
+ "phases": [
+  {
+   "t0": 0.0,
+   "t1": 0.46666,
+   "kind": "ground"
+  }
+ ],
+ "boundaries": [],
+ "end_body": null,
+ "stages": {
+  "43": [
+   [
+    0.0,
+    0.46667
+   ]
+  ],
+  "34": [],
+  "32": []
+ },
+ "events": [
+  {
+   "t": 0.0,
+   "name": "windup",
+   "side": "R"
+  },
+  {
+   "t": 0.10609,
+   "name": "whoosh",
+   "side": "R"
+  },
+  {
+   "t": 0.14061,
+   "name": "footstep",
+   "side": "L"
+  },
+  {
+   "t": 0.19815,
+   "name": "hit",
+   "side": "R"
+  },
+  {
+   "t": 0.46664,
+   "name": "recover",
+   "side": "R"
+  }
+ ],
+ "morph": {},
+ "centroid": [
+  [
+   0.0,
+   -4.89,
+   -7.54,
+   280.3
+  ],
+  [
+   0.04167,
+   -6.58,
+   -7.41,
+   282.06
+  ],
+  [
+   0.08333,
+   -5.79,
+   -7.96,
+   278.56
+  ],
+  [
+   0.125,
+   -6.7,
+   -7.49,
+   273.81
+  ],
+  [
+   0.16667,
+   -3.95,
+   -3.67,
+   271.89
+  ],
+  [
+   0.20833,
+   -1.81,
+   1.19,
+   271.2
+  ],
+  [
+   0.25,
+   -0.18,
+   7.7,
+   274.35
+  ],
+  [
+   0.29167,
+   2.35,
+   11.42,
+   280.18
+  ],
+  [
+   0.33333,
+   3.98,
+   13.37,
+   281.81
+  ],
+  [
+   0.375,
+   3.65,
+   15.45,
+   283.23
+  ],
+  [
+   0.41667,
+   3.01,
+   17.97,
+   285.5
+  ],
+  [
+   0.45833,
+   -0.53,
+   21.86,
+   290.23
+  ],
+  [
+   0.46667,
+   -1.18,
+   22.81,
+   291.67
+  ]
+ ],
+ "centroid_space": "cm relative to root, UE component space (Blender x, -y, z): +Y = forward (read as is: DA_Car.bSidecarYIsUE = true)",
+ "foot_flat": {
+  "L": [
+   [
+    0.14167,
+    0.2
+   ]
+  ],
+  "R": []
+ },
+ "foot_contact": {
+  "L": [
+   [
+    0.14064,
+    0.20457
+   ]
+  ],
+  "R": []
+ },
+ "ground_cm": 0.0,
+ "fixes": [],
+ "derived_from": "jet A_PunchCross_R (SourceArt/character/loco/A_PunchCross_R.fbx) via p12_retarget/retarget_groups.py (r8B), s_r 0.59177, k' 0.76712",
+ "layer": "full",
+ "hit_limb": "HAND_R",
+ "hit_t": 0.2,
+ "hit_reach_m": 1.788,
+ "notes": "car robot A_PunchCross_R (P12 group-level retarget of the jet's A_PunchCross_R, lambo_p12 / lambo_moves; s_r 0.59177, time x k' 0.76712) on the r9D skeleton (export_loco_car.py). root is keyed identity (in place); move the actor at carrier_speed (play rate = v / carrier_speed on ground). Only stage 43 (the robot) is visible.",
+ "export": {
+  "tag": "r9D",
+  "tool": "Tools/blender/car/export/export_loco_car.py",
+  "source": "~/RobotJetWorld/SourceArt/car/p12_retarget/r8B/clips/A_PunchCross_R.json",
+  "source_kind": "p12",
+  "source_sha256": "1f0ab09323afc8c7f530edf5cf04d86989dd2e35a3b34933b77facffaf53499e",
+  "keys": 57,
+  "bones": 351,
+  "body_bone": "RIG_WORLD = the chain origin",
+  "nonrigid": 2.980232238769531e-07,
+  "loc_offsets": [
+   "SHOULDER_L",
+   "SHOULDER_R",
+   "UPPERARM_L",
+   "UPPERARM_R"
+  ],
+  "pods_off": null
+ }
+}

@@ -1,0 +1,4972 @@
+{
+ "W_L": {
+  "events": {
+   "footstep": 0.0075,
+   "pushoff": 0.1940975051985595,
+   "lower_start": 0.1940975051985595,
+   "fold_start": 0.41666666666666663,
+   "lock": 0.41666666666666663,
+   "front_contact": 0.65,
+   "rear_contact": 0.875,
+   "ignite": 0.875,
+   "car_key": 0.9166666666666666,
+   "wheel_contact": {
+    "FWHEEL_L": 0.65,
+    "FWHEEL_R": 0.65,
+    "RWHEEL_L": 0.85,
+    "RWHEEL_R": 0.875
+   }
+  },
+  "switch_t": 0.9375,
+  "intervals": {
+   "43": [
+    0.0,
+    0.47918674698795183
+   ],
+   "41": [
+    0.43752008032128487,
+    0.5625
+   ],
+   "42": [
+    0.520833333333333,
+    0.6875
+   ],
+   "34": [
+    0.645833333333333,
+    0.9375
+   ],
+   "32": [
+    0.895833333333333,
+    1.4249999999999998
+   ]
+  },
+  "car_key_stage32_group_lowest_cm": {
+   "TORSO": 13.72,
+   "HOOD": 14.69,
+   "ROOF": 31.62,
+   "SHOULDER_L": 14.57,
+   "FWHEEL_L": 2.24,
+   "UPPERARM_L": 13.44,
+   "FOREARM_L": 17.51,
+   "HAND_L": 19.09,
+   "SHOULDER_R": 14.3,
+   "FWHEEL_R": 2.33,
+   "UPPERARM_R": 14.23,
+   "FOREARM_R": 17.08,
+   "HAND_R": 13.59,
+   "THIGH_L": 95.07,
+   "SHIN_L": 13.44,
+   "RWHEEL_L": 2.29,
+   "FOOT_L": 16.3,
+   "THIGH_R": 31.95,
+   "SHIN_R": 15.07,
+   "RWHEEL_R": 2.18,
+   "FOOT_R": 16.05
+  },
+  "rows": [
+   {
+    "i": 0,
+    "t": 0.0,
+    "shot": -10.0,
+    "vis": [
+     "43"
+    ],
+    "cz": 2.2572,
+    "proxy_FWHEEL_L": 273.5,
+    "vis_FWHEEL_L": 276.5,
+    "proxy_FWHEEL_R": 273.5,
+    "vis_FWHEEL_R": 276.6,
+    "proxy_RWHEEL_L": 69.0,
+    "vis_RWHEEL_L": 71.2,
+    "proxy_RWHEEL_R": 160.2,
+    "vis_RWHEEL_R": 145.7,
+    "sole_L": 11.8,
+    "sole_R": 53.0,
+    "lowest": [
+     "43:FOOT_L",
+     11.8
+    ],
+    "s34_UPPERARM_L": 106.9
+   },
+   {
+    "i": 5,
+    "t": 0.0417,
+    "shot": -9.0,
+    "vis": [
+     "43"
+    ],
+    "cz": 2.2201,
+    "proxy_FWHEEL_L": 264.1,
+    "vis_FWHEEL_L": 267.0,
+    "proxy_FWHEEL_R": 264.1,
+    "vis_FWHEEL_R": 267.2,
+    "proxy_RWHEEL_L": 74.9,
+    "vis_RWHEEL_L": 72.2,
+    "proxy_RWHEEL_R": 178.3,
+    "vis_RWHEEL_R": 168.4,
+    "sole_L": 0.0,
+    "sole_R": 58.3,
+    "lowest": [
+     "43:FOOT_L",
+     0.0
+    ],
+    "s34_UPPERARM_L": 99.1
+   },
+   {
+    "i": 10,
+    "t": 0.0833,
+    "shot": -8.0,
+    "vis": [
+     "43"
+    ],
+    "cz": 2.1943,
+    "proxy_FWHEEL_L": 263.9,
+    "vis_FWHEEL_L": 266.9,
+    "proxy_FWHEEL_R": 263.9,
+    "vis_FWHEEL_R": 267.0,
+    "proxy_RWHEEL_L": 77.1,
+    "vis_RWHEEL_L": 71.8,
+    "proxy_RWHEEL_R": 180.5,
+    "vis_RWHEEL_R": 168.9,
+    "sole_L": 0.0,
+    "sole_R": 60.7,
+    "lowest": [
+     "43:FOOT_L",
+     0.0
+    ],
+    "s34_UPPERARM_L": 103.9
+   },
+   {
+    "i": 15,
+    "t": 0.125,
+    "shot": -7.0,
+    "vis": [
+     "43"
+    ],
+    "cz": 2.1786,
+    "proxy_FWHEEL_L": 266.2,
+    "vis_FWHEEL_L": 269.2,
+    "proxy_FWHEEL_R": 266.2,
+    "vis_FWHEEL_R": 269.3,
+    "proxy_RWHEEL_L": 73.7,
+    "vis_RWHEEL_L": 68.6,
+    "proxy_RWHEEL_R": 178.6,
+    "vis_RWHEEL_R": 164.0,
+    "sole_L": 0.6,
+    "sole_R": 60.2,
+    "lowest": [
+     "43:FOOT_L",
+     0.6
+    ],
+    "s34_UPPERARM_L": 114.4
+   },
+   {
+    "i": 20,
+    "t": 0.1667,
+    "shot": -6.0,
+    "vis": [
+     "43"
+    ],
+    "cz": 2.1712,
+    "proxy_FWHEEL_L": 263.1,
+    "vis_FWHEEL_L": 266.1,
+    "proxy_FWHEEL_R": 263.2,
+    "vis_FWHEEL_R": 266.3,
+    "proxy_RWHEEL_L": 95.0,
+    "vis_RWHEEL_L": 87.7,
+    "proxy_RWHEEL_R": 171.6,
+    "vis_RWHEEL_R": 154.0,
+    "sole_L": 0.9,
+    "sole_R": 56.7,
+    "lowest": [
+     "43:FOOT_L",
+     0.9
+    ],
+    "s34_UPPERARM_L": 128.8
+   },
+   {
+    "i": 25,
+    "t": 0.2083,
+    "shot": -5.0,
+    "vis": [
+     "43"
+    ],
+    "cz": 2.169,
+    "proxy_FWHEEL_L": 264.2,
+    "vis_FWHEEL_L": 267.2,
+    "proxy_FWHEEL_R": 264.2,
+    "vis_FWHEEL_R": 267.3,
+    "proxy_RWHEEL_L": 92.2,
+    "vis_RWHEEL_L": 85.1,
+    "proxy_RWHEEL_R": 163.6,
+    "vis_RWHEEL_R": 151.7,
+    "sole_L": 10.8,
+    "sole_R": 54.9,
+    "lowest": [
+     "43:FOOT_L",
+     10.8
+    ],
+    "s34_UPPERARM_L": 156.8
+   },
+   {
+    "i": 30,
+    "t": 0.25,
+    "shot": -4.0,
+    "vis": [
+     "43"
+    ],
+    "cz": 2.1547,
+    "proxy_FWHEEL_L": 245.4,
+    "vis_FWHEEL_L": 248.6,
+    "proxy_FWHEEL_R": 245.4,
+    "vis_FWHEEL_R": 248.5,
+    "proxy_RWHEEL_L": 115.0,
+    "vis_RWHEEL_L": 112.5,
+    "proxy_RWHEEL_R": 142.2,
+    "vis_RWHEEL_R": 133.3,
+    "sole_L": 140.3,
+    "sole_R": 46.7,
+    "lowest": [
+     "43:THIGH_L",
+     35.7
+    ],
+    "s34_UPPERARM_L": 157.4
+   },
+   {
+    "i": 35,
+    "t": 0.2917,
+    "shot": -3.0,
+    "vis": [
+     "43"
+    ],
+    "cz": 2.1233,
+    "proxy_FWHEEL_L": 237.1,
+    "vis_FWHEEL_L": 240.2,
+    "proxy_FWHEEL_R": 237.1,
+    "vis_FWHEEL_R": 240.0,
+    "proxy_RWHEEL_L": 80.9,
+    "vis_RWHEEL_L": 84.6,
+    "proxy_RWHEEL_R": 123.5,
+    "vis_RWHEEL_R": 119.7,
+    "sole_L": 102.7,
+    "sole_R": 20.2,
+    "lowest": [
+     "43:FOOT_R",
+     20.2
+    ],
+    "s34_UPPERARM_L": 146.2
+   },
+   {
+    "i": 40,
+    "t": 0.3333,
+    "shot": -2.0,
+    "vis": [
+     "43"
+    ],
+    "cz": 2.0749,
+    "proxy_FWHEEL_L": 218.6,
+    "vis_FWHEEL_L": 222.0,
+    "proxy_FWHEEL_R": 218.6,
+    "vis_FWHEEL_R": 221.9,
+    "proxy_RWHEEL_L": 103.9,
+    "vis_RWHEEL_L": 106.2,
+    "proxy_RWHEEL_R": 102.0,
+    "vis_RWHEEL_R": 97.9,
+    "sole_L": 136.7,
+    "sole_R": 5.8,
+    "lowest": [
+     "43:FOOT_R",
+     5.8
+    ],
+    "s34_UPPERARM_L": 130.6
+   },
+   {
+    "i": 45,
+    "t": 0.375,
+    "shot": -1.0,
+    "vis": [
+     "43"
+    ],
+    "cz": 2.0095,
+    "proxy_FWHEEL_L": 225.3,
+    "vis_FWHEEL_L": 228.5,
+    "proxy_FWHEEL_R": 225.3,
+    "vis_FWHEEL_R": 228.4,
+    "proxy_RWHEEL_L": 68.3,
+    "vis_RWHEEL_L": 70.2,
+    "proxy_RWHEEL_R": 99.2,
+    "vis_RWHEEL_R": 94.3,
+    "sole_L": 76.5,
+    "sole_R": 38.8,
+    "lowest": [
+     "43:FOOT_R",
+     38.8
+    ],
+    "s34_UPPERARM_L": 136.2
+   },
+   {
+    "i": 50,
+    "t": 0.4167,
+    "shot": 0.0,
+    "vis": [
+     "43"
+    ],
+    "cz": 1.927,
+    "proxy_FWHEEL_L": 248.6,
+    "vis_FWHEEL_L": 251.4,
+    "proxy_FWHEEL_R": 248.6,
+    "vis_FWHEEL_R": 251.6,
+    "proxy_RWHEEL_L": 39.2,
+    "vis_RWHEEL_L": 40.5,
+    "proxy_RWHEEL_R": 66.9,
+    "vis_RWHEEL_R": 67.7,
+    "sole_L": 15.7,
+    "sole_R": 64.9,
+    "lowest": [
+     "43:FOOT_L",
+     15.7
+    ],
+    "s34_UPPERARM_L": 133.6
+   },
+   {
+    "i": 55,
+    "t": 0.4583,
+    "shot": 1.0,
+    "vis": [
+     "43",
+     "41"
+    ],
+    "cz": 1.8275,
+    "proxy_FWHEEL_L": 204.0,
+    "vis_FWHEEL_L": 185.3,
+    "proxy_FWHEEL_R": 204.0,
+    "vis_FWHEEL_R": 184.9,
+    "proxy_RWHEEL_L": 64.7,
+    "vis_RWHEEL_L": 58.7,
+    "proxy_RWHEEL_R": 73.5,
+    "vis_RWHEEL_R": 69.0,
+    "sole_L": 90.7,
+    "sole_R": 126.5,
+    "lowest": [
+     "41:SHIN_R",
+     30.7
+    ],
+    "s34_UPPERARM_L": 62.5
+   },
+   {
+    "i": 60,
+    "t": 0.5,
+    "shot": 2.0,
+    "vis": [
+     "41"
+    ],
+    "cz": 1.711,
+    "proxy_FWHEEL_L": 120.7,
+    "vis_FWHEEL_L": 104.8,
+    "proxy_FWHEEL_R": 120.7,
+    "vis_FWHEEL_R": 104.9,
+    "proxy_RWHEEL_L": 116.6,
+    "vis_RWHEEL_L": 119.0,
+    "proxy_RWHEEL_R": 114.7,
+    "vis_RWHEEL_R": 105.0,
+    "sole_L": 232.6,
+    "sole_R": 190.1,
+    "lowest": [
+     "41:THIGH_L",
+     66.6
+    ],
+    "s34_UPPERARM_L": 10.0
+   },
+   {
+    "i": 65,
+    "t": 0.5417,
+    "shot": 3.0,
+    "vis": [
+     "41",
+     "42"
+    ],
+    "cz": 1.5775,
+    "proxy_FWHEEL_L": 37.4,
+    "vis_FWHEEL_L": 23.5,
+    "proxy_FWHEEL_R": 37.4,
+    "vis_FWHEEL_R": 25.3,
+    "proxy_RWHEEL_L": 171.1,
+    "vis_RWHEEL_L": 171.2,
+    "proxy_RWHEEL_R": 183.6,
+    "vis_RWHEEL_R": 175.1,
+    "sole_L": 157.1,
+    "sole_R": 263.1,
+    "lowest": [
+     "42:HAND_R",
+     -0.7
+    ],
+    "s34_UPPERARM_L": -41.6
+   },
+   {
+    "i": 70,
+    "t": 0.5833,
+    "shot": 4.0,
+    "vis": [
+     "42"
+    ],
+    "cz": 1.4269,
+    "proxy_FWHEEL_L": 8.7,
+    "vis_FWHEEL_L": 9.6,
+    "proxy_FWHEEL_R": 8.7,
+    "vis_FWHEEL_R": 5.7,
+    "proxy_RWHEEL_L": 175.9,
+    "vis_RWHEEL_L": 173.0,
+    "proxy_RWHEEL_R": 177.8,
+    "vis_RWHEEL_R": 196.8,
+    "sole_L": 145.4,
+    "sole_R": 267.7,
+    "lowest": [
+     "42:HOOD",
+     -9.4
+    ],
+    "s34_UPPERARM_L": 53.2
+   },
+   {
+    "i": 75,
+    "t": 0.625,
+    "shot": 5.0,
+    "vis": [
+     "42"
+    ],
+    "cz": 1.2593,
+    "proxy_FWHEEL_L": 3.1,
+    "vis_FWHEEL_L": 5.9,
+    "proxy_FWHEEL_R": 3.1,
+    "vis_FWHEEL_R": -1.1,
+    "proxy_RWHEEL_L": 157.0,
+    "vis_RWHEEL_L": 138.4,
+    "proxy_RWHEEL_R": 132.5,
+    "vis_RWHEEL_R": 150.2,
+    "sole_L": 187.0,
+    "sole_R": 209.8,
+    "lowest": [
+     "42:HOOD",
+     -17.9
+    ],
+    "s34_UPPERARM_L": 47.4
+   },
+   {
+    "i": 80,
+    "t": 0.6667,
+    "shot": 6.0,
+    "vis": [
+     "42",
+     "34"
+    ],
+    "cz": 1.0758,
+    "proxy_FWHEEL_L": 0.0,
+    "vis_FWHEEL_L": 6.4,
+    "proxy_FWHEEL_R": -0.0,
+    "vis_FWHEEL_R": -9.0,
+    "proxy_RWHEEL_L": 90.5,
+    "vis_RWHEEL_L": 85.3,
+    "proxy_RWHEEL_R": 106.7,
+    "vis_RWHEEL_R": 109.3,
+    "sole_L": 100.5,
+    "sole_R": 157.0,
+    "lowest": [
+     "34:HOOD",
+     -24.5
+    ],
+    "s34_UPPERARM_L": 36.9
+   },
+   {
+    "i": 85,
+    "t": 0.7083,
+    "shot": 7.0,
+    "vis": [
+     "34"
+    ],
+    "cz": 0.9106,
+    "proxy_FWHEEL_L": -0.0,
+    "vis_FWHEEL_L": 8.7,
+    "proxy_FWHEEL_R": 0.0,
+    "vis_FWHEEL_R": 8.6,
+    "proxy_RWHEEL_L": 41.6,
+    "vis_RWHEEL_L": 44.5,
+    "proxy_RWHEEL_R": 75.8,
+    "vis_RWHEEL_R": 79.0,
+    "sole_L": 44.9,
+    "sole_R": 98.2,
+    "lowest": [
+     "34:HOOD",
+     -4.6
+    ],
+    "s34_UPPERARM_L": 14.7
+   },
+   {
+    "i": 90,
+    "t": 0.75,
+    "shot": 8.0,
+    "vis": [
+     "34"
+    ],
+    "cz": 0.7793,
+    "proxy_FWHEEL_L": -0.0,
+    "vis_FWHEEL_L": 8.1,
+    "proxy_FWHEEL_R": 0.0,
+    "vis_FWHEEL_R": 8.5,
+    "proxy_RWHEEL_L": 21.6,
+    "vis_RWHEEL_L": 24.2,
+    "proxy_RWHEEL_R": 43.2,
+    "vis_RWHEEL_R": 45.0,
+    "sole_L": 20.4,
+    "sole_R": 42.2,
+    "lowest": [
+     "34:UPPERARM_L",
+     -11.1
+    ],
+    "s34_UPPERARM_L": -11.1
+   },
+   {
+    "i": 95,
+    "t": 0.7917,
+    "shot": 9.0,
+    "vis": [
+     "34"
+    ],
+    "cz": 0.6819,
+    "proxy_FWHEEL_L": 0.0,
+    "vis_FWHEEL_L": 7.6,
+    "proxy_FWHEEL_R": 0.0,
+    "vis_FWHEEL_R": 8.2,
+    "proxy_RWHEEL_L": 8.8,
+    "vis_RWHEEL_L": 11.3,
+    "proxy_RWHEEL_R": 21.0,
+    "vis_RWHEEL_R": 22.3,
+    "sole_L": 4.8,
+    "sole_R": 9.3,
+    "lowest": [
+     "34:UPPERARM_L",
+     -85.2
+    ],
+    "s34_UPPERARM_L": -85.2
+   },
+   {
+    "i": 100,
+    "t": 0.8333,
+    "shot": 10.0,
+    "vis": [
+     "34"
+    ],
+    "cz": 0.6184,
+    "proxy_FWHEEL_L": 0.0,
+    "vis_FWHEEL_L": 7.6,
+    "proxy_FWHEEL_R": -0.0,
+    "vis_FWHEEL_R": 8.1,
+    "proxy_RWHEEL_L": 2.5,
+    "vis_RWHEEL_L": 5.0,
+    "proxy_RWHEEL_R": 6.8,
+    "vis_RWHEEL_R": 8.3,
+    "sole_L": 0.6,
+    "sole_R": 1.0,
+    "lowest": [
+     "34:UPPERARM_L",
+     -133.8
+    ],
+    "s34_UPPERARM_L": -133.8
+   },
+   {
+    "i": 105,
+    "t": 0.875,
+    "shot": 11.0,
+    "vis": [
+     "34"
+    ],
+    "cz": 0.5887,
+    "proxy_FWHEEL_L": -0.0,
+    "vis_FWHEEL_L": 7.8,
+    "proxy_FWHEEL_R": -0.0,
+    "vis_FWHEEL_R": 7.7,
+    "proxy_RWHEEL_L": 0.0,
+    "vis_RWHEEL_L": 2.4,
+    "proxy_RWHEEL_R": 0.6,
+    "vis_RWHEEL_R": 2.4,
+    "sole_L": -0.2,
+    "sole_R": 7.6,
+    "lowest": [
+     "34:UPPERARM_L",
+     -148.3
+    ],
+    "s34_UPPERARM_L": -148.3
+   },
+   {
+    "i": 110,
+    "t": 0.9167,
+    "shot": 12.0,
+    "vis": [
+     "34",
+     "32"
+    ],
+    "cz": 0.5851,
+    "proxy_FWHEEL_L": -0.4,
+    "vis_FWHEEL_L": 2.2,
+    "proxy_FWHEEL_R": -0.4,
+    "vis_FWHEEL_R": 2.3,
+    "proxy_RWHEEL_L": 0.4,
+    "vis_RWHEEL_L": 2.3,
+    "proxy_RWHEEL_R": 0.4,
+    "vis_RWHEEL_R": 2.2,
+    "sole_L": -0.5,
+    "sole_R": 13.2,
+    "lowest": [
+     "34:UPPERARM_L",
+     -148.3
+    ],
+    "s34_UPPERARM_L": -148.3
+   },
+   {
+    "i": 115,
+    "t": 0.9583,
+    "shot": 13.0,
+    "vis": [
+     "32"
+    ],
+    "cz": 0.5851,
+    "proxy_FWHEEL_L": -0.4,
+    "vis_FWHEEL_L": 2.2,
+    "proxy_FWHEEL_R": -0.4,
+    "vis_FWHEEL_R": 2.3,
+    "proxy_RWHEEL_L": 0.4,
+    "vis_RWHEEL_L": 2.3,
+    "proxy_RWHEEL_R": 0.4,
+    "vis_RWHEEL_R": 2.2,
+    "sole_L": 16.3,
+    "sole_R": 16.1,
+    "lowest": [
+     "32:RWHEEL_R",
+     2.2
+    ],
+    "s34_UPPERARM_L": -148.3
+   },
+   {
+    "i": 120,
+    "t": 1.0,
+    "shot": 14.0,
+    "vis": [
+     "32"
+    ],
+    "cz": 0.5851,
+    "proxy_FWHEEL_L": -0.4,
+    "vis_FWHEEL_L": 2.2,
+    "proxy_FWHEEL_R": -0.4,
+    "vis_FWHEEL_R": 2.3,
+    "proxy_RWHEEL_L": 0.4,
+    "vis_RWHEEL_L": 2.3,
+    "proxy_RWHEEL_R": 0.4,
+    "vis_RWHEEL_R": 2.2,
+    "sole_L": 16.3,
+    "sole_R": 16.1,
+    "lowest": [
+     "32:RWHEEL_R",
+     2.2
+    ],
+    "s34_UPPERARM_L": -148.3
+   }
+  ],
+  "rows_contacts": [
+   {
+    "i": 66,
+    "t": 0.55,
+    "shot": 3.2,
+    "vis": [
+     "41",
+     "42"
+    ],
+    "cz": 1.5487,
+    "proxy_FWHEEL_L": 20.7,
+    "vis_FWHEEL_L": 7.6,
+    "proxy_FWHEEL_R": 20.7,
+    "vis_FWHEEL_R": 9.9,
+    "proxy_RWHEEL_L": 180.8,
+    "vis_RWHEEL_L": 186.4,
+    "proxy_RWHEEL_R": 199.9,
+    "vis_RWHEEL_R": 193.1,
+    "sole_L": 141.4,
+    "sole_R": 279.3,
+    "lowest": [
+     "41:HOOD",
+     -3.4
+    ],
+    "s34_UPPERARM_L": -30.2
+   },
+   {
+    "i": 67,
+    "t": 0.5583,
+    "shot": 3.4,
+    "vis": [
+     "41",
+     "42"
+    ],
+    "cz": 1.5193,
+    "proxy_FWHEEL_L": 12.9,
+    "vis_FWHEEL_L": -0.3,
+    "proxy_FWHEEL_R": 12.9,
+    "vis_FWHEEL_R": 2.5,
+    "proxy_RWHEEL_L": 182.4,
+    "vis_RWHEEL_L": 189.7,
+    "proxy_RWHEEL_R": 203.0,
+    "vis_RWHEEL_R": 196.2,
+    "sole_L": 132.7,
+    "sole_R": 281.7,
+    "lowest": [
+     "41:HOOD",
+     -8.9
+    ],
+    "s34_UPPERARM_L": -12.3
+   },
+   {
+    "i": 68,
+    "t": 0.5667,
+    "shot": 3.6,
+    "vis": [
+     "42"
+    ],
+    "cz": 1.4891,
+    "proxy_FWHEEL_L": 11.4,
+    "vis_FWHEEL_L": 11.6,
+    "proxy_FWHEEL_R": 11.4,
+    "vis_FWHEEL_R": 7.2,
+    "proxy_RWHEEL_L": 179.0,
+    "vis_RWHEEL_L": 184.3,
+    "proxy_RWHEEL_R": 195.6,
+    "vis_RWHEEL_R": 211.7,
+    "sole_L": 130.9,
+    "sole_R": 289.7,
+    "lowest": [
+     "42:HOOD",
+     -1.4
+    ],
+    "s34_UPPERARM_L": 8.4
+   },
+   {
+    "i": 69,
+    "t": 0.575,
+    "shot": 3.8,
+    "vis": [
+     "42"
+    ],
+    "cz": 1.4583,
+    "proxy_FWHEEL_L": 10.0,
+    "vis_FWHEEL_L": 10.6,
+    "proxy_FWHEEL_R": 10.0,
+    "vis_FWHEEL_R": 6.5,
+    "proxy_RWHEEL_L": 177.0,
+    "vis_RWHEEL_L": 178.8,
+    "proxy_RWHEEL_R": 187.1,
+    "vis_RWHEEL_R": 206.5,
+    "sole_L": 135.1,
+    "sole_R": 279.4,
+    "lowest": [
+     "42:HOOD",
+     -5.3
+    ],
+    "s34_UPPERARM_L": 31.5
+   },
+   {
+    "i": 70,
+    "t": 0.5833,
+    "shot": 4.0,
+    "vis": [
+     "42"
+    ],
+    "cz": 1.4269,
+    "proxy_FWHEEL_L": 8.7,
+    "vis_FWHEEL_L": 9.6,
+    "proxy_FWHEEL_R": 8.7,
+    "vis_FWHEEL_R": 5.7,
+    "proxy_RWHEEL_L": 175.9,
+    "vis_RWHEEL_L": 173.0,
+    "proxy_RWHEEL_R": 177.8,
+    "vis_RWHEEL_R": 196.8,
+    "sole_L": 145.4,
+    "sole_R": 267.7,
+    "lowest": [
+     "42:HOOD",
+     -9.4
+    ],
+    "s34_UPPERARM_L": 53.2
+   },
+   {
+    "i": 71,
+    "t": 0.5917,
+    "shot": 4.2,
+    "vis": [
+     "42"
+    ],
+    "cz": 1.3947,
+    "proxy_FWHEEL_L": 7.5,
+    "vis_FWHEEL_L": 8.6,
+    "proxy_FWHEEL_R": 7.5,
+    "vis_FWHEEL_R": 4.6,
+    "proxy_RWHEEL_L": 175.1,
+    "vis_RWHEEL_L": 167.0,
+    "proxy_RWHEEL_R": 167.9,
+    "vis_RWHEEL_R": 186.4,
+    "sole_L": 161.0,
+    "sole_R": 255.4,
+    "lowest": [
+     "42:HOOD",
+     -12.9
+    ],
+    "s34_UPPERARM_L": 54.8
+   },
+   {
+    "i": 72,
+    "t": 0.6,
+    "shot": 4.4,
+    "vis": [
+     "42"
+    ],
+    "cz": 1.3619,
+    "proxy_FWHEEL_L": 6.3,
+    "vis_FWHEEL_L": 7.7,
+    "proxy_FWHEEL_R": 6.3,
+    "vis_FWHEEL_R": 3.4,
+    "proxy_RWHEEL_L": 173.5,
+    "vis_RWHEEL_L": 160.6,
+    "proxy_RWHEEL_R": 158.0,
+    "vis_RWHEEL_R": 176.1,
+    "sole_L": 180.8,
+    "sole_R": 242.9,
+    "lowest": [
+     "42:HOOD",
+     -15.2
+    ],
+    "s34_UPPERARM_L": 54.4
+   },
+   {
+    "i": 73,
+    "t": 0.6083,
+    "shot": 4.6,
+    "vis": [
+     "42"
+    ],
+    "cz": 1.3283,
+    "proxy_FWHEEL_L": 5.2,
+    "vis_FWHEEL_L": 6.7,
+    "proxy_FWHEEL_R": 5.2,
+    "vis_FWHEEL_R": 2.1,
+    "proxy_RWHEEL_L": 170.3,
+    "vis_RWHEEL_L": 153.7,
+    "proxy_RWHEEL_R": 148.4,
+    "vis_RWHEEL_R": 166.3,
+    "sole_L": 190.7,
+    "sole_R": 230.8,
+    "lowest": [
+     "42:HOOD",
+     -16.4
+    ],
+    "s34_UPPERARM_L": 53.2
+   },
+   {
+    "i": 74,
+    "t": 0.6167,
+    "shot": 4.8,
+    "vis": [
+     "42"
+    ],
+    "cz": 1.2941,
+    "proxy_FWHEEL_L": 4.1,
+    "vis_FWHEEL_L": 6.0,
+    "proxy_FWHEEL_R": 4.1,
+    "vis_FWHEEL_R": 0.7,
+    "proxy_RWHEEL_L": 164.8,
+    "vis_RWHEEL_L": 146.3,
+    "proxy_RWHEEL_R": 139.8,
+    "vis_RWHEEL_R": 157.6,
+    "sole_L": 190.8,
+    "sole_R": 219.7,
+    "lowest": [
+     "42:HOOD",
+     -17.1
+    ],
+    "s34_UPPERARM_L": 50.7
+   },
+   {
+    "i": 75,
+    "t": 0.625,
+    "shot": 5.0,
+    "vis": [
+     "42"
+    ],
+    "cz": 1.2593,
+    "proxy_FWHEEL_L": 3.1,
+    "vis_FWHEEL_L": 5.9,
+    "proxy_FWHEEL_R": 3.1,
+    "vis_FWHEEL_R": -1.1,
+    "proxy_RWHEEL_L": 157.0,
+    "vis_RWHEEL_L": 138.4,
+    "proxy_RWHEEL_R": 132.5,
+    "vis_RWHEEL_R": 150.2,
+    "sole_L": 187.0,
+    "sole_R": 209.8,
+    "lowest": [
+     "42:HOOD",
+     -17.9
+    ],
+    "s34_UPPERARM_L": 47.4
+   },
+   {
+    "i": 76,
+    "t": 0.6333,
+    "shot": 5.2,
+    "vis": [
+     "42"
+    ],
+    "cz": 1.2237,
+    "proxy_FWHEEL_L": 2.2,
+    "vis_FWHEEL_L": 5.9,
+    "proxy_FWHEEL_R": 2.2,
+    "vis_FWHEEL_R": -3.1,
+    "proxy_RWHEEL_L": 146.8,
+    "vis_RWHEEL_L": 130.0,
+    "proxy_RWHEEL_R": 126.3,
+    "vis_RWHEEL_R": 143.9,
+    "sole_L": 175.3,
+    "sole_R": 199.9,
+    "lowest": [
+     "42:HOOD",
+     -18.7
+    ],
+    "s34_UPPERARM_L": 43.5
+   },
+   {
+    "i": 77,
+    "t": 0.6417,
+    "shot": 5.4,
+    "vis": [
+     "42"
+    ],
+    "cz": 1.1874,
+    "proxy_FWHEEL_L": 1.4,
+    "vis_FWHEEL_L": 6.1,
+    "proxy_FWHEEL_R": 1.4,
+    "vis_FWHEEL_R": -5.0,
+    "proxy_RWHEEL_L": 134.4,
+    "vis_RWHEEL_L": 119.2,
+    "proxy_RWHEEL_R": 121.1,
+    "vis_RWHEEL_R": 138.7,
+    "sole_L": 160.7,
+    "sole_R": 188.9,
+    "lowest": [
+     "42:HOOD",
+     -19.1
+    ],
+    "s34_UPPERARM_L": 40.1
+   },
+   {
+    "i": 78,
+    "t": 0.65,
+    "shot": 5.6,
+    "vis": [
+     "42",
+     "34"
+    ],
+    "cz": 1.1505,
+    "proxy_FWHEEL_L": 0.6,
+    "vis_FWHEEL_L": 6.5,
+    "proxy_FWHEEL_R": 0.6,
+    "vis_FWHEEL_R": -6.8,
+    "proxy_RWHEEL_L": 120.5,
+    "vis_RWHEEL_L": 107.3,
+    "proxy_RWHEEL_R": 116.4,
+    "vis_RWHEEL_R": 118.6,
+    "sole_L": 132.2,
+    "sole_R": 177.4,
+    "lowest": [
+     "34:HOOD",
+     -28.5
+    ],
+    "s34_UPPERARM_L": 37.7
+   },
+   {
+    "i": 79,
+    "t": 0.6583,
+    "shot": 5.8,
+    "vis": [
+     "42",
+     "34"
+    ],
+    "cz": 1.1129,
+    "proxy_FWHEEL_L": 0.0,
+    "vis_FWHEEL_L": 6.4,
+    "proxy_FWHEEL_R": -0.0,
+    "vis_FWHEEL_R": -8.4,
+    "proxy_RWHEEL_L": 105.7,
+    "vis_RWHEEL_L": 96.0,
+    "proxy_RWHEEL_R": 111.9,
+    "vis_RWHEEL_R": 114.2,
+    "sole_L": 123.0,
+    "sole_R": 167.7,
+    "lowest": [
+     "34:HOOD",
+     -27.5
+    ],
+    "s34_UPPERARM_L": 36.4
+   },
+   {
+    "i": 80,
+    "t": 0.6667,
+    "shot": 6.0,
+    "vis": [
+     "42",
+     "34"
+    ],
+    "cz": 1.0758,
+    "proxy_FWHEEL_L": 0.0,
+    "vis_FWHEEL_L": 6.4,
+    "proxy_FWHEEL_R": -0.0,
+    "vis_FWHEEL_R": -9.0,
+    "proxy_RWHEEL_L": 90.5,
+    "vis_RWHEEL_L": 85.3,
+    "proxy_RWHEEL_R": 106.7,
+    "vis_RWHEEL_R": 109.3,
+    "sole_L": 100.5,
+    "sole_R": 157.0,
+    "lowest": [
+     "34:HOOD",
+     -24.5
+    ],
+    "s34_UPPERARM_L": 36.9
+   },
+   {
+    "i": 81,
+    "t": 0.675,
+    "shot": 6.2,
+    "vis": [
+     "42",
+     "34"
+    ],
+    "cz": 1.0401,
+    "proxy_FWHEEL_L": 0.0,
+    "vis_FWHEEL_L": 7.3,
+    "proxy_FWHEEL_R": 0.0,
+    "vis_FWHEEL_R": -9.5,
+    "proxy_RWHEEL_L": 76.7,
+    "vis_RWHEEL_L": 76.6,
+    "proxy_RWHEEL_R": 101.5,
+    "vis_RWHEEL_R": 104.4,
+    "sole_L": 77.4,
+    "sole_R": 145.9,
+    "lowest": [
+     "34:HOOD",
+     -21.0
+    ],
+    "s34_UPPERARM_L": 34.7
+   },
+   {
+    "i": 82,
+    "t": 0.6833,
+    "shot": 6.4,
+    "vis": [
+     "42",
+     "34"
+    ],
+    "cz": 1.0057,
+    "proxy_FWHEEL_L": 0.0,
+    "vis_FWHEEL_L": 5.8,
+    "proxy_FWHEEL_R": 0.0,
+    "vis_FWHEEL_R": -9.3,
+    "proxy_RWHEEL_L": 64.8,
+    "vis_RWHEEL_L": 63.4,
+    "proxy_RWHEEL_R": 96.0,
+    "vis_RWHEEL_R": 99.1,
+    "sole_L": 57.1,
+    "sole_R": 134.3,
+    "lowest": [
+     "42:SHOULDER_L",
+     -19.2
+    ],
+    "s34_UPPERARM_L": 28.6
+   },
+   {
+    "i": 83,
+    "t": 0.6917,
+    "shot": 6.6,
+    "vis": [
+     "34"
+    ],
+    "cz": 0.9726,
+    "proxy_FWHEEL_L": 0.0,
+    "vis_FWHEEL_L": 8.6,
+    "proxy_FWHEEL_R": 0.0,
+    "vis_FWHEEL_R": 8.3,
+    "proxy_RWHEEL_L": 55.0,
+    "vis_RWHEEL_L": 57.8,
+    "proxy_RWHEEL_R": 89.9,
+    "vis_RWHEEL_R": 93.1,
+    "sole_L": 64.9,
+    "sole_R": 123.5,
+    "lowest": [
+     "34:HOOD",
+     -12.9
+    ],
+    "s34_UPPERARM_L": 23.4
+   },
+   {
+    "i": 84,
+    "t": 0.7,
+    "shot": 6.8,
+    "vis": [
+     "34"
+    ],
+    "cz": 0.941,
+    "proxy_FWHEEL_L": 0.0,
+    "vis_FWHEEL_L": 8.7,
+    "proxy_FWHEEL_R": -0.0,
+    "vis_FWHEEL_R": 8.5,
+    "proxy_RWHEEL_L": 47.3,
+    "vis_RWHEEL_L": 50.1,
+    "proxy_RWHEEL_R": 83.2,
+    "vis_RWHEEL_R": 86.5,
+    "sole_L": 52.3,
+    "sole_R": 111.1,
+    "lowest": [
+     "34:HOOD",
+     -8.8
+    ],
+    "s34_UPPERARM_L": 18.5
+   },
+   {
+    "i": 85,
+    "t": 0.7083,
+    "shot": 7.0,
+    "vis": [
+     "34"
+    ],
+    "cz": 0.9106,
+    "proxy_FWHEEL_L": -0.0,
+    "vis_FWHEEL_L": 8.7,
+    "proxy_FWHEEL_R": 0.0,
+    "vis_FWHEEL_R": 8.6,
+    "proxy_RWHEEL_L": 41.6,
+    "vis_RWHEEL_L": 44.5,
+    "proxy_RWHEEL_R": 75.8,
+    "vis_RWHEEL_R": 79.0,
+    "sole_L": 44.9,
+    "sole_R": 98.2,
+    "lowest": [
+     "34:HOOD",
+     -4.6
+    ],
+    "s34_UPPERARM_L": 14.7
+   },
+   {
+    "i": 86,
+    "t": 0.7167,
+    "shot": 7.2,
+    "vis": [
+     "34"
+    ],
+    "cz": 0.8817,
+    "proxy_FWHEEL_L": -0.0,
+    "vis_FWHEEL_L": 8.6,
+    "proxy_FWHEEL_R": 0.0,
+    "vis_FWHEEL_R": 8.7,
+    "proxy_RWHEEL_L": 36.8,
+    "vis_RWHEEL_L": 39.7,
+    "proxy_RWHEEL_R": 68.5,
+    "vis_RWHEEL_R": 71.3,
+    "sole_L": 39.2,
+    "sole_R": 85.5,
+    "lowest": [
+     "34:HOOD",
+     -0.4
+    ],
+    "s34_UPPERARM_L": 11.0
+   },
+   {
+    "i": 87,
+    "t": 0.725,
+    "shot": 7.4,
+    "vis": [
+     "34"
+    ],
+    "cz": 0.854,
+    "proxy_FWHEEL_L": -0.0,
+    "vis_FWHEEL_L": 8.5,
+    "proxy_FWHEEL_R": 0.0,
+    "vis_FWHEEL_R": 8.7,
+    "proxy_RWHEEL_L": 32.5,
+    "vis_RWHEEL_L": 35.3,
+    "proxy_RWHEEL_R": 61.6,
+    "vis_RWHEEL_R": 64.2,
+    "sole_L": 34.0,
+    "sole_R": 73.6,
+    "lowest": [
+     "34:HOOD",
+     3.7
+    ],
+    "s34_UPPERARM_L": 7.4
+   },
+   {
+    "i": 88,
+    "t": 0.7333,
+    "shot": 7.6,
+    "vis": [
+     "34"
+    ],
+    "cz": 0.8278,
+    "proxy_FWHEEL_L": -0.0,
+    "vis_FWHEEL_L": 8.4,
+    "proxy_FWHEEL_R": 0.0,
+    "vis_FWHEEL_R": 8.7,
+    "proxy_RWHEEL_L": 28.5,
+    "vis_RWHEEL_L": 31.2,
+    "proxy_RWHEEL_R": 55.1,
+    "vis_RWHEEL_R": 57.2,
+    "sole_L": 29.0,
+    "sole_R": 62.3,
+    "lowest": [
+     "34:UPPERARM_L",
+     4.0
+    ],
+    "s34_UPPERARM_L": 4.0
+   },
+   {
+    "i": 89,
+    "t": 0.7417,
+    "shot": 7.8,
+    "vis": [
+     "34"
+    ],
+    "cz": 0.8029,
+    "proxy_FWHEEL_L": -0.0,
+    "vis_FWHEEL_L": 8.2,
+    "proxy_FWHEEL_R": 0.0,
+    "vis_FWHEEL_R": 8.6,
+    "proxy_RWHEEL_L": 24.8,
+    "vis_RWHEEL_L": 27.5,
+    "proxy_RWHEEL_R": 48.9,
+    "vis_RWHEEL_R": 50.8,
+    "sole_L": 24.5,
+    "sole_R": 51.8,
+    "lowest": [
+     "34:UPPERARM_L",
+     0.9
+    ],
+    "s34_UPPERARM_L": 0.9
+   },
+   {
+    "i": 90,
+    "t": 0.75,
+    "shot": 8.0,
+    "vis": [
+     "34"
+    ],
+    "cz": 0.7793,
+    "proxy_FWHEEL_L": -0.0,
+    "vis_FWHEEL_L": 8.1,
+    "proxy_FWHEEL_R": 0.0,
+    "vis_FWHEEL_R": 8.5,
+    "proxy_RWHEEL_L": 21.6,
+    "vis_RWHEEL_L": 24.2,
+    "proxy_RWHEEL_R": 43.2,
+    "vis_RWHEEL_R": 45.0,
+    "sole_L": 20.4,
+    "sole_R": 42.2,
+    "lowest": [
+     "34:UPPERARM_L",
+     -11.1
+    ],
+    "s34_UPPERARM_L": -11.1
+   },
+   {
+    "i": 91,
+    "t": 0.7583,
+    "shot": 8.2,
+    "vis": [
+     "34"
+    ],
+    "cz": 0.7571,
+    "proxy_FWHEEL_L": -0.0,
+    "vis_FWHEEL_L": 8.0,
+    "proxy_FWHEEL_R": 0.0,
+    "vis_FWHEEL_R": 8.4,
+    "proxy_RWHEEL_L": 18.6,
+    "vis_RWHEEL_L": 21.2,
+    "proxy_RWHEEL_R": 37.9,
+    "vis_RWHEEL_R": 39.6,
+    "sole_L": 16.7,
+    "sole_R": 33.5,
+    "lowest": [
+     "34:UPPERARM_L",
+     -26.7
+    ],
+    "s34_UPPERARM_L": -26.7
+   },
+   {
+    "i": 92,
+    "t": 0.7667,
+    "shot": 8.4,
+    "vis": [
+     "34"
+    ],
+    "cz": 0.7363,
+    "proxy_FWHEEL_L": 0.2,
+    "vis_FWHEEL_L": 8.0,
+    "proxy_FWHEEL_R": 0.2,
+    "vis_FWHEEL_R": 8.4,
+    "proxy_RWHEEL_L": 13.0,
+    "vis_RWHEEL_L": 15.5,
+    "proxy_RWHEEL_R": 34.6,
+    "vis_RWHEEL_R": 36.1,
+    "sole_L": 8.4,
+    "sole_R": 27.7,
+    "lowest": [
+     "34:UPPERARM_L",
+     -41.1
+    ],
+    "s34_UPPERARM_L": -41.1
+   },
+   {
+    "i": 93,
+    "t": 0.775,
+    "shot": 8.6,
+    "vis": [
+     "34"
+    ],
+    "cz": 0.7168,
+    "proxy_FWHEEL_L": 0.1,
+    "vis_FWHEEL_L": 8.0,
+    "proxy_FWHEEL_R": 0.1,
+    "vis_FWHEEL_R": 8.3,
+    "proxy_RWHEEL_L": 11.5,
+    "vis_RWHEEL_L": 14.0,
+    "proxy_RWHEEL_R": 29.6,
+    "vis_RWHEEL_R": 31.0,
+    "sole_L": 6.9,
+    "sole_R": 20.4,
+    "lowest": [
+     "34:UPPERARM_L",
+     -56.6
+    ],
+    "s34_UPPERARM_L": -56.6
+   },
+   {
+    "i": 94,
+    "t": 0.7833,
+    "shot": 8.8,
+    "vis": [
+     "34"
+    ],
+    "cz": 0.6987,
+    "proxy_FWHEEL_L": 0.1,
+    "vis_FWHEEL_L": 7.8,
+    "proxy_FWHEEL_R": 0.1,
+    "vis_FWHEEL_R": 8.2,
+    "proxy_RWHEEL_L": 10.1,
+    "vis_RWHEEL_L": 12.6,
+    "proxy_RWHEEL_R": 25.1,
+    "vis_RWHEEL_R": 26.4,
+    "sole_L": 5.6,
+    "sole_R": 14.3,
+    "lowest": [
+     "34:UPPERARM_L",
+     -71.4
+    ],
+    "s34_UPPERARM_L": -71.4
+   },
+   {
+    "i": 95,
+    "t": 0.7917,
+    "shot": 9.0,
+    "vis": [
+     "34"
+    ],
+    "cz": 0.6819,
+    "proxy_FWHEEL_L": 0.0,
+    "vis_FWHEEL_L": 7.6,
+    "proxy_FWHEEL_R": 0.0,
+    "vis_FWHEEL_R": 8.2,
+    "proxy_RWHEEL_L": 8.8,
+    "vis_RWHEEL_L": 11.3,
+    "proxy_RWHEEL_R": 21.0,
+    "vis_RWHEEL_R": 22.3,
+    "sole_L": 4.8,
+    "sole_R": 9.3,
+    "lowest": [
+     "34:UPPERARM_L",
+     -85.2
+    ],
+    "s34_UPPERARM_L": -85.2
+   },
+   {
+    "i": 96,
+    "t": 0.8,
+    "shot": 9.2,
+    "vis": [
+     "34"
+    ],
+    "cz": 0.6665,
+    "proxy_FWHEEL_L": 0.6,
+    "vis_FWHEEL_L": 8.1,
+    "proxy_FWHEEL_R": 0.6,
+    "vis_FWHEEL_R": 8.8,
+    "proxy_RWHEEL_L": 7.8,
+    "vis_RWHEEL_L": 10.3,
+    "proxy_RWHEEL_R": 12.9,
+    "vis_RWHEEL_R": 14.2,
+    "sole_L": 4.0,
+    "sole_R": 2.4,
+    "lowest": [
+     "34:UPPERARM_L",
+     -96.2
+    ],
+    "s34_UPPERARM_L": -96.2
+   },
+   {
+    "i": 97,
+    "t": 0.8083,
+    "shot": 9.4,
+    "vis": [
+     "34"
+    ],
+    "cz": 0.6524,
+    "proxy_FWHEEL_L": 0.3,
+    "vis_FWHEEL_L": 7.7,
+    "proxy_FWHEEL_R": 0.3,
+    "vis_FWHEEL_R": 8.4,
+    "proxy_RWHEEL_L": 6.5,
+    "vis_RWHEEL_L": 9.0,
+    "proxy_RWHEEL_R": 11.5,
+    "vis_RWHEEL_R": 12.9,
+    "sole_L": 3.1,
+    "sole_R": 2.6,
+    "lowest": [
+     "34:UPPERARM_L",
+     -108.3
+    ],
+    "s34_UPPERARM_L": -108.3
+   },
+   {
+    "i": 98,
+    "t": 0.8167,
+    "shot": 9.6,
+    "vis": [
+     "34"
+    ],
+    "cz": 0.6397,
+    "proxy_FWHEEL_L": 0.1,
+    "vis_FWHEEL_L": 7.5,
+    "proxy_FWHEEL_R": 0.1,
+    "vis_FWHEEL_R": 8.1,
+    "proxy_RWHEEL_L": 5.2,
+    "vis_RWHEEL_L": 7.7,
+    "proxy_RWHEEL_R": 10.2,
+    "vis_RWHEEL_R": 11.6,
+    "sole_L": 2.3,
+    "sole_R": 2.0,
+    "lowest": [
+     "34:UPPERARM_L",
+     -118.6
+    ],
+    "s34_UPPERARM_L": -118.6
+   },
+   {
+    "i": 99,
+    "t": 0.825,
+    "shot": 9.8,
+    "vis": [
+     "34"
+    ],
+    "cz": 0.6284,
+    "proxy_FWHEEL_L": 0.0,
+    "vis_FWHEEL_L": 7.6,
+    "proxy_FWHEEL_R": 0.0,
+    "vis_FWHEEL_R": 8.1,
+    "proxy_RWHEEL_L": 3.5,
+    "vis_RWHEEL_L": 6.0,
+    "proxy_RWHEEL_R": 8.8,
+    "vis_RWHEEL_R": 10.3,
+    "sole_L": 1.4,
+    "sole_R": 1.5,
+    "lowest": [
+     "34:UPPERARM_L",
+     -127.1
+    ],
+    "s34_UPPERARM_L": -127.1
+   },
+   {
+    "i": 100,
+    "t": 0.8333,
+    "shot": 10.0,
+    "vis": [
+     "34"
+    ],
+    "cz": 0.6184,
+    "proxy_FWHEEL_L": 0.0,
+    "vis_FWHEEL_L": 7.6,
+    "proxy_FWHEEL_R": -0.0,
+    "vis_FWHEEL_R": 8.1,
+    "proxy_RWHEEL_L": 2.5,
+    "vis_RWHEEL_L": 5.0,
+    "proxy_RWHEEL_R": 6.8,
+    "vis_RWHEEL_R": 8.3,
+    "sole_L": 0.6,
+    "sole_R": 1.0,
+    "lowest": [
+     "34:UPPERARM_L",
+     -133.8
+    ],
+    "s34_UPPERARM_L": -133.8
+   },
+   {
+    "i": 101,
+    "t": 0.8417,
+    "shot": 10.2,
+    "vis": [
+     "34"
+    ],
+    "cz": 0.6097,
+    "proxy_FWHEEL_L": 0.0,
+    "vis_FWHEEL_L": 7.6,
+    "proxy_FWHEEL_R": -0.0,
+    "vis_FWHEEL_R": 8.0,
+    "proxy_RWHEEL_L": 1.6,
+    "vis_RWHEEL_L": 4.1,
+    "proxy_RWHEEL_R": 5.1,
+    "vis_RWHEEL_R": 6.6,
+    "sole_L": 0.1,
+    "sole_R": 1.3,
+    "lowest": [
+     "34:UPPERARM_L",
+     -139.1
+    ],
+    "s34_UPPERARM_L": -139.1
+   },
+   {
+    "i": 102,
+    "t": 0.85,
+    "shot": 10.4,
+    "vis": [
+     "34"
+    ],
+    "cz": 0.6025,
+    "proxy_FWHEEL_L": 0.0,
+    "vis_FWHEEL_L": 7.6,
+    "proxy_FWHEEL_R": -0.0,
+    "vis_FWHEEL_R": 7.8,
+    "proxy_RWHEEL_L": 0.9,
+    "vis_RWHEEL_L": 3.4,
+    "proxy_RWHEEL_R": 3.5,
+    "vis_RWHEEL_R": 5.1,
+    "sole_L": -0.0,
+    "sole_R": 2.5,
+    "lowest": [
+     "34:UPPERARM_L",
+     -143.0
+    ],
+    "s34_UPPERARM_L": -143.0
+   },
+   {
+    "i": 103,
+    "t": 0.8583,
+    "shot": 10.6,
+    "vis": [
+     "34"
+    ],
+    "cz": 0.5965,
+    "proxy_FWHEEL_L": 0.0,
+    "vis_FWHEEL_L": 7.7,
+    "proxy_FWHEEL_R": -0.0,
+    "vis_FWHEEL_R": 7.7,
+    "proxy_RWHEEL_L": 0.3,
+    "vis_RWHEEL_L": 2.8,
+    "proxy_RWHEEL_R": 2.3,
+    "vis_RWHEEL_R": 4.0,
+    "sole_L": -0.2,
+    "sole_R": 4.0,
+    "lowest": [
+     "34:UPPERARM_L",
+     -145.7
+    ],
+    "s34_UPPERARM_L": -145.7
+   },
+   {
+    "i": 104,
+    "t": 0.8667,
+    "shot": 10.8,
+    "vis": [
+     "34"
+    ],
+    "cz": 0.592,
+    "proxy_FWHEEL_L": 0.0,
+    "vis_FWHEEL_L": 7.7,
+    "proxy_FWHEEL_R": -0.0,
+    "vis_FWHEEL_R": 7.7,
+    "proxy_RWHEEL_L": 0.0,
+    "vis_RWHEEL_L": 2.4,
+    "proxy_RWHEEL_R": 1.4,
+    "vis_RWHEEL_R": 3.1,
+    "sole_L": -0.2,
+    "sole_R": 5.8,
+    "lowest": [
+     "34:UPPERARM_L",
+     -147.4
+    ],
+    "s34_UPPERARM_L": -147.4
+   },
+   {
+    "i": 105,
+    "t": 0.875,
+    "shot": 11.0,
+    "vis": [
+     "34"
+    ],
+    "cz": 0.5887,
+    "proxy_FWHEEL_L": -0.0,
+    "vis_FWHEEL_L": 7.8,
+    "proxy_FWHEEL_R": -0.0,
+    "vis_FWHEEL_R": 7.7,
+    "proxy_RWHEEL_L": 0.0,
+    "vis_RWHEEL_L": 2.4,
+    "proxy_RWHEEL_R": 0.6,
+    "vis_RWHEEL_R": 2.4,
+    "sole_L": -0.2,
+    "sole_R": 7.6,
+    "lowest": [
+     "34:UPPERARM_L",
+     -148.3
+    ],
+    "s34_UPPERARM_L": -148.3
+   },
+   {
+    "i": 106,
+    "t": 0.8833,
+    "shot": 11.2,
+    "vis": [
+     "34"
+    ],
+    "cz": 0.5867,
+    "proxy_FWHEEL_L": -0.0,
+    "vis_FWHEEL_L": 7.9,
+    "proxy_FWHEEL_R": -0.0,
+    "vis_FWHEEL_R": 7.8,
+    "proxy_RWHEEL_L": 0.0,
+    "vis_RWHEEL_L": 2.4,
+    "proxy_RWHEEL_R": 0.2,
+    "vis_RWHEEL_R": 2.0,
+    "sole_L": -0.2,
+    "sole_R": 9.5,
+    "lowest": [
+     "34:UPPERARM_L",
+     -148.6
+    ],
+    "s34_UPPERARM_L": -148.6
+   },
+   {
+    "i": 107,
+    "t": 0.8917,
+    "shot": 11.4,
+    "vis": [
+     "34"
+    ],
+    "cz": 0.5856,
+    "proxy_FWHEEL_L": -0.0,
+    "vis_FWHEEL_L": 7.8,
+    "proxy_FWHEEL_R": -0.0,
+    "vis_FWHEEL_R": 7.8,
+    "proxy_RWHEEL_L": 0.0,
+    "vis_RWHEEL_L": 2.4,
+    "proxy_RWHEEL_R": 0.0,
+    "vis_RWHEEL_R": 1.9,
+    "sole_L": -0.2,
+    "sole_R": 11.3,
+    "lowest": [
+     "34:UPPERARM_L",
+     -148.5
+    ],
+    "s34_UPPERARM_L": -148.5
+   },
+   {
+    "i": 108,
+    "t": 0.9,
+    "shot": 11.6,
+    "vis": [
+     "34",
+     "32"
+    ],
+    "cz": 0.5852,
+    "proxy_FWHEEL_L": -0.0,
+    "vis_FWHEEL_L": 2.6,
+    "proxy_FWHEEL_R": -0.0,
+    "vis_FWHEEL_R": 2.7,
+    "proxy_RWHEEL_L": -0.0,
+    "vis_RWHEEL_L": 1.9,
+    "proxy_RWHEEL_R": 0.0,
+    "vis_RWHEEL_R": 1.8,
+    "sole_L": -0.2,
+    "sole_R": 12.7,
+    "lowest": [
+     "34:UPPERARM_L",
+     -148.3
+    ],
+    "s34_UPPERARM_L": -148.3
+   },
+   {
+    "i": 109,
+    "t": 0.9083,
+    "shot": 11.8,
+    "vis": [
+     "34",
+     "32"
+    ],
+    "cz": 0.5851,
+    "proxy_FWHEEL_L": -0.0,
+    "vis_FWHEEL_L": 2.6,
+    "proxy_FWHEEL_R": -0.0,
+    "vis_FWHEEL_R": 2.7,
+    "proxy_RWHEEL_L": -0.0,
+    "vis_RWHEEL_L": 1.9,
+    "proxy_RWHEEL_R": 0.0,
+    "vis_RWHEEL_R": 1.8,
+    "sole_L": -0.2,
+    "sole_R": 12.6,
+    "lowest": [
+     "34:UPPERARM_L",
+     -148.1
+    ],
+    "s34_UPPERARM_L": -148.1
+   },
+   {
+    "i": 110,
+    "t": 0.9167,
+    "shot": 12.0,
+    "vis": [
+     "34",
+     "32"
+    ],
+    "cz": 0.5851,
+    "proxy_FWHEEL_L": -0.4,
+    "vis_FWHEEL_L": 2.2,
+    "proxy_FWHEEL_R": -0.4,
+    "vis_FWHEEL_R": 2.3,
+    "proxy_RWHEEL_L": 0.4,
+    "vis_RWHEEL_L": 2.3,
+    "proxy_RWHEEL_R": 0.4,
+    "vis_RWHEEL_R": 2.2,
+    "sole_L": -0.5,
+    "sole_R": 13.2,
+    "lowest": [
+     "34:UPPERARM_L",
+     -148.3
+    ],
+    "s34_UPPERARM_L": -148.3
+   },
+   {
+    "i": 111,
+    "t": 0.925,
+    "shot": 12.2,
+    "vis": [
+     "34",
+     "32"
+    ],
+    "cz": 0.5851,
+    "proxy_FWHEEL_L": -0.4,
+    "vis_FWHEEL_L": 2.2,
+    "proxy_FWHEEL_R": -0.4,
+    "vis_FWHEEL_R": 2.3,
+    "proxy_RWHEEL_L": 0.4,
+    "vis_RWHEEL_L": 2.3,
+    "proxy_RWHEEL_R": 0.4,
+    "vis_RWHEEL_R": 2.2,
+    "sole_L": -0.5,
+    "sole_R": 13.2,
+    "lowest": [
+     "34:UPPERARM_L",
+     -148.3
+    ],
+    "s34_UPPERARM_L": -148.3
+   },
+   {
+    "i": 112,
+    "t": 0.9333,
+    "shot": 12.4,
+    "vis": [
+     "34",
+     "32"
+    ],
+    "cz": 0.5851,
+    "proxy_FWHEEL_L": -0.4,
+    "vis_FWHEEL_L": 2.2,
+    "proxy_FWHEEL_R": -0.4,
+    "vis_FWHEEL_R": 2.3,
+    "proxy_RWHEEL_L": 0.4,
+    "vis_RWHEEL_L": 2.3,
+    "proxy_RWHEEL_R": 0.4,
+    "vis_RWHEEL_R": 2.2,
+    "sole_L": -0.5,
+    "sole_R": 13.2,
+    "lowest": [
+     "34:UPPERARM_L",
+     -148.3
+    ],
+    "s34_UPPERARM_L": -148.3
+   },
+   {
+    "i": 113,
+    "t": 0.9417,
+    "shot": 12.6,
+    "vis": [
+     "32"
+    ],
+    "cz": 0.5851,
+    "proxy_FWHEEL_L": -0.4,
+    "vis_FWHEEL_L": 2.2,
+    "proxy_FWHEEL_R": -0.4,
+    "vis_FWHEEL_R": 2.3,
+    "proxy_RWHEEL_L": 0.4,
+    "vis_RWHEEL_L": 2.3,
+    "proxy_RWHEEL_R": 0.4,
+    "vis_RWHEEL_R": 2.2,
+    "sole_L": 16.3,
+    "sole_R": 16.1,
+    "lowest": [
+     "32:RWHEEL_R",
+     2.2
+    ],
+    "s34_UPPERARM_L": -148.3
+   },
+   {
+    "i": 114,
+    "t": 0.95,
+    "shot": 12.8,
+    "vis": [
+     "32"
+    ],
+    "cz": 0.5851,
+    "proxy_FWHEEL_L": -0.4,
+    "vis_FWHEEL_L": 2.2,
+    "proxy_FWHEEL_R": -0.4,
+    "vis_FWHEEL_R": 2.3,
+    "proxy_RWHEEL_L": 0.4,
+    "vis_RWHEEL_L": 2.3,
+    "proxy_RWHEEL_R": 0.4,
+    "vis_RWHEEL_R": 2.2,
+    "sole_L": 16.3,
+    "sole_R": 16.1,
+    "lowest": [
+     "32:RWHEEL_R",
+     2.2
+    ],
+    "s34_UPPERARM_L": -148.3
+   }
+  ],
+  "support": [
+   {
+    "t": 0.0,
+    "shot": -10.0,
+    "sole_cm": 11.8,
+    "tyre_proxy_cm": 69.0,
+    "tyre_vis_cm": 71.2,
+    "supported": false
+   },
+   {
+    "t": 0.0417,
+    "shot": -9.0,
+    "sole_cm": 0.0,
+    "tyre_proxy_cm": 74.9,
+    "tyre_vis_cm": 72.2,
+    "supported": true
+   },
+   {
+    "t": 0.0833,
+    "shot": -8.0,
+    "sole_cm": 0.0,
+    "tyre_proxy_cm": 77.1,
+    "tyre_vis_cm": 71.8,
+    "supported": true
+   },
+   {
+    "t": 0.125,
+    "shot": -7.0,
+    "sole_cm": 0.6,
+    "tyre_proxy_cm": 73.7,
+    "tyre_vis_cm": 68.6,
+    "supported": true
+   },
+   {
+    "t": 0.1667,
+    "shot": -6.0,
+    "sole_cm": 0.9,
+    "tyre_proxy_cm": 95.0,
+    "tyre_vis_cm": 87.7,
+    "supported": true
+   },
+   {
+    "t": 0.2083,
+    "shot": -5.0,
+    "sole_cm": 10.8,
+    "tyre_proxy_cm": 92.2,
+    "tyre_vis_cm": 85.1,
+    "supported": false
+   },
+   {
+    "t": 0.25,
+    "shot": -4.0,
+    "sole_cm": 46.7,
+    "tyre_proxy_cm": 115.0,
+    "tyre_vis_cm": 112.5,
+    "supported": false
+   },
+   {
+    "t": 0.2917,
+    "shot": -3.0,
+    "sole_cm": 20.2,
+    "tyre_proxy_cm": 80.9,
+    "tyre_vis_cm": 84.6,
+    "supported": false
+   },
+   {
+    "t": 0.3333,
+    "shot": -2.0,
+    "sole_cm": 5.8,
+    "tyre_proxy_cm": 102.0,
+    "tyre_vis_cm": 97.9,
+    "supported": false
+   },
+   {
+    "t": 0.375,
+    "shot": -1.0,
+    "sole_cm": 38.8,
+    "tyre_proxy_cm": 68.3,
+    "tyre_vis_cm": 70.2,
+    "supported": false
+   },
+   {
+    "t": 0.4167,
+    "shot": 0.0,
+    "sole_cm": 15.7,
+    "tyre_proxy_cm": 39.2,
+    "tyre_vis_cm": 40.5,
+    "supported": false
+   },
+   {
+    "t": 0.4583,
+    "shot": 1.0,
+    "sole_cm": 90.7,
+    "tyre_proxy_cm": 64.7,
+    "tyre_vis_cm": 58.7,
+    "supported": false
+   },
+   {
+    "t": 0.5,
+    "shot": 2.0,
+    "sole_cm": 190.1,
+    "tyre_proxy_cm": 114.7,
+    "tyre_vis_cm": 104.8,
+    "supported": false
+   },
+   {
+    "t": 0.5417,
+    "shot": 3.0,
+    "sole_cm": 157.1,
+    "tyre_proxy_cm": 37.4,
+    "tyre_vis_cm": 23.5,
+    "supported": false
+   },
+   {
+    "t": 0.5833,
+    "shot": 4.0,
+    "sole_cm": 145.4,
+    "tyre_proxy_cm": 8.7,
+    "tyre_vis_cm": 5.7,
+    "supported": false
+   },
+   {
+    "t": 0.625,
+    "shot": 5.0,
+    "sole_cm": 187.0,
+    "tyre_proxy_cm": 3.1,
+    "tyre_vis_cm": -1.1,
+    "supported": false
+   },
+   {
+    "t": 0.6667,
+    "shot": 6.0,
+    "sole_cm": 100.5,
+    "tyre_proxy_cm": 0.0,
+    "tyre_vis_cm": -9.0,
+    "supported": true
+   },
+   {
+    "t": 0.7083,
+    "shot": 7.0,
+    "sole_cm": 44.9,
+    "tyre_proxy_cm": -0.0,
+    "tyre_vis_cm": 8.6,
+    "supported": true
+   },
+   {
+    "t": 0.75,
+    "shot": 8.0,
+    "sole_cm": 20.4,
+    "tyre_proxy_cm": -0.0,
+    "tyre_vis_cm": 8.1,
+    "supported": true
+   },
+   {
+    "t": 0.7917,
+    "shot": 9.0,
+    "sole_cm": 4.8,
+    "tyre_proxy_cm": 0.0,
+    "tyre_vis_cm": 7.6,
+    "supported": true
+   },
+   {
+    "t": 0.8333,
+    "shot": 10.0,
+    "sole_cm": 0.6,
+    "tyre_proxy_cm": 0.0,
+    "tyre_vis_cm": 5.0,
+    "supported": true
+   },
+   {
+    "t": 0.875,
+    "shot": 11.0,
+    "sole_cm": -0.2,
+    "tyre_proxy_cm": -0.0,
+    "tyre_vis_cm": 2.4,
+    "supported": true
+   },
+   {
+    "t": 0.9167,
+    "shot": 12.0,
+    "sole_cm": -0.5,
+    "tyre_proxy_cm": -0.4,
+    "tyre_vis_cm": 2.2,
+    "supported": true
+   },
+   {
+    "t": 0.9583,
+    "shot": 13.0,
+    "sole_cm": 16.1,
+    "tyre_proxy_cm": -0.4,
+    "tyre_vis_cm": 2.2,
+    "supported": true
+   },
+   {
+    "t": 1.0,
+    "shot": 14.0,
+    "sole_cm": 16.1,
+    "tyre_proxy_cm": -0.4,
+    "tyre_vis_cm": 2.2,
+    "supported": true
+   }
+  ],
+  "az120_unsup_not_ballistic": [],
+  "n_unsup_not_ballistic": 0,
+  "az120_sup_over_A20": [
+   [
+    0.6667,
+    1.99
+   ],
+   [
+    0.675,
+    1.989
+   ],
+   [
+    0.6833,
+    1.99
+   ],
+   [
+    0.6917,
+    1.989
+   ],
+   [
+    0.7,
+    1.99
+   ],
+   [
+    0.7083,
+    1.989
+   ],
+   [
+    0.7167,
+    1.989
+   ],
+   [
+    0.725,
+    1.99
+   ],
+   [
+    0.7333,
+    1.99
+   ],
+   [
+    0.7417,
+    1.989
+   ],
+   [
+    0.75,
+    1.99
+   ],
+   [
+    0.7583,
+    1.989
+   ],
+   [
+    0.7667,
+    1.989
+   ],
+   [
+    0.775,
+    1.99
+   ],
+   [
+    0.7833,
+    1.989
+   ],
+   [
+    0.7917,
+    1.99
+   ],
+   [
+    0.8,
+    1.989
+   ],
+   [
+    0.8083,
+    1.99
+   ],
+   [
+    0.8167,
+    1.989
+   ],
+   [
+    0.825,
+    1.99
+   ],
+   [
+    0.8333,
+    1.989
+   ],
+   [
+    0.8417,
+    1.99
+   ],
+   [
+    0.85,
+    1.989
+   ],
+   [
+    0.8583,
+    1.99
+   ],
+   [
+    0.8667,
+    1.964
+   ],
+   [
+    0.875,
+    1.783
+   ]
+  ],
+  "n_over": 26,
+  "az120_below_minus_g": [],
+  "az120": [
+   [
+    0.0083,
+    0.059
+   ],
+   [
+    0.025,
+    0.741
+   ],
+   [
+    0.0417,
+    0.699
+   ],
+   [
+    0.0583,
+    0.656
+   ],
+   [
+    0.075,
+    0.614
+   ],
+   [
+    0.0917,
+    0.571
+   ],
+   [
+    0.1083,
+    0.529
+   ],
+   [
+    0.125,
+    0.486
+   ],
+   [
+    0.1417,
+    0.444
+   ],
+   [
+    0.1583,
+    0.401
+   ],
+   [
+    0.175,
+    0.358
+   ],
+   [
+    0.1917,
+    -0.011
+   ],
+   [
+    0.2083,
+    -1.0
+   ],
+   [
+    0.225,
+    -1.0
+   ],
+   [
+    0.2417,
+    -1.0
+   ],
+   [
+    0.2583,
+    -1.0
+   ],
+   [
+    0.275,
+    -1.0
+   ],
+   [
+    0.2917,
+    -1.0
+   ],
+   [
+    0.3083,
+    -1.0
+   ],
+   [
+    0.325,
+    -1.0
+   ],
+   [
+    0.3417,
+    -1.0
+   ],
+   [
+    0.3583,
+    -1.0
+   ],
+   [
+    0.375,
+    -1.0
+   ],
+   [
+    0.3917,
+    -1.0
+   ],
+   [
+    0.4083,
+    -1.0
+   ],
+   [
+    0.425,
+    -1.0
+   ],
+   [
+    0.4417,
+    -1.0
+   ],
+   [
+    0.4583,
+    -1.0
+   ],
+   [
+    0.475,
+    -1.0
+   ],
+   [
+    0.4917,
+    -1.0
+   ],
+   [
+    0.5083,
+    -1.0
+   ],
+   [
+    0.525,
+    -1.0
+   ],
+   [
+    0.5417,
+    -1.0
+   ],
+   [
+    0.5583,
+    -1.0
+   ],
+   [
+    0.575,
+    -1.0
+   ],
+   [
+    0.5917,
+    -1.0
+   ],
+   [
+    0.6083,
+    -1.0
+   ],
+   [
+    0.625,
+    -1.0
+   ],
+   [
+    0.6417,
+    -1.0
+   ],
+   [
+    0.6583,
+    0.736
+   ],
+   [
+    0.675,
+    1.989
+   ],
+   [
+    0.6917,
+    1.989
+   ],
+   [
+    0.7083,
+    1.989
+   ],
+   [
+    0.725,
+    1.99
+   ],
+   [
+    0.7417,
+    1.989
+   ],
+   [
+    0.7583,
+    1.989
+   ],
+   [
+    0.775,
+    1.99
+   ],
+   [
+    0.7917,
+    1.99
+   ],
+   [
+    0.8083,
+    1.99
+   ],
+   [
+    0.825,
+    1.99
+   ],
+   [
+    0.8417,
+    1.99
+   ],
+   [
+    0.8583,
+    1.99
+   ],
+   [
+    0.875,
+    1.783
+   ],
+   [
+    0.8917,
+    0.934
+   ],
+   [
+    0.9083,
+    0.141
+   ]
+  ],
+  "vz120": [
+   [
+    0.0083,
+    -0.967
+   ],
+   [
+    0.05,
+    -0.698
+   ],
+   [
+    0.0917,
+    -0.443
+   ],
+   [
+    0.1333,
+    -0.231
+   ],
+   [
+    0.175,
+    -0.063
+   ],
+   [
+    0.2167,
+    -0.221
+   ],
+   [
+    0.2583,
+    -0.63
+   ],
+   [
+    0.3,
+    -1.039
+   ],
+   [
+    0.3417,
+    -1.448
+   ],
+   [
+    0.3833,
+    -1.856
+   ],
+   [
+    0.425,
+    -2.265
+   ],
+   [
+    0.4667,
+    -2.674
+   ],
+   [
+    0.5083,
+    -3.083
+   ],
+   [
+    0.55,
+    -3.491
+   ],
+   [
+    0.5917,
+    -3.9
+   ],
+   [
+    0.6333,
+    -4.309
+   ],
+   [
+    0.675,
+    -4.208
+   ],
+   [
+    0.7167,
+    -3.395
+   ],
+   [
+    0.7583,
+    -2.582
+   ],
+   [
+    0.8,
+    -1.769
+   ],
+   [
+    0.8417,
+    -0.956
+   ],
+   [
+    0.8833,
+    -0.185
+   ]
+  ]
+ },
+ "W_R": {
+  "events": {
+   "footstep": 0.007500000000000007,
+   "pushoff": 0.1940975051985595,
+   "lower_start": 0.1940975051985595,
+   "fold_start": 0.41666666666666663,
+   "lock": 0.41666666666666663,
+   "front_contact": 0.65,
+   "rear_contact": 0.875,
+   "ignite": 0.875,
+   "car_key": 0.9166666666666666,
+   "wheel_contact": {
+    "FWHEEL_L": 0.65,
+    "FWHEEL_R": 0.65,
+    "RWHEEL_L": 0.85,
+    "RWHEEL_R": 0.875
+   }
+  },
+  "switch_t": 0.9375,
+  "intervals": {
+   "43": [
+    0.0,
+    0.47918674698795183
+   ],
+   "41": [
+    0.43752008032128575,
+    0.5625
+   ],
+   "42": [
+    0.5208333333333339,
+    0.6875
+   ],
+   "34": [
+    0.6458333333333339,
+    0.9375
+   ],
+   "32": [
+    0.8958333333333339,
+    1.4250000000000007
+   ]
+  },
+  "car_key_stage32_group_lowest_cm": {
+   "TORSO": 13.72,
+   "HOOD": 14.69,
+   "ROOF": 31.62,
+   "SHOULDER_L": 14.57,
+   "FWHEEL_L": 2.24,
+   "UPPERARM_L": 13.44,
+   "FOREARM_L": 17.51,
+   "HAND_L": 19.09,
+   "SHOULDER_R": 14.3,
+   "FWHEEL_R": 2.33,
+   "UPPERARM_R": 14.23,
+   "FOREARM_R": 17.08,
+   "HAND_R": 13.59,
+   "THIGH_L": 95.07,
+   "SHIN_L": 13.44,
+   "RWHEEL_L": 2.29,
+   "FOOT_L": 16.3,
+   "THIGH_R": 31.95,
+   "SHIN_R": 15.07,
+   "RWHEEL_R": 2.18,
+   "FOOT_R": 16.05
+  },
+  "rows": [
+   {
+    "i": 0,
+    "t": 0.0,
+    "shot": -10.0,
+    "vis": [
+     "43"
+    ],
+    "cz": 2.2572,
+    "proxy_FWHEEL_L": 273.7,
+    "vis_FWHEEL_L": 276.6,
+    "proxy_FWHEEL_R": 273.7,
+    "vis_FWHEEL_R": 276.8,
+    "proxy_RWHEEL_L": 160.5,
+    "vis_RWHEEL_L": 148.5,
+    "proxy_RWHEEL_R": 69.1,
+    "vis_RWHEEL_R": 68.8,
+    "sole_L": 52.9,
+    "sole_R": 11.8,
+    "lowest": [
+     "43:FOOT_R",
+     11.8
+    ],
+    "s34_UPPERARM_L": 192.2
+   },
+   {
+    "i": 5,
+    "t": 0.0417,
+    "shot": -9.0,
+    "vis": [
+     "43"
+    ],
+    "cz": 2.2201,
+    "proxy_FWHEEL_L": 264.0,
+    "vis_FWHEEL_L": 267.0,
+    "proxy_FWHEEL_R": 264.0,
+    "vis_FWHEEL_R": 267.1,
+    "proxy_RWHEEL_L": 178.7,
+    "vis_RWHEEL_L": 167.4,
+    "proxy_RWHEEL_R": 74.8,
+    "vis_RWHEEL_R": 72.9,
+    "sole_L": 58.2,
+    "sole_R": 0.0,
+    "lowest": [
+     "43:FOOT_R",
+     0.0
+    ],
+    "s34_UPPERARM_L": 181.9
+   },
+   {
+    "i": 10,
+    "t": 0.0833,
+    "shot": -8.0,
+    "vis": [
+     "43"
+    ],
+    "cz": 2.1943,
+    "proxy_FWHEEL_L": 263.7,
+    "vis_FWHEEL_L": 266.7,
+    "proxy_FWHEEL_R": 263.7,
+    "vis_FWHEEL_R": 266.9,
+    "proxy_RWHEEL_L": 180.8,
+    "vis_RWHEEL_L": 169.2,
+    "proxy_RWHEEL_R": 76.9,
+    "vis_RWHEEL_R": 72.2,
+    "sole_L": 60.6,
+    "sole_R": 0.0,
+    "lowest": [
+     "43:FOOT_R",
+     0.0
+    ],
+    "s34_UPPERARM_L": 179.7
+   },
+   {
+    "i": 15,
+    "t": 0.125,
+    "shot": -7.0,
+    "vis": [
+     "43"
+    ],
+    "cz": 2.1786,
+    "proxy_FWHEEL_L": 266.0,
+    "vis_FWHEEL_L": 269.0,
+    "proxy_FWHEEL_R": 266.0,
+    "vis_FWHEEL_R": 269.1,
+    "proxy_RWHEEL_L": 179.0,
+    "vis_RWHEEL_L": 164.3,
+    "proxy_RWHEEL_R": 73.5,
+    "vis_RWHEEL_R": 67.2,
+    "sole_L": 60.2,
+    "sole_R": 0.6,
+    "lowest": [
+     "43:FOOT_R",
+     0.6
+    ],
+    "s34_UPPERARM_L": 181.3
+   },
+   {
+    "i": 20,
+    "t": 0.1667,
+    "shot": -6.0,
+    "vis": [
+     "43"
+    ],
+    "cz": 2.1712,
+    "proxy_FWHEEL_L": 263.0,
+    "vis_FWHEEL_L": 265.9,
+    "proxy_FWHEEL_R": 263.0,
+    "vis_FWHEEL_R": 266.1,
+    "proxy_RWHEEL_L": 172.1,
+    "vis_RWHEEL_L": 154.6,
+    "proxy_RWHEEL_R": 94.8,
+    "vis_RWHEEL_R": 84.4,
+    "sole_L": 56.8,
+    "sole_R": 0.8,
+    "lowest": [
+     "43:FOOT_R",
+     0.8
+    ],
+    "s34_UPPERARM_L": 174.4
+   },
+   {
+    "i": 25,
+    "t": 0.2083,
+    "shot": -5.0,
+    "vis": [
+     "43"
+    ],
+    "cz": 2.169,
+    "proxy_FWHEEL_L": 265.6,
+    "vis_FWHEEL_L": 268.5,
+    "proxy_FWHEEL_R": 265.6,
+    "vis_FWHEEL_R": 268.7,
+    "proxy_RWHEEL_L": 163.4,
+    "vis_RWHEEL_L": 151.8,
+    "proxy_RWHEEL_R": 87.5,
+    "vis_RWHEEL_R": 78.6,
+    "sole_L": 53.4,
+    "sole_R": 3.5,
+    "lowest": [
+     "43:FOOT_R",
+     3.5
+    ],
+    "s34_UPPERARM_L": 147.5
+   },
+   {
+    "i": 30,
+    "t": 0.25,
+    "shot": -4.0,
+    "vis": [
+     "43"
+    ],
+    "cz": 2.1547,
+    "proxy_FWHEEL_L": 260.0,
+    "vis_FWHEEL_L": 263.2,
+    "proxy_FWHEEL_R": 260.0,
+    "vis_FWHEEL_R": 263.2,
+    "proxy_RWHEEL_L": 148.1,
+    "vis_RWHEEL_L": 133.0,
+    "proxy_RWHEEL_R": 89.5,
+    "vis_RWHEEL_R": 84.3,
+    "sole_L": 78.5,
+    "sole_R": 13.4,
+    "lowest": [
+     "43:FOOT_R",
+     13.4
+    ],
+    "s34_UPPERARM_L": 139.1
+   },
+   {
+    "i": 35,
+    "t": 0.2917,
+    "shot": -3.0,
+    "vis": [
+     "43"
+    ],
+    "cz": 2.1233,
+    "proxy_FWHEEL_L": 235.1,
+    "vis_FWHEEL_L": 238.3,
+    "proxy_FWHEEL_R": 235.1,
+    "vis_FWHEEL_R": 238.1,
+    "proxy_RWHEEL_L": 156.6,
+    "vis_RWHEEL_L": 146.2,
+    "proxy_RWHEEL_R": 87.9,
+    "vis_RWHEEL_R": 84.3,
+    "sole_L": 166.6,
+    "sole_R": 13.8,
+    "lowest": [
+     "43:FOOT_R",
+     13.8
+    ],
+    "s34_UPPERARM_L": 130.5
+   },
+   {
+    "i": 40,
+    "t": 0.3333,
+    "shot": -2.0,
+    "vis": [
+     "43"
+    ],
+    "cz": 2.0749,
+    "proxy_FWHEEL_L": 219.0,
+    "vis_FWHEEL_L": 222.3,
+    "proxy_FWHEEL_R": 218.9,
+    "vis_FWHEEL_R": 222.2,
+    "proxy_RWHEEL_L": 120.1,
+    "vis_RWHEEL_L": 115.8,
+    "proxy_RWHEEL_R": 100.8,
+    "vis_RWHEEL_R": 98.2,
+    "sole_L": 134.7,
+    "sole_R": 31.5,
+    "lowest": [
+     "43:FOOT_R",
+     31.5
+    ],
+    "s34_UPPERARM_L": 132.3
+   },
+   {
+    "i": 45,
+    "t": 0.375,
+    "shot": -1.0,
+    "vis": [
+     "43"
+    ],
+    "cz": 2.0095,
+    "proxy_FWHEEL_L": 229.3,
+    "vis_FWHEEL_L": 232.4,
+    "proxy_FWHEEL_R": 229.3,
+    "vis_FWHEEL_R": 232.4,
+    "proxy_RWHEEL_L": 49.1,
+    "vis_RWHEEL_L": 50.4,
+    "proxy_RWHEEL_R": 106.7,
+    "vis_RWHEEL_R": 105.1,
+    "sole_L": 40.7,
+    "sole_R": 55.9,
+    "lowest": [
+     "43:FOOT_L",
+     40.7
+    ],
+    "s34_UPPERARM_L": 140.8
+   },
+   {
+    "i": 50,
+    "t": 0.4167,
+    "shot": 0.0,
+    "vis": [
+     "43"
+    ],
+    "cz": 1.927,
+    "proxy_FWHEEL_L": 248.6,
+    "vis_FWHEEL_L": 251.4,
+    "proxy_FWHEEL_R": 248.6,
+    "vis_FWHEEL_R": 251.6,
+    "proxy_RWHEEL_L": 39.2,
+    "vis_RWHEEL_L": 40.5,
+    "proxy_RWHEEL_R": 66.9,
+    "vis_RWHEEL_R": 67.7,
+    "sole_L": 15.7,
+    "sole_R": 64.9,
+    "lowest": [
+     "43:FOOT_L",
+     15.7
+    ],
+    "s34_UPPERARM_L": 133.6
+   },
+   {
+    "i": 55,
+    "t": 0.4583,
+    "shot": 1.0,
+    "vis": [
+     "43",
+     "41"
+    ],
+    "cz": 1.8275,
+    "proxy_FWHEEL_L": 204.0,
+    "vis_FWHEEL_L": 185.3,
+    "proxy_FWHEEL_R": 204.0,
+    "vis_FWHEEL_R": 184.9,
+    "proxy_RWHEEL_L": 64.7,
+    "vis_RWHEEL_L": 58.7,
+    "proxy_RWHEEL_R": 73.5,
+    "vis_RWHEEL_R": 69.0,
+    "sole_L": 90.7,
+    "sole_R": 126.5,
+    "lowest": [
+     "41:SHIN_R",
+     30.7
+    ],
+    "s34_UPPERARM_L": 62.5
+   },
+   {
+    "i": 60,
+    "t": 0.5,
+    "shot": 2.0,
+    "vis": [
+     "41"
+    ],
+    "cz": 1.711,
+    "proxy_FWHEEL_L": 120.7,
+    "vis_FWHEEL_L": 104.8,
+    "proxy_FWHEEL_R": 120.7,
+    "vis_FWHEEL_R": 104.9,
+    "proxy_RWHEEL_L": 116.6,
+    "vis_RWHEEL_L": 119.0,
+    "proxy_RWHEEL_R": 114.7,
+    "vis_RWHEEL_R": 105.0,
+    "sole_L": 232.6,
+    "sole_R": 190.1,
+    "lowest": [
+     "41:THIGH_L",
+     66.6
+    ],
+    "s34_UPPERARM_L": 10.0
+   },
+   {
+    "i": 65,
+    "t": 0.5417,
+    "shot": 3.0,
+    "vis": [
+     "41",
+     "42"
+    ],
+    "cz": 1.5775,
+    "proxy_FWHEEL_L": 37.4,
+    "vis_FWHEEL_L": 23.5,
+    "proxy_FWHEEL_R": 37.4,
+    "vis_FWHEEL_R": 25.3,
+    "proxy_RWHEEL_L": 171.1,
+    "vis_RWHEEL_L": 171.2,
+    "proxy_RWHEEL_R": 183.6,
+    "vis_RWHEEL_R": 175.1,
+    "sole_L": 157.1,
+    "sole_R": 263.1,
+    "lowest": [
+     "42:HAND_R",
+     -0.7
+    ],
+    "s34_UPPERARM_L": -41.6
+   },
+   {
+    "i": 70,
+    "t": 0.5833,
+    "shot": 4.0,
+    "vis": [
+     "42"
+    ],
+    "cz": 1.4269,
+    "proxy_FWHEEL_L": 8.7,
+    "vis_FWHEEL_L": 9.6,
+    "proxy_FWHEEL_R": 8.7,
+    "vis_FWHEEL_R": 5.7,
+    "proxy_RWHEEL_L": 175.9,
+    "vis_RWHEEL_L": 173.0,
+    "proxy_RWHEEL_R": 177.8,
+    "vis_RWHEEL_R": 196.8,
+    "sole_L": 145.4,
+    "sole_R": 267.7,
+    "lowest": [
+     "42:HOOD",
+     -9.4
+    ],
+    "s34_UPPERARM_L": 53.2
+   },
+   {
+    "i": 75,
+    "t": 0.625,
+    "shot": 5.0,
+    "vis": [
+     "42"
+    ],
+    "cz": 1.2593,
+    "proxy_FWHEEL_L": 3.1,
+    "vis_FWHEEL_L": 5.9,
+    "proxy_FWHEEL_R": 3.1,
+    "vis_FWHEEL_R": -1.1,
+    "proxy_RWHEEL_L": 157.0,
+    "vis_RWHEEL_L": 138.4,
+    "proxy_RWHEEL_R": 132.5,
+    "vis_RWHEEL_R": 150.2,
+    "sole_L": 187.0,
+    "sole_R": 209.8,
+    "lowest": [
+     "42:HOOD",
+     -17.9
+    ],
+    "s34_UPPERARM_L": 47.4
+   },
+   {
+    "i": 80,
+    "t": 0.6667,
+    "shot": 6.0,
+    "vis": [
+     "42",
+     "34"
+    ],
+    "cz": 1.0758,
+    "proxy_FWHEEL_L": 0.0,
+    "vis_FWHEEL_L": 6.4,
+    "proxy_FWHEEL_R": -0.0,
+    "vis_FWHEEL_R": -9.0,
+    "proxy_RWHEEL_L": 90.5,
+    "vis_RWHEEL_L": 85.3,
+    "proxy_RWHEEL_R": 106.7,
+    "vis_RWHEEL_R": 109.3,
+    "sole_L": 100.5,
+    "sole_R": 157.0,
+    "lowest": [
+     "34:HOOD",
+     -24.5
+    ],
+    "s34_UPPERARM_L": 36.9
+   },
+   {
+    "i": 85,
+    "t": 0.7083,
+    "shot": 7.0,
+    "vis": [
+     "34"
+    ],
+    "cz": 0.9106,
+    "proxy_FWHEEL_L": -0.0,
+    "vis_FWHEEL_L": 8.7,
+    "proxy_FWHEEL_R": 0.0,
+    "vis_FWHEEL_R": 8.6,
+    "proxy_RWHEEL_L": 41.6,
+    "vis_RWHEEL_L": 44.5,
+    "proxy_RWHEEL_R": 75.8,
+    "vis_RWHEEL_R": 79.0,
+    "sole_L": 44.9,
+    "sole_R": 98.2,
+    "lowest": [
+     "34:HOOD",
+     -4.6
+    ],
+    "s34_UPPERARM_L": 14.7
+   },
+   {
+    "i": 90,
+    "t": 0.75,
+    "shot": 8.0,
+    "vis": [
+     "34"
+    ],
+    "cz": 0.7793,
+    "proxy_FWHEEL_L": -0.0,
+    "vis_FWHEEL_L": 8.1,
+    "proxy_FWHEEL_R": 0.0,
+    "vis_FWHEEL_R": 8.5,
+    "proxy_RWHEEL_L": 21.6,
+    "vis_RWHEEL_L": 24.2,
+    "proxy_RWHEEL_R": 43.2,
+    "vis_RWHEEL_R": 45.0,
+    "sole_L": 20.4,
+    "sole_R": 42.2,
+    "lowest": [
+     "34:UPPERARM_L",
+     -11.1
+    ],
+    "s34_UPPERARM_L": -11.1
+   },
+   {
+    "i": 95,
+    "t": 0.7917,
+    "shot": 9.0,
+    "vis": [
+     "34"
+    ],
+    "cz": 0.6819,
+    "proxy_FWHEEL_L": 0.0,
+    "vis_FWHEEL_L": 7.6,
+    "proxy_FWHEEL_R": 0.0,
+    "vis_FWHEEL_R": 8.2,
+    "proxy_RWHEEL_L": 8.8,
+    "vis_RWHEEL_L": 11.3,
+    "proxy_RWHEEL_R": 21.0,
+    "vis_RWHEEL_R": 22.3,
+    "sole_L": 4.8,
+    "sole_R": 9.3,
+    "lowest": [
+     "34:UPPERARM_L",
+     -85.2
+    ],
+    "s34_UPPERARM_L": -85.2
+   },
+   {
+    "i": 100,
+    "t": 0.8333,
+    "shot": 10.0,
+    "vis": [
+     "34"
+    ],
+    "cz": 0.6184,
+    "proxy_FWHEEL_L": 0.0,
+    "vis_FWHEEL_L": 7.6,
+    "proxy_FWHEEL_R": -0.0,
+    "vis_FWHEEL_R": 8.1,
+    "proxy_RWHEEL_L": 2.5,
+    "vis_RWHEEL_L": 5.0,
+    "proxy_RWHEEL_R": 6.8,
+    "vis_RWHEEL_R": 8.3,
+    "sole_L": 0.6,
+    "sole_R": 1.0,
+    "lowest": [
+     "34:UPPERARM_L",
+     -133.8
+    ],
+    "s34_UPPERARM_L": -133.8
+   },
+   {
+    "i": 105,
+    "t": 0.875,
+    "shot": 11.0,
+    "vis": [
+     "34"
+    ],
+    "cz": 0.5887,
+    "proxy_FWHEEL_L": -0.0,
+    "vis_FWHEEL_L": 7.8,
+    "proxy_FWHEEL_R": -0.0,
+    "vis_FWHEEL_R": 7.7,
+    "proxy_RWHEEL_L": 0.0,
+    "vis_RWHEEL_L": 2.4,
+    "proxy_RWHEEL_R": 0.6,
+    "vis_RWHEEL_R": 2.4,
+    "sole_L": -0.2,
+    "sole_R": 7.6,
+    "lowest": [
+     "34:UPPERARM_L",
+     -148.3
+    ],
+    "s34_UPPERARM_L": -148.3
+   },
+   {
+    "i": 110,
+    "t": 0.9167,
+    "shot": 12.0,
+    "vis": [
+     "34",
+     "32"
+    ],
+    "cz": 0.5851,
+    "proxy_FWHEEL_L": -0.4,
+    "vis_FWHEEL_L": 2.2,
+    "proxy_FWHEEL_R": -0.4,
+    "vis_FWHEEL_R": 2.3,
+    "proxy_RWHEEL_L": 0.4,
+    "vis_RWHEEL_L": 2.3,
+    "proxy_RWHEEL_R": 0.4,
+    "vis_RWHEEL_R": 2.2,
+    "sole_L": -0.5,
+    "sole_R": 13.2,
+    "lowest": [
+     "34:UPPERARM_L",
+     -148.3
+    ],
+    "s34_UPPERARM_L": -148.3
+   },
+   {
+    "i": 115,
+    "t": 0.9583,
+    "shot": 13.0,
+    "vis": [
+     "32"
+    ],
+    "cz": 0.5851,
+    "proxy_FWHEEL_L": -0.4,
+    "vis_FWHEEL_L": 2.2,
+    "proxy_FWHEEL_R": -0.4,
+    "vis_FWHEEL_R": 2.3,
+    "proxy_RWHEEL_L": 0.4,
+    "vis_RWHEEL_L": 2.3,
+    "proxy_RWHEEL_R": 0.4,
+    "vis_RWHEEL_R": 2.2,
+    "sole_L": 16.3,
+    "sole_R": 16.1,
+    "lowest": [
+     "32:RWHEEL_R",
+     2.2
+    ],
+    "s34_UPPERARM_L": -148.3
+   },
+   {
+    "i": 120,
+    "t": 1.0,
+    "shot": 14.0,
+    "vis": [
+     "32"
+    ],
+    "cz": 0.5851,
+    "proxy_FWHEEL_L": -0.4,
+    "vis_FWHEEL_L": 2.2,
+    "proxy_FWHEEL_R": -0.4,
+    "vis_FWHEEL_R": 2.3,
+    "proxy_RWHEEL_L": 0.4,
+    "vis_RWHEEL_L": 2.3,
+    "proxy_RWHEEL_R": 0.4,
+    "vis_RWHEEL_R": 2.2,
+    "sole_L": 16.3,
+    "sole_R": 16.1,
+    "lowest": [
+     "32:RWHEEL_R",
+     2.2
+    ],
+    "s34_UPPERARM_L": -148.3
+   }
+  ],
+  "rows_contacts": [
+   {
+    "i": 66,
+    "t": 0.55,
+    "shot": 3.2,
+    "vis": [
+     "41",
+     "42"
+    ],
+    "cz": 1.5487,
+    "proxy_FWHEEL_L": 20.7,
+    "vis_FWHEEL_L": 7.6,
+    "proxy_FWHEEL_R": 20.7,
+    "vis_FWHEEL_R": 9.9,
+    "proxy_RWHEEL_L": 180.8,
+    "vis_RWHEEL_L": 186.4,
+    "proxy_RWHEEL_R": 199.9,
+    "vis_RWHEEL_R": 193.1,
+    "sole_L": 141.4,
+    "sole_R": 279.3,
+    "lowest": [
+     "41:HOOD",
+     -3.4
+    ],
+    "s34_UPPERARM_L": -30.2
+   },
+   {
+    "i": 67,
+    "t": 0.5583,
+    "shot": 3.4,
+    "vis": [
+     "41",
+     "42"
+    ],
+    "cz": 1.5193,
+    "proxy_FWHEEL_L": 12.9,
+    "vis_FWHEEL_L": -0.3,
+    "proxy_FWHEEL_R": 12.9,
+    "vis_FWHEEL_R": 2.5,
+    "proxy_RWHEEL_L": 182.4,
+    "vis_RWHEEL_L": 189.7,
+    "proxy_RWHEEL_R": 203.0,
+    "vis_RWHEEL_R": 196.2,
+    "sole_L": 132.7,
+    "sole_R": 281.7,
+    "lowest": [
+     "41:HOOD",
+     -8.9
+    ],
+    "s34_UPPERARM_L": -12.3
+   },
+   {
+    "i": 68,
+    "t": 0.5667,
+    "shot": 3.6,
+    "vis": [
+     "42"
+    ],
+    "cz": 1.4891,
+    "proxy_FWHEEL_L": 11.4,
+    "vis_FWHEEL_L": 11.6,
+    "proxy_FWHEEL_R": 11.4,
+    "vis_FWHEEL_R": 7.2,
+    "proxy_RWHEEL_L": 179.0,
+    "vis_RWHEEL_L": 184.3,
+    "proxy_RWHEEL_R": 195.6,
+    "vis_RWHEEL_R": 211.7,
+    "sole_L": 130.9,
+    "sole_R": 289.7,
+    "lowest": [
+     "42:HOOD",
+     -1.4
+    ],
+    "s34_UPPERARM_L": 8.4
+   },
+   {
+    "i": 69,
+    "t": 0.575,
+    "shot": 3.8,
+    "vis": [
+     "42"
+    ],
+    "cz": 1.4583,
+    "proxy_FWHEEL_L": 10.0,
+    "vis_FWHEEL_L": 10.6,
+    "proxy_FWHEEL_R": 10.0,
+    "vis_FWHEEL_R": 6.5,
+    "proxy_RWHEEL_L": 177.0,
+    "vis_RWHEEL_L": 178.8,
+    "proxy_RWHEEL_R": 187.1,
+    "vis_RWHEEL_R": 206.5,
+    "sole_L": 135.1,
+    "sole_R": 279.4,
+    "lowest": [
+     "42:HOOD",
+     -5.3
+    ],
+    "s34_UPPERARM_L": 31.5
+   },
+   {
+    "i": 70,
+    "t": 0.5833,
+    "shot": 4.0,
+    "vis": [
+     "42"
+    ],
+    "cz": 1.4269,
+    "proxy_FWHEEL_L": 8.7,
+    "vis_FWHEEL_L": 9.6,
+    "proxy_FWHEEL_R": 8.7,
+    "vis_FWHEEL_R": 5.7,
+    "proxy_RWHEEL_L": 175.9,
+    "vis_RWHEEL_L": 173.0,
+    "proxy_RWHEEL_R": 177.8,
+    "vis_RWHEEL_R": 196.8,
+    "sole_L": 145.4,
+    "sole_R": 267.7,
+    "lowest": [
+     "42:HOOD",
+     -9.4
+    ],
+    "s34_UPPERARM_L": 53.2
+   },
+   {
+    "i": 71,
+    "t": 0.5917,
+    "shot": 4.2,
+    "vis": [
+     "42"
+    ],
+    "cz": 1.3947,
+    "proxy_FWHEEL_L": 7.5,
+    "vis_FWHEEL_L": 8.6,
+    "proxy_FWHEEL_R": 7.5,
+    "vis_FWHEEL_R": 4.6,
+    "proxy_RWHEEL_L": 175.1,
+    "vis_RWHEEL_L": 167.0,
+    "proxy_RWHEEL_R": 167.9,
+    "vis_RWHEEL_R": 186.4,
+    "sole_L": 161.0,
+    "sole_R": 255.4,
+    "lowest": [
+     "42:HOOD",
+     -12.9
+    ],
+    "s34_UPPERARM_L": 54.8
+   },
+   {
+    "i": 72,
+    "t": 0.6,
+    "shot": 4.4,
+    "vis": [
+     "42"
+    ],
+    "cz": 1.3619,
+    "proxy_FWHEEL_L": 6.3,
+    "vis_FWHEEL_L": 7.7,
+    "proxy_FWHEEL_R": 6.3,
+    "vis_FWHEEL_R": 3.4,
+    "proxy_RWHEEL_L": 173.5,
+    "vis_RWHEEL_L": 160.6,
+    "proxy_RWHEEL_R": 158.0,
+    "vis_RWHEEL_R": 176.1,
+    "sole_L": 180.8,
+    "sole_R": 242.9,
+    "lowest": [
+     "42:HOOD",
+     -15.2
+    ],
+    "s34_UPPERARM_L": 54.4
+   },
+   {
+    "i": 73,
+    "t": 0.6083,
+    "shot": 4.6,
+    "vis": [
+     "42"
+    ],
+    "cz": 1.3283,
+    "proxy_FWHEEL_L": 5.2,
+    "vis_FWHEEL_L": 6.7,
+    "proxy_FWHEEL_R": 5.2,
+    "vis_FWHEEL_R": 2.1,
+    "proxy_RWHEEL_L": 170.3,
+    "vis_RWHEEL_L": 153.7,
+    "proxy_RWHEEL_R": 148.4,
+    "vis_RWHEEL_R": 166.3,
+    "sole_L": 190.7,
+    "sole_R": 230.8,
+    "lowest": [
+     "42:HOOD",
+     -16.4
+    ],
+    "s34_UPPERARM_L": 53.2
+   },
+   {
+    "i": 74,
+    "t": 0.6167,
+    "shot": 4.8,
+    "vis": [
+     "42"
+    ],
+    "cz": 1.2941,
+    "proxy_FWHEEL_L": 4.1,
+    "vis_FWHEEL_L": 6.0,
+    "proxy_FWHEEL_R": 4.1,
+    "vis_FWHEEL_R": 0.7,
+    "proxy_RWHEEL_L": 164.8,
+    "vis_RWHEEL_L": 146.3,
+    "proxy_RWHEEL_R": 139.8,
+    "vis_RWHEEL_R": 157.6,
+    "sole_L": 190.8,
+    "sole_R": 219.7,
+    "lowest": [
+     "42:HOOD",
+     -17.1
+    ],
+    "s34_UPPERARM_L": 50.7
+   },
+   {
+    "i": 75,
+    "t": 0.625,
+    "shot": 5.0,
+    "vis": [
+     "42"
+    ],
+    "cz": 1.2593,
+    "proxy_FWHEEL_L": 3.1,
+    "vis_FWHEEL_L": 5.9,
+    "proxy_FWHEEL_R": 3.1,
+    "vis_FWHEEL_R": -1.1,
+    "proxy_RWHEEL_L": 157.0,
+    "vis_RWHEEL_L": 138.4,
+    "proxy_RWHEEL_R": 132.5,
+    "vis_RWHEEL_R": 150.2,
+    "sole_L": 187.0,
+    "sole_R": 209.8,
+    "lowest": [
+     "42:HOOD",
+     -17.9
+    ],
+    "s34_UPPERARM_L": 47.4
+   },
+   {
+    "i": 76,
+    "t": 0.6333,
+    "shot": 5.2,
+    "vis": [
+     "42"
+    ],
+    "cz": 1.2237,
+    "proxy_FWHEEL_L": 2.2,
+    "vis_FWHEEL_L": 5.9,
+    "proxy_FWHEEL_R": 2.2,
+    "vis_FWHEEL_R": -3.1,
+    "proxy_RWHEEL_L": 146.8,
+    "vis_RWHEEL_L": 130.0,
+    "proxy_RWHEEL_R": 126.3,
+    "vis_RWHEEL_R": 143.9,
+    "sole_L": 175.3,
+    "sole_R": 199.9,
+    "lowest": [
+     "42:HOOD",
+     -18.7
+    ],
+    "s34_UPPERARM_L": 43.5
+   },
+   {
+    "i": 77,
+    "t": 0.6417,
+    "shot": 5.4,
+    "vis": [
+     "42"
+    ],
+    "cz": 1.1874,
+    "proxy_FWHEEL_L": 1.4,
+    "vis_FWHEEL_L": 6.1,
+    "proxy_FWHEEL_R": 1.4,
+    "vis_FWHEEL_R": -5.0,
+    "proxy_RWHEEL_L": 134.4,
+    "vis_RWHEEL_L": 119.2,
+    "proxy_RWHEEL_R": 121.1,
+    "vis_RWHEEL_R": 138.7,
+    "sole_L": 160.7,
+    "sole_R": 188.9,
+    "lowest": [
+     "42:HOOD",
+     -19.1
+    ],
+    "s34_UPPERARM_L": 40.1
+   },
+   {
+    "i": 78,
+    "t": 0.65,
+    "shot": 5.6,
+    "vis": [
+     "42",
+     "34"
+    ],
+    "cz": 1.1505,
+    "proxy_FWHEEL_L": 0.6,
+    "vis_FWHEEL_L": 6.5,
+    "proxy_FWHEEL_R": 0.6,
+    "vis_FWHEEL_R": -6.8,
+    "proxy_RWHEEL_L": 120.5,
+    "vis_RWHEEL_L": 107.3,
+    "proxy_RWHEEL_R": 116.4,
+    "vis_RWHEEL_R": 118.6,
+    "sole_L": 132.2,
+    "sole_R": 177.4,
+    "lowest": [
+     "34:HOOD",
+     -28.5
+    ],
+    "s34_UPPERARM_L": 37.7
+   },
+   {
+    "i": 79,
+    "t": 0.6583,
+    "shot": 5.8,
+    "vis": [
+     "42",
+     "34"
+    ],
+    "cz": 1.1129,
+    "proxy_FWHEEL_L": 0.0,
+    "vis_FWHEEL_L": 6.4,
+    "proxy_FWHEEL_R": -0.0,
+    "vis_FWHEEL_R": -8.4,
+    "proxy_RWHEEL_L": 105.7,
+    "vis_RWHEEL_L": 96.0,
+    "proxy_RWHEEL_R": 111.9,
+    "vis_RWHEEL_R": 114.2,
+    "sole_L": 123.0,
+    "sole_R": 167.7,
+    "lowest": [
+     "34:HOOD",
+     -27.5
+    ],
+    "s34_UPPERARM_L": 36.4
+   },
+   {
+    "i": 80,
+    "t": 0.6667,
+    "shot": 6.0,
+    "vis": [
+     "42",
+     "34"
+    ],
+    "cz": 1.0758,
+    "proxy_FWHEEL_L": 0.0,
+    "vis_FWHEEL_L": 6.4,
+    "proxy_FWHEEL_R": -0.0,
+    "vis_FWHEEL_R": -9.0,
+    "proxy_RWHEEL_L": 90.5,
+    "vis_RWHEEL_L": 85.3,
+    "proxy_RWHEEL_R": 106.7,
+    "vis_RWHEEL_R": 109.3,
+    "sole_L": 100.5,
+    "sole_R": 157.0,
+    "lowest": [
+     "34:HOOD",
+     -24.5
+    ],
+    "s34_UPPERARM_L": 36.9
+   },
+   {
+    "i": 81,
+    "t": 0.675,
+    "shot": 6.2,
+    "vis": [
+     "42",
+     "34"
+    ],
+    "cz": 1.0401,
+    "proxy_FWHEEL_L": 0.0,
+    "vis_FWHEEL_L": 7.3,
+    "proxy_FWHEEL_R": 0.0,
+    "vis_FWHEEL_R": -9.5,
+    "proxy_RWHEEL_L": 76.7,
+    "vis_RWHEEL_L": 76.6,
+    "proxy_RWHEEL_R": 101.5,
+    "vis_RWHEEL_R": 104.4,
+    "sole_L": 77.4,
+    "sole_R": 145.9,
+    "lowest": [
+     "34:HOOD",
+     -21.0
+    ],
+    "s34_UPPERARM_L": 34.7
+   },
+   {
+    "i": 82,
+    "t": 0.6833,
+    "shot": 6.4,
+    "vis": [
+     "42",
+     "34"
+    ],
+    "cz": 1.0057,
+    "proxy_FWHEEL_L": 0.0,
+    "vis_FWHEEL_L": 5.8,
+    "proxy_FWHEEL_R": 0.0,
+    "vis_FWHEEL_R": -9.3,
+    "proxy_RWHEEL_L": 64.8,
+    "vis_RWHEEL_L": 63.4,
+    "proxy_RWHEEL_R": 96.0,
+    "vis_RWHEEL_R": 99.1,
+    "sole_L": 57.1,
+    "sole_R": 134.3,
+    "lowest": [
+     "42:SHOULDER_L",
+     -19.2
+    ],
+    "s34_UPPERARM_L": 28.6
+   },
+   {
+    "i": 83,
+    "t": 0.6917,
+    "shot": 6.6,
+    "vis": [
+     "34"
+    ],
+    "cz": 0.9726,
+    "proxy_FWHEEL_L": 0.0,
+    "vis_FWHEEL_L": 8.6,
+    "proxy_FWHEEL_R": 0.0,
+    "vis_FWHEEL_R": 8.3,
+    "proxy_RWHEEL_L": 55.0,
+    "vis_RWHEEL_L": 57.8,
+    "proxy_RWHEEL_R": 89.9,
+    "vis_RWHEEL_R": 93.1,
+    "sole_L": 64.9,
+    "sole_R": 123.5,
+    "lowest": [
+     "34:HOOD",
+     -12.9
+    ],
+    "s34_UPPERARM_L": 23.4
+   },
+   {
+    "i": 84,
+    "t": 0.7,
+    "shot": 6.8,
+    "vis": [
+     "34"
+    ],
+    "cz": 0.941,
+    "proxy_FWHEEL_L": 0.0,
+    "vis_FWHEEL_L": 8.7,
+    "proxy_FWHEEL_R": -0.0,
+    "vis_FWHEEL_R": 8.5,
+    "proxy_RWHEEL_L": 47.3,
+    "vis_RWHEEL_L": 50.1,
+    "proxy_RWHEEL_R": 83.2,
+    "vis_RWHEEL_R": 86.5,
+    "sole_L": 52.3,
+    "sole_R": 111.1,
+    "lowest": [
+     "34:HOOD",
+     -8.8
+    ],
+    "s34_UPPERARM_L": 18.5
+   },
+   {
+    "i": 85,
+    "t": 0.7083,
+    "shot": 7.0,
+    "vis": [
+     "34"
+    ],
+    "cz": 0.9106,
+    "proxy_FWHEEL_L": -0.0,
+    "vis_FWHEEL_L": 8.7,
+    "proxy_FWHEEL_R": 0.0,
+    "vis_FWHEEL_R": 8.6,
+    "proxy_RWHEEL_L": 41.6,
+    "vis_RWHEEL_L": 44.5,
+    "proxy_RWHEEL_R": 75.8,
+    "vis_RWHEEL_R": 79.0,
+    "sole_L": 44.9,
+    "sole_R": 98.2,
+    "lowest": [
+     "34:HOOD",
+     -4.6
+    ],
+    "s34_UPPERARM_L": 14.7
+   },
+   {
+    "i": 86,
+    "t": 0.7167,
+    "shot": 7.2,
+    "vis": [
+     "34"
+    ],
+    "cz": 0.8817,
+    "proxy_FWHEEL_L": -0.0,
+    "vis_FWHEEL_L": 8.6,
+    "proxy_FWHEEL_R": 0.0,
+    "vis_FWHEEL_R": 8.7,
+    "proxy_RWHEEL_L": 36.8,
+    "vis_RWHEEL_L": 39.7,
+    "proxy_RWHEEL_R": 68.5,
+    "vis_RWHEEL_R": 71.3,
+    "sole_L": 39.2,
+    "sole_R": 85.5,
+    "lowest": [
+     "34:HOOD",
+     -0.4
+    ],
+    "s34_UPPERARM_L": 11.0
+   },
+   {
+    "i": 87,
+    "t": 0.725,
+    "shot": 7.4,
+    "vis": [
+     "34"
+    ],
+    "cz": 0.854,
+    "proxy_FWHEEL_L": -0.0,
+    "vis_FWHEEL_L": 8.5,
+    "proxy_FWHEEL_R": 0.0,
+    "vis_FWHEEL_R": 8.7,
+    "proxy_RWHEEL_L": 32.5,
+    "vis_RWHEEL_L": 35.3,
+    "proxy_RWHEEL_R": 61.6,
+    "vis_RWHEEL_R": 64.2,
+    "sole_L": 34.0,
+    "sole_R": 73.6,
+    "lowest": [
+     "34:HOOD",
+     3.7
+    ],
+    "s34_UPPERARM_L": 7.4
+   },
+   {
+    "i": 88,
+    "t": 0.7333,
+    "shot": 7.6,
+    "vis": [
+     "34"
+    ],
+    "cz": 0.8278,
+    "proxy_FWHEEL_L": -0.0,
+    "vis_FWHEEL_L": 8.4,
+    "proxy_FWHEEL_R": 0.0,
+    "vis_FWHEEL_R": 8.7,
+    "proxy_RWHEEL_L": 28.5,
+    "vis_RWHEEL_L": 31.2,
+    "proxy_RWHEEL_R": 55.1,
+    "vis_RWHEEL_R": 57.2,
+    "sole_L": 29.0,
+    "sole_R": 62.3,
+    "lowest": [
+     "34:UPPERARM_L",
+     4.0
+    ],
+    "s34_UPPERARM_L": 4.0
+   },
+   {
+    "i": 89,
+    "t": 0.7417,
+    "shot": 7.8,
+    "vis": [
+     "34"
+    ],
+    "cz": 0.8029,
+    "proxy_FWHEEL_L": -0.0,
+    "vis_FWHEEL_L": 8.2,
+    "proxy_FWHEEL_R": 0.0,
+    "vis_FWHEEL_R": 8.6,
+    "proxy_RWHEEL_L": 24.8,
+    "vis_RWHEEL_L": 27.5,
+    "proxy_RWHEEL_R": 48.9,
+    "vis_RWHEEL_R": 50.8,
+    "sole_L": 24.5,
+    "sole_R": 51.8,
+    "lowest": [
+     "34:UPPERARM_L",
+     0.9
+    ],
+    "s34_UPPERARM_L": 0.9
+   },
+   {
+    "i": 90,
+    "t": 0.75,
+    "shot": 8.0,
+    "vis": [
+     "34"
+    ],
+    "cz": 0.7793,
+    "proxy_FWHEEL_L": -0.0,
+    "vis_FWHEEL_L": 8.1,
+    "proxy_FWHEEL_R": 0.0,
+    "vis_FWHEEL_R": 8.5,
+    "proxy_RWHEEL_L": 21.6,
+    "vis_RWHEEL_L": 24.2,
+    "proxy_RWHEEL_R": 43.2,
+    "vis_RWHEEL_R": 45.0,
+    "sole_L": 20.4,
+    "sole_R": 42.2,
+    "lowest": [
+     "34:UPPERARM_L",
+     -11.1
+    ],
+    "s34_UPPERARM_L": -11.1
+   },
+   {
+    "i": 91,
+    "t": 0.7583,
+    "shot": 8.2,
+    "vis": [
+     "34"
+    ],
+    "cz": 0.7571,
+    "proxy_FWHEEL_L": -0.0,
+    "vis_FWHEEL_L": 8.0,
+    "proxy_FWHEEL_R": 0.0,
+    "vis_FWHEEL_R": 8.4,
+    "proxy_RWHEEL_L": 18.6,
+    "vis_RWHEEL_L": 21.2,
+    "proxy_RWHEEL_R": 37.9,
+    "vis_RWHEEL_R": 39.6,
+    "sole_L": 16.7,
+    "sole_R": 33.5,
+    "lowest": [
+     "34:UPPERARM_L",
+     -26.7
+    ],
+    "s34_UPPERARM_L": -26.7
+   },
+   {
+    "i": 92,
+    "t": 0.7667,
+    "shot": 8.4,
+    "vis": [
+     "34"
+    ],
+    "cz": 0.7363,
+    "proxy_FWHEEL_L": 0.2,
+    "vis_FWHEEL_L": 8.0,
+    "proxy_FWHEEL_R": 0.2,
+    "vis_FWHEEL_R": 8.4,
+    "proxy_RWHEEL_L": 13.0,
+    "vis_RWHEEL_L": 15.5,
+    "proxy_RWHEEL_R": 34.6,
+    "vis_RWHEEL_R": 36.1,
+    "sole_L": 8.4,
+    "sole_R": 27.7,
+    "lowest": [
+     "34:UPPERARM_L",
+     -41.1
+    ],
+    "s34_UPPERARM_L": -41.1
+   },
+   {
+    "i": 93,
+    "t": 0.775,
+    "shot": 8.6,
+    "vis": [
+     "34"
+    ],
+    "cz": 0.7168,
+    "proxy_FWHEEL_L": 0.1,
+    "vis_FWHEEL_L": 8.0,
+    "proxy_FWHEEL_R": 0.1,
+    "vis_FWHEEL_R": 8.3,
+    "proxy_RWHEEL_L": 11.5,
+    "vis_RWHEEL_L": 14.0,
+    "proxy_RWHEEL_R": 29.6,
+    "vis_RWHEEL_R": 31.0,
+    "sole_L": 6.9,
+    "sole_R": 20.4,
+    "lowest": [
+     "34:UPPERARM_L",
+     -56.6
+    ],
+    "s34_UPPERARM_L": -56.6
+   },
+   {
+    "i": 94,
+    "t": 0.7833,
+    "shot": 8.8,
+    "vis": [
+     "34"
+    ],
+    "cz": 0.6987,
+    "proxy_FWHEEL_L": 0.1,
+    "vis_FWHEEL_L": 7.8,
+    "proxy_FWHEEL_R": 0.1,
+    "vis_FWHEEL_R": 8.2,
+    "proxy_RWHEEL_L": 10.1,
+    "vis_RWHEEL_L": 12.6,
+    "proxy_RWHEEL_R": 25.1,
+    "vis_RWHEEL_R": 26.4,
+    "sole_L": 5.6,
+    "sole_R": 14.3,
+    "lowest": [
+     "34:UPPERARM_L",
+     -71.4
+    ],
+    "s34_UPPERARM_L": -71.4
+   },
+   {
+    "i": 95,
+    "t": 0.7917,
+    "shot": 9.0,
+    "vis": [
+     "34"
+    ],
+    "cz": 0.6819,
+    "proxy_FWHEEL_L": 0.0,
+    "vis_FWHEEL_L": 7.6,
+    "proxy_FWHEEL_R": 0.0,
+    "vis_FWHEEL_R": 8.2,
+    "proxy_RWHEEL_L": 8.8,
+    "vis_RWHEEL_L": 11.3,
+    "proxy_RWHEEL_R": 21.0,
+    "vis_RWHEEL_R": 22.3,
+    "sole_L": 4.8,
+    "sole_R": 9.3,
+    "lowest": [
+     "34:UPPERARM_L",
+     -85.2
+    ],
+    "s34_UPPERARM_L": -85.2
+   },
+   {
+    "i": 96,
+    "t": 0.8,
+    "shot": 9.2,
+    "vis": [
+     "34"
+    ],
+    "cz": 0.6665,
+    "proxy_FWHEEL_L": 0.6,
+    "vis_FWHEEL_L": 8.1,
+    "proxy_FWHEEL_R": 0.6,
+    "vis_FWHEEL_R": 8.8,
+    "proxy_RWHEEL_L": 7.8,
+    "vis_RWHEEL_L": 10.3,
+    "proxy_RWHEEL_R": 12.9,
+    "vis_RWHEEL_R": 14.2,
+    "sole_L": 4.0,
+    "sole_R": 2.4,
+    "lowest": [
+     "34:UPPERARM_L",
+     -96.2
+    ],
+    "s34_UPPERARM_L": -96.2
+   },
+   {
+    "i": 97,
+    "t": 0.8083,
+    "shot": 9.4,
+    "vis": [
+     "34"
+    ],
+    "cz": 0.6524,
+    "proxy_FWHEEL_L": 0.3,
+    "vis_FWHEEL_L": 7.7,
+    "proxy_FWHEEL_R": 0.3,
+    "vis_FWHEEL_R": 8.4,
+    "proxy_RWHEEL_L": 6.5,
+    "vis_RWHEEL_L": 9.0,
+    "proxy_RWHEEL_R": 11.5,
+    "vis_RWHEEL_R": 12.9,
+    "sole_L": 3.1,
+    "sole_R": 2.6,
+    "lowest": [
+     "34:UPPERARM_L",
+     -108.3
+    ],
+    "s34_UPPERARM_L": -108.3
+   },
+   {
+    "i": 98,
+    "t": 0.8167,
+    "shot": 9.6,
+    "vis": [
+     "34"
+    ],
+    "cz": 0.6397,
+    "proxy_FWHEEL_L": 0.1,
+    "vis_FWHEEL_L": 7.5,
+    "proxy_FWHEEL_R": 0.1,
+    "vis_FWHEEL_R": 8.1,
+    "proxy_RWHEEL_L": 5.2,
+    "vis_RWHEEL_L": 7.7,
+    "proxy_RWHEEL_R": 10.2,
+    "vis_RWHEEL_R": 11.6,
+    "sole_L": 2.3,
+    "sole_R": 2.0,
+    "lowest": [
+     "34:UPPERARM_L",
+     -118.6
+    ],
+    "s34_UPPERARM_L": -118.6
+   },
+   {
+    "i": 99,
+    "t": 0.825,
+    "shot": 9.8,
+    "vis": [
+     "34"
+    ],
+    "cz": 0.6284,
+    "proxy_FWHEEL_L": 0.0,
+    "vis_FWHEEL_L": 7.6,
+    "proxy_FWHEEL_R": 0.0,
+    "vis_FWHEEL_R": 8.1,
+    "proxy_RWHEEL_L": 3.5,
+    "vis_RWHEEL_L": 6.0,
+    "proxy_RWHEEL_R": 8.8,
+    "vis_RWHEEL_R": 10.3,
+    "sole_L": 1.4,
+    "sole_R": 1.5,
+    "lowest": [
+     "34:UPPERARM_L",
+     -127.1
+    ],
+    "s34_UPPERARM_L": -127.1
+   },
+   {
+    "i": 100,
+    "t": 0.8333,
+    "shot": 10.0,
+    "vis": [
+     "34"
+    ],
+    "cz": 0.6184,
+    "proxy_FWHEEL_L": 0.0,
+    "vis_FWHEEL_L": 7.6,
+    "proxy_FWHEEL_R": -0.0,
+    "vis_FWHEEL_R": 8.1,
+    "proxy_RWHEEL_L": 2.5,
+    "vis_RWHEEL_L": 5.0,
+    "proxy_RWHEEL_R": 6.8,
+    "vis_RWHEEL_R": 8.3,
+    "sole_L": 0.6,
+    "sole_R": 1.0,
+    "lowest": [
+     "34:UPPERARM_L",
+     -133.8
+    ],
+    "s34_UPPERARM_L": -133.8
+   },
+   {
+    "i": 101,
+    "t": 0.8417,
+    "shot": 10.2,
+    "vis": [
+     "34"
+    ],
+    "cz": 0.6097,
+    "proxy_FWHEEL_L": 0.0,
+    "vis_FWHEEL_L": 7.6,
+    "proxy_FWHEEL_R": -0.0,
+    "vis_FWHEEL_R": 8.0,
+    "proxy_RWHEEL_L": 1.6,
+    "vis_RWHEEL_L": 4.1,
+    "proxy_RWHEEL_R": 5.1,
+    "vis_RWHEEL_R": 6.6,
+    "sole_L": 0.1,
+    "sole_R": 1.3,
+    "lowest": [
+     "34:UPPERARM_L",
+     -139.1
+    ],
+    "s34_UPPERARM_L": -139.1
+   },
+   {
+    "i": 102,
+    "t": 0.85,
+    "shot": 10.4,
+    "vis": [
+     "34"
+    ],
+    "cz": 0.6025,
+    "proxy_FWHEEL_L": 0.0,
+    "vis_FWHEEL_L": 7.6,
+    "proxy_FWHEEL_R": -0.0,
+    "vis_FWHEEL_R": 7.8,
+    "proxy_RWHEEL_L": 0.9,
+    "vis_RWHEEL_L": 3.4,
+    "proxy_RWHEEL_R": 3.5,
+    "vis_RWHEEL_R": 5.1,
+    "sole_L": -0.0,
+    "sole_R": 2.5,
+    "lowest": [
+     "34:UPPERARM_L",
+     -143.0
+    ],
+    "s34_UPPERARM_L": -143.0
+   },
+   {
+    "i": 103,
+    "t": 0.8583,
+    "shot": 10.6,
+    "vis": [
+     "34"
+    ],
+    "cz": 0.5965,
+    "proxy_FWHEEL_L": 0.0,
+    "vis_FWHEEL_L": 7.7,
+    "proxy_FWHEEL_R": -0.0,
+    "vis_FWHEEL_R": 7.7,
+    "proxy_RWHEEL_L": 0.3,
+    "vis_RWHEEL_L": 2.8,
+    "proxy_RWHEEL_R": 2.3,
+    "vis_RWHEEL_R": 4.0,
+    "sole_L": -0.2,
+    "sole_R": 4.0,
+    "lowest": [
+     "34:UPPERARM_L",
+     -145.7
+    ],
+    "s34_UPPERARM_L": -145.7
+   },
+   {
+    "i": 104,
+    "t": 0.8667,
+    "shot": 10.8,
+    "vis": [
+     "34"
+    ],
+    "cz": 0.592,
+    "proxy_FWHEEL_L": 0.0,
+    "vis_FWHEEL_L": 7.7,
+    "proxy_FWHEEL_R": -0.0,
+    "vis_FWHEEL_R": 7.7,
+    "proxy_RWHEEL_L": 0.0,
+    "vis_RWHEEL_L": 2.4,
+    "proxy_RWHEEL_R": 1.4,
+    "vis_RWHEEL_R": 3.1,
+    "sole_L": -0.2,
+    "sole_R": 5.8,
+    "lowest": [
+     "34:UPPERARM_L",
+     -147.4
+    ],
+    "s34_UPPERARM_L": -147.4
+   },
+   {
+    "i": 105,
+    "t": 0.875,
+    "shot": 11.0,
+    "vis": [
+     "34"
+    ],
+    "cz": 0.5887,
+    "proxy_FWHEEL_L": -0.0,
+    "vis_FWHEEL_L": 7.8,
+    "proxy_FWHEEL_R": -0.0,
+    "vis_FWHEEL_R": 7.7,
+    "proxy_RWHEEL_L": 0.0,
+    "vis_RWHEEL_L": 2.4,
+    "proxy_RWHEEL_R": 0.6,
+    "vis_RWHEEL_R": 2.4,
+    "sole_L": -0.2,
+    "sole_R": 7.6,
+    "lowest": [
+     "34:UPPERARM_L",
+     -148.3
+    ],
+    "s34_UPPERARM_L": -148.3
+   },
+   {
+    "i": 106,
+    "t": 0.8833,
+    "shot": 11.2,
+    "vis": [
+     "34"
+    ],
+    "cz": 0.5867,
+    "proxy_FWHEEL_L": -0.0,
+    "vis_FWHEEL_L": 7.9,
+    "proxy_FWHEEL_R": -0.0,
+    "vis_FWHEEL_R": 7.8,
+    "proxy_RWHEEL_L": 0.0,
+    "vis_RWHEEL_L": 2.4,
+    "proxy_RWHEEL_R": 0.2,
+    "vis_RWHEEL_R": 2.0,
+    "sole_L": -0.2,
+    "sole_R": 9.5,
+    "lowest": [
+     "34:UPPERARM_L",
+     -148.6
+    ],
+    "s34_UPPERARM_L": -148.6
+   },
+   {
+    "i": 107,
+    "t": 0.8917,
+    "shot": 11.4,
+    "vis": [
+     "34"
+    ],
+    "cz": 0.5856,
+    "proxy_FWHEEL_L": -0.0,
+    "vis_FWHEEL_L": 7.8,
+    "proxy_FWHEEL_R": -0.0,
+    "vis_FWHEEL_R": 7.8,
+    "proxy_RWHEEL_L": 0.0,
+    "vis_RWHEEL_L": 2.4,
+    "proxy_RWHEEL_R": 0.0,
+    "vis_RWHEEL_R": 1.9,
+    "sole_L": -0.2,
+    "sole_R": 11.3,
+    "lowest": [
+     "34:UPPERARM_L",
+     -148.5
+    ],
+    "s34_UPPERARM_L": -148.5
+   },
+   {
+    "i": 108,
+    "t": 0.9,
+    "shot": 11.6,
+    "vis": [
+     "34",
+     "32"
+    ],
+    "cz": 0.5852,
+    "proxy_FWHEEL_L": -0.0,
+    "vis_FWHEEL_L": 2.6,
+    "proxy_FWHEEL_R": -0.0,
+    "vis_FWHEEL_R": 2.7,
+    "proxy_RWHEEL_L": -0.0,
+    "vis_RWHEEL_L": 1.9,
+    "proxy_RWHEEL_R": 0.0,
+    "vis_RWHEEL_R": 1.8,
+    "sole_L": -0.2,
+    "sole_R": 12.7,
+    "lowest": [
+     "34:UPPERARM_L",
+     -148.3
+    ],
+    "s34_UPPERARM_L": -148.3
+   },
+   {
+    "i": 109,
+    "t": 0.9083,
+    "shot": 11.8,
+    "vis": [
+     "34",
+     "32"
+    ],
+    "cz": 0.5851,
+    "proxy_FWHEEL_L": -0.0,
+    "vis_FWHEEL_L": 2.6,
+    "proxy_FWHEEL_R": -0.0,
+    "vis_FWHEEL_R": 2.7,
+    "proxy_RWHEEL_L": -0.0,
+    "vis_RWHEEL_L": 1.9,
+    "proxy_RWHEEL_R": 0.0,
+    "vis_RWHEEL_R": 1.8,
+    "sole_L": -0.2,
+    "sole_R": 12.6,
+    "lowest": [
+     "34:UPPERARM_L",
+     -148.1
+    ],
+    "s34_UPPERARM_L": -148.1
+   },
+   {
+    "i": 110,
+    "t": 0.9167,
+    "shot": 12.0,
+    "vis": [
+     "34",
+     "32"
+    ],
+    "cz": 0.5851,
+    "proxy_FWHEEL_L": -0.4,
+    "vis_FWHEEL_L": 2.2,
+    "proxy_FWHEEL_R": -0.4,
+    "vis_FWHEEL_R": 2.3,
+    "proxy_RWHEEL_L": 0.4,
+    "vis_RWHEEL_L": 2.3,
+    "proxy_RWHEEL_R": 0.4,
+    "vis_RWHEEL_R": 2.2,
+    "sole_L": -0.5,
+    "sole_R": 13.2,
+    "lowest": [
+     "34:UPPERARM_L",
+     -148.3
+    ],
+    "s34_UPPERARM_L": -148.3
+   },
+   {
+    "i": 111,
+    "t": 0.925,
+    "shot": 12.2,
+    "vis": [
+     "34",
+     "32"
+    ],
+    "cz": 0.5851,
+    "proxy_FWHEEL_L": -0.4,
+    "vis_FWHEEL_L": 2.2,
+    "proxy_FWHEEL_R": -0.4,
+    "vis_FWHEEL_R": 2.3,
+    "proxy_RWHEEL_L": 0.4,
+    "vis_RWHEEL_L": 2.3,
+    "proxy_RWHEEL_R": 0.4,
+    "vis_RWHEEL_R": 2.2,
+    "sole_L": -0.5,
+    "sole_R": 13.2,
+    "lowest": [
+     "34:UPPERARM_L",
+     -148.3
+    ],
+    "s34_UPPERARM_L": -148.3
+   },
+   {
+    "i": 112,
+    "t": 0.9333,
+    "shot": 12.4,
+    "vis": [
+     "34",
+     "32"
+    ],
+    "cz": 0.5851,
+    "proxy_FWHEEL_L": -0.4,
+    "vis_FWHEEL_L": 2.2,
+    "proxy_FWHEEL_R": -0.4,
+    "vis_FWHEEL_R": 2.3,
+    "proxy_RWHEEL_L": 0.4,
+    "vis_RWHEEL_L": 2.3,
+    "proxy_RWHEEL_R": 0.4,
+    "vis_RWHEEL_R": 2.2,
+    "sole_L": -0.5,
+    "sole_R": 13.2,
+    "lowest": [
+     "34:UPPERARM_L",
+     -148.3
+    ],
+    "s34_UPPERARM_L": -148.3
+   },
+   {
+    "i": 113,
+    "t": 0.9417,
+    "shot": 12.6,
+    "vis": [
+     "32"
+    ],
+    "cz": 0.5851,
+    "proxy_FWHEEL_L": -0.4,
+    "vis_FWHEEL_L": 2.2,
+    "proxy_FWHEEL_R": -0.4,
+    "vis_FWHEEL_R": 2.3,
+    "proxy_RWHEEL_L": 0.4,
+    "vis_RWHEEL_L": 2.3,
+    "proxy_RWHEEL_R": 0.4,
+    "vis_RWHEEL_R": 2.2,
+    "sole_L": 16.3,
+    "sole_R": 16.1,
+    "lowest": [
+     "32:RWHEEL_R",
+     2.2
+    ],
+    "s34_UPPERARM_L": -148.3
+   },
+   {
+    "i": 114,
+    "t": 0.95,
+    "shot": 12.8,
+    "vis": [
+     "32"
+    ],
+    "cz": 0.5851,
+    "proxy_FWHEEL_L": -0.4,
+    "vis_FWHEEL_L": 2.2,
+    "proxy_FWHEEL_R": -0.4,
+    "vis_FWHEEL_R": 2.3,
+    "proxy_RWHEEL_L": 0.4,
+    "vis_RWHEEL_L": 2.3,
+    "proxy_RWHEEL_R": 0.4,
+    "vis_RWHEEL_R": 2.2,
+    "sole_L": 16.3,
+    "sole_R": 16.1,
+    "lowest": [
+     "32:RWHEEL_R",
+     2.2
+    ],
+    "s34_UPPERARM_L": -148.3
+   }
+  ],
+  "support": [
+   {
+    "t": 0.0,
+    "shot": -10.0,
+    "sole_cm": 11.8,
+    "tyre_proxy_cm": 69.1,
+    "tyre_vis_cm": 68.8,
+    "supported": false
+   },
+   {
+    "t": 0.0417,
+    "shot": -9.0,
+    "sole_cm": 0.0,
+    "tyre_proxy_cm": 74.8,
+    "tyre_vis_cm": 72.9,
+    "supported": true
+   },
+   {
+    "t": 0.0833,
+    "shot": -8.0,
+    "sole_cm": 0.0,
+    "tyre_proxy_cm": 76.9,
+    "tyre_vis_cm": 72.2,
+    "supported": true
+   },
+   {
+    "t": 0.125,
+    "shot": -7.0,
+    "sole_cm": 0.6,
+    "tyre_proxy_cm": 73.5,
+    "tyre_vis_cm": 67.2,
+    "supported": true
+   },
+   {
+    "t": 0.1667,
+    "shot": -6.0,
+    "sole_cm": 0.8,
+    "tyre_proxy_cm": 94.8,
+    "tyre_vis_cm": 84.4,
+    "supported": true
+   },
+   {
+    "t": 0.2083,
+    "shot": -5.0,
+    "sole_cm": 3.5,
+    "tyre_proxy_cm": 87.5,
+    "tyre_vis_cm": 78.6,
+    "supported": true
+   },
+   {
+    "t": 0.25,
+    "shot": -4.0,
+    "sole_cm": 13.4,
+    "tyre_proxy_cm": 89.5,
+    "tyre_vis_cm": 84.3,
+    "supported": false
+   },
+   {
+    "t": 0.2917,
+    "shot": -3.0,
+    "sole_cm": 13.8,
+    "tyre_proxy_cm": 87.9,
+    "tyre_vis_cm": 84.3,
+    "supported": false
+   },
+   {
+    "t": 0.3333,
+    "shot": -2.0,
+    "sole_cm": 31.5,
+    "tyre_proxy_cm": 100.8,
+    "tyre_vis_cm": 98.2,
+    "supported": false
+   },
+   {
+    "t": 0.375,
+    "shot": -1.0,
+    "sole_cm": 40.7,
+    "tyre_proxy_cm": 49.1,
+    "tyre_vis_cm": 50.4,
+    "supported": false
+   },
+   {
+    "t": 0.4167,
+    "shot": 0.0,
+    "sole_cm": 15.7,
+    "tyre_proxy_cm": 39.2,
+    "tyre_vis_cm": 40.5,
+    "supported": false
+   },
+   {
+    "t": 0.4583,
+    "shot": 1.0,
+    "sole_cm": 90.7,
+    "tyre_proxy_cm": 64.7,
+    "tyre_vis_cm": 58.7,
+    "supported": false
+   },
+   {
+    "t": 0.5,
+    "shot": 2.0,
+    "sole_cm": 190.1,
+    "tyre_proxy_cm": 114.7,
+    "tyre_vis_cm": 104.8,
+    "supported": false
+   },
+   {
+    "t": 0.5417,
+    "shot": 3.0,
+    "sole_cm": 157.1,
+    "tyre_proxy_cm": 37.4,
+    "tyre_vis_cm": 23.5,
+    "supported": false
+   },
+   {
+    "t": 0.5833,
+    "shot": 4.0,
+    "sole_cm": 145.4,
+    "tyre_proxy_cm": 8.7,
+    "tyre_vis_cm": 5.7,
+    "supported": false
+   },
+   {
+    "t": 0.625,
+    "shot": 5.0,
+    "sole_cm": 187.0,
+    "tyre_proxy_cm": 3.1,
+    "tyre_vis_cm": -1.1,
+    "supported": false
+   },
+   {
+    "t": 0.6667,
+    "shot": 6.0,
+    "sole_cm": 100.5,
+    "tyre_proxy_cm": 0.0,
+    "tyre_vis_cm": -9.0,
+    "supported": true
+   },
+   {
+    "t": 0.7083,
+    "shot": 7.0,
+    "sole_cm": 44.9,
+    "tyre_proxy_cm": -0.0,
+    "tyre_vis_cm": 8.6,
+    "supported": true
+   },
+   {
+    "t": 0.75,
+    "shot": 8.0,
+    "sole_cm": 20.4,
+    "tyre_proxy_cm": -0.0,
+    "tyre_vis_cm": 8.1,
+    "supported": true
+   },
+   {
+    "t": 0.7917,
+    "shot": 9.0,
+    "sole_cm": 4.8,
+    "tyre_proxy_cm": 0.0,
+    "tyre_vis_cm": 7.6,
+    "supported": true
+   },
+   {
+    "t": 0.8333,
+    "shot": 10.0,
+    "sole_cm": 0.6,
+    "tyre_proxy_cm": 0.0,
+    "tyre_vis_cm": 5.0,
+    "supported": true
+   },
+   {
+    "t": 0.875,
+    "shot": 11.0,
+    "sole_cm": -0.2,
+    "tyre_proxy_cm": -0.0,
+    "tyre_vis_cm": 2.4,
+    "supported": true
+   },
+   {
+    "t": 0.9167,
+    "shot": 12.0,
+    "sole_cm": -0.5,
+    "tyre_proxy_cm": -0.4,
+    "tyre_vis_cm": 2.2,
+    "supported": true
+   },
+   {
+    "t": 0.9583,
+    "shot": 13.0,
+    "sole_cm": 16.1,
+    "tyre_proxy_cm": -0.4,
+    "tyre_vis_cm": 2.2,
+    "supported": true
+   },
+   {
+    "t": 1.0,
+    "shot": 14.0,
+    "sole_cm": 16.1,
+    "tyre_proxy_cm": -0.4,
+    "tyre_vis_cm": 2.2,
+    "supported": true
+   }
+  ],
+  "az120_unsup_not_ballistic": [],
+  "n_unsup_not_ballistic": 0,
+  "az120_sup_over_A20": [
+   [
+    0.6667,
+    1.99
+   ],
+   [
+    0.675,
+    1.989
+   ],
+   [
+    0.6833,
+    1.99
+   ],
+   [
+    0.6917,
+    1.989
+   ],
+   [
+    0.7,
+    1.99
+   ],
+   [
+    0.7083,
+    1.989
+   ],
+   [
+    0.7167,
+    1.989
+   ],
+   [
+    0.725,
+    1.99
+   ],
+   [
+    0.7333,
+    1.99
+   ],
+   [
+    0.7417,
+    1.989
+   ],
+   [
+    0.75,
+    1.99
+   ],
+   [
+    0.7583,
+    1.989
+   ],
+   [
+    0.7667,
+    1.989
+   ],
+   [
+    0.775,
+    1.99
+   ],
+   [
+    0.7833,
+    1.989
+   ],
+   [
+    0.7917,
+    1.99
+   ],
+   [
+    0.8,
+    1.989
+   ],
+   [
+    0.8083,
+    1.99
+   ],
+   [
+    0.8167,
+    1.989
+   ],
+   [
+    0.825,
+    1.99
+   ],
+   [
+    0.8333,
+    1.989
+   ],
+   [
+    0.8417,
+    1.99
+   ],
+   [
+    0.85,
+    1.989
+   ],
+   [
+    0.8583,
+    1.99
+   ],
+   [
+    0.8667,
+    1.964
+   ],
+   [
+    0.875,
+    1.783
+   ]
+  ],
+  "n_over": 26,
+  "az120_below_minus_g": [],
+  "az120": [
+   [
+    0.0083,
+    0.059
+   ],
+   [
+    0.025,
+    0.741
+   ],
+   [
+    0.0417,
+    0.699
+   ],
+   [
+    0.0583,
+    0.656
+   ],
+   [
+    0.075,
+    0.614
+   ],
+   [
+    0.0917,
+    0.571
+   ],
+   [
+    0.1083,
+    0.529
+   ],
+   [
+    0.125,
+    0.486
+   ],
+   [
+    0.1417,
+    0.443
+   ],
+   [
+    0.1583,
+    0.401
+   ],
+   [
+    0.175,
+    0.358
+   ],
+   [
+    0.1917,
+    -0.011
+   ],
+   [
+    0.2083,
+    -1.0
+   ],
+   [
+    0.225,
+    -1.0
+   ],
+   [
+    0.2417,
+    -1.0
+   ],
+   [
+    0.2583,
+    -1.0
+   ],
+   [
+    0.275,
+    -1.0
+   ],
+   [
+    0.2917,
+    -1.0
+   ],
+   [
+    0.3083,
+    -1.0
+   ],
+   [
+    0.325,
+    -1.0
+   ],
+   [
+    0.3417,
+    -1.0
+   ],
+   [
+    0.3583,
+    -1.0
+   ],
+   [
+    0.375,
+    -1.0
+   ],
+   [
+    0.3917,
+    -1.0
+   ],
+   [
+    0.4083,
+    -1.0
+   ],
+   [
+    0.425,
+    -1.0
+   ],
+   [
+    0.4417,
+    -1.0
+   ],
+   [
+    0.4583,
+    -1.0
+   ],
+   [
+    0.475,
+    -1.0
+   ],
+   [
+    0.4917,
+    -1.0
+   ],
+   [
+    0.5083,
+    -1.0
+   ],
+   [
+    0.525,
+    -1.0
+   ],
+   [
+    0.5417,
+    -1.0
+   ],
+   [
+    0.5583,
+    -1.0
+   ],
+   [
+    0.575,
+    -1.0
+   ],
+   [
+    0.5917,
+    -1.0
+   ],
+   [
+    0.6083,
+    -1.0
+   ],
+   [
+    0.625,
+    -1.0
+   ],
+   [
+    0.6417,
+    -1.0
+   ],
+   [
+    0.6583,
+    0.736
+   ],
+   [
+    0.675,
+    1.989
+   ],
+   [
+    0.6917,
+    1.989
+   ],
+   [
+    0.7083,
+    1.989
+   ],
+   [
+    0.725,
+    1.99
+   ],
+   [
+    0.7417,
+    1.989
+   ],
+   [
+    0.7583,
+    1.989
+   ],
+   [
+    0.775,
+    1.99
+   ],
+   [
+    0.7917,
+    1.99
+   ],
+   [
+    0.8083,
+    1.99
+   ],
+   [
+    0.825,
+    1.99
+   ],
+   [
+    0.8417,
+    1.99
+   ],
+   [
+    0.8583,
+    1.99
+   ],
+   [
+    0.875,
+    1.783
+   ],
+   [
+    0.8917,
+    0.934
+   ],
+   [
+    0.9083,
+    0.141
+   ]
+  ],
+  "vz120": [
+   [
+    0.0083,
+    -0.967
+   ],
+   [
+    0.05,
+    -0.698
+   ],
+   [
+    0.0917,
+    -0.443
+   ],
+   [
+    0.1333,
+    -0.231
+   ],
+   [
+    0.175,
+    -0.063
+   ],
+   [
+    0.2167,
+    -0.221
+   ],
+   [
+    0.2583,
+    -0.63
+   ],
+   [
+    0.3,
+    -1.039
+   ],
+   [
+    0.3417,
+    -1.448
+   ],
+   [
+    0.3833,
+    -1.856
+   ],
+   [
+    0.425,
+    -2.265
+   ],
+   [
+    0.4667,
+    -2.674
+   ],
+   [
+    0.5083,
+    -3.083
+   ],
+   [
+    0.55,
+    -3.491
+   ],
+   [
+    0.5917,
+    -3.9
+   ],
+   [
+    0.6333,
+    -4.309
+   ],
+   [
+    0.675,
+    -4.208
+   ],
+   [
+    0.7167,
+    -3.395
+   ],
+   [
+    0.7583,
+    -2.582
+   ],
+   [
+    0.8,
+    -1.769
+   ],
+   [
+    0.8417,
+    -0.956
+   ],
+   [
+    0.8833,
+    -0.185
+   ]
+  ]
+ }
+}

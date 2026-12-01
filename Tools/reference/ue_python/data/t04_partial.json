@@ -1,0 +1,180 @@
+{
+ "load_level": {
+  "ok": true,
+  "sec": 0.056,
+  "result": {
+   "ok": true,
+   "sec": 0.06,
+   "actors_loaded_after_open": 9,
+   "classes": [
+    "DirectionalLight",
+    "ExponentialHeightFog",
+    "Landscape",
+    "PostProcessVolume",
+    "SkyAtmosphere",
+    "SkyLight",
+    "VolumetricCloud",
+    "WorldDataLayers",
+    "WorldPartitionMiniMap"
+   ]
+  }
+ },
+ "wp_load_all_actors": {
+  "ok": true,
+  "sec": 0.154,
+  "result": {
+   "descs": 574,
+   "sec_load": 0.15,
+   "loaded_by_class": {
+    "WorldDataLayers": 1,
+    "VolumetricCloud": 1,
+    "WorldPartitionMiniMap": 1,
+    "SkyLight": 1,
+    "DirectionalLight": 1,
+    "ExponentialHeightFog": 1,
+    "PostProcessVolume": 1,
+    "Landscape": 1,
+    "SkyAtmosphere": 1,
+    "StaticMeshActor": 500,
+    "LandscapeStreamingProxy": 64,
+    "Actor": 1
+   },
+   "desc_fields_sample": {
+    "label": "VolumetricCloud",
+    "native_class": "<Object '/Script/Engine.VolumetricCloud' (0x3003c0418) Class 'Class'>",
+    "is_spatially_loaded": "False"
+   }
+  }
+ },
+ "landscape_persisted": {
+  "ok": true,
+  "sec": 0.205,
+  "result": {
+   "landscapes": 1,
+   "resolution": [
+    1009,
+    1009
+   ],
+   "sec_merged_read": 0.13,
+   "expected_layer_merged_m": {
+    "0,0": [
+     64.57,
+     64.57,
+     64.57
+    ],
+    "504,504": [
+     20.0,
+     20.0,
+     20.0
+    ],
+    "100,900": [
+     30.53,
+     30.52,
+     30.52
+    ],
+    "1008,1008": [
+     71.45,
+     71.45,
+     71.45
+    ],
+    "300,200": [
+     93.46,
+     93.46,
+     93.46
+    ]
+   },
+   "max_abs_diff_layer_vs_merged_cm_sampled": 0.0,
+   "targets": [
+    "Grass",
+    "Rock",
+    "__LANDSCAPE_VISIBILITY__"
+   ],
+   "material": "M_Landscape_Layers"
+  }
+ },
+ "hism_persisted": {
+  "ok": true,
+  "sec": 0.001,
+  "result": {
+   "instances": 11000,
+   "profile": "BlockAll"
+  }
+ },
+ "assets_persisted": {
+  "ok": true,
+  "sec": 0.189,
+  "result": {
+   "imc_mappings": 10,
+   "imc_mods": [
+    [],
+    [],
+    [
+     "InputModifierSwizzleAxis"
+    ],
+    [
+     "InputModifierSwizzleAxis",
+     "InputModifierNegate"
+    ],
+    [
+     "InputModifierNegate"
+    ],
+    [],
+    [
+     "InputModifierDeadZone"
+    ],
+    [],
+    [],
+    []
+   ],
+   "seq_curves": [
+    "Fade_Stage41",
+    "Burner"
+   ],
+   "seq_notifies": [
+    "TimedNiagaraEffect",
+    "PlaySound",
+    "None"
+   ],
+   "seq_markers": [
+    "FootL",
+    "FootR"
+   ],
+   "/Game/Probe/FX/NS_Burner": "NiagaraSystem",
+   "/Game/Probe/FX/NS_Sparks": "NiagaraSystem",
+   "/Game/Probe/Materials/MI_RobotPart_Red": "MaterialInstanceConstant",
+   "all_assets": 52
+  }
+ },
+ "scale_import_680_parts_600_frames": {
+  "ok": true,
+  "sec": 5.029,
+  "result": {
+   "sec_import": 5.0,
+   "paths": [
+    "/Game/Probe/Scale/SK_Scale680_Skeleton.SK_Scale680_Skeleton",
+    "/Game/Probe/Scale/SK_Scale680.SK_Scale680",
+    "/Game/Probe/Scale/SK_Scale680_Anim.SK_Scale680_Anim"
+   ],
+   "bones": 697,
+   "sections": 8,
+   "verts": 244800,
+   "frames": 600,
+   "length": 25.0,
+   "part_005_scale_f150": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "part_005_scale_f250": [
+    0.001,
+    0.001,
+    0.001
+   ],
+   "uasset_bytes": {
+    "SK_Scale680_Skeleton.uasset": 130640,
+    "SK_Scale680.uasset": 44691040,
+    "SK_Scale680_Anim.uasset": 67009197
+   }
+  }
+ }
+}

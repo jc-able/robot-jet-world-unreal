@@ -1,0 +1,54 @@
+{
+ "script": "probe_normals",
+ "started": "2026-11-27 00:55:38",
+ "log": [
+  "    0.0 Q funcs ['compute_triangle_barycentric_coords', 'get_all_degenerate_triangle_i_ds', 'get_all_normal_seam_edge_i_ds', 'get_all_triangle_i_ds', 'get_all_triangle_indices', 'get_all_unset_uv_triangle_i_ds', 'get_has_triangle_id_gaps', 'get_has_triangle_normals', 'get_interpolated_triangle_normal', 'get_interpolated_triangle_normal_tangents', 'get_interpolated_triangle_position', 'get_interpolated_triangle_uv', 'get_interpolated_triangle_vertex_color', 'get_num_triangle_i_ds', 'get_triangle_face_normal', 'get_triangle_indices', 'get_triangle_normal_tangents', 'get_triangle_normals', 'get_triangle_positions', 'get_triangle_u_vs', 'get_triangle_vertex_colors', 'get_vertex_connected_triangles', 'is_valid_triangle_id']"
+ ],
+ "errors": [],
+ "checks": {
+  "normals": {
+   "SM_City_Ground_xp00_yp00": {
+    "tris": 292,
+    "up": 160,
+    "down": 4,
+    "side": 128,
+    "slots": [
+     "STREET_asphalt",
+     "STREET_median_grass",
+     "STREET_sidewalk"
+    ],
+    "nanite": true
+   },
+   "SM_City_Bld_xp00_yp00": {
+    "tris": 1320,
+    "up": 252,
+    "down": 0,
+    "side": 1068,
+    "slots": [
+     "M_Facade",
+     "ROOF_membrane",
+     "STREET_sidewalk"
+    ],
+    "nanite": true
+   },
+   "SM_City_Tower": {
+    "tris": 4146,
+    "up": 882,
+    "down": 0,
+    "side": 3264,
+    "slots": [
+     "M_Facade",
+     "ROOF_dark_metal",
+     "ROOF_hvac_metal",
+     "ROOF_tank_wood",
+     "TOWER_fin_metal",
+     "TOWER_parapet",
+     "TOWER_roof_membrane"
+    ],
+    "nanite": true
+   }
+  }
+ },
+ "seconds": 0.0,
+ "ok": true
+}

@@ -1,0 +1,20 @@
+memgate: granted 6 GB (budget was 80.2 GB, available 115.2, reserve 25.6)
+00:00.294  blend            | Read blend: "~/RobotUltraBlender/master/v5_rev5/master.blend"
+[    0.1s] rig + armature
+[    0.6s] run reference
+
+FBX export starting... '~/RobotJetWorld/SourceArt/character/clips/A_FoldLevel_L.tmp.fbx'
+export finished in 1.2909 sec.
+[    3.1s] A_FoldLevel_L: 116 keys, 0.9583 s, fbx 9453340 B
+
+FBX export starting... '~/RobotJetWorld/SourceArt/character/clips/A_LandRoll.tmp.fbx'
+export finished in 2.6790 sec.
+[    8.4s] A_LandRoll: 286 keys, 2.3750 s, fbx 15867756 B
+
+FBX export starting... '~/RobotJetWorld/SourceArt/character/clips/A_FoldDive_L.tmp.fbx'
+export finished in 1.2182 sec.
+[   11.4s] A_FoldDive_L: 121 keys, 1.0000 s, fbx 9642188 B
+CLIPS_DONE 11.4
+Blender 5.2.2 LTS (hash d13f752e3b9c built 2026-09-15 01:49:19)
+
+Blender quit

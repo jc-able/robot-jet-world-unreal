@@ -1,0 +1,117 @@
+{
+ "config": "~/MiamiBlueTransformer/07_chain/export_tools/configs/car_r9D.json",
+ "master": "~/RobotJetWorld/SourceArt/car/export/r9D/_input/car_master_p10.blend",
+ "master_sha256": "76c365935e433a914239750fb8373e4cb3e0a3d7bb5277f78470d63fea0073cd",
+ "clips": {
+  "A_FoldDrive_L": {
+   "keys": 121,
+   "frames_master": [
+    92,
+    212
+   ],
+   "export": {
+    "result": [
+     "FINISHED"
+    ],
+    "seconds": 0.7,
+    "bytes": 5055884
+   },
+   "nonrigid": 0.7955429255962372,
+   "carrier_vs_master_npz_cm": 0.00013972981776078086,
+   "rig_world_rotation_dev": 0.0,
+   "seconds": 1.2
+  },
+  "A_CarPose": {
+   "keys": 61,
+   "frames_master": [
+    213,
+    273
+   ],
+   "export": {
+    "result": [
+     "FINISHED"
+    ],
+    "seconds": 0.42,
+    "bytes": 3266716
+   },
+   "nonrigid": 7.152557373046875e-07,
+   "carrier_vs_master_npz_cm": 0.0001789143880159827,
+   "rig_world_rotation_dev": 0.0,
+   "seconds": 0.8
+  },
+  "A_FoldDrive_R": {
+   "keys": 121,
+   "frames_master": [
+    366,
+    486
+   ],
+   "export": {
+    "result": [
+     "FINISHED"
+    ],
+    "seconds": 0.67,
+    "bytes": 5065884
+   },
+   "nonrigid": 9.5367431640625e-07,
+   "carrier_vs_master_npz_cm": 0.00020454915343748326,
+   "rig_world_rotation_dev": 0.0,
+   "seconds": 1.2
+  },
+  "A_UnfoldRun_R": {
+   "keys": 326,
+   "frames_master": [
+    487,
+    812
+   ],
+   "export": {
+    "result": [
+     "FINISHED"
+    ],
+    "seconds": 1.88,
+    "bytes": 9453740
+   },
+   "nonrigid": 1.0132789611816406e-06,
+   "carrier_vs_master_npz_cm": 0.0005015462249957636,
+   "rig_world_rotation_dev": 0.0,
+   "seconds": 2.8
+  },
+  "A_UnfoldRun_L": {
+   "keys": 326,
+   "frames_master": [
+    813,
+    1138
+   ],
+   "export": {
+    "result": [
+     "FINISHED"
+    ],
+    "seconds": 1.91,
+    "bytes": 9468540
+   },
+   "nonrigid": 1.0728836059570312e-06,
+   "carrier_vs_master_npz_cm": 0.0010760091129213833,
+   "rig_world_rotation_dev": 0.0,
+   "seconds": 3.0
+  },
+  "A_UnfoldFall": {
+   "keys": 69,
+   "frames_master": [
+    1139,
+    1207
+   ],
+   "export": {
+    "result": [
+     "FINISHED"
+    ],
+    "seconds": 0.55,
+    "bytes": 3784108
+   },
+   "nonrigid": 9.5367431640625e-07,
+   "carrier_vs_master_npz_cm": 0.000988606771556988,
+   "rig_world_rotation_dev": 0.0,
+   "seconds": 1.0
+  }
+ },
+ "total_s": 10.3,
+ "missing_roles": {}
+}

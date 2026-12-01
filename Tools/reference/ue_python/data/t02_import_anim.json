@@ -1,0 +1,405 @@
+{
+ "import_sk_armature_fbx": {
+  "ok": true,
+  "sec": 0.08,
+  "result": {
+   "sec": 0.08,
+   "paths": [
+    "/Game/Probe/Robot/M_UPPERARM.M_UPPERARM",
+    "/Game/Probe/Robot/M_TORSO.M_TORSO",
+    "/Game/Probe/Robot/M_HEAD.M_HEAD",
+    "/Game/Probe/Robot/M_THIGH.M_THIGH",
+    "/Game/Probe/Robot/M_PELVIS.M_PELVIS",
+    "/Game/Probe/Robot/M_WING.M_WING",
+    "/Game/Probe/Robot/SK_ProbeBot_Skeleton.SK_ProbeBot_Skeleton",
+    "/Game/Probe/Robot/SK_ProbeBot.SK_ProbeBot",
+    "/Game/Probe/Robot/SK_ProbeBot_Anim.SK_ProbeBot_Anim"
+   ],
+   "by_class": {
+    "MaterialInstanceConstant": [
+     "/Game/Probe/Robot/M_UPPERARM.M_UPPERARM",
+     "/Game/Probe/Robot/M_TORSO.M_TORSO",
+     "/Game/Probe/Robot/M_HEAD.M_HEAD",
+     "/Game/Probe/Robot/M_THIGH.M_THIGH",
+     "/Game/Probe/Robot/M_PELVIS.M_PELVIS",
+     "/Game/Probe/Robot/M_WING.M_WING"
+    ],
+    "Skeleton": [
+     "/Game/Probe/Robot/SK_ProbeBot_Skeleton.SK_ProbeBot_Skeleton"
+    ],
+    "SkeletalMesh": [
+     "/Game/Probe/Robot/SK_ProbeBot.SK_ProbeBot"
+    ],
+    "AnimSequence": [
+     "/Game/Probe/Robot/SK_ProbeBot_Anim.SK_ProbeBot_Anim"
+    ]
+   },
+   "bones": [
+    "root",
+    "RIG_PELVIS",
+    "RIG_TORSO",
+    "RIG_HEAD",
+    "RIG_UPPERARM_L",
+    "RIG_UPPERARM_R",
+    "RIG_WING_L",
+    "RIG_THIGH_L",
+    "RIG_THIGH_R"
+   ],
+   "bounds_origin": [
+    9.5,
+    -3.8,
+    124.5
+   ],
+   "bounds_extent": [
+    50.5,
+    18.8,
+    74.5
+   ],
+   "sections_lod0": 6,
+   "verts_lod0": 192,
+   "materials": [
+    [
+     "M_UPPERARM",
+     "MaterialInstanceConstant"
+    ],
+    [
+     "M_TORSO",
+     "MaterialInstanceConstant"
+    ],
+    [
+     "M_HEAD",
+     "MaterialInstanceConstant"
+    ],
+    [
+     "M_THIGH",
+     "MaterialInstanceConstant"
+    ],
+    [
+     "M_PELVIS",
+     "MaterialInstanceConstant"
+    ],
+    [
+     "M_WING",
+     "MaterialInstanceConstant"
+    ]
+   ],
+   "physics_asset": "None",
+   "anim": {
+    "path": "/Game/Probe/Robot/SK_ProbeBot_Anim.SK_ProbeBot_Anim",
+    "skeleton": "/Game/Probe/Robot/SK_ProbeBot_Skeleton.SK_ProbeBot_Skeleton",
+    "num_frames": 24,
+    "length": 1.0,
+    "float_curves": [],
+    "tracks": [
+     "root",
+     "rig_pelvis",
+     "rig_torso",
+     "rig_head",
+     "rig_upperarm_l",
+     "rig_upperarm_r",
+     "rig_wing_l",
+     "rig_thigh_l",
+     "rig_thigh_r"
+    ],
+    "pose_f6_root": [
+     0.0,
+     -50.0,
+     0.0,
+     -0.0,
+     0.0,
+     0.0
+    ],
+    "pose_last_root": [
+     0.0,
+     -200.0,
+     0.0
+    ],
+    "pose_f6_RIG_THIGH_L": [
+     0.15,
+     0.0,
+     0.0,
+     -145.62,
+     0.0,
+     0.0
+    ],
+    "pose_last_RIG_THIGH_L": [
+     0.15,
+     -0.0,
+     0.0
+    ],
+    "pose_f6_RIG_TORSO": [
+     0.0,
+     -0.2,
+     0.0,
+     -0.0,
+     -8.59,
+     0.0
+    ],
+    "pose_last_RIG_TORSO": [
+     0.0,
+     -0.2,
+     0.0
+    ]
+   }
+  }
+ },
+ "import_anim_onto_existing_skeleton": {
+  "ok": true,
+  "sec": 0.016,
+  "result": {
+   "sec": 0.02,
+   "paths": [
+    "/Game/Probe/Robot/Anims/A_ProbeBot_Fold.A_ProbeBot_Fold"
+   ],
+   "by_class": {
+    "AnimSequence": [
+     "/Game/Probe/Robot/Anims/A_ProbeBot_Fold.A_ProbeBot_Fold"
+    ]
+   },
+   "same_skeleton": true,
+   "anim": {
+    "path": "/Game/Probe/Robot/Anims/A_ProbeBot_Fold.A_ProbeBot_Fold",
+    "skeleton": "/Game/Probe/Robot/SK_ProbeBot_Skeleton.SK_ProbeBot_Skeleton",
+    "num_frames": 24,
+    "length": 1.0,
+    "float_curves": [],
+    "tracks": [
+     "root",
+     "rig_pelvis",
+     "rig_torso",
+     "rig_head",
+     "rig_upperarm_l",
+     "rig_upperarm_r",
+     "rig_wing_l",
+     "rig_thigh_l",
+     "rig_thigh_r"
+    ],
+    "pose_f6_RIG_UPPERARM_L": [
+     0.35,
+     -0.4,
+     0.0,
+     180.0,
+     -20.05,
+     0.0
+    ],
+    "pose_last_RIG_UPPERARM_L": [
+     0.35,
+     -0.4,
+     0.0
+    ],
+    "pose_f6_RIG_WING_L": [
+     0.2,
+     -0.3,
+     -0.1,
+     -90.0,
+     46.25,
+     -0.0
+    ],
+    "pose_last_RIG_WING_L": [
+     0.2,
+     -0.3,
+     -0.1
+    ]
+   }
+  }
+ },
+ "import_empties_hierarchy_fbx": {
+  "ok": true,
+  "sec": 0.031,
+  "result": {
+   "sec": 0.03,
+   "paths": [
+    "/Game/Probe/RobotEmpties/M_RIG_UPPERARM_L.M_RIG_UPPERARM_L",
+    "/Game/Probe/RobotEmpties/M_RIG_UPPERARM_R.M_RIG_UPPERARM_R",
+    "/Game/Probe/RobotEmpties/M_RIG_TORSO.M_RIG_TORSO",
+    "/Game/Probe/RobotEmpties/M_RIG_HEAD.M_RIG_HEAD",
+    "/Game/Probe/RobotEmpties/M_RIG_THIGH_L.M_RIG_THIGH_L",
+    "/Game/Probe/RobotEmpties/M_RIG_THIGH_R.M_RIG_THIGH_R",
+    "/Game/Probe/RobotEmpties/SK_ProbeBot_Empties_Skeleton.SK_ProbeBot_Empties_Skeleton",
+    "/Game/Probe/RobotEmpties/SK_ProbeBot_Empties.SK_ProbeBot_Empties",
+    "/Game/Probe/RobotEmpties/SK_ProbeBot_Empties_Anim.SK_ProbeBot_Empties_Anim"
+   ],
+   "by_class": {
+    "MaterialInstanceConstant": [
+     "/Game/Probe/RobotEmpties/M_RIG_UPPERARM_L.M_RIG_UPPERARM_L",
+     "/Game/Probe/RobotEmpties/M_RIG_UPPERARM_R.M_RIG_UPPERARM_R",
+     "/Game/Probe/RobotEmpties/M_RIG_TORSO.M_RIG_TORSO",
+     "/Game/Probe/RobotEmpties/M_RIG_HEAD.M_RIG_HEAD",
+     "/Game/Probe/RobotEmpties/M_RIG_THIGH_L.M_RIG_THIGH_L",
+     "/Game/Probe/RobotEmpties/M_RIG_THIGH_R.M_RIG_THIGH_R"
+    ],
+    "Skeleton": [
+     "/Game/Probe/RobotEmpties/SK_ProbeBot_Empties_Skeleton.SK_ProbeBot_Empties_Skeleton"
+    ],
+    "SkeletalMesh": [
+     "/Game/Probe/RobotEmpties/SK_ProbeBot_Empties.SK_ProbeBot_Empties"
+    ],
+    "AnimSequence": [
+     "/Game/Probe/RobotEmpties/SK_ProbeBot_Empties_Anim.SK_ProbeBot_Empties_Anim"
+    ]
+   },
+   "bones": [
+    "RIG_WORLD",
+    "RIG_TORSO",
+    "RIG_HEAD",
+    "head",
+    "RIG_THIGH_L",
+    "leg_l",
+    "RIG_THIGH_R",
+    "leg_r",
+    "RIG_UPPERARM_L",
+    "arm_l",
+    "RIG_UPPERARM_R",
+    "arm_r",
+    "chest",
+    "wing_panel"
+   ],
+   "sections_lod0": 6,
+   "bounds_extent": [
+    50.5,
+    18.8,
+    74.5
+   ],
+   "anim": {
+    "path": "/Game/Probe/RobotEmpties/SK_ProbeBot_Empties_Anim.SK_ProbeBot_Empties_Anim",
+    "skeleton": "/Game/Probe/RobotEmpties/SK_ProbeBot_Empties_Skeleton.SK_ProbeBot_Empties_Skeleton",
+    "num_frames": 25,
+    "length": 1.0416666269302368,
+    "float_curves": [],
+    "tracks": [
+     "rig_world",
+     "rig_torso",
+     "rig_head",
+     "head",
+     "rig_thigh_l",
+     "leg_l",
+     "rig_thigh_r",
+     "leg_r",
+     "rig_upperarm_l",
+     "arm_l",
+     "rig_upperarm_r",
+     "arm_r",
+     "chest",
+     "wing_panel"
+    ],
+    "pose_f6_RIG_WORLD": [
+     0.0,
+     41.667,
+     0.0,
+     -0.0,
+     0.0,
+     0.0
+    ],
+    "pose_last_RIG_WORLD": [
+     0.0,
+     200.0,
+     0.0
+    ],
+    "pose_f6_RIG_THIGH_L": [
+     0.15,
+     0.0,
+     -0.2,
+     33.21,
+     0.0,
+     0.0
+    ],
+    "pose_last_RIG_THIGH_L": [
+     0.15,
+     0.0,
+     -0.2
+    ],
+    "pose_f6_wing_panel": [
+     0.4,
+     -0.262,
+     0.3,
+     -0.0,
+     0.0,
+     0.0
+    ],
+    "pose_last_wing_panel": [
+     0.4,
+     -0.5,
+     0.3
+    ]
+   }
+  }
+ },
+ "import_engine_fbx_via_interchange_manager": {
+  "ok": true,
+  "sec": 0.063,
+  "result": {
+   "sec": 0.05,
+   "ok": "[\"/Script/Engine.MaterialInstanceConstant'/Game/Probe/EngineSample/LegR.LegR'\", \"/Script/Engine.MaterialInstanceConstant'/Game/Probe/EngineSample/Abs.Abs'\", \"/Script/Engine.MaterialInstanceConstant'/Game/Probe/EngineSample/LegL.LegL'\", \"/Script/Engine.MaterialInstanceConstant'/Game/Probe/EngineSample/Brachius.Brachius'\", \"/Script/Engine.MaterialInstanceConstant'/Game/Probe/EngineSample/Hips.Hips'\", \"/Script/Engine.MaterialInstanceConstant'/Game/Probe/EngineSample/Shoulder.Shoulder'\", \"/Script/Engine.MaterialInstanceConstant'/Game/Probe/EngineSample/FrontArm.FrontArm'\", \"/Script/Engine.MaterialInstanceConstant'/Game/Probe/EngineSample/Head.Head'\", \"/Script/Engine.MaterialInstanceConstant'/Game/Probe/EngineSample/Face.Face'\", \"/Script/Engine.MaterialInstanceConstant'/Game/Probe/EngineSample/Mouth.Mouth'\", \"/Script/Engine.MaterialInstanceConstant'/Game/Probe/EngineSample/Eye.Eye'\", \"/Script/Engine.Skeleton'/Game/Probe/EngineSample/AnimatedCharacter_Skeleton.AnimatedCharacter_Skeleton'\", \"/Script/Engine.SkeletalMesh'/Game/Probe/EngineSample/AnimatedCharacter.AnimatedCharacter'\", \"/Script/Engine.AnimSequence'/Game/Probe/EngineSample/AnimatedCharacter_Anim.AnimatedCharacter_Anim'\"]",
+   "by_class": {}
+  }
+ },
+ "float_curves": {
+  "ok": true,
+  "sec": 0.001,
+  "result": {
+   "exists": true,
+   "keys": [
+    [
+     0.0,
+     0.25,
+     0.5,
+     1.0
+    ],
+    [
+     0.0,
+     1.0,
+     1.0,
+     0.0
+    ]
+   ],
+   "value_at_0.125": 0.5,
+   "curve_names": [
+    "Fade_Stage41",
+    "Burner"
+   ],
+   "metadata_added": true,
+   "is_material_curve": true,
+   "skeleton_curve_names": [
+    "Fade_Stage41"
+   ]
+  }
+ },
+ "notifies_and_markers": {
+  "ok": true,
+  "sec": 0.004,
+  "result": {
+   "playsound_notify": "AnimNotify_PlaySound",
+   "state_notify": "AnimNotifyState_TimedNiagaraEffect",
+   "classless_returned": "None",
+   "notifies_prop_err": "Exception(\"AnimSequence: Property 'Notifies' for attribute 'notifies' on 'AnimSequence' is protected and cannot be read\")",
+   "events": [
+    [
+     "TimedNiagaraEffect",
+     0.2,
+     0.3
+    ],
+    [
+     "PlaySound",
+     0.5,
+     0.0
+    ],
+    [
+     "None",
+     0.75,
+     0.0
+    ]
+   ],
+   "tracks": [
+    "1",
+    "Events",
+    "SFX"
+   ],
+   "markers": [
+    "FootL",
+    "FootR"
+   ],
+   "saved": true,
+   "skeleton_saved": true
+  }
+ }
+}

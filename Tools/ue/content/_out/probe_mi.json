@@ -1,0 +1,108 @@
+{
+ "script": "probe_mi",
+ "started": "2026-11-27 00:57:43",
+ "log": [],
+ "errors": [],
+ "checks": {
+  "mi": {
+   "master_vec": [
+    "Tint"
+   ],
+   "master_scalar": [
+    "SizeCm",
+    "RoughMul",
+    "NormalStrength"
+   ],
+   "master_tex": [
+    "Albedo",
+    "Rough",
+    "Normal"
+   ],
+   "MI_STREET_asphalt": {
+    "parent": "M_CityTextured",
+    "Tint": [
+     0.571,
+     0.58,
+     0.656
+    ],
+    "SizeCm": 300.0,
+    "RoughMul": 1.0,
+    "NormalStrength": 1.0,
+    "Albedo": "T_asphalt_albedo",
+    "Albedo_srgb": true,
+    "Rough": "T_asphalt_roughness",
+    "Rough_srgb": false,
+    "Normal": "T_asphalt_normal",
+    "Normal_srgb": false
+   },
+   "MI_STREET_sidewalk": {
+    "parent": "M_CityTextured",
+    "Tint": [
+     2.5,
+     2.5,
+     2.5
+    ],
+    "SizeCm": 500.0,
+    "RoughMul": 1.0,
+    "NormalStrength": 1.0,
+    "Albedo": "T_concrete_sidewalk_albedo",
+    "Albedo_srgb": true,
+    "Rough": "T_concrete_sidewalk_roughness",
+    "Rough_srgb": false,
+    "Normal": "T_concrete_sidewalk_normal",
+    "Normal_srgb": false
+   },
+   "MI_ROOF_membrane": {
+    "parent": "M_CityTextured",
+    "Tint": [
+     2.258,
+     2.29,
+     2.294
+    ],
+    "SizeCm": 200.0,
+    "RoughMul": 1.0,
+    "NormalStrength": 1.0,
+    "Albedo": "T_roof_gravel_albedo",
+    "Albedo_srgb": true,
+    "Rough": "T_roof_gravel_roughness",
+    "Rough_srgb": false,
+    "Normal": "T_roof_gravel_normal",
+    "Normal_srgb": false
+   },
+   "MI_CAR_paint": {
+    "parent": "M_CitySimple",
+    "BaseColor": [
+     0.3,
+     0.3,
+     0.3
+    ],
+    "EmissiveColor": [
+     1.0,
+     1.0,
+     1.0
+    ],
+    "VTint": 0.0,
+    "CarPaint": 1.0,
+    "Roughness": 0.3,
+    "Metallic": 0.45,
+    "EmissiveStrength": 0.0
+   },
+   "ground_slots": [
+    [
+     "STREET_asphalt",
+     "MI_STREET_asphalt"
+    ],
+    [
+     "STREET_median_grass",
+     "MI_STREET_median_grass"
+    ],
+    [
+     "STREET_sidewalk",
+     "MI_STREET_sidewalk"
+    ]
+   ]
+  }
+ },
+ "seconds": 0.0,
+ "ok": true
+}

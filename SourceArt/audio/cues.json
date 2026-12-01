@@ -1,0 +1,1706 @@
+{
+ "version": 1,
+ "built": "2026-11-27 20:31",
+ "sample_rate": 48000,
+ "events": {
+  "footstep_hard": [
+   {
+    "wav": "footstep_hard_01_step_v1.wav",
+    "delay": -0.005,
+    "gain_db": -6.51,
+    "pitch": 1.0,
+    "variants": [
+     "footstep_hard_01_step_v1.wav",
+     "footstep_hard_01_step_v2.wav",
+     "footstep_hard_01_step_v3.wav",
+     "footstep_hard_01_step_v4.wav"
+    ],
+    "tag": "step (original, 4 rotating)"
+   },
+   {
+    "wav": "footstep_hard_02_step_weight_v1.wav",
+    "delay": -0.005,
+    "gain_db": -14.0,
+    "pitch": 1.0,
+    "variants": [
+     "footstep_hard_02_step_weight_v1.wav",
+     "footstep_hard_02_step_weight_v2.wav",
+     "footstep_hard_02_step_weight_v3.wav",
+     "footstep_hard_02_step_weight_v4.wav"
+    ],
+    "tag": "step weight (original step at 0.8, low-passed)"
+   },
+   {
+    "wav": "footstep_hard_03_ground_rattle.wav",
+    "delay": 0.0,
+    "gain_db": -16.4,
+    "pitch": 1.0,
+    "tag": "ground rattle (original landing debris)"
+   },
+   {
+    "wav": "footstep_hard_04_body_servo_v1.wav",
+    "delay": 0.125,
+    "gain_db": -29.7,
+    "pitch": 1.0,
+    "variants": [
+     "footstep_hard_04_body_servo_v1.wav",
+     "footstep_hard_04_body_servo_v2.wav",
+     "footstep_hard_04_body_servo_v3.wav",
+     "footstep_hard_04_body_servo_v4.wav"
+    ],
+    "tag": "body servo (original run whine, +3 frames)"
+   },
+   {
+    "wav": "footstep_hard_05_armour_rattle.wav",
+    "delay": 0.125,
+    "gain_db": -23.3,
+    "pitch": 1.0,
+    "tag": "armour rattle (original debris, +3 frames)"
+   }
+  ],
+  "footstep_soft": [
+   {
+    "wav": "footstep_soft_01_step_v1.wav",
+    "delay": -0.005,
+    "gain_db": -7.65,
+    "pitch": 1.0,
+    "variants": [
+     "footstep_soft_01_step_v1.wav",
+     "footstep_soft_01_step_v2.wav",
+     "footstep_soft_01_step_v3.wav",
+     "footstep_soft_01_step_v4.wav"
+    ],
+    "tag": "step (original, low-passed 1.6 kHz)"
+   },
+   {
+    "wav": "footstep_soft_02_step_weight_v1.wav",
+    "delay": -0.005,
+    "gain_db": -14.0,
+    "pitch": 1.0,
+    "variants": [
+     "footstep_soft_02_step_weight_v1.wav",
+     "footstep_soft_02_step_weight_v2.wav",
+     "footstep_soft_02_step_weight_v3.wav",
+     "footstep_soft_02_step_weight_v4.wav"
+    ],
+    "tag": "step weight (original step at 0.8, low-passed)"
+   },
+   {
+    "wav": "footstep_soft_03_soil_crunch_v1.wav",
+    "delay": 0.0,
+    "gain_db": -13.83,
+    "pitch": 1.0,
+    "variants": [
+     "footstep_soft_03_soil_crunch_v1.wav",
+     "footstep_soft_03_soil_crunch_v2.wav",
+     "footstep_soft_03_soil_crunch_v3.wav",
+     "footstep_soft_03_soil_crunch_v4.wav"
+    ],
+    "tag": "soil crunch (synthesised)"
+   },
+   {
+    "wav": "footstep_soft_04_body_servo_v1.wav",
+    "delay": 0.125,
+    "gain_db": -29.7,
+    "pitch": 1.0,
+    "variants": [
+     "footstep_soft_04_body_servo_v1.wav",
+     "footstep_soft_04_body_servo_v2.wav",
+     "footstep_soft_04_body_servo_v3.wav",
+     "footstep_soft_04_body_servo_v4.wav"
+    ],
+    "tag": "body servo (original run whine, +3 frames)"
+   },
+   {
+    "wav": "footstep_soft_05_armour_rattle.wav",
+    "delay": 0.125,
+    "gain_db": -23.3,
+    "pitch": 1.0,
+    "tag": "armour rattle (original debris, +3 frames)"
+   }
+  ],
+  "footstep_snow": [
+   {
+    "wav": "footstep_snow_01_step_v1.wav",
+    "delay": -0.005,
+    "gain_db": -9.9,
+    "pitch": 1.0,
+    "variants": [
+     "footstep_snow_01_step_v1.wav",
+     "footstep_snow_01_step_v2.wav",
+     "footstep_snow_01_step_v3.wav",
+     "footstep_snow_01_step_v4.wav"
+    ],
+    "tag": "step (original, low-passed 1.1 kHz)"
+   },
+   {
+    "wav": "footstep_snow_02_step_weight_v1.wav",
+    "delay": -0.005,
+    "gain_db": -14.0,
+    "pitch": 1.0,
+    "variants": [
+     "footstep_snow_02_step_weight_v1.wav",
+     "footstep_snow_02_step_weight_v2.wav",
+     "footstep_snow_02_step_weight_v3.wav",
+     "footstep_snow_02_step_weight_v4.wav"
+    ],
+    "tag": "step weight (original step at 0.8, low-passed)"
+   },
+   {
+    "wav": "footstep_snow_03_snow_crunch_v1.wav",
+    "delay": 0.0,
+    "gain_db": -11.36,
+    "pitch": 1.0,
+    "variants": [
+     "footstep_snow_03_snow_crunch_v1.wav",
+     "footstep_snow_03_snow_crunch_v2.wav",
+     "footstep_snow_03_snow_crunch_v3.wav",
+     "footstep_snow_03_snow_crunch_v4.wav"
+    ],
+    "tag": "snow crunch (synthesised)"
+   },
+   {
+    "wav": "footstep_snow_04_body_servo_v1.wav",
+    "delay": 0.125,
+    "gain_db": -29.7,
+    "pitch": 1.0,
+    "variants": [
+     "footstep_snow_04_body_servo_v1.wav",
+     "footstep_snow_04_body_servo_v2.wav",
+     "footstep_snow_04_body_servo_v3.wav",
+     "footstep_snow_04_body_servo_v4.wav"
+    ],
+    "tag": "body servo (original run whine, +3 frames)"
+   },
+   {
+    "wav": "footstep_snow_05_armour_rattle.wav",
+    "delay": 0.125,
+    "gain_db": -23.3,
+    "pitch": 1.0,
+    "tag": "armour rattle (original debris, +3 frames)"
+   }
+  ],
+  "footstep_water": [
+   {
+    "wav": "footstep_water_01_step_v1.wav",
+    "delay": -0.005,
+    "gain_db": -12.34,
+    "pitch": 1.0,
+    "variants": [
+     "footstep_water_01_step_v1.wav",
+     "footstep_water_01_step_v2.wav",
+     "footstep_water_01_step_v3.wav",
+     "footstep_water_01_step_v4.wav"
+    ],
+    "tag": "step (original, low-passed 700 Hz)"
+   },
+   {
+    "wav": "footstep_water_02_wading_splash_v1.wav",
+    "delay": 0.0,
+    "gain_db": -7.85,
+    "pitch": 1.0,
+    "variants": [
+     "footstep_water_02_wading_splash_v1.wav",
+     "footstep_water_02_wading_splash_v2.wav",
+     "footstep_water_02_wading_splash_v3.wav",
+     "footstep_water_02_wading_splash_v4.wav"
+    ],
+    "tag": "wading splash (synthesised)"
+   },
+   {
+    "wav": "footstep_water_03_body_servo_v1.wav",
+    "delay": 0.125,
+    "gain_db": -29.7,
+    "pitch": 1.0,
+    "variants": [
+     "footstep_water_03_body_servo_v1.wav",
+     "footstep_water_03_body_servo_v2.wav",
+     "footstep_water_03_body_servo_v3.wav",
+     "footstep_water_03_body_servo_v4.wav"
+    ],
+    "tag": "body servo (original run whine, +3 frames)"
+   },
+   {
+    "wav": "footstep_water_04_armour_rattle.wav",
+    "delay": 0.125,
+    "gain_db": -23.3,
+    "pitch": 1.0,
+    "tag": "armour rattle (original debris, +3 frames)"
+   }
+  ],
+  "pushoff_ground": [
+   {
+    "wav": "pushoff_ground_01_push_off_street.wav",
+    "delay": -0.0884,
+    "gain_db": -6.29,
+    "pitch": 1.0,
+    "tag": "push-off street (original pushoff_1)"
+   },
+   {
+    "wav": "pushoff_ground_02_metal_snap.wav",
+    "delay": -0.0833,
+    "gain_db": -18.3,
+    "pitch": 1.0,
+    "tag": "metal snap (original lock_5, high-passed)"
+   },
+   {
+    "wav": "pushoff_ground_03_push_off_whoosh.wav",
+    "delay": 0.1766,
+    "gain_db": -11.5,
+    "pitch": 1.0,
+    "tag": "push-off whoosh (original dive whoosh, +4 frames)"
+   }
+  ],
+  "pushoff_roof": [
+   {
+    "wav": "pushoff_roof_01_push_off_roof.wav",
+    "delay": -0.0883,
+    "gain_db": -5.35,
+    "pitch": 1.0,
+    "tag": "push-off roof (original pushoff_2)"
+   },
+   {
+    "wav": "pushoff_roof_02_metal_snap.wav",
+    "delay": -0.0833,
+    "gain_db": -18.3,
+    "pitch": 1.0,
+    "tag": "metal snap (original lock_5, high-passed)"
+   },
+   {
+    "wav": "pushoff_roof_03_push_off_whoosh.wav",
+    "delay": 0.1766,
+    "gain_db": -11.5,
+    "pitch": 1.0,
+    "tag": "push-off whoosh (original dive whoosh, +4 frames)"
+   }
+  ],
+  "jump": [
+   {
+    "wav": "jump_01_jump_thrust.wav",
+    "delay": -0.005,
+    "gain_db": -8.15,
+    "pitch": 1.0,
+    "tag": "jump thrust (original pushoff_3)"
+   },
+   {
+    "wav": "jump_02_metal_snap.wav",
+    "delay": -0.005,
+    "gain_db": -15.2,
+    "pitch": 1.0,
+    "tag": "metal snap (original lock_3, high-passed)"
+   },
+   {
+    "wav": "jump_03_whoosh.wav",
+    "delay": 0.1766,
+    "gain_db": -17.5,
+    "pitch": 1.0,
+    "tag": "whoosh (original dive whoosh, +4 frames)"
+   }
+  ],
+  "ack_fold": [
+   {
+    "wav": "ack_fold_01_servo_tick.wav",
+    "delay": 0.0,
+    "gain_db": -10.26,
+    "pitch": 1.0,
+    "tag": "servo tick (original lock_5 first hit, high-passed)"
+   },
+   {
+    "wav": "ack_fold_02_servo_whir_up.wav",
+    "delay": 0.01,
+    "gain_db": -23.1,
+    "pitch": 1.0,
+    "tag": "servo whir up (original run whine)"
+   }
+  ],
+  "fold_ground": [
+   {
+    "wav": "fold_ground_01_fold_while_running.wav",
+    "delay": -0.0417,
+    "gain_db": -5.9,
+    "pitch": 1.0,
+    "tag": "fold while running (original transform_2, clarity)"
+   },
+   {
+    "wav": "fold_ground_02_fold_body_that_builds.wav",
+    "delay": -0.0467,
+    "gain_db": -8.3,
+    "pitch": 1.0,
+    "tag": "fold body that builds (original transform_6, the street fold)"
+   },
+   {
+    "wav": "fold_ground_03_ka_chunk_chunk_detail.wav",
+    "delay": 0.0417,
+    "gain_db": -5.8,
+    "pitch": 1.0,
+    "tag": "ka-chunk-chunk detail (original transform_4, high-passed, +1 frame)"
+   }
+  ],
+  "fold_air": [
+   {
+    "wav": "fold_air_01_fold_in_the_air.wav",
+    "delay": -0.0467,
+    "gain_db": -3.0,
+    "pitch": 1.0,
+    "tag": "fold in the air (original transform_5, clarity)"
+   },
+   {
+    "wav": "fold_air_02_heavy_fold_body.wav",
+    "delay": -0.0467,
+    "gain_db": -8.9,
+    "pitch": 1.0,
+    "tag": "heavy fold body (original transform_3)"
+   },
+   {
+    "wav": "fold_air_03_ka_chunk_chunk_detail.wav",
+    "delay": 0.0417,
+    "gain_db": -6.3,
+    "pitch": 1.0,
+    "tag": "ka-chunk-chunk detail (original transform_4, high-passed, +1 frame)"
+   }
+  ],
+  "lock_ground": [
+   {
+    "wav": "lock_ground_01_parts_lock.wav",
+    "delay": -0.005,
+    "gain_db": -7.2,
+    "pitch": 1.0,
+    "tag": "parts lock (original lock_3, clarity)"
+   },
+   {
+    "wav": "lock_ground_02_metal_ring.wav",
+    "delay": 0.0,
+    "gain_db": -23.3,
+    "pitch": 1.0,
+    "tag": "metal ring (original lock_5, high-passed)"
+   }
+  ],
+  "lock_air": [
+   {
+    "wav": "lock_air_01_parts_lock.wav",
+    "delay": -0.005,
+    "gain_db": -7.7,
+    "pitch": 1.0,
+    "tag": "parts lock (original lock_1, clarity)"
+   },
+   {
+    "wav": "lock_air_02_metal_ring.wav",
+    "delay": 0.0,
+    "gain_db": -22.6,
+    "pitch": 1.0,
+    "tag": "metal ring (original lock_5, high-passed)"
+   }
+  ],
+  "ignite_ground": [
+   {
+    "wav": "ignite_ground_01_ignition.wav",
+    "delay": -0.005,
+    "gain_db": -5.02,
+    "pitch": 1.0,
+    "tag": "ignition (original ignition_4)"
+   },
+   {
+    "wav": "ignite_ground_02_sub_boom.wav",
+    "delay": -0.005,
+    "gain_db": -10.8,
+    "pitch": 1.0,
+    "tag": "sub boom (original ignition_4 at 0.8, low-passed)"
+   },
+   {
+    "wav": "ignite_ground_03_roar_under.wav",
+    "delay": 0.25,
+    "gain_db": -16.3,
+    "pitch": 1.0,
+    "tag": "roar under (original climb-away, +0.25 s)"
+   },
+   {
+    "wav": "ignite_ground_04_turbine.wav",
+    "delay": 0.0,
+    "gain_db": -13.6,
+    "pitch": 1.0,
+    "tag": "turbine (generated cruise loop)"
+   },
+   {
+    "wav": "ignite_ground_05_spool_up_whistle.wav",
+    "delay": -0.3333,
+    "gain_db": -22.1,
+    "pitch": 1.0,
+    "tag": "spool-up whistle (generated idle whine, 8 frames early)"
+   }
+  ],
+  "ignite_air": [
+   {
+    "wav": "ignite_air_01_ignition.wav",
+    "delay": -0.005,
+    "gain_db": -4.95,
+    "pitch": 1.0,
+    "tag": "ignition (original ignition_1)"
+   },
+   {
+    "wav": "ignite_air_02_sub_boom.wav",
+    "delay": -0.005,
+    "gain_db": -12.5,
+    "pitch": 1.0,
+    "tag": "sub boom (original ignition_1 at 0.8, low-passed)"
+   },
+   {
+    "wav": "ignite_air_03_roar_under.wav",
+    "delay": 0.25,
+    "gain_db": -15.1,
+    "pitch": 1.0,
+    "tag": "roar under (original climb-away, +0.25 s)"
+   },
+   {
+    "wav": "ignite_air_04_turbine.wav",
+    "delay": 0.0,
+    "gain_db": -13.6,
+    "pitch": 1.0,
+    "tag": "turbine (generated cruise loop)"
+   },
+   {
+    "wav": "ignite_air_05_spool_up_whistle.wav",
+    "delay": -0.3333,
+    "gain_db": -22.1,
+    "pitch": 1.0,
+    "tag": "spool-up whistle (generated idle whine, 8 frames early)"
+   }
+  ],
+  "ack_unfold": [
+   {
+    "wav": "ack_unfold_01_hydraulic_tick.wav",
+    "delay": -0.005,
+    "gain_db": -3.69,
+    "pitch": 1.0,
+    "tag": "hydraulic tick (original lock_2 first hit, high-passed)"
+   },
+   {
+    "wav": "ack_unfold_02_servo_whir_down.wav",
+    "delay": 0.01,
+    "gain_db": -17.9,
+    "pitch": 1.0,
+    "tag": "servo whir down (original dive whine)"
+   }
+  ],
+  "airbrake": [
+   {
+    "wav": "airbrake_01_engine_spool_down_to_idle.wav",
+    "delay": 0.0,
+    "gain_db": -12.9,
+    "pitch": 1.0,
+    "tag": "engine spool-down to idle (generated cruise loop)"
+   },
+   {
+    "wav": "airbrake_02_air_on_the_flaps.wav",
+    "delay": 0.1667,
+    "gain_db": -14.0,
+    "pitch": 1.0,
+    "tag": "air on the flaps (original dive whoosh, +4 frames)"
+   },
+   {
+    "wav": "airbrake_03_air_brake_roar.wav",
+    "delay": 0.0,
+    "gain_db": -20.9,
+    "pitch": 1.0,
+    "tag": "air-brake roar (original wind_2)"
+   },
+   {
+    "wav": "airbrake_04_air_rush.wav",
+    "delay": 0.05,
+    "gain_db": -10.63,
+    "pitch": 1.0,
+    "tag": "air rush (original wind_1)"
+   }
+  ],
+  "unfold": [
+   {
+    "wav": "unfold_01_unfold.wav",
+    "delay": -0.0467,
+    "gain_db": -3.8,
+    "pitch": 1.0,
+    "tag": "unfold (original transform_1, clarity)"
+   },
+   {
+    "wav": "unfold_02_whoosh_clank_body.wav",
+    "delay": -0.0467,
+    "gain_db": -10.2,
+    "pitch": 1.0,
+    "tag": "whoosh-clank body (original transform_7)"
+   },
+   {
+    "wav": "unfold_03_mechanical_plateau.wav",
+    "delay": 0.0367,
+    "gain_db": -6.6,
+    "pitch": 1.0,
+    "tag": "mechanical plateau (original transform_3, high-passed, +1 frame)"
+   },
+   {
+    "wav": "unfold_04_tuck_clank.wav",
+    "delay": 0.5417,
+    "gain_db": -23.3,
+    "pitch": 1.0,
+    "tag": "tuck clank (original lock_5 second hit, +13 frames)"
+   }
+  ],
+  "unfold_lock": [
+   {
+    "wav": "unfold_lock_01_settle_lock.wav",
+    "delay": -0.005,
+    "gain_db": -9.7,
+    "pitch": 1.0,
+    "tag": "settle lock (original lock_4, clarity)"
+   },
+   {
+    "wav": "unfold_lock_02_metal_ring.wav",
+    "delay": -0.005,
+    "gain_db": -17.0,
+    "pitch": 1.0,
+    "tag": "metal ring (original lock_2, high-passed)"
+   },
+   {
+    "wav": "unfold_lock_03_reach_servo.wav",
+    "delay": 0.0,
+    "gain_db": -27.7,
+    "pitch": 1.0,
+    "tag": "reach servo (original run whine)"
+   }
+  ],
+  "engine_cut": [
+   {
+    "wav": "engine_cut_01_engine_spool_down.wav",
+    "delay": -0.0417,
+    "gain_db": -10.0,
+    "pitch": 1.0,
+    "tag": "engine spool-down (generated cruise loop, 1.0 -> 0.6)"
+   }
+  ],
+  "landing": [
+   {
+    "wav": "landing_01_landing_stack_glued.wav",
+    "delay": -0.005,
+    "gain_db": -3.5,
+    "pitch": 1.0,
+    "tag": "landing stack, glued (impact_1 + impact_3 + impact_2 sub/debris + push-off settle, all original)"
+   }
+  ],
+  "landing_heavy": [
+   {
+    "wav": "landing_heavy_01_heavy_stack_glued.wav",
+    "delay": -0.005,
+    "gain_db": -2.1,
+    "pitch": 1.0,
+    "tag": "heavy stack, glued (landing stack + impact_2, deeper sub, long settle, all original)"
+   }
+  ],
+  "landing_light": [
+   {
+    "wav": "landing_light_01_heavy_plant.wav",
+    "delay": -0.005,
+    "gain_db": -7.81,
+    "pitch": 1.0,
+    "tag": "heavy plant (original step_2)"
+   },
+   {
+    "wav": "landing_light_02_light_impact.wav",
+    "delay": -0.005,
+    "gain_db": -9.65,
+    "pitch": 1.0,
+    "tag": "light impact (original impact_5)"
+   },
+   {
+    "wav": "landing_light_03_sub.wav",
+    "delay": -0.005,
+    "gain_db": -17.2,
+    "pitch": 1.0,
+    "tag": "sub (original impact_5 at 0.8, low-passed)"
+   }
+  ],
+  "splash": [
+   {
+    "wav": "splash_01_water_splash.wav",
+    "delay": -0.005,
+    "gain_db": -3.0,
+    "pitch": 1.0,
+    "tag": "water splash (synthesised)"
+   },
+   {
+    "wav": "splash_02_impact_under_water.wav",
+    "delay": -0.005,
+    "gain_db": -6.65,
+    "pitch": 1.0,
+    "tag": "impact under water (original impact_1, low-passed)"
+   },
+   {
+    "wav": "splash_03_spray_whoosh.wav",
+    "delay": 0.0933,
+    "gain_db": -15.0,
+    "pitch": 1.0,
+    "tag": "spray whoosh (original dive whoosh)"
+   }
+  ],
+  "roll": [
+   {
+    "wav": "roll_01_roll_tumble_v1.wav",
+    "delay": 0.245,
+    "gain_db": -1.94,
+    "pitch": 1.0,
+    "variants": [
+     "roll_01_roll_tumble_v1.wav",
+     "roll_01_roll_tumble_v2.wav",
+     "roll_01_roll_tumble_v3.wav",
+     "roll_01_roll_tumble_v4.wav"
+    ],
+    "tag": "roll tumble (original roll_1 / roll_3 / roll_4 / roll_2, one per roll of a chain)"
+   },
+   {
+    "wav": "roll_02_roll_scrape.wav",
+    "delay": 0.25,
+    "gain_db": -18.2,
+    "pitch": 1.0,
+    "tag": "roll scrape (original landing slide, gated to contacts)"
+   },
+   {
+    "wav": "roll_03_spark_drag.wav",
+    "delay": 0.2917,
+    "gain_db": -9.6,
+    "pitch": 1.0,
+    "tag": "spark drag (original roll_3 sparks, gated to contacts)"
+   },
+   {
+    "wav": "roll_04_shoulder_hit.wav",
+    "delay": 0.3383,
+    "gain_db": -14.5,
+    "pitch": 1.0,
+    "tag": "shoulder hit (original impact_5, low-passed, peak on contact)"
+   },
+   {
+    "wav": "roll_05_shoulder_debris.wav",
+    "delay": 0.5833,
+    "gain_db": -4.7,
+    "pitch": 1.0,
+    "tag": "shoulder debris (original impact_3 tail)"
+   },
+   {
+    "wav": "roll_06_hand_down.wav",
+    "delay": 0.3283,
+    "gain_db": -18.2,
+    "pitch": 1.0,
+    "tag": "hand down (original step_3)"
+   },
+   {
+    "wav": "roll_07_hand_scrape.wav",
+    "delay": 0.3333,
+    "gain_db": -21.6,
+    "pitch": 1.0,
+    "tag": "hand scrape (original landing slide)"
+   }
+  ],
+  "roll_repeat": [
+   {
+    "wav": "roll_repeat_01_roll_tumble_short_v1.wav",
+    "delay": 0.245,
+    "gain_db": -4.33,
+    "pitch": 1.0,
+    "variants": [
+     "roll_repeat_01_roll_tumble_short_v1.wav",
+     "roll_repeat_01_roll_tumble_short_v2.wav",
+     "roll_repeat_01_roll_tumble_short_v3.wav",
+     "roll_repeat_01_roll_tumble_short_v4.wav"
+    ],
+    "tag": "roll tumble, short (first 0.36 s of original roll_1 / roll_3 / roll_4 / roll_2, one per repeat)"
+   },
+   {
+    "wav": "roll_repeat_02_roll_scrape_short.wav",
+    "delay": 0.367,
+    "gain_db": -17.5,
+    "pitch": 1.0,
+    "tag": "roll scrape, short (original landing slide, on the hand-plant contact)"
+   }
+  ],
+  "roll_contact": [
+   {
+    "wav": "roll_contact_01_roll_contact_v1.wav",
+    "delay": -0.005,
+    "gain_db": -14.3,
+    "pitch": 1.0,
+    "variants": [
+     "roll_contact_01_roll_contact_v1.wav",
+     "roll_contact_01_roll_contact_v2.wav",
+     "roll_contact_01_roll_contact_v3.wav",
+     "roll_contact_01_roll_contact_v4.wav"
+    ],
+    "tag": "roll contact (original roll_4 rattle hits)"
+   }
+  ],
+  "skid_scrape": [
+   {
+    "wav": "skid_scrape_01_metal_drag.wav",
+    "delay": 0.0,
+    "gain_db": -13.3,
+    "pitch": 1.0,
+    "tag": "metal drag (original landing slide)"
+   },
+   {
+    "wav": "skid_scrape_02_spark_scrape.wav",
+    "delay": 0.0,
+    "gain_db": -20.8,
+    "pitch": 1.0,
+    "tag": "spark scrape (original roll_3 sparks)"
+   }
+  ],
+  "getup": [
+   {
+    "wav": "getup_01_get_up_plant.wav",
+    "delay": -0.005,
+    "gain_db": -11.81,
+    "pitch": 1.0,
+    "tag": "get-up plant (original step_2)"
+   },
+   {
+    "wav": "getup_02_get_up_servo.wav",
+    "delay": -0.0417,
+    "gain_db": -24.2,
+    "pitch": 1.0,
+    "tag": "get-up servo (original run whine, 1 frame early)"
+   },
+   {
+    "wav": "getup_03_plant_sub.wav",
+    "delay": -0.005,
+    "gain_db": -16.8,
+    "pitch": 1.0,
+    "tag": "plant sub (original step_2 at 0.8, low-passed)"
+   }
+  ],
+  "wall_hit": [
+   {
+    "wav": "wall_hit_01_hit.wav",
+    "delay": -0.005,
+    "gain_db": -3.65,
+    "pitch": 1.0,
+    "tag": "hit (original impact_5)"
+   },
+   {
+    "wav": "wall_hit_02_metal_clang.wav",
+    "delay": -0.005,
+    "gain_db": -13.4,
+    "pitch": 1.0,
+    "tag": "metal clang (original lock_2, high-passed)"
+   },
+   {
+    "wav": "wall_hit_03_debris.wav",
+    "delay": 0.0,
+    "gain_db": -2.0,
+    "pitch": 1.0,
+    "tag": "debris (original impact_2)"
+   },
+   {
+    "wav": "wall_hit_04_sub.wav",
+    "delay": -0.005,
+    "gain_db": -15.5,
+    "pitch": 1.0,
+    "tag": "sub (original impact_3 at 0.8, low-passed)"
+   }
+  ],
+  "flyby": [
+   {
+    "wav": "flyby_01_departure_swell.wav",
+    "delay": -0.125,
+    "gain_db": -3.3,
+    "pitch": 1.0,
+    "tag": "departure swell (original jetpass_1), peak on closest approach"
+   },
+   {
+    "wav": "flyby_02_close_pass_by_with_doppler.wav",
+    "delay": -0.815,
+    "gain_db": -18.7,
+    "pitch": 1.0,
+    "tag": "close pass-by with doppler (generated), peak on closest approach"
+   },
+   {
+    "wav": "flyby_03_flyby_whoosh.wav",
+    "delay": -0.0317,
+    "gain_db": -6.5,
+    "pitch": 1.0,
+    "tag": "flyby whoosh (original dive whoosh)"
+   }
+  ],
+  "afterburner_ignite": [
+   {
+    "wav": "afterburner_ignite_01_afterburner_light_off.wav",
+    "delay": -0.005,
+    "gain_db": -1.9,
+    "pitch": 1.0,
+    "tag": "afterburner light-off (original ignition_5)"
+   },
+   {
+    "wav": "afterburner_ignite_02_afterburner_bloom_into_the_r.wav",
+    "delay": 0.0,
+    "gain_db": -12.7,
+    "pitch": 1.0,
+    "tag": "afterburner bloom into the roar (generated)"
+   },
+   {
+    "wav": "afterburner_ignite_03_sub_kick.wav",
+    "delay": -0.005,
+    "gain_db": -11.1,
+    "pitch": 1.0,
+    "tag": "sub kick (original ignition_5 at 0.8, low-passed)"
+   }
+  ],
+  "sonic_boom": [
+   {
+    "wav": "sonic_boom_01_double_crack_glued_sharp_250.wav",
+    "delay": 0.0,
+    "gain_db": -0.4,
+    "pitch": 1.0,
+    "tag": "double crack, glued: sharp 250 Hz-6 kHz cracks (original impact_5 / impact_1 strikes + generated strikes + snap) over the synthesised double N-wave, 0.38 s apart"
+   },
+   {
+    "wav": "sonic_boom_02_boom_body_rolling_echo.wav",
+    "delay": 0.012,
+    "gain_db": -11.0,
+    "pitch": 1.0,
+    "tag": "boom body + rolling echo (generated)"
+   },
+   {
+    "wav": "sonic_boom_03_second_boom_rumble.wav",
+    "delay": 0.392,
+    "gain_db": -13.3,
+    "pitch": 1.0,
+    "tag": "second-boom rumble (generated, low-passed, on the 2nd crack)"
+   }
+  ],
+  "crash_impact": [
+   {
+    "wav": "crash_impact_01_crash_stack_glued.wav",
+    "delay": -0.005,
+    "gain_db": -8.8,
+    "pitch": 1.0,
+    "tag": "crash stack, glued (impact_4 + impact_5/lock_2 wall hit + impact_2 debris + impact_1 sub, all original; generated glass/facade crunch)"
+   }
+  ],
+  "crash_unfold": [
+   {
+    "wav": "crash_unfold_01_emergency_unfold.wav",
+    "delay": -0.0467,
+    "gain_db": -6.6,
+    "pitch": 1.0,
+    "tag": "emergency unfold (original transform_7 at 1.15, clarity)"
+   },
+   {
+    "wav": "crash_unfold_02_servo_whir_rushed.wav",
+    "delay": 0.0,
+    "gain_db": -13.8,
+    "pitch": 1.0,
+    "tag": "servo whir, rushed (original dive whine)"
+   },
+   {
+    "wav": "crash_unfold_03_hurried_lock.wav",
+    "delay": 0.185,
+    "gain_db": -6.0,
+    "pitch": 1.0,
+    "tag": "hurried lock (original lock_4, faster placement: robot solo +0.19 s)"
+   }
+  ],
+  "crash_land": [
+   {
+    "wav": "crash_land_01_back_landing_stack_glued.wav",
+    "delay": -0.005,
+    "gain_db": -5.8,
+    "pitch": 1.0,
+    "tag": "back landing stack, glued (the heavy landing stack + impact_1 body + impact_3 debris, all original; generated body scrape)"
+   }
+  ],
+  "getup_back": [
+   {
+    "wav": "getup_back_01_roll_over_servo.wav",
+    "delay": 0.0,
+    "gain_db": -17.0,
+    "pitch": 1.0,
+    "tag": "roll-over servo (original run whine)"
+   },
+   {
+    "wav": "getup_back_02_armour_rattle_on_the_roll.wav",
+    "delay": 0.15,
+    "gain_db": -12.3,
+    "pitch": 1.0,
+    "tag": "armour rattle on the roll (original roll_4)"
+   },
+   {
+    "wav": "getup_back_03_hand_plant.wav",
+    "delay": 0.545,
+    "gain_db": -7.0,
+    "pitch": 1.0,
+    "tag": "hand plant (original step_2, +0.55 s)"
+   },
+   {
+    "wav": "getup_back_04_knee_plant.wav",
+    "delay": 0.995,
+    "gain_db": -8.0,
+    "pitch": 1.0,
+    "tag": "knee plant (original step_1, low-passed, +1.0 s)"
+   },
+   {
+    "wav": "getup_back_05_stand_up_servo.wav",
+    "delay": 1.15,
+    "gain_db": -13.3,
+    "pitch": 1.0,
+    "tag": "stand-up servo (original run whine, rising, +1.15 s)"
+   },
+   {
+    "wav": "getup_back_06_weight_on_the_feet.wav",
+    "delay": 1.495,
+    "gain_db": -9.3,
+    "pitch": 1.0,
+    "tag": "weight on the feet (original step_2 at 0.8, low-passed, +1.5 s)"
+   },
+   {
+    "wav": "getup_back_07_foot_plant.wav",
+    "delay": 1.495,
+    "gain_db": -8.1,
+    "pitch": 1.0,
+    "tag": "foot plant (original step_3, +1.5 s)"
+   }
+  ],
+  "roll_tuck": [
+   {
+    "wav": "roll_tuck_01_tuck_tumble_back_contact.wav",
+    "delay": 0.245,
+    "gain_db": -10.4,
+    "pitch": 1.0,
+    "tag": "tuck tumble, back contact (original roll_2, first split)"
+   },
+   {
+    "wav": "roll_tuck_02_feet_over.wav",
+    "delay": 0.42,
+    "gain_db": -12.2,
+    "pitch": 1.0,
+    "tag": "feet over (original roll_2, second split: its plants, +0.17 s)"
+   },
+   {
+    "wav": "roll_tuck_03_armour_rattle.wav",
+    "delay": 0.31,
+    "gain_db": -14.9,
+    "pitch": 1.0,
+    "tag": "armour rattle (original roll_4)"
+   }
+  ],
+  "punch_whoosh": [
+   {
+    "wav": "punch_whoosh_01_swing_air.wav",
+    "delay": -0.11,
+    "gain_db": -11.0,
+    "pitch": 1.0,
+    "tag": "swing air (original wind_2, short), peak 40 ms before the hit"
+   },
+   {
+    "wav": "punch_whoosh_02_servo_whoosh.wav",
+    "delay": -0.165,
+    "gain_db": -12.9,
+    "pitch": 1.0,
+    "tag": "servo whoosh (generated), peak 40 ms before the hit"
+   },
+   {
+    "wav": "punch_whoosh_03_arm_servo.wav",
+    "delay": -0.16,
+    "gain_db": -14.8,
+    "pitch": 1.0,
+    "tag": "arm servo (original run whine, rising)"
+   }
+  ],
+  "punch_hit": [
+   {
+    "wav": "punch_hit_01_heavy_metal_punch_v1.wav",
+    "delay": -0.005,
+    "gain_db": -5.1,
+    "pitch": 1.0,
+    "variants": [
+     "punch_hit_01_heavy_metal_punch_v1.wav",
+     "punch_hit_01_heavy_metal_punch_v2.wav",
+     "punch_hit_01_heavy_metal_punch_v3.wav"
+    ],
+    "tag": "heavy metal punch (generated; variants jab / cross / hook)"
+   },
+   {
+    "wav": "punch_hit_02_body_impact_v1.wav",
+    "delay": -0.005,
+    "gain_db": -8.2,
+    "pitch": 1.0,
+    "variants": [
+     "punch_hit_02_body_impact_v1.wav",
+     "punch_hit_02_body_impact_v2.wav",
+     "punch_hit_02_body_impact_v3.wav"
+    ],
+    "tag": "body impact (original impact_5)"
+   },
+   {
+    "wav": "punch_hit_03_armour_clank_v1.wav",
+    "delay": -0.0,
+    "gain_db": -5.4,
+    "pitch": 1.0,
+    "variants": [
+     "punch_hit_03_armour_clank_v1.wav",
+     "punch_hit_03_armour_clank_v2.wav",
+     "punch_hit_03_armour_clank_v3.wav"
+    ],
+    "tag": "armour clank (original lock_2, high-passed)"
+   }
+  ],
+  "blaster_deploy": [
+   {
+    "wav": "blaster_deploy_01_blaster_snap.wav",
+    "delay": -0.005,
+    "gain_db": -7.4,
+    "pitch": 1.0,
+    "tag": "blaster snap (original lock_3)"
+   },
+   {
+    "wav": "blaster_deploy_02_deploy_servo.wav",
+    "delay": -0.06,
+    "gain_db": -16.1,
+    "pitch": 1.0,
+    "tag": "deploy servo (original run whine, rising)"
+   },
+   {
+    "wav": "blaster_deploy_03_lock_ring.wav",
+    "delay": 0.08,
+    "gain_db": -10.2,
+    "pitch": 1.0,
+    "tag": "lock ring (original lock_5 second hit)"
+   }
+  ],
+  "blaster_fire": [
+   {
+    "wav": "blaster_fire_01_p48_high_caliber_shot_crack_v1.wav",
+    "delay": 0.0,
+    "gain_db": 0.7,
+    "pitch": 1.0,
+    "variants": [
+     "blaster_fire_01_p48_high_caliber_shot_crack_v1.wav",
+     "blaster_fire_01_p48_high_caliber_shot_crack_v2.wav",
+     "blaster_fire_01_p48_high_caliber_shot_crack_v3.wav",
+     "blaster_fire_01_p48_high_caliber_shot_crack_v4.wav",
+     "blaster_fire_01_p48_high_caliber_shot_crack_v5.wav",
+     "blaster_fire_01_p48_high_caliber_shot_crack_v6.wav"
+    ],
+    "tag": "P48 high-caliber shot: crack + blast + low body + action (generated blast, owned crack/body, 6 rotating)"
+   },
+   {
+    "wav": "blaster_fire_02_p48_outdoor_slap_back_echo_t_v1.wav",
+    "delay": 0.07,
+    "gain_db": -9.6,
+    "pitch": 1.0,
+    "variants": [
+     "blaster_fire_02_p48_outdoor_slap_back_echo_t_v1.wav",
+     "blaster_fire_02_p48_outdoor_slap_back_echo_t_v2.wav",
+     "blaster_fire_02_p48_outdoor_slap_back_echo_t_v3.wav",
+     "blaster_fire_02_p48_outdoor_slap_back_echo_t_v4.wav",
+     "blaster_fire_02_p48_outdoor_slap_back_echo_t_v5.wav",
+     "blaster_fire_02_p48_outdoor_slap_back_echo_t_v6.wav"
+    ],
+    "tag": "P48 outdoor slap-back + echo tail (owned outdoor IR on the shot, 6 rotating; rules.p48 echo_duck)"
+   }
+  ],
+  "blaster_impact": [
+   {
+    "wav": "blaster_impact_01_p48_heavy_bullet_on_concrete_v1.wav",
+    "delay": 0.0,
+    "gain_db": 0.7,
+    "pitch": 1.0,
+    "variants": [
+     "blaster_impact_01_p48_heavy_bullet_on_concrete_v1.wav",
+     "blaster_impact_01_p48_heavy_bullet_on_concrete_v2.wav",
+     "blaster_impact_01_p48_heavy_bullet_on_concrete_v3.wav",
+     "blaster_impact_01_p48_heavy_bullet_on_concrete_v4.wav"
+    ],
+    "tag": "P48 heavy bullet on concrete / ground: crack + debris (generated hit, owned crack/thud/debris, 4 rotating)"
+   },
+   {
+    "wav": "blaster_impact_02_debris_crumble.wav",
+    "delay": 0.01,
+    "gain_db": -12.5,
+    "pitch": 1.0,
+    "tag": "debris crumble (original impact_3 tail)"
+   }
+  ],
+  "blaster_overheat": [
+   {
+    "wav": "blaster_overheat_01_lock_out_clank.wav",
+    "delay": -0.005,
+    "gain_db": -9.3,
+    "pitch": 1.0,
+    "tag": "lock-out clank (original lock_4)"
+   },
+   {
+    "wav": "blaster_overheat_02_steam_vent_hiss_cool_down_ti.wav",
+    "delay": 0.03,
+    "gain_db": -12.4,
+    "pitch": 1.0,
+    "tag": "steam vent hiss + cool-down ticks (generated)"
+   }
+  ],
+  "jet_guns_tail": [
+   {
+    "wav": "jet_guns_tail_01_p48_last_two_30_mm_rounds_th.wav",
+    "delay": 0.0,
+    "gain_db": -5.4,
+    "pitch": 1.0,
+    "tag": "P48 last two 30 mm rounds + the burst's echo rolling away + barrel drive winding down (owned on generated rounds)"
+   }
+  ],
+  "gun_impact": [
+   {
+    "wav": "gun_impact_01_p48_two_30_mm_rounds_0_05_s_v1.wav",
+    "delay": 0.0,
+    "gain_db": -4.1,
+    "pitch": 1.0,
+    "variants": [
+     "gun_impact_01_p48_two_30_mm_rounds_0_05_s_v1.wav",
+     "gun_impact_01_p48_two_30_mm_rounds_0_05_s_v2.wav",
+     "gun_impact_01_p48_two_30_mm_rounds_0_05_s_v3.wav",
+     "gun_impact_01_p48_two_30_mm_rounds_0_05_s_v4.wav"
+    ],
+    "tag": "P48 two 30 mm rounds 0.05 s apart into concrete / ground (generated hits, owned thuds, 4 rotating)"
+   }
+  ],
+  "missile_launch": [
+   {
+    "wav": "missile_launch_01_launch_ignition.wav",
+    "delay": -0.005,
+    "gain_db": -5.3,
+    "pitch": 1.0,
+    "tag": "launch ignition (original ignition_3)"
+   },
+   {
+    "wav": "missile_launch_02_rocket_motor_whoosh_away.wav",
+    "delay": 0.0,
+    "gain_db": -10.5,
+    "pitch": 1.0,
+    "tag": "rocket motor whoosh away (generated)"
+   }
+  ],
+  "missile_lock": [
+   {
+    "wav": "missile_lock_01_solid_lock_tone.wav",
+    "delay": 0.0,
+    "gain_db": -25.1,
+    "pitch": 1.0,
+    "tag": "solid lock tone (synthesised)"
+   }
+  ],
+  "missile_hit": [
+   {
+    "wav": "missile_hit_01_missile_hit_stack_glued.wav",
+    "delay": -0.005,
+    "gain_db": -6.7,
+    "pitch": 1.0,
+    "tag": "missile hit stack, glued (generated blast + impact_1 / impact_2 originals)"
+   }
+  ],
+  "explosion_big": [
+   {
+    "wav": "explosion_big_01_explosion_stack_glued.wav",
+    "delay": -0.005,
+    "gain_db": -4.9,
+    "pitch": 1.0,
+    "tag": "explosion stack, glued (generated blast + fireball/debris rain, original ignition_2 roar + impact_2/impact_3 debris)"
+   }
+  ],
+  "enemy_down": [
+   {
+    "wav": "enemy_down_01_distant_blast_thump.wav",
+    "delay": -0.005,
+    "gain_db": -15.8,
+    "pitch": 1.0,
+    "tag": "distant blast thump (generated explosion, low-passed)"
+   },
+   {
+    "wav": "enemy_down_02_kill_tick.wav",
+    "delay": 0.0,
+    "gain_db": -9.8,
+    "pitch": 1.0,
+    "tag": "kill tick (synthesised)"
+   },
+   {
+    "wav": "enemy_down_03_kill_tick_2_lower.wav",
+    "delay": 0.09,
+    "gain_db": -10.5,
+    "pitch": 1.0,
+    "tag": "kill tick 2, lower (synthesised, +0.09 s)"
+   }
+  ],
+  "hit_taken": [
+   {
+    "wav": "hit_taken_01_armour_hit_v1.wav",
+    "delay": -0.005,
+    "gain_db": -5.7,
+    "pitch": 1.0,
+    "variants": [
+     "hit_taken_01_armour_hit_v1.wav",
+     "hit_taken_01_armour_hit_v2.wav",
+     "hit_taken_01_armour_hit_v3.wav"
+    ],
+    "tag": "armour hit (original impact_2, short)"
+   },
+   {
+    "wav": "hit_taken_02_armour_ring.wav",
+    "delay": -0.005,
+    "gain_db": -6.5,
+    "pitch": 1.0,
+    "tag": "armour ring (original lock_2, high-passed)"
+   }
+  ],
+  "hitmarker": [
+   {
+    "wav": "hitmarker_01_hit_tick.wav",
+    "delay": 0.0,
+    "gain_db": -10.7,
+    "pitch": 1.0,
+    "tag": "hit tick (synthesised)"
+   }
+  ],
+  "bullet_hit_metal": [
+   {
+    "wav": "bullet_hit_metal_01_p48_heavy_round_on_thick_arm_v1.wav",
+    "delay": 0.0,
+    "gain_db": -0.8,
+    "pitch": 1.0,
+    "variants": [
+     "bullet_hit_metal_01_p48_heavy_round_on_thick_arm_v1.wav",
+     "bullet_hit_metal_01_p48_heavy_round_on_thick_arm_v2.wav",
+     "bullet_hit_metal_01_p48_heavy_round_on_thick_arm_v3.wav",
+     "bullet_hit_metal_01_p48_heavy_round_on_thick_arm_v4.wav",
+     "bullet_hit_metal_01_p48_heavy_round_on_thick_arm_v5.wav",
+     "bullet_hit_metal_01_p48_heavy_round_on_thick_arm_v6.wav",
+     "bullet_hit_metal_01_p48_heavy_round_on_thick_arm_v7.wav",
+     "bullet_hit_metal_01_p48_heavy_round_on_thick_arm_v8.wav"
+    ],
+    "tag": "P48 heavy round on thick armour: tang + inharmonic ring + low thud, odd variants ricochet (generated hits, owned plate ring/thud/whine, 8 rotating)"
+   }
+  ]
+ },
+ "loops": {
+  "jet_roar": {
+   "wav": "loop_jet_roar_cruise.wav",
+   "gain_db": -12.7,
+   "drive": "cruise layer (generated): throttle pitch rules.engine_pitch; the main flight bed",
+   "lufs_file": -14.4,
+   "lufs_at_gain": -27.1
+  },
+  "jet_roar_bright": {
+   "wav": "loop_jet_roar_bright.wav",
+   "gain_db": -13.9,
+   "drive": "military power (generated): crossfade in from cruise with throttle/speed toward 200 m/s",
+   "lufs_file": -12.5,
+   "lufs_at_gain": -26.4
+  },
+  "jet_afterburner": {
+   "wav": "loop_jet_afterburner.wav",
+   "gain_db": -6.0,
+   "drive": "P40 afterburner stage (boost held above cruise): fade in over 0.35 s with afterburner_ignite, pitch rules.afterburner_pitch by speed 200 -> 400 m/s, fade out 0.6 s when boost ends; keep jet_roar_bright under it",
+   "lufs_file": -16.0,
+   "lufs_at_gain": -22.0
+  },
+  "jet_idle": {
+   "wav": "loop_jet_idle.wav",
+   "gain_db": -19.1,
+   "drive": "idle throttle (generated): engine at low throttle / LT brake, and on the ground",
+   "lufs_file": -13.9,
+   "lufs_at_gain": -33.0
+  },
+  "turbine_whine": {
+   "wav": "loop_jet_turbine_whine.wav",
+   "gain_db": -27.0,
+   "drive": "under the roar, same pitch",
+   "lufs_file": -12.6,
+   "lufs_at_gain": -39.6
+  },
+  "whistle_idle": {
+   "wav": "loop_jet_whistle_idle.wav",
+   "gain_db": -22.1,
+   "drive": "idle / brake whine (generated)",
+   "lufs_file": -13.9,
+   "lufs_at_gain": -36.0
+  },
+  "whistle_high": {
+   "wav": "loop_jet_whistle_high.wav",
+   "gain_db": -19.1,
+   "drive": "turbine scream with throttle (generated)",
+   "lufs_file": -12.9,
+   "lufs_at_gain": -32.0
+  },
+  "jetbed_original": {
+   "wav": "loop_jetbed_original.wav",
+   "gain_db": -30.1,
+   "drive": "always under the roar in flight (original video texture)",
+   "lufs_file": -14.5,
+   "lufs_at_gain": -44.6
+  },
+  "engine_sub": {
+   "wav": "loop_engine_sub.wav",
+   "gain_db": -32.1,
+   "drive": "dives and pulls; more with the afterburner",
+   "lufs_file": -15.5,
+   "lufs_at_gain": -47.6
+  },
+  "air_rush": {
+   "wav": "loop_air_rush.wav",
+   "gain_db": -17.41,
+   "drive": "rules.air_rush_speed_db(v), jet and fall; street run -5 dB",
+   "lufs_file": -8.7,
+   "lufs_at_gain": -26.1
+  },
+  "wind_fall": {
+   "wav": "loop_wind_fall.wav",
+   "gain_db": -16.2,
+   "drive": "free fall and dives, 2D, swell with speed (generated)",
+   "lufs_file": -14.2,
+   "lufs_at_gain": -30.4
+  },
+  "wind_gusts_high": {
+   "wav": "loop_wind_gusts_high.wav",
+   "gain_db": -24.9,
+   "drive": "roofs and altitude, 2D (generated)",
+   "lufs_file": -20.3,
+   "lufs_at_gain": -45.2
+  },
+  "city_street": {
+   "wav": "loop_city_street.wav",
+   "gain_db": -15.2,
+   "drive": "2D bed, rules.city_by_listener_height_m + step duck (generated)",
+   "lufs_file": -16.1,
+   "lufs_at_gain": -31.3
+  },
+  "robot_idle_hum": {
+   "wav": "loop_robot_idle_hum.wav",
+   "gain_db": -25.2,
+   "drive": "robot standing / walking (fades out above walk speed), 3D on the robot",
+   "lufs_file": -14.8,
+   "lufs_at_gain": -40.0
+  },
+  "walk_servo": {
+   "wav": "loop_walk_servo.wav",
+   "gain_db": -18.6,
+   "drive": "walking: pitch = steps_per_s / 2.0, fades out in the run (original run whine)",
+   "lufs_file": -17.4,
+   "lufs_at_gain": -36.0
+  },
+  "jet_guns": {
+   "wav": "loop_jet_guns.wav",
+   "gain_db": -1.1,
+   "drive": "P44 jet guns firing (pad X / LMB held): start with a 0.04 s fade-in after the 0.12 s spin-up, stop with a 0.03 s fade-out + the jet_guns_tail cue; 3D on the shooter, pitch x doppler",
+   "lufs_file": -17.9,
+   "lufs_at_gain": -19.0
+  },
+  "jet_guns_distant": {
+   "wav": "loop_jet_guns_distant.wav",
+   "gain_db": -13.5,
+   "drive": "P44 an enemy's guns beyond 300 m: crossfade from jet_guns over 200-400 m (equal power), same start/stop",
+   "lufs_file": -16.5,
+   "lufs_at_gain": -30.0
+  },
+  "crash_fall": {
+   "wav": "loop_crash_fall.wav",
+   "gain_db": -14.3,
+   "drive": "P44 crash phase 3 (face-up fall): fade in 0.3 s at the fall start, + 20*log10(clamp(speed_mps, 15, 45) / 45) dB, fade out 0.15 s at the back touchdown; 2D",
+   "lufs_file": -14.7,
+   "lufs_at_gain": -29.0
+  },
+  "missile_seek": {
+   "wav": "loop_missile_seek.wav",
+   "gain_db": -24.5,
+   "drive": "P44 phase 2: while an enemy is inside the lock cone and the lock is not yet complete; 2D, the locking player only; stops at the lock (missile_lock) or lost target",
+   "lufs_file": -6.5,
+   "lufs_at_gain": -31.0
+  }
+ },
+ "rules": {
+  "engine_pitch": [
+   0.92,
+   1.12
+  ],
+  "attenuation_inner_m": {
+   "robot": 25,
+   "jet": 25
+  },
+  "attenuation_inner_m_by_cue": {
+   "footstep_*": 20,
+   "getup": 20,
+   "ignite_* (non-jet layers)": 60,
+   "flyby": 20,
+   "default": 30
+  },
+  "attenuation_floor_db": {
+   "robot": -32,
+   "jet": -26
+  },
+  "air_absorption_lpf_hz": "18000 * exp(-distance_m / 350)",
+  "doppler": [
+   "ignite_air",
+   "ignite_ground",
+   "afterburner_ignite",
+   "flyby",
+   "airbrake",
+   "engine_cut",
+   "loops: jet_roar, jet_roar_bright, jet_afterburner, jet_idle, turbine_whine, whistle_*, engine_sub"
+  ],
+  "afterburner_pitch": [
+   0.96,
+   1.08
+  ],
+  "afterburner": {
+   "cue": "afterburner_ignite",
+   "loop": "jet_afterburner",
+   "fade_in_s": 0.35,
+   "fade_out_s": 0.6,
+   "pitch": "lerp(afterburner_pitch, clamp((v - 200) / 200, 0, 1)) x doppler",
+   "under_it": "jet_roar_bright at 0.6, jet_roar at 0.3, engine_sub +3 dB",
+   "retrigger_s": 1.5,
+   "note": "the cue fires when the afterburner stage engages; not again within retrigger_s"
+  },
+  "sonic_boom": {
+   "cue": "sonic_boom",
+   "fire": "speed crosses 343 m/s upward",
+   "rearm_below_mps": 330,
+   "duck_beds_db": -8.0,
+   "duck_hold_s": 0.5,
+   "duck_release_s": 1.0,
+   "duck_applies_to": "every bed and engine loop, jet_afterburner included (P41: the afterburner was ducked only half in the P40 demo)",
+   "attenuation": "2D (non-spatialised) at the crossing; the boom is the world's event, not a point on the jet",
+   "note": "the two cracks are 0.38 s apart inside the cue"
+  },
+  "roll_chain": {
+   "cue": "roll",
+   "fire": "the FIRST roll (the touchdown on the roll branch): the whole roll cue, full",
+   "speed_db": "+ 6*log10(clamp(v_mps, 20, 40) / 20) dB on the first roll's cue (faster rolls are louder, max +1.8 dB; P41: was max +3.6 dB at 80 m/s, which lifted the first roll's 1.4 s tail over the landing)",
+   "repeat_cue": "roll_repeat",
+   "repeat_fire": "each REPEATED roll of a chain (the jump back to RollChainLoopStart): play `roll_repeat` INSTEAD of `roll` (a lighter subset: short tumble + short scrape), on clip time from RepeatRollT0 as now",
+   "repeat_speed_db": "+ 6*log10(clamp(v_mps, 20, 80) / 80) dB on each repeat (0 dB at >= 80 m/s, -3.6 dB at 20 m/s); no other volume factor (replaces clamp(v/40, 0.7, 1))",
+   "repeat_variants": "rotate k = 1,2,3,0,... per repeat (the tumble has 4 original variants)",
+   "repeat_fallback": "if roll_repeat is missing: layers 0 (tumble) and 1 (scrape) of `roll` only, at -9 dB",
+   "roll_contact": "as before, per contact",
+   "why": "P41 capture check: repeats every ~0.28 s of the whole 1.4 s roll cue summed ~3 dB over the landing; the landing (touchdown + first roll) must stay the loudest moment (build_report.json roll_chain_check)"
+  },
+  "city_by_listener_height_m": [
+   [
+    2,
+    -4.0
+   ],
+   [
+    40,
+    -10.0
+   ],
+   [
+    120,
+    -15.0
+   ],
+   [
+    260,
+    -18.0
+   ]
+  ],
+  "city_step_duck": {
+   "db": -4.0,
+   "hold_s": 0.333,
+   "release_s": 0.083
+  },
+  "air_rush_speed_db": "loops.air_rush.gain_db + 40*log10(clamp(v_mps, 32, 140)/80)",
+  "air_rush_note": "film formula -14 + 40*log10(max(v,32)/80); the game flies to 200 m/s, so the speed term is capped at 140 m/s (+9.7 dB) and the base is 6 dB under the film's (it plays for minutes, not seconds)",
+  "beds_duck_before_ignite": {
+   "db": -6.0,
+   "lead_s": 0.25,
+   "release_s": 0.083
+  },
+  "lock_near_ignite": {
+   "within_s": 0.125,
+   "gain_db": -6.0,
+   "skip_layer_tags_containing": "stinger",
+   "why": "film: when the ignition follows the lock within 3 frames, the lock plays 6 dB lower without its stinger"
+  },
+  "variants": "a layer with 'variants' plays one of them per trigger; footsteps rotate k = 0,1,2,3 and use variant k of every layer of that cue (the film paired step k with slice k)",
+  "delay": "layers play at event_t + delay on clip time; negative delays are scheduled ahead (clamped at the clip start)",
+  "levels": "gain_db is the film's level on the SFX bus (v5.3 mix, pre-master) after undoing each file's normalisation to -1 dBTP. Mono cues assume 0 dB at the centre (the film placed mono sources as L = R): if the spatialiser's centre is -3 dB, raise the 3D SFX by 3 dB or lower the 2D stereo beds by 3 dB.",
+  "landing_loudest": "the landing must stay the loudest moment (film rule); see cue_loudness in build_report.json",
+  "master": {
+   "limiter_dbtp": -1.0,
+   "target_lufs": -16.0,
+   "demo_master_gain_db": 0.2,
+   "note": "the gain the demo applied to the raw SFX-bus mix (cues + loops at their gain_db) before the -1 dBTP limiter to reach -16 LUFS; a starting value for the master submix"
+  },
+  "p44": {
+   "space": {
+    "2d": [
+     "hit_taken",
+     "hitmarker",
+     "enemy_down",
+     "missile_lock",
+     "loops: crash_fall, missile_seek"
+    ],
+    "3d": [
+     "crash_impact",
+     "crash_unfold",
+     "crash_land",
+     "getup_back",
+     "roll_tuck",
+     "punch_whoosh",
+     "punch_hit",
+     "blaster_deploy",
+     "blaster_fire",
+     "blaster_impact",
+     "blaster_overheat",
+     "jet_guns_tail",
+     "gun_impact",
+     "missile_launch",
+     "missile_hit",
+     "explosion_big",
+     "loops: jet_guns, jet_guns_distant"
+    ],
+    "note": "2D = the local player's feedback, never played for enemies; 3D cues of enemies use the same keys"
+   },
+   "attenuation_inner_m_by_cue": {
+    "explosion_big": 60,
+    "missile_hit": 40,
+    "crash_*": 30,
+    "jet_guns*": 40,
+    "gun_impact": 20,
+    "blaster_impact": 20,
+    "blaster_*": 25,
+    "punch_*": 20,
+    "getup_back": 20
+   },
+   "explosion_big": {
+    "floor_db": -36,
+    "max_m": 3000,
+    "note": "3D at the body; distance attenuation + air absorption as other cues; within 50 m it is the full cue: <= the landing moment + 3 dB (build_report.json p44_check)",
+    "with": "enemy_down (2D) only when the player made the kill; the HUD's ENEMY DOWN"
+   },
+   "crash": {
+    "impact": "crash_impact at phase 1 (impact); every jet loop (jet_roar, jet_roar_bright, jet_afterburner, jet_idle, turbine_whine, whistle_*, engine_sub, jetbed_original) fades out over 0.25 s from the impact (the jet is gone), the 2D beds duck -6 dB (hold 0.3 s, release 0.8 s)",
+    "unfold": "crash_unfold at the emergency unfold start (phase 2)",
+    "fall": "loop crash_fall in phase 3 (see loops.crash_fall.drive); wind_fall and air_rush stay off during a crash",
+    "land": "crash_land at the back touchdown (phase 4) + `20*log10(clamp(vz_mps, 10, 45) / 45)` dB (a 4 m drop is ~-9 dB, terminal 45 m/s full); the 2D beds duck -4 dB hold 0.2 s release 0.5 s",
+    "getup": "getup_back at A_GetUpBack t=0 (phase 6); its old `getup` cue is not played on this path",
+    "knockdown": "an enemy's knockdown: A_KnockBack plays `hit_taken` + `punch_hit` (variant 2) at the hit, then crash_land at -6 dB on the back touchdown and getup_back"
+   },
+   "getup_back_timing": {
+    "roll_over_s": 0.0,
+    "hand_plant_s": 0.55,
+    "knee_s": 1.0,
+    "stand_servo_s": 1.15,
+    "feet_s": 1.5,
+    "note": "layer delays assume A_GetUpBack at 1.0x of ~2.0 s; if the clip's sidecar events differ, C++ may scale the delays by clip rate (layers are on clip time like every cue)"
+   },
+   "roll_types": {
+    "R1": "roll (first) / roll_repeat (repeats), as rules.roll_chain",
+    "R2": "roll_repeat (mirror roll: the same short tumble variants rotating)",
+    "R3": "roll_tuck instead of roll_repeat, same repeat_speed_db and RepeatRollT0 anchor",
+    "check": "build_report.json roll_chain_check renders the chain with types R1 | bag{R1,R2,R3}, no type twice in a row (rollchain.roll_types); the landing stays the loudest moment, repeats >= 6 LU under it"
+   },
+   "punch": {
+    "whoosh": "punch_whoosh on every swing (whiffs too), anchored on the clip's `hit` event (scheduled ahead)",
+    "hit": "punch_hit only when the hit connects: variant k = combo index (0 jab, 1 cross, 2 hook); the hook (hit 3, knockdown) +2.5 dB; on the enemy's body (3D)",
+    "feedback": "the player's connect also plays hitmarker (2D)"
+   },
+   "blaster": {
+    "deploy": "blaster_deploy once per deploy (not again while it stays out)",
+    "fire": "blaster_fire per shot, variants rotate k = 0..5 (P48: 6, two layers, rules.p48); pitch x U(0.97, 1.03); enemy shots -3 dB",
+    "impact": "blaster_impact at the hit point (3D), variants rotate; max one per 0.05 s per shooter (P48: world hits only; robots / jets: bullet_hit_metal)",
+    "overheat": "blaster_overheat at heat 100; no blaster_fire during the 1.5 s lock-out"
+   },
+   "jet_guns": {
+    "loop": "jet_guns while firing (see loops.jet_guns.drive); enemies beyond 300 m: jet_guns_distant",
+    "tail": "jet_guns_tail when the firing stops (release or the 2 s overheat)",
+    "impact": "gun_impact at the impact point, variants rotate, at most one per 0.1 s per shooter (20 rounds/s would be a buzz)"
+   },
+   "missiles": {
+    "launch": "missile_launch at the rail (3D on the shooter)",
+    "seek": "loop missile_seek (2D) while locking",
+    "lock": "missile_lock (2D) when the lock completes; the seek loop stops",
+    "hit": "missile_hit at detonation (3D); a kill also plays explosion_big"
+   },
+   "player_feedback": {
+    "hit_taken": "2D, at most once per 0.25 s; not during knockdown/crash (invulnerable)",
+    "hitmarker": "2D on each player hit of an enemy, at most once per 0.08 s",
+    "enemy_down": "2D on the player's kill, replaces that hit's hitmarker"
+   },
+   "loudness": "the landing moment (touchdown + first roll) stays the loudest player moment: every P44 player cue's momentary max <= the landing moment (the crash moment <= it - 0.5 LU; crash_land between `landing` and it; explosion_big within 50 m <= landing moment + 3 dB; sustained blaster fire and the jet guns loop >= 3 LU under it); build_report.json p44_check"
+  },
+  "p48": {
+   "what": "P48 (JC: high-caliber gunshots; a bullet hitting metal on robots / jets). New sounds under the P44 keys + one new key `bullet_hit_metal`; build_report.json p48_check measures every pick",
+   "blaster_fire": {
+    "layers": "layer 1 = the shot (6 variants), layer 2 = its outdoor slap-back + echo (6 variants, delay +0.07 s, its first slap 5-25 ms into the file; scheduled like every positive delay)",
+    "variants": "both layers rotate together k = 0..5 (same count, Pick() keeps them paired); pitch x U(0.97, 1.03) as rules.p44.blaster, the same factor on both layers; enemy shots -3 dB",
+    "echo_duck": "when the same shooter fires again while its previous echo voice plays, that echo voice fades out over 0.03 s (held fire keeps only the newest echo; C++ since the crash round: URJAudioCues EchoDuckKeys / EchoDuckFade); the held-fire check passes with and without it (p48_check held_fire)"
+   },
+   "bullet_hit_metal": {
+    "fire": "a blaster or jet-gun round hitting a robot or a jet (any character, the player too, also while invulnerable: the round still hits metal), 3D at the impact point, INSTEAD of blaster_impact / gun_impact for that hit",
+    "variants": "rotate k = 0..7 (odd k carry a ricochet whine; all four generated real ricochets since the P48 review: k = 5, 7 were owned synthetic glides)",
+    "pitch": "x U(0.94, 1.06) per hit",
+    "rate": "at most one per 0.05 s per shooter (the jet guns' 20 rounds/s); the arm gun 6/s, enemies 3/s",
+    "volume": "jet-gun hits 0.6 (-4.4 dB: 20/s sums up), arm-gun hits 1.0; enemy shooters -3 dB as their shots",
+    "with": "hitmarker (the player's hits, 2D) and hit_taken (the player hit, 2D) unchanged",
+    "attenuation_inner_m": 20
+   },
+   "blaster_impact": "world hits only (concrete / ground / buildings): a heavy bullet impact, 4 variants rotate; max one per 0.05 s per shooter",
+   "gun_impact": "world hits only: two 30 mm rounds 0.05 s apart (one cue per 0.1 s of firing, as rules.p44.jet_guns), 4 variants, played at 0.5 as now",
+   "jet_guns": {
+    "loop": "loop_jet_guns: 48 rounds on an exact 0.05 s grid (2.400 s = 115200 samples), the first round at 0.04 s (right where the 0.04 s fade-in ends); start / stop / doppler as loops.jet_guns.drive",
+    "tail": "jet_guns_tail at the stop: the last two rounds (0 and +0.05 s), the burst's echo, the drive winding down; its gain is set from the loop's (build_report p48_check tail_vs_loop)"
+   },
+   "levels": "blaster_fire under explosion_big, crash_land and the landing moment; bullet_hit_metal, blaster_impact and gun_impact (at 0.5) under blaster_fire; the sustained 6/s fire and the loop >= 3 LU under the landing moment (p44_check); every bullet_hit_metal variant's true peak at its gain <= -1 dBFS (build_report cues.bullet_hit_metal play_true_peak_dbfs)",
+   "runtime": {
+    "what": "machine-readable copy of the rules above for Tools/ue/content/import_audio.py -> DA_AudioCues (URJAudioCues P48 fields; RJAudioComponent / RJCombatComponent)",
+    "pitch_spread": {
+     "blaster_fire": 0.03,
+     "bullet_hit_metal": 0.06
+    },
+    "echo_duck_keys": [
+     "blaster_fire"
+    ],
+    "echo_duck_fade_s": 0.03,
+    "metal_hit_jet_gun_volume": 0.6,
+    "metal_hit_min_gap_s": 0.05,
+    "enemy_shot_db": -3.0
+   }
+  }
+ },
+ "anchors": {
+  "roll": "each shoulder roll: the touchdown on the roll branch, and again at the start of every repeated roll of a roll chain (layers are offset to the film's roll start +6 f, hand +8 f, shoulder +14 f; the tumble rotates 4 original variants)",
+  "roll_repeat": "each REPEATED roll of a roll chain (the clip's jump back to RollChainLoopStart), instead of `roll`; same anchor and first-layer delay as `roll` (rules.roll_chain)",
+  "landing": "touchdown",
+  "landing_heavy": "touchdown",
+  "landing_light": "touchdown",
+  "splash": "touchdown in water",
+  "unfold_lock": "the reach event",
+  "engine_cut": "the unfold start (A_UnfoldFall t=0)",
+  "airbrake": "brake phase start (P40: no brake phase; kept for a hard brake / LT)",
+  "ack_fold": "the press",
+  "ack_unfold": "the press",
+  "flyby": "the predicted closest approach to the camera",
+  "jump": "take-off of a plain jump",
+  "skid_scrape": "start of a scrape (wall slide, stagger); never a landing skid [P10]",
+  "wall_hit": "a hit taking > 30 % of speed (stagger) or a hard wall contact",
+  "afterburner_ignite": "the afterburner stage engages (boost held; P40 throttle stage 2)",
+  "sonic_boom": "the speed crosses 343 m/s upward (re-arm below 330 m/s)",
+  "crash_impact": "the jet's crash hit (mode 8 entered, phase 1 impact); 3D at the contact point",
+  "crash_unfold": "the emergency unfold start (A_UnfoldFall at rate 1.8, ~0.06 s after the impact)",
+  "crash_land": "the back touchdown (A_LandBack, land kind 7 Back); also the knockdown landing",
+  "getup_back": "A_GetUpBack t=0 (layers at its roll-over 0, hand plant +0.55, knee +1.0, stand +1.15, feet +1.5 s; rules.p44.getup_back_timing)",
+  "roll_tuck": "a REPEATED roll of type R3 (forward tuck), instead of roll_repeat; same anchor and first-layer delay as roll_repeat",
+  "punch_whoosh": "each punch's `hit` clip event (scheduled ahead: the swing peaks 40 ms before it); plays on whiffs too",
+  "punch_hit": "the `hit` event when the punch connects; variant k = combo hit index 0 jab, 1 cross, 2 hook",
+  "blaster_deploy": "the blaster deploys from the forearm (first aim/fire)",
+  "blaster_fire": "each blaster shot (6/s; enemies 3/s); layer 1 the shot, layer 2 its echo (+0.07 s); 6 variants rotate",
+  "blaster_impact": "the hitscan's impact point on the world (concrete / ground; P48: robots and jets play bullet_hit_metal), 3D there",
+  "blaster_overheat": "heat reaches 100 (the 1.5 s lock-out starts)",
+  "jet_guns_tail": "the jet guns stop firing (release or overheat): the loop `jet_guns` stops and this plays",
+  "gun_impact": "a jet-gun impact point on the world (rate limited, rules.p44.jet_guns; P48: robots and jets play bullet_hit_metal)",
+  "missile_launch": "a missile leaves its rail (3D on the shooter)",
+  "missile_lock": "the lock completes (2D, the locking player only)",
+  "missile_hit": "a missile detonates (hit or proximity fuse), 3D there",
+  "explosion_big": "an enemy (or the player) reaches 0 HP: the explosion, 3D at the body",
+  "enemy_down": "the PLAYER killed an enemy (2D confirm, with the HUD's ENEMY DOWN)",
+  "hit_taken": "the player takes blaster / gun / punch damage (2D)",
+  "hitmarker": "the player's shot or punch hits an enemy (2D, with the HUD hit marker)",
+  "bullet_hit_metal": "P48: a blaster or jet-gun round hits a robot or a jet (any character, the player too): 3D at the impact point, instead of blaster_impact / gun_impact for that hit (rules.p48.bullet_hit_metal)"
+ }
+}

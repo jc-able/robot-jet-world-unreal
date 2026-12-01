@@ -1,0 +1,27 @@
+{
+ "space": "UE bone space of FOREARM_R (Blender bone space, Y negated), cm; +X = firing",
+ "BlasterScale": 0.6114,
+ "sockets": {
+  "Muzzle_R": {
+   "bone": "FOREARM_R",
+   "location_cm": [
+    -43.84,
+    40.83,
+    -116.35
+   ],
+   "rotation_deg": {
+    "pitch": -69.622,
+    "yaw": 105.902,
+    "roll": 0.0
+   },
+   "firing_axis_ue_bone": [
+    -0.0954,
+    0.3349,
+    -0.9374
+   ],
+   "space": "UE bone space of FOREARM_R (Blender bone space, Y negated), cm; +X = firing",
+   "fist_end_m": 1.121
+  }
+ },
+ "notes": "car Muzzle_R proposal (P12): the jet's firing axis turned by A_g(FOREARM_R)^-1 so it points where the jet's does; muzzle 25 cm x s_r past the car's own fist end, the jet's barrel offset x s_r. Attach SM_ArmBlaster at BlasterScale."
+}

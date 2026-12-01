@@ -1,0 +1,176 @@
+{
+ "F1": {
+  "pass_": true,
+  "root_speed_max_dev": 9.823253321883385e-13
+ },
+ "F2": {
+  "pass_": true,
+  "first_vs_carpose_cm": 0.0,
+  "last_vs_run_cm": 0.0,
+  "run_key": 28
+ },
+ "F3": {
+  "pass_": true,
+  "az_min_g": -1.0,
+  "az_max_g": 5.846,
+  "az_max_outside_impulses_g": 0.0,
+  "impulse_peak_ground_g": {
+   "kick": 6.846,
+   "landing stance 1": 5.319,
+   "landing stance 2": 4.024
+  },
+  "impulse_cap_ground_g": 7.0,
+  "a20_g": 1.5,
+  "over": [],
+  "keys_judged": [
+   0,
+   233
+  ],
+  "unsupported_push": [],
+  "n_unsupported": 0,
+  "support_ik_deficit_cm": 0.0,
+  "note": "D55: the kick and the landing catch are impulsive pushes (<= ~7 g peak, never pulling); A20 elsewhere"
+ },
+ "LANDRUN": {
+  "pass_": true,
+  "strike_foot_min_before_final_descent_cm": 36.5,
+  "final_descent_s": 0.125,
+  "final_descent_from_cm": 41.0,
+  "near_cm": 15.0,
+  "other_foot_min_cm": 17.9,
+  "strike_foot_z_cm_last_12_keys": [
+   41.0,
+   38.9,
+   35.8,
+   32.1,
+   28.3,
+   24.6,
+   20.9,
+   17.1,
+   13.3,
+   9.4,
+   5.4,
+   1.4
+  ],
+  "what": "D55: the legs come down into a running stride and the robot lands running: no foot skims the road before its strike, the strike foot never re-lifts"
+ },
+ "SOLE": {
+  "pass_": true,
+  "strike_sole_drift_cm": 0.0,
+  "strike_t": 1.3833
+ },
+ "F11": {
+  "pass_": true,
+  "rot_worst": {
+   "ratio": 0.8,
+   "k": 47,
+   "group": "HAND_L"
+  },
+  "vert_worst": {
+   "ratio": 0.769,
+   "k": 59,
+   "group": "FOREARM_R"
+  },
+  "n_over": 0,
+  "over": [],
+  "over_all": [],
+  "allow_note": "from the strike on a key may step as fast as A_Run itself at the same run key (+0.02); A_Run own max 0.663",
+  "allow_status": "allowance needs the lead OK (p10_check medium)"
+ },
+ "SWAP": {
+  "pass_": true,
+  "overlaps_keys": [
+   5,
+   5
+  ],
+  "bad_keys": []
+ },
+ "SWAPC": {
+  "pass_": true,
+  "swaps": [
+   {
+    "swap": "32>34",
+    "k_meet": 51,
+    "centroid_step_cm": 9.7,
+    "sil_p95_cm": 20.2,
+    "old_to_new_max_cm": 38.1,
+    "new_to_old_max_cm": 39.4,
+    "pass_": true
+   },
+   {
+    "swap": "34>43",
+    "k_meet": 70,
+    "centroid_step_cm": 8.1,
+    "sil_p95_cm": 21.7,
+    "old_to_new_max_cm": 48.7,
+    "new_to_old_max_cm": 39.2,
+    "pass_": true
+   }
+  ],
+  "limits": {
+   "step_cm": 15.0,
+   "sil_p95_cm": 25.0,
+   "status": "proposed, lead to confirm"
+  }
+ },
+ "GROUND": {
+  "pass_": true,
+  "min_z_cm": -0.08,
+  "k": 168
+ },
+ "COMP": {
+  "pass_": true,
+  "judged": "literal (fix10)",
+  "n_fail": 0,
+  "worst": null,
+  "n_clusters": 0,
+  "clusters": [],
+  "n_added_over_chain": 0,
+  "worst_added": {
+   "excess_cm": -1
+  },
+  "chain_own_fails": 39,
+  "chain_own_worst_cm": 2.7,
+  "limit_cm": 2.0,
+  "keys": 234
+ },
+ "QUICK": {
+  "pass_": true,
+  "unfold_end_after_liftoff_s": 0.55,
+  "robot_alone_after_liftoff_s": 0.275,
+  "robot_fall_s": 0.5,
+  "window_s": [
+   0.45,
+   0.65
+  ],
+  "what": "D57 (the unfold mirrors the fast fold): the kick, a fast unfold, the complete robot falls and lands running"
+ },
+ "NUMBERS": {
+  "unfold_s": 1.3417,
+  "t_strike": 1.3833,
+  "liftoff_t": 0.3333,
+  "switch_t": 0.6083,
+  "robot_alone_after_liftoff_s": 0.275,
+  "unfold_end_after_liftoff_s": 0.55,
+  "robot_fall_s": 0.5,
+  "airtime_s": 1.05,
+  "apex_above_liftoff_m": 2.058,
+  "apex_m": 3.047
+ },
+ "swap_steps_cm": [
+  [
+   0.2,
+   9.18,
+   3.1
+  ],
+  [
+   2.53,
+   -7.54,
+   1.72
+  ]
+ ],
+ "summary": {
+  "failed": [],
+  "pass": true
+ }
+}

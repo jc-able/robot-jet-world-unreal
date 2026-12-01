@@ -1,0 +1,303 @@
+{
+ "script": "build_world_extras",
+ "started": "2026-11-27 04:52:06",
+ "log": [
+  "    0.0 steps ['place', 'fog', 'check']",
+  "    1.7 loaded actor descs 598",
+  "    1.7 removed previous extras 110",
+  "    2.1 saved True 0.2 s",
+  "    2.1 fog saved True"
+ ],
+ "errors": [],
+ "checks": {
+  "far_actors": {
+   "placed": 42,
+   "chunks": 42
+  },
+  "rocks": {
+   "placed": 13363,
+   "expected": 13363,
+   "cell_actors": 62,
+   "missing_meshes": []
+  },
+  "player_starts": [
+   [
+    "Street",
+    780.0,
+    -91300.0,
+    405.0,
+    90.0
+   ],
+   [
+    "Forest",
+    523375.0,
+    -395275.0,
+    17099.0,
+    0.0
+   ],
+   [
+    "Mountain",
+    -449600.0,
+    -163835.0,
+    76382.0,
+    96.4
+   ],
+   [
+    "Canyon",
+    -300000.0,
+    -90101.0,
+    9721.0,
+    158.6
+   ],
+   [
+    "Coast",
+    360000.0,
+    468446.0,
+    493.0,
+    -39.3
+   ],
+   [
+    "Vista",
+    260000.0,
+    240000.0,
+    90000.0,
+    -110.0
+   ]
+  ],
+  "horizon_fog": {
+   "fog_density": 0.013000000268220901,
+   "fog_height_falloff": 0.20000000298023224,
+   "fog_max_opacity": 0.6000000238418579,
+   "second": {
+    "fog_density": 0.003000000026077032,
+    "fog_height_falloff": 0.029999999329447746,
+    "fog_height_offset": 0.0
+   }
+  },
+  "checks": {
+   "far_bounds_m": [
+    [
+     -40000.0,
+     -40000.0,
+     -65.8
+    ],
+    [
+     40000.0,
+     10671.8,
+     1569.8
+    ]
+   ],
+   "far_bounds_ok": true,
+   "far_missing": [],
+   "far_nanite_off": [],
+   "rock_bounds": {
+    "boulder_01": {
+     "ue_min_cm": [
+      -75,
+      -95,
+      -7
+     ],
+     "ue_max_cm": [
+      52,
+      88,
+      93
+     ],
+     "gltf_min_m": [
+      -0.748,
+      -0.074,
+      -0.948
+     ],
+     "gltf_max_m": [
+      0.524,
+      0.93,
+      0.882
+     ],
+     "base_z_ok": true,
+     "collision": "<CollisionTraceFlag.CTF_USE_COMPLEX_AS_SIMPLE: 3>"
+    },
+    "namaqualand_boulder_02": {
+     "ue_min_cm": [
+      -118,
+      -61,
+      -6
+     ],
+     "ue_max_cm": [
+      135,
+      63,
+      82
+     ],
+     "gltf_min_m": [
+      -1.184,
+      -0.059,
+      -0.609
+     ],
+     "gltf_max_m": [
+      1.348,
+      0.823,
+      0.626
+     ],
+     "base_z_ok": true,
+     "collision": "<CollisionTraceFlag.CTF_USE_COMPLEX_AS_SIMPLE: 3>"
+    },
+    "namaqualand_boulder_04": {
+     "ue_min_cm": [
+      -134,
+      -103,
+      -3
+     ],
+     "ue_max_cm": [
+      118,
+      147,
+      187
+     ],
+     "gltf_min_m": [
+      -1.34,
+      -0.029,
+      -1.031
+     ],
+     "gltf_max_m": [
+      1.182,
+      1.871,
+      1.465
+     ],
+     "base_z_ok": true,
+     "collision": "<CollisionTraceFlag.CTF_USE_COMPLEX_AS_SIMPLE: 3>"
+    },
+    "namaqualand_boulder_03": {
+     "ue_min_cm": [
+      -105,
+      -139,
+      -1
+     ],
+     "ue_max_cm": [
+      135,
+      168,
+      146
+     ],
+     "gltf_min_m": [
+      -1.055,
+      -0.015,
+      -1.39
+     ],
+     "gltf_max_m": [
+      1.352,
+      1.458,
+      1.676
+     ],
+     "base_z_ok": true,
+     "collision": "<CollisionTraceFlag.CTF_USE_COMPLEX_AS_SIMPLE: 3>"
+    },
+    "mountainside": {
+     "ue_min_cm": [
+      -503,
+      -368,
+      -20
+     ],
+     "ue_max_cm": [
+      518,
+      157,
+      1032
+     ],
+     "gltf_min_m": [
+      -5.027,
+      -0.2,
+      -3.681
+     ],
+     "gltf_max_m": [
+      5.183,
+      10.322,
+      1.566
+     ],
+     "base_z_ok": true,
+     "collision": "<CollisionTraceFlag.CTF_USE_COMPLEX_AS_SIMPLE: 3>"
+    }
+   },
+   "starts": {
+    "Roof": {
+     "ground_hit_cm": 24000.0,
+     "hit": "SM_City_Tower",
+     "ok": true
+    },
+    "Street": {
+     "ground_hit_cm": 0.0,
+     "hit": "SM_City_Ground_xp00_ym02",
+     "ok": true
+    },
+    "Forest": {
+     "ground_hit_cm": 16694.3,
+     "hit": "LandscapeStreamingProxy_3_1_0",
+     "ok": true
+    },
+    "Mountain": {
+     "ground_hit_cm": 75976.4,
+     "hit": "LandscapeStreamingProxy_0_1_0",
+     "ok": true
+    },
+    "Canyon": {
+     "ground_hit_cm": null,
+     "hit": null,
+     "clear_below_m": null,
+     "ok": true
+    },
+    "Coast": {
+     "ground_hit_cm": 88.2,
+     "hit": "LandscapeStreamingProxy_2_3_0",
+     "ok": true
+    },
+    "Vista": {
+     "ground_hit_cm": null,
+     "hit": null,
+     "clear_below_m": null,
+     "ok": true
+    }
+   },
+   "player_start_tags": [
+    "Canyon",
+    "Coast",
+    "Forest",
+    "Mountain",
+    "Roof",
+    "Street",
+    "Vista"
+   ],
+   "rock_instances_in_map": 13363,
+   "water_actors": {
+    "Water_Sea": [
+     0,
+     31839,
+     120000,
+     56321
+    ],
+    "Water_River_W": [
+     -967,
+     -2479,
+     918,
+     16498
+    ],
+    "Water_Lake": [
+     5118,
+     -1832,
+     1706,
+     1226
+    ],
+    "Water_River_Lake": [
+     5327,
+     1438,
+     920,
+     6656
+    ],
+    "Water_River_E": [
+     1026,
+     -2479,
+     960,
+     16498
+    ]
+   },
+   "content_mb": {
+    "Environment": 229.8
+   }
+  }
+ },
+ "seconds": 2.1,
+ "ok": true
+}

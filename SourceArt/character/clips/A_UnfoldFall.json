@@ -1,0 +1,295 @@
+{
+ "clip": "A_UnfoldFall",
+ "fps": 120,
+ "duration": 0.79167,
+ "frames_film": [
+  445,
+  464
+ ],
+ "keys": 96,
+ "carrier_speed": 20.5,
+ "loop": false,
+ "push_foot": null,
+ "takeoff_time": null,
+ "switch_t": 0.35417,
+ "phases": [
+  {
+   "t0": 0.0,
+   "t1": 0.79167,
+   "kind": "air"
+  }
+ ],
+ "boundaries": [],
+ "end_body": {
+  "pitch_deg": 0.0,
+  "roll_deg": 0.0,
+  "yaw_deg": -0.0,
+  "convention": "UE FRotator of the actor (forward +X, + pitch = nose up)",
+  "blender_yxz_deg": [
+   0.0,
+   -0.0,
+   -0.0
+  ]
+ },
+ "stages": {
+  "43": [
+   [
+    0.3125,
+    0.79167
+   ]
+  ],
+  "41": [
+   [
+    0.22917,
+    0.35417
+   ]
+  ],
+  "42": [
+   [
+    0.14583,
+    0.27083
+   ]
+  ],
+  "34": [
+   [
+    0.0,
+    0.1875
+   ]
+  ],
+  "32": [
+   [
+    0.0,
+    0.02083
+   ]
+  ]
+ },
+ "events": [
+  {
+   "t": 0.0,
+   "name": "unfold_start"
+  },
+  {
+   "t": 0.54167,
+   "name": "tuck"
+  },
+  {
+   "t": 0.54167,
+   "name": "reach"
+  }
+ ],
+ "morph": {
+  "NoseBend": [
+   [
+    0.0,
+    1.0
+   ],
+   [
+    0.35833,
+    1.0
+   ],
+   [
+    0.36667,
+    0.99533
+   ],
+   [
+    0.375,
+    0.972
+   ],
+   [
+    0.38333,
+    0.93139
+   ],
+   [
+    0.39167,
+    0.8761
+   ],
+   [
+    0.4,
+    0.8087
+   ],
+   [
+    0.40833,
+    0.73181
+   ],
+   [
+    0.41667,
+    0.648
+   ],
+   [
+    0.425,
+    0.55986
+   ],
+   [
+    0.43333,
+    0.47002
+   ],
+   [
+    0.44167,
+    0.38102
+   ],
+   [
+    0.45,
+    0.29549
+   ],
+   [
+    0.45833,
+    0.216
+   ],
+   [
+    0.46667,
+    0.14515
+   ],
+   [
+    0.475,
+    0.08554
+   ],
+   [
+    0.48333,
+    0.03974
+   ],
+   [
+    0.49167,
+    0.01037
+   ],
+   [
+    0.5,
+    0.0
+   ],
+   [
+    0.79167,
+    0.0
+   ]
+  ]
+ },
+ "centroid": [
+  [
+   0.0,
+   0.0,
+   -0.0,
+   400.0
+  ],
+  [
+   0.04167,
+   0.14,
+   -0.01,
+   400.0
+  ],
+  [
+   0.08333,
+   0.17,
+   0.03,
+   400.0
+  ],
+  [
+   0.125,
+   0.04,
+   0.05,
+   400.0
+  ],
+  [
+   0.16667,
+   0.21,
+   0.44,
+   400.0
+  ],
+  [
+   0.20833,
+   0.36,
+   0.55,
+   400.0
+  ],
+  [
+   0.25,
+   -0.28,
+   0.09,
+   400.0
+  ],
+  [
+   0.29167,
+   -0.08,
+   0.11,
+   400.0
+  ],
+  [
+   0.33333,
+   -0.24,
+   0.89,
+   400.0
+  ],
+  [
+   0.375,
+   -0.7,
+   1.31,
+   400.0
+  ],
+  [
+   0.41667,
+   -0.42,
+   0.88,
+   400.0
+  ],
+  [
+   0.45833,
+   -0.16,
+   0.36,
+   400.0
+  ],
+  [
+   0.5,
+   -0.04,
+   0.06,
+   400.0
+  ],
+  [
+   0.54167,
+   -0.04,
+   0.08,
+   400.0
+  ],
+  [
+   0.58333,
+   -0.04,
+   0.07,
+   400.0
+  ],
+  [
+   0.625,
+   -0.04,
+   0.07,
+   400.0
+  ],
+  [
+   0.66667,
+   -0.04,
+   0.06,
+   400.0
+  ],
+  [
+   0.70833,
+   -0.04,
+   0.07,
+   400.0
+  ],
+  [
+   0.75,
+   -0.04,
+   0.06,
+   400.0
+  ],
+  [
+   0.79167,
+   -0.04,
+   0.07,
+   400.0
+  ]
+ ],
+ "centroid_space": "cm relative to root, UE component space (Blender x, -y, z): +Y = forward (the leader mesh has yaw -90, so actor +X)",
+ "foot_flat": {
+  "L": [],
+  "R": []
+ },
+ "ground_cm": null,
+ "fixes": [],
+ "derived_from": null,
+ "notes": "root is keyed identity (in place); move the actor at carrier_speed (play rate = v / carrier_speed on ground). Stage intervals are [on, off) clip seconds from the film's fade edges; hidden stages stay posed (hide the components). NoseBend is NOT in the FBX (animation-only): drive the morph from 'morph'. Events after switch_t (e.g. ignite) are real film times. 'reach' = 458 per SPEC 2.4 (completion); 'tuck' = 458 per the film's events.json (film 'reach' 461)."
+}

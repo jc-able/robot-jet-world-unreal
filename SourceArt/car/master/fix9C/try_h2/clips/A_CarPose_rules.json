@@ -1,0 +1,37 @@
+{
+ "TYRES": {
+  "pass_": true,
+  "tyres_cm": {
+   "FWHEEL_L": 0.0,
+   "FWHEEL_R": 0.0,
+   "RWHEEL_L": 0.01,
+   "RWHEEL_R": -0.0
+  }
+ },
+ "GROUND": {
+  "pass_": true,
+  "min_z_cm": -0.0,
+  "k": 0
+ },
+ "CENTROID": {
+  "pass_": true,
+  "rel_cm": [
+   0.0,
+   0.0,
+   58.38
+  ]
+ },
+ "LEVEL": {
+  "pass_": true,
+  "pitch_deg": -0.0,
+  "roll_deg": 0.0
+ },
+ "F1": {
+  "pass_": true,
+  "root_speed": 14.2796
+ },
+ "summary": {
+  "failed": [],
+  "pass": true
+ }
+}

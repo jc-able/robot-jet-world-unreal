@@ -1,0 +1,6 @@
+memgate: granted 4 GB (budget was 54.0 GB, available 92.2, reserve 25.6)
+== A_FoldDrive_L
+{"failed": [], "pass": true}
+== A_FoldDrive_R
+{"failed": [], "pass": true}
+DONE

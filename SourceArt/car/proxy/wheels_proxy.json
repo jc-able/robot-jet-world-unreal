@@ -1,0 +1,398 @@
+{
+ "version": 2,
+ "source": "ProxyCar_master.blend",
+ "tag": "proxy_car",
+ "frame": 0,
+ "stage": "32",
+ "root_rule": "ground: root under the visible centroid, z = the ground (A_CarPose is a GROUND hold)",
+ "space": "hub_cm / contact_cm / axle_ue / steer_axis_ue: UE component space relative to root (Blender x, -y, z), cm, in the hold pose (CHECK-ONLY); *_bone: UE bone space of the wheel group bone (Blender bone space, Y negated), posed at the hold (RUNTIME); stage_hubs.<stage>.parts.<part>: UE bone space of that part bone (RUNTIME)",
+ "spin": "per frame: angle_rad += spin_sign_ue * (forward speed cm/s * dt) / radius_cm; group bone delta = T(hub_bone_cm) Qsteer(steer_axis_bone, steer) T(-hub_bone_cm); part bone delta = T(part_hub_cm) Qspin(part_axle, angle) T(-part_hub_cm) from stage_hubs (SPEC_LAMBO 2.7, 3.1)",
+ "axle_convention": "axle points to the car's LEFT on all four wheels (one sign for all)",
+ "steer_sign": "UE: Qsteer(steer_axis_bone, +a) turns the FRONT of the wheel toward the car's RIGHT (component -X); steer toward the car's LEFT is a NEGATIVE angle (steer_axis_bone maps to UE component +Z, up; FQuat right-hand math on UE's left-handed axes). Blender check keys (+ = left) enter UE negated.",
+ "k_spokes_note": "PROXY ONLY, never copied to DA_Car: k_spokes 1 = one painted mark on a 32-gon disc (no geometric spokes); the real car takes rim_symmetry from the validated 2.7 self-map search (else null -> 40).",
+ "wheels": {
+  "FWHEEL_L": {
+   "bone": "FWHEEL_L",
+   "group": "FWHEEL_L",
+   "steer": true,
+   "parts": [
+    "PX_FWHEEL_L"
+   ],
+   "steer_sign_ue": "+a = front of the wheel toward the car's right; left = negative",
+   "hub_bone_cm": [
+    -22.011,
+    19.0194,
+    1.7329
+   ],
+   "axle_bone": [
+    0.166366,
+    0.93565,
+    0.311259
+   ],
+   "steer_axis_bone": [
+    0.766045,
+    -0.321394,
+    0.55667
+   ],
+   "radius_cm": 37.1325,
+   "width_cm": 33.6745,
+   "spin_sign_ue": -1,
+   "k_spokes": 1,
+   "rim_symmetry": 1,
+   "k_spokes_scope": "proxy only, never copied to DA_Car",
+   "stage_hubs": {
+    "32": {
+     "hub_bone_cm": [
+      -22.011,
+      19.0194,
+      1.7329
+     ],
+     "axle_bone": [
+      0.166366,
+      0.93565,
+      0.311259
+     ],
+     "parts": {
+      "PX_FWHEEL_L": {
+       "part_hub_cm": [
+        2.6669,
+        -0.4789,
+        1.9584
+       ],
+       "part_axle": [
+        0.175062,
+        0.984555,
+        0.002358
+       ],
+       "part_axle_vs_axle_bone_deg": 18.0
+      }
+     }
+    }
+   },
+   "hub_cm": [
+    86.9277,
+    129.8473,
+    37.1324
+   ],
+   "contact_cm": [
+    86.9277,
+    129.8473,
+    -0.0
+   ],
+   "axle_ue": [
+    1.0,
+    0.0,
+    -0.0
+   ],
+   "steer_axis_ue": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "hub_cm_blender": [
+    86.9277,
+    -129.8473,
+    37.1324
+   ],
+   "axle_blender": [
+    1.0,
+    -0.0,
+    -0.0
+   ],
+   "pca_variance_cm2": [
+    287.85,
+    678.8,
+    678.8
+   ],
+   "sign_check": "ok"
+  },
+  "FWHEEL_R": {
+   "bone": "FWHEEL_R",
+   "group": "FWHEEL_R",
+   "steer": true,
+   "parts": [
+    "PX_FWHEEL_R"
+   ],
+   "steer_sign_ue": "+a = front of the wheel toward the car's right; left = negative",
+   "hub_bone_cm": [
+    19.105,
+    7.4357,
+    -20.7108
+   ],
+   "axle_bone": [
+    0.262003,
+    -0.643653,
+    0.719073
+   ],
+   "steer_axis_bone": [
+    -0.642788,
+    0.439385,
+    0.627507
+   ],
+   "radius_cm": 37.1325,
+   "width_cm": 33.6745,
+   "spin_sign_ue": -1,
+   "k_spokes": 1,
+   "rim_symmetry": 1,
+   "k_spokes_scope": "proxy only, never copied to DA_Car",
+   "stage_hubs": {
+    "32": {
+     "hub_bone_cm": [
+      19.105,
+      7.4357,
+      -20.7108
+     ],
+     "axle_bone": [
+      0.262003,
+      -0.643653,
+      0.719073
+     ],
+     "parts": {
+      "PX_FWHEEL_R": {
+       "part_hub_cm": [
+        -2.3681,
+        1.8248,
+        1.4963
+       ],
+       "part_axle": [
+        0.32547,
+        -0.310091,
+        0.89326
+       ],
+       "part_axle_vs_axle_bone_deg": 22.0
+      }
+     }
+    }
+   },
+   "hub_cm": [
+    -86.9277,
+    129.8473,
+    37.1324
+   ],
+   "contact_cm": [
+    -86.9277,
+    129.8473,
+    -0.0
+   ],
+   "axle_ue": [
+    1.0,
+    -0.0,
+    -0.0
+   ],
+   "steer_axis_ue": [
+    0.0,
+    -0.0,
+    1.0
+   ],
+   "hub_cm_blender": [
+    -86.9277,
+    -129.8473,
+    37.1324
+   ],
+   "axle_blender": [
+    1.0,
+    0.0,
+    -0.0
+   ],
+   "pca_variance_cm2": [
+    287.85,
+    678.8,
+    678.8
+   ],
+   "sign_check": "ok"
+  },
+  "RWHEEL_L": {
+   "bone": "RWHEEL_L",
+   "group": "RWHEEL_L",
+   "steer": false,
+   "parts": [
+    "PX_RWHEEL_L"
+   ],
+   "steer_sign_ue": "+a = front of the wheel toward the car's right; left = negative",
+   "hub_bone_cm": [
+    -7.4482,
+    14.0078,
+    -22.7988
+   ],
+   "axle_bone": [
+    -0.321394,
+    -0.368541,
+    -0.872287
+   ],
+   "steer_axis_bone": [
+    -0.34202,
+    -0.813798,
+    0.469846
+   ],
+   "radius_cm": 38.0422,
+   "width_cm": 44.4347,
+   "spin_sign_ue": -1,
+   "k_spokes": 1,
+   "rim_symmetry": 1,
+   "k_spokes_scope": "proxy only, never copied to DA_Car",
+   "stage_hubs": {
+    "32": {
+     "hub_bone_cm": [
+      -7.4482,
+      14.0078,
+      -22.7988
+     ],
+     "axle_bone": [
+      -0.321394,
+      -0.368541,
+      -0.872287
+     ],
+     "parts": {
+      "PX_RWHEEL_L": {
+       "part_hub_cm": [
+        -1.1266,
+        -2.4808,
+        1.1512
+       ],
+       "part_axle": [
+        -0.506912,
+        -0.162639,
+        -0.846516
+       ],
+       "part_axle_vs_axle_bone_deg": 16.0
+      }
+     }
+    }
+   },
+   "hub_cm": [
+    86.6636,
+    -142.3686,
+    38.0422
+   ],
+   "contact_cm": [
+    86.6636,
+    -142.3686,
+    0.0
+   ],
+   "axle_ue": [
+    1.0,
+    -0.0,
+    -0.0
+   ],
+   "steer_axis_ue": [
+    0.0,
+    -0.0,
+    1.0
+   ],
+   "hub_cm_blender": [
+    86.6636,
+    142.3686,
+    38.0422
+   ],
+   "axle_blender": [
+    1.0,
+    0.0,
+    -0.0
+   ],
+   "pca_variance_cm2": [
+    501.21,
+    712.47,
+    712.47
+   ],
+   "sign_check": "ok"
+  },
+  "RWHEEL_R": {
+   "bone": "RWHEEL_R",
+   "group": "RWHEEL_R",
+   "steer": false,
+   "parts": [
+    "PX_RWHEEL_R"
+   ],
+   "steer_sign_ue": "+a = front of the wheel toward the car's right; left = negative",
+   "hub_bone_cm": [
+    3.1568,
+    -27.5837,
+    -0.8076
+   ],
+   "axle_bone": [
+    -0.157379,
+    0.624977,
+    -0.764614
+   ],
+   "steer_axis_bone": [
+    0.422619,
+    0.742404,
+    0.519837
+   ],
+   "radius_cm": 38.0422,
+   "width_cm": 44.4347,
+   "spin_sign_ue": -1,
+   "k_spokes": 1,
+   "rim_symmetry": 1,
+   "k_spokes_scope": "proxy only, never copied to DA_Car",
+   "stage_hubs": {
+    "32": {
+     "hub_bone_cm": [
+      3.1568,
+      -27.5837,
+      -0.8076
+     ],
+     "axle_bone": [
+      -0.157379,
+      0.624977,
+      -0.764614
+     ],
+     "parts": {
+      "PX_RWHEEL_R": {
+       "part_hub_cm": [
+        1.2213,
+        1.4166,
+        2.2914
+       ],
+       "part_axle": [
+        0.209128,
+        0.777996,
+        -0.592443
+       ],
+       "part_axle_vs_axle_bone_deg": 25.0
+      }
+     }
+    }
+   },
+   "hub_cm": [
+    -86.6636,
+    -142.3686,
+    38.0422
+   ],
+   "contact_cm": [
+    -86.6636,
+    -142.3686,
+    0.0
+   ],
+   "axle_ue": [
+    1.0,
+    0.0,
+    -0.0
+   ],
+   "steer_axis_ue": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "hub_cm_blender": [
+    -86.6636,
+    142.3686,
+    38.0422
+   ],
+   "axle_blender": [
+    1.0,
+    -0.0,
+    -0.0
+   ],
+   "pca_variance_cm2": [
+    501.21,
+    712.47,
+    712.47
+   ],
+   "sign_check": "ok"
+  }
+ },
+ "wheelbase_cm": 272.216,
+ "track_front_cm": 173.855,
+ "track_rear_cm": 173.327
+}

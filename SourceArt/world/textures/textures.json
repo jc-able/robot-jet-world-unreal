@@ -1,0 +1,212 @@
+{
+ "conventions": {
+  "normal_maps": "OpenGL (+Y up, Poly Haven nor_gl): set Flip Green Channel in UE",
+  "colour_space": "albedo sRGB; normal, roughness, ao, height linear (sRGB off)",
+  "uv": "no city mesh has UVs: world-aligned (triplanar) mapping, tile size = real_size_m"
+ },
+ "textures": {
+  "grass": {
+   "use": "landscape layer Grass",
+   "source_id": "grass_ground",
+   "polyhaven": "leafy_grass",
+   "url": "https://polyhaven.com/a/leafy_grass",
+   "licence": "CC0 1.0 (Poly Haven, public domain)",
+   "authors": {
+    "Charlotte Baglioni": "All"
+   },
+   "real_size_m": [
+    2.0,
+    2.0
+   ],
+   "maps": {
+    "albedo": "grass/albedo.jpg",
+    "normal": "grass/normal.jpg",
+    "roughness": "grass/roughness.jpg",
+    "ao": "grass/ao.jpg",
+    "height": "grass/height.jpg"
+   }
+  },
+  "rock": {
+   "use": "landscape layer Rock (cliffs, canyon walls)",
+   "source_id": "rock_cliff",
+   "polyhaven": "rock_face_03",
+   "url": "https://polyhaven.com/a/rock_face_03",
+   "licence": "CC0 1.0 (Poly Haven, public domain)",
+   "authors": {
+    "Dario Barresi": "Photography",
+    "Rico Cilliers": "Processing"
+   },
+   "real_size_m": [
+    2.7,
+    2.7
+   ],
+   "maps": {
+    "albedo": "rock/albedo.jpg",
+    "normal": "rock/normal.jpg",
+    "roughness": "rock/roughness.jpg",
+    "ao": "rock/ao.jpg",
+    "height": "rock/height.jpg"
+   }
+  },
+  "rock_ground": {
+   "use": "landscape Rock variation / scree (rocky_terrain_02)",
+   "source_id": "backdrop_jungle_aerial",
+   "polyhaven": "rocky_terrain_02",
+   "url": "https://polyhaven.com/a/rocky_terrain_02",
+   "licence": "CC0 1.0 (Poly Haven, public domain)",
+   "authors": {
+    "Amal Kumar": "All"
+   },
+   "real_size_m": [
+    90.0,
+    90.0
+   ],
+   "maps": {
+    "albedo": "rock_ground/albedo.jpg",
+    "normal": "rock_ground/normal.jpg",
+    "roughness": "rock_ground/roughness.jpg",
+    "ao": "rock_ground/ao.jpg",
+    "height": "rock_ground/height.jpg"
+   }
+  },
+  "sand": {
+   "use": "landscape layer Sand (beaches, river banks; coast_sand_rocks_02)",
+   "source_id": "backdrop_cliff_vegetated",
+   "polyhaven": "coast_sand_rocks_02",
+   "url": "https://polyhaven.com/a/coast_sand_rocks_02",
+   "licence": "CC0 1.0 (Poly Haven, public domain)",
+   "authors": {
+    "Rob Tuytel": "All"
+   },
+   "real_size_m": [
+    15.0,
+    15.0
+   ],
+   "maps": {
+    "albedo": "sand/albedo.jpg",
+    "normal": "sand/normal.jpg",
+    "roughness": "sand/roughness.jpg",
+    "ao": "sand/ao.jpg",
+    "height": "sand/height.jpg"
+   }
+  },
+  "asphalt": {
+   "use": "STREET_asphalt (island + far-shore ground), world-aligned",
+   "source_id": "asphalt_wet",
+   "polyhaven": "asphalt_02",
+   "url": "https://polyhaven.com/a/asphalt_02",
+   "licence": "CC0 1.0 (Poly Haven, public domain)",
+   "authors": {
+    "Rob Tuytel": "All"
+   },
+   "real_size_m": [
+    3.0,
+    3.0
+   ],
+   "maps": {
+    "albedo": "asphalt/albedo.jpg",
+    "normal": "asphalt/normal.jpg",
+    "roughness": "asphalt/roughness.jpg",
+    "ao": "asphalt/ao.jpg",
+    "height": "asphalt/height.jpg"
+   }
+  },
+  "concrete_sidewalk": {
+   "use": "STREET_sidewalk (block slabs, embankments, quay)",
+   "source_id": "concrete_cracked_ext",
+   "polyhaven": "concrete_floor_damaged_01",
+   "url": "https://polyhaven.com/a/concrete_floor_damaged_01",
+   "licence": "CC0 1.0 (Poly Haven, public domain)",
+   "authors": {
+    "Rob Tuytel": "All"
+   },
+   "real_size_m": [
+    5.0,
+    5.0
+   ],
+   "maps": {
+    "albedo": "concrete_sidewalk/albedo.jpg",
+    "normal": "concrete_sidewalk/normal.jpg",
+    "roughness": "concrete_sidewalk/roughness.jpg",
+    "ao": "concrete_sidewalk/ao.jpg",
+    "height": "concrete_sidewalk/height.jpg"
+   }
+  },
+  "concrete_wall": {
+   "use": "TOWER_parapet / plain concrete",
+   "source_id": "concrete_wall",
+   "polyhaven": "concrete_wall_009",
+   "url": "https://polyhaven.com/a/concrete_wall_009",
+   "licence": "CC0 1.0 (Poly Haven, public domain)",
+   "authors": {
+    "Charlotte Baglioni": "All"
+   },
+   "real_size_m": [
+    1.805,
+    1.805
+   ],
+   "maps": {
+    "albedo": "concrete_wall/albedo.jpg",
+    "normal": "concrete_wall/normal.jpg",
+    "roughness": "concrete_wall/roughness.jpg",
+    "ao": "concrete_wall/ao.jpg",
+    "height": "concrete_wall/height.jpg"
+   }
+  },
+  "roof_gravel": {
+   "use": "ROOF_membrane / TOWER_roof_membrane (tar-and-gravel roofs)",
+   "source_id": "gravel_road",
+   "polyhaven": "gravel_stones",
+   "url": "https://polyhaven.com/a/gravel_stones",
+   "licence": "CC0 1.0 (Poly Haven, public domain)",
+   "authors": {
+    "Amal Kumar": "All"
+   },
+   "real_size_m": [
+    2.0,
+    2.0
+   ],
+   "maps": {
+    "albedo": "roof_gravel/albedo.jpg",
+    "normal": "roof_gravel/normal.jpg",
+    "roughness": "roof_gravel/roughness.jpg",
+    "ao": "roof_gravel/ao.jpg",
+    "height": "roof_gravel/height.jpg"
+   }
+  },
+  "roof_concrete": {
+   "use": "roof variation / plaza",
+   "source_id": "concrete_polished",
+   "polyhaven": "concrete_floor_worn_001",
+   "url": "https://polyhaven.com/a/concrete_floor_worn_001",
+   "licence": "CC0 1.0 (Poly Haven, public domain)",
+   "authors": {
+    "Dimitrios Savva": "Photography",
+    "Rico Cilliers": "Processing"
+   },
+   "real_size_m": [
+    3.0,
+    3.0
+   ],
+   "maps": {
+    "albedo": "roof_concrete/albedo.jpg",
+    "normal": "roof_concrete/normal.jpg",
+    "roughness": "roof_concrete/roughness.jpg",
+    "ao": "roof_concrete/ao.jpg",
+    "height": "roof_concrete/height.jpg"
+   }
+  },
+  "snow": {
+   "use": "landscape layer Snow",
+   "source_id": "generated",
+   "licence": "CC0 1.0 (generated here)",
+   "real_size_m": 4.0,
+   "maps": {
+    "albedo": "snow/albedo.jpg",
+    "normal": "snow/normal.jpg",
+    "roughness": "snow/roughness.jpg",
+    "height": "snow/height.jpg"
+   }
+  }
+ }
+}

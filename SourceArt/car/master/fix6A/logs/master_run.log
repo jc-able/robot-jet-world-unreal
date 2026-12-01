@@ -1,0 +1,14 @@
+[1] extract ~/MiamiBlueTransformer/07_chain/car/fix6A/plan_final/TransformerChain_car_lab_p3.blend (cache was empty )
+[2] build clips
+[3] rules
+  A_FoldDrive_L FAIL ['FEETUP', 'TUCKMOVE', 'F11', 'SWAPC', 'COMP']
+  A_FoldDrive_R FAIL ['FEETUP', 'TUCKMOVE', 'F11', 'SWAPC', 'COMP']
+  A_CarPose PASS []
+  A_UnfoldRun_R FAIL ['F11', 'SWAPC', 'COMP']
+  A_UnfoldRun_L FAIL ['SOLE', 'F11', 'SWAPC', 'COMP']
+[4] blends
+[5] render fold 62 275
+[5] render landing 225 478
+[5] render unfold 480 856
+[5] render unfoldL 894 1270
+DONE 1372.2 s FAIL (see clips/*_rules.json)

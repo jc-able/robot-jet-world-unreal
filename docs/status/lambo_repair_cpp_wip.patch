@@ -1,0 +1,2183 @@
+diff --git a/Source/RobotJetWorld/Private/RJCarCharacter.cpp b/Source/RobotJetWorld/Private/RJCarCharacter.cpp
+index 20c8643..efc9e8b 100644
+--- a/Source/RobotJetWorld/Private/RJCarCharacter.cpp
++++ b/Source/RobotJetWorld/Private/RJCarCharacter.cpp
+@@ -185,6 +185,9 @@ void ARJCarCharacter::Tick(float Dt)
+ 	}
+ 	TickTfCam(Dt);
+ 	LastTfMode = Mode;
++	// Lambo finish (repair_cpp, items 5 / 8): the tyre smoke of a sliding tyre and the car guns' flash / light (RJCarCharacterFix.cpp)
++	TickTyreSmoke(Dt);
++	TickGunFlash(Dt);
+ 	if (Mode == ERJMode::Drive)
+ 	{
+ 		bInCarTick = true;   // 2B repair: cues / events played below reach THIS row (LastCueNames is copied at the end)
+@@ -262,11 +265,17 @@ void ARJCarCharacter::SetupBlurRims()
+ 
+ void ARJCarCharacter::TickBlurRims()
+ {
++	BlurRimLog = 0.f;
+ 	for (int32 i = 0; i < BlurRims.Num() && i < 4; ++i)
+ 	{
+-		const float A = (Mode == ERJMode::Drive && bSpinInit) ? BlurW[i] : 0.f;
++		// Lambo finish (repair_cpp, item 1): also outside Drive while the wheels turn (the unfold, the fold from fold_start), shown with its
++		// own stage (BlurRimStageA: hidden while that stage is, faded with its StageFade); in Drive the car stage is shown at 1 (as before)
++		// (the unfold's first frame: this tick left Drive before the wheel post-pass ran, BlurW is still the last Drive frame's: kept, no
++		// one-frame drop of the rim)
++		const float A = ((Mode == ERJMode::Drive && !bSpinInit) ? 0.f : BlurW[i]) * BlurRimStageA(i);
+ 		BlurRims[i]->SetVisibility(A > 0.002f);
+ 		BlurMids[i]->SetScalarParameterValue(TEXT("Blur"), 0.95f * A);
++		BlurRimLog = FMath::Max(BlurRimLog, 0.95f * A);
+ 	}
+ }
+ 
+@@ -302,6 +311,7 @@ void ARJCarCharacter::EnterDrive(float Speed)
+ 	M->bCarCrash = false; M->bCarCrashNew = false; M->bCarDropPending = false; M->bCarRamNew = false;
+ 	CarCrashPhase = 0; CrashAng = CrashW = CrashLift = 0.f;
+ 	Heave = HeaveV = 0.f; HeaveBase = HeaveDyn = HeaveDynV = 0.f; LandEaseT = -1.f; AirPitch = 0.f; bWasAir = false; ScrapeT = 0.f; bInWater = bWaterDeep = bUnfoldReqLogged = false;
++	bWaterUnfoldReq = bWaterNoRoom = bWaterUnfold = false; AirLevelT = 0.f;   // Lambo finish (repair_cpp, items 2 / 11)
+ 	WaterDepthM = 0.f; ScrapeProfile = NAME_None; JoltP = JoltPV = JoltR = JoltRV = 0.f; CamShakeAmp = 0.f;
+ 	if (OldHalf > Car.Capsule.Y && M->IsMovingOnGround()) M->SweepVertical(-(OldHalf - Car.Capsule.Y));   // the bottom stays on the ground
+ 	GetMesh()->SetRelativeLocation(FVector(0.f, 0.f, -Car.Capsule.Y));   // the car's root (its ground) = the Drive capsule's bottom
+@@ -327,6 +337,12 @@ void ARJCarCharacter::EnterDrive(float Speed)
+ 		M->Car.Gear = g + 1;
+ 		if (M->Car.VL < Car.Model.GearTop[g] * Car.Model.GearUp) break;
+ 	}
++	// Lambo finish (repair_cpp, item 10): the engine turns with the wheels from the first Drive frame: the model's own rpm law (3.1, step 9:
++	// idle + (red - idle) x vL / GearTop[gear]) at the entry speed, not idle. A fold reaches Drive in the AIR, where the model does not step
++	// until the touchdown: it read 1000 rpm there while the sound sat on the launch floor (3800 with W held), then both jumped to 5770 at the
++	// touchdown. The wheels keep rolling in the air (FillWheelPose), so the engine in gear does too: the model changed, the sound follows it
++	if (M->Car.Gear >= 1 && M->Car.Gear <= Car.Model.GearTop.Num() && Car.Model.GearTop[M->Car.Gear - 1] > 0.f)
++		M->Car.Rpm = Car.Model.RpmIdle + (Car.Model.RpmRed - Car.Model.RpmIdle) * FMath::Min(FMath::Max(M->Car.VL, 0.f) / Car.Model.GearTop[M->Car.Gear - 1], 1.f);
+ 	EngLastGear = M->Car.Gear;   // Lambo finish (item 6): the gear the car enters Drive in is no shift
+ 	M->bCarDrive = true;
+ 	M->CarTh = M->CarBr = M->CarSt = 0.f; M->bCarHb = false;
+@@ -464,6 +480,21 @@ void ARJCarCharacter::TickVehicle(float Dt)
+ 	// the shown attitude: the body yaw (the 3.1 suspension pitch / roll on MeshPivot is 2A2)
+ 	Att = FRotator(0.f, GetActorRotation().Yaw, 0.f).Quaternion();
+ 	Aim = Att.GetForwardVector();
++	// Lambo finish (repair_cpp, item 2, A18): deep water found last frame (TickContacts): the auto-unfold, as a press would (no UnfoldMinDriveTime:
++	// the water decides); no room for the robot: the push-back from now on (A18's other mode)
++	if (bWaterUnfoldReq)
++	{
++		bWaterUnfoldReq = false;
++		if (M->IsMovingOnGround() && CarCrashPhase == 0 && !M->bCarCrash && Def && (Def->UnfoldRunL || Def->UnfoldRunR))
++		{
++			bWaterUnfold = true; WaterUnfoldV = GetVelocity().Size2D();
++			LastEventNames += FString::Printf(TEXT("car_water_unfold:%.2f:%.2f "), WaterUnfoldV / 100.f, WaterDepthM);
++			RequestUnfold();
++			if (Mode != ERJMode::Drive) return;
++			bWaterUnfold = false; bWaterNoRoom = true;
++			LastEventNames += TEXT("car_water_noroom ");
++		}
++	}
+ 	// Lambo finish (A15, 3.8): an unfold press is taken only after UnfoldMinDriveTime in Drive (jet 0.05 s)
+ 	if (In.bTransform && ModeTime <= (Def ? Def->UnfoldMinDriveTime : 0.25f))
+ 	{
+@@ -520,6 +551,10 @@ bool ARJCarCharacter::StartGroundUnfold()
+ 	LocoSpeedS = V0;   // (the locomotion's smoothed speed starts from the unfold's, not from the last run before the fold)
+ 	SnapLocoW(0.f, 1.f);   // (the run's weights for the roll chain's get-up; EndCarGroundUnfold sets the speed's own mix)
+ 	bCarUnfoldRoll = V0 > (Def ? Def->UnfoldRollFactor : 1.1f) * T.RunSpeed;
++	// Lambo finish (repair_cpp, item 2, A18 / 3.2): in water the unfolding body wades: the water's drag keeps acting on it (TickUnfold), no
++	// roll chain (a roll in water is the jet's wading landing: its speed capped in one frame), no run-hold (the wading run's rules take over)
++	bUnfoldInWater = WaterDepthHere() > 0.05f;
++	if (bUnfoldInWater) bCarUnfoldRoll = false;
+ 	CarUnfoldStrikeT = C->EventTime(TEXT("foot_strike"), -1.f);
+ 	CarUnfoldEndPhase = (C == Def->UnfoldRunL.Get()) ? float(Def->UnfoldRunEndPhase.X) : float(Def->UnfoldRunEndPhase.Y);
+ 	bCarGroundUnfold = true; bReverseQueued = false; bFoldPending = false;
+@@ -553,9 +588,10 @@ bool ARJCarCharacter::StartGroundUnfold()
+ 		for (const FRJStageInterval& S : C->StageOn) if (S.T1 < L - 1e-3f) UnfoldLockT = FMath::Max(UnfoldLockT, S.T1);
+ 	}
+ 	// item 10 (A16): the run-hold, armed for the robot's first run frames (none at or below walk speed)
+-	bRunHold = Def->bRunHoldAfterUnfold && V0 > T.WalkSpeed; RunHoldT = 0.f; RunHoldV = FMath::Min(V0, CarUnfoldVRun); RunHoldDir = Fwd; bRunHoldCentred = false;
++	bRunHold = Def->bRunHoldAfterUnfold && V0 > T.WalkSpeed && !bUnfoldInWater; RunHoldT = 0.f; RunHoldV = FMath::Min(V0, CarUnfoldVRun); RunHoldDir = Fwd; bRunHoldCentred = false;
+ 	bCruise = false;
+ 	LastEventNames += FString::Printf(TEXT("car_unfold_start:%s:%.1f:%d:%.3f "), *C->ClipName.ToString(), V0, bCarUnfoldRoll ? 1 : 0, UnfoldLockT);
++	if (bUnfoldInWater) LastEventNames += FString::Printf(TEXT("car_unfold_water:%.2f "), WaterDepthHere());
+ 	UE_LOG(LogRJ, Display, TEXT("car %s: ground unfold %s at v %.0f cm/s (roll chain %d, run %.0f, end phase %.3f, lock t %.3f)"), *GetName(), *C->ClipName.ToString(), CarUnfoldV0,
+ 		bCarUnfoldRoll ? 1 : 0, CarUnfoldVRun, CarUnfoldEndPhase, UnfoldLockT);
+ 	return true;
+@@ -585,6 +621,14 @@ void ARJCarCharacter::TickUnfold(float Dt)
+ 	URJMovement* M = RJMove();
+ 	URJClipData* C = Clock.Clip;
+ 	if (!C) { EndCarGroundUnfold(); return; }
++	// Lambo finish (repair_cpp, item 2, A18): in water the drag of 3.2 (2 + 0.02 v^2 m/s^2, the car's own on the surface) keeps acting on
++	// the unfolding body: the speed runs down with it instead of the push-back's dead stop
++	bUnfoldInWater = WaterDepthHere() > 0.05f;
++	if (bUnfoldInWater)
++	{
++		const float Vm = CarUnfoldV0 / 100.f;
++		CarUnfoldV0 = FMath::Max(CarUnfoldV0 - (2.f + 0.02f * Vm * Vm) * 100.f * Dt, 0.f);
++	}
+ 	// Lambo finish (transforms, J2 / J3, rule 33): the press speed is held (the clip plays at its rate) to the first foot strike
+ 	const float V = CarUnfoldV0;
+ 	const FVector Fwd = FRotator(0.f, GetActorRotation().Yaw, 0.f).Vector();
+@@ -631,6 +675,7 @@ void ARJCarCharacter::EndCarGroundUnfold()
+ {
+ 	URJMovement* M = RJMove();
+ 	bCarGroundUnfold = false;
++	bWaterUnfold = false; bUnfoldInWater = false;   // Lambo finish (repair_cpp, item 2): the wading run's rules take over
+ 	M->LockedSpeed = -1.f; M->bZeroBraking = false; M->SteerScale = 1.f;
+ 	LocoPhase = FMath::Fmod(FMath::Max(CarUnfoldEndPhase, 0.f), 1.f);
+ 	// Lambo finish (transforms): the locomotion blend snapped to this speed's walk / run mix (a car that never ran kept the idle weights
+@@ -723,7 +768,11 @@ void ARJCarCharacter::FillWheelPose(FRJPoseInput& P)
+ {
+ 	P.NumWheels = 0;
+ 	for (int32 i = 0; i < 4; ++i) P.Wheels[i] = FRJWheelPose();
+-	if (Mode != ERJMode::Drive || !bWheelsOk || !Def || Def->Car.Wheels.Num() < 4) { bSpinInit = false; return; }
++	if (!bWheelsOk || !Def || Def->Car.Wheels.Num() < 4) { bSpinInit = false; TfSpinState = 0; return; }
++	// Lambo finish (repair_cpp, item 1; SPEC_LAMBO 2.7 / F5 / rule 35): outside Drive the wheels keep turning (the fold from fold_start, the
++	// unfold, the friction run-down after it); the check found them frozen on the unfold's first frame (this returned outside Drive)
++	if (Mode != ERJMode::Drive) { bSpinInit = false; FillWheelSpinOffDrive(P); return; }
++	TfSpinState = 0;
+ 	const URJMovement* M = RJMove();
+ 	const FRJCarModel& K = M->Car;
+ 	const float Dt = FMath::Max(FrameTime, 1e-4f);
+@@ -824,6 +873,9 @@ void ARJCarCharacter::FillWheelPose(FRJPoseInput& P)
+ 		// per-wheel blur (2A fix: the rims' opacity; a handbrake-locked rear shows 0 rpm, so no blur); BlurA = the logged max
+ 		BlurW[i] = (i >= 2 && M->CarLast.Hb) ? 0.f : CarSmooth01((float(FMath::Abs(D) / Cap) - 0.6f) / 0.4f);
+ 		BlurA = FMath::Max(BlurA, CarSmooth01((float(FMath::Abs(D) / Cap) - 0.6f) / 0.4f));
++		// Lambo finish (repair_cpp, item 1): the rate this wheel turns at, for an unfold / the air after Drive (no jet path reads it)
++		SpinW[i] = (i >= 2 && M->CarLast.Hb) ? 0.f : float(D / double(Dt));
++		TfUnc[i] = FMath::Fmod(K.Spin[i], 2.0 * PI);
+ 	}
+ 	P.NumWheels = 4;
+ 	for (int32 i = 0; i < 4; ++i)
+@@ -849,6 +901,117 @@ void ARJCarCharacter::FillWheelPose(FRJPoseInput& P)
+ 	}
+ }
+ 
++// ---- Lambo finish (repair_cpp, item 1): the wheels outside Drive (SPEC_LAMBO 2.7 "The spin KEEPS running through an unfold and runs
++// down by friction once the tyre leaves the ground", F5 "the runtime spins every wheel at vL / r from fold_start", rule 35) ----
++static constexpr float SpinFrictionTau = 0.6f;   // s: a tyre off the ground runs down as exp(-t / tau) (half rate every 0.42 s)
++static constexpr float SpinStopW = 0.2f;         // rad/s: below this a free wheel has stopped
++
++float ARJCarCharacter::FoldStartT() const
++{
++	const URJClipData* C = Clock.Clip;
++	if (!C) return 0.f;
++	return FMath::Max(C->EventTime(TEXT("fold_start"), FMath::Max(C->TakeoffTime, 0.f)), 0.f);
++}
++
++bool ARJCarCharacter::TyreDownNow(int32 i) const
++{
++	// the posed hub of the last wheel post-pass (the group bone's hub: the car stage's) within r + 5 cm of the ground profile under it
++	URJAnimInstance* A = RJAnim();
++	FRJWheelOut O[4]; FTransform MW; uint64 Fr = 0;
++	if (!A || !Def || i < 0 || i >= 4 || i >= Def->Car.Wheels.Num() || !A->LastWheelOut(O, MW, Fr) || !O[i].bValid) return RJMove()->IsMovingOnGround();
++	const FVector Hub = MW.TransformPosition(O[i].HubCS);
++	const FVector Axle = MW.TransformVectorNoScale(O[i].AxleCS);
++	const float REff = Def->Car.Wheels[i].RadiusCm * FMath::Sqrt(FMath::Max(1.f - Axle.Z * Axle.Z, 0.f));
++	FCollisionQueryParams Q(SCENE_QUERY_STAT(RJCarTyreDown), false, this);
++	float HubZ = 0.f, Gap = 0.f;
++	if (!TyreProfile(GetWorld(), Q, Hub, FRotator(0.f, GetActorRotation().Yaw, 0.f).Vector(), REff, HubZ, Gap)) return false;
++	return Gap <= 5.f;
++}
++
++float ARJCarCharacter::BlurRimStageA(int32 i) const
++{
++	// the blur rim hangs on the wheel's FIRST stage_hubs part bone (SetupBlurRims): it shows only while that part's stage is shown, at its
++	// StageFade (a dithered hand-over fades the translucent disc with it)
++	const int32 Bit = PartStageBit[i].IsValidIndex(0) ? PartStageBit[i][0] : 0;
++	if (!Bit || !(VisibleMask & Bit)) return 0.f;
++	const int32 Ix = Bit == 1 ? 0 : Bit == 2 ? 1 : Bit == 4 ? 2 : Bit == 8 ? 3 : Bit == 16 ? 4 : -1;
++	return Ix >= 0 ? FMath::Clamp(StageFadeNow[Ix], 0.f, 1.f) : 1.f;
++}
++
++void ARJCarCharacter::FillWheelSpinOffDrive(FRJPoseInput& P)
++{
++	const URJMovement* M = RJMove();
++	const float Dt = FMath::Max(FrameTime, 1e-4f);
++	const FVector Fwd = FRotator(0.f, GetActorRotation().Yaw, 0.f).Vector();
++	const float Vf = float(FVector::DotProduct(GetVelocity(), Fwd)) / 100.f;   // m/s along the facing (the car's vL)
++	// rolling: the fold from its fold_start (F5: each tyre already rolls when it touches; the fold keeps the run's speed); the ground unfold:
++	// each tyre the clip still has on the ground. Else the tyre is in the air and runs down by friction
++	const bool bFoldRoll = Mode == ERJMode::Fold && Clock.Clip && Clock.T >= FoldStartT();
++	const bool bGroundUnfold = Mode == ERJMode::Unfold && bCarGroundUnfold && M->IsMovingOnGround();
++	const float Fr = FMath::Exp(-Dt / SpinFrictionTau);
++	TfSpinState = 0;
++	for (int32 i = 0; i < 4; ++i)
++	{
++		const FRJWheel& Wd = Def->Car.Wheels[i];
++		const float R = FMath::Max(Wd.RadiusCm / 100.f, 0.01f);
++		if (bFoldRoll || (bGroundUnfold && TyreDownNow(i)))
++		{
++			SpinW[i] = Wd.SpinSignUE * Vf / R;
++			TfSpinState = 1;
++		}
++		else
++		{
++			SpinW[i] *= Fr;
++			if (FMath::Abs(SpinW[i]) < SpinStopW) SpinW[i] = 0.f;
++			if (SpinW[i] != 0.f && TfSpinState == 0) TfSpinState = 2;
++		}
++	}
++	// the shown angle as in Drive (anti-strobe cap 0.35 x 360 / k per frame, per captured frame while -rjshots is on) and the blur weight from
++	// the true step
++	CapDiv = CarShotEvery > 0.f ? FMath::Max(1, FMath::RoundToInt(CarShotEvery / Dt)) : 1;
++	BlurA = 0.f;
++	bool bShow = false;
++	for (int32 i = 0; i < 4; ++i)
++	{
++		const FRJWheel& Wd = Def->Car.Wheels[i];
++		const double Cap = FMath::DegreesToRadians(0.35 * 360.0 / double(WheelK(Wd))) / double(CapDiv);
++		const double D = double(SpinW[i]) * double(Dt);
++		TfUnc[i] = FMath::Fmod(TfUnc[i] + D, 2.0 * PI);
++		const double Sh = FMath::Clamp(D, -Cap, Cap);
++		ShownRad[i] = FMath::Fmod(ShownRad[i] + Sh, 2.0 * PI);
++		const float Sg = Wd.SpinSignUE < 0.f ? -1.f : 1.f;
++		TrueStepDeg[i] = float(FMath::RadiansToDegrees(D)) * Sg;
++		ShownStepDeg[i] = float(FMath::RadiansToDegrees(Sh)) * Sg;
++		BlurW[i] = CarSmooth01((float(FMath::Abs(D) / Cap) - 0.6f) / 0.4f);
++		BlurA = FMath::Max(BlurA, BlurW[i]);
++		if (ShownRad[i] != 0.0 || SpinW[i] != 0.f) bShow = true;
++	}
++	if (!bShow) return;   // (never driven, or a placement: the clip's own wheel angle)
++	// the post-pass: no steer, no travel (the group bones keep the clip's pose), the visible stages' part bones about their own hubs
++	P.NumWheels = 4;
++	for (int32 i = 0; i < 4; ++i)
++	{
++		const FRJWheel& Wd = Def->Car.Wheels[i];
++		FRJWheelPose& W = P.Wheels[i];
++		W.Bone = Wd.Bone;
++		W.HubBoneCm = Wd.HubBoneCm;
++		W.Axis = Wd.AxleBone;
++		W.SteerAxis = Wd.SteerAxisBone;
++		W.SteerRad = 0.f;
++		W.TravelCm = 0.f;
++		W.SpinRad = float(ShownRad[i]);
++		W.UncRad = float(TfUnc[i]);
++		for (int32 k = 0; k < Wd.StageHubs.Num(); ++k)
++		{
++			const int32 Bit = PartStageBit[i].IsValidIndex(k) ? PartStageBit[i][k] : 0;
++			if (!(VisibleMask & Bit)) continue;
++			FRJWheelPartPose Pp;
++			Pp.Bone = Wd.StageHubs[k].PartBone; Pp.HubCm = Wd.StageHubs[k].PartHubCm; Pp.Axle = Wd.StageHubs[k].PartAxle;
++			W.Parts.Add(Pp);
++		}
++	}
++}
++
+ void ARJCarCharacter::TickChassis(float Dt)
+ {
+ 	const URJMovement* M = RJMove();
+@@ -927,8 +1090,14 @@ void ARJCarCharacter::TickChassis(float Dt)
+ 	{
+ 		// 3.2: in the air the chassis pitch eases toward the path angle (0.4 s lag) and the roll to level; no steering
+ 		const FVector V = GetVelocity();
+-		const float Path = FMath::RadiansToDegrees(FMath::Atan2(float(V.Z), FMath::Max(float(V.Size2D()), 1.f)));
+-		if (!bWasAir) AirPitch = GPitch;
++		float Path = FMath::RadiansToDegrees(FMath::Atan2(float(V.Z), FMath::Max(float(V.Size2D()), 1.f)));
++		if (!bWasAir) { AirPitch = GPitch; AirLevelT = 0.f; }
++		AirLevelT += Dt;
++		// Lambo finish (repair_cpp, item 11; the check's note 13): the real car keeps roughly its attitude in a fall: the path angle is followed
++		// only within +-15 deg (the arc of a hop off a ramp, the fold's 3 m fall) and a longer fall levels it gently (the target eases to level
++		// from 0.8 s to 2.0 s in the air). Toward the full path angle the 240 m air fold dove nose-first for ~6 s and the chase camera saw
++		// only the black underbody. The proxy keeps 3.2's path angle (its rules were written for it)
++		if (Cfg && Cfg->Run) Path = FMath::Clamp(Path, -15.f, 15.f) * (1.f - CarSmooth01((AirLevelT - 0.8f) / 1.2f));
+ 		AirPitch = FMath::FInterpTo(AirPitch, Path, Dt, 1.f / 0.4f);
+ 		// 2B repair (critic_2b_world 4, check_2b minor): below the drop-crash speed the posed body never goes under the ground: as the
+ 		// falling car nears it, the air pitch is limited to the largest tilt whose lowest body corner stays 0.5 cm above the ground
+@@ -1238,17 +1407,23 @@ void ARJCarCharacter::TickContacts(float Dt)
+ 			LastEventNames += FString::Printf(TEXT("car_water_in:%.2f "), GetVelocity().Size2D() / 100.f);
+ 		}
+ 		if (!bIn && bInWater) LastEventNames += TEXT("car_water_out ");
++		// Lambo finish (repair_cpp, item 2, A18 default "auto-unfold", 3.2): deeper than WaterUnfoldDepthM the real car unfolds into the
++		// wading robot (the press path, the next Drive tick: A_UnfoldRun with 3.7's rules; the water's drag keeps acting on the unfolding
++		// body, TickUnfold) - never the push-back's dead stop (the check: 33.5 m/s -> 0 in 0.03 s). The push-back stays for A18's
++		// push-back mode, the proxy (no robot clips), a crash / the air, and a robot with no room to unfold
++		const bool bCanUnfold = Cfg && Cfg->Run && !Car.bCarWaterPushBack && Def && (Def->UnfoldRunL || Def->UnfoldRunR);
++		const bool bAuto = bCanUnfold && !bWaterNoRoom && !bCr && !bAir;
+ 		if (bDeep && !bWaterDeep)
+ 		{
+-			const bool bCanUnfold = Cfg && Cfg->Run && !Car.bCarWaterPushBack;
+ 			LastEventNames += FString::Printf(TEXT("car_water_deep:%.2f "), WaterDepthM);
+ 			if (!bUnfoldReqLogged) { LastEventNames += bCanUnfold ? TEXT("car_unfold_req ") : TEXT("car_water_pushback "); bUnfoldReqLogged = true; }
+ 		}
++		if (bDeep && bAuto) bWaterUnfoldReq = true;
+ 		if (bIn && Cfg && Cfg->Wake && GetVelocity().Size2D() > 100.f && FMath::Fmod(WorldTime, 0.2f) < Dt)
+ 			Fx->Spawn(Cfg->Wake, FVector(Loc.X, Loc.Y, Wh.ImpactPoint.Z), GetVelocity().Rotation(), { { TEXT("Scale"), FMath::Clamp(GetVelocity().Size2D() / 1500.f, 0.3f, 1.5f) } });
+ 		bInWater = bIn; bWaterDeep = bDeep;
+-		// phase 4 builds the auto-unfold (A_UnfoldRun); until then the deep water pushes back in both modes
+-		M->CarWater = bIn ? (bDeep ? 2 : 1) : 0;
++		// (the auto-unfold's frame keeps the surface drag: Water 1; the push-back only where the car cannot unfold)
++		M->CarWater = bIn ? ((bDeep && !bAuto) ? 2 : 1) : 0;
+ 	}
+ 	// rule 39 / car_props: the body (inset 5 cm, 3.2's render limit) inside an RJ_PropSolid this frame
+ 	{
+@@ -1727,6 +1902,14 @@ void ARJCarCharacter::BeginCarRobotCrash()
+ 	// P47 air step owns the pivot from the next frame: calling it here re-based its turn and cost the back-first frames)
+ 	MeshPivot->SetRelativeRotation(FRotator(0.f, GetActorRotation().Yaw, 0.f).Quaternion().Inverse() * Att);
+ 	CrashAfterT = 0.f;
++	// Lambo finish (repair_cpp, item 3; rule 27 (i), spec 39: <= 45 deg/s after a crash): Drive left the base camera on the JET rig weight
++	// (EnterDrive: CamBlend 1, bJetCamInit false), so BeginCrash's 1.2 s blend-out came from a jet view that was re-aimed along the crash
++	// flight's velocity EVERY frame (the jet's own crash holds its last direction: bJetCamInit is true in jet flight): a 240 m drop crash's
++	// bounce swung the view 97 deg in one frame (first_minutes on the car, cam yaw 94 -> -169, pitch -12 -> +24). The car's crash hands the
++	// view over through the camera actor below; the robot rig starts at the chase view's rotation and turns from there at the crash
++	// framing's 45 deg/s
++	CamBlend = 0.f; CamBlendDur = 0.f;
++	if (FMath::IsFinite(CarCamAt.X)) CamRot = FRotator(FMath::Clamp(CarCamRot.Pitch, -80.f, 60.f), CarCamRot.Yaw, 0.f);
+ 	// the chase camera hands over to the robot's crash camera without a cut: the camera manager blends from the chase view of this frame
+ 	// (a camera actor left there) into the pawn's own camera over 0.8 s
+ 	if (APlayerController* PC = Cast<APlayerController>(GetController()))
+@@ -2452,7 +2635,11 @@ void ARJCarCharacter::GapsNow(float Out[4], uint64& Frame) const
+ 
+ FString ARJCarCharacter::VehicleLogCols() const
+ {
+-	if (Mode != ERJMode::Drive) return TEXT("car,0,0,0,0,0,0,0,0,0,0,0,0,nan,nan,nan,nan,0,0,nan,nan");
++	// Lambo finish (repair_cpp, item 1): outside Drive wheel_w / wheel_step_deg / wheel_blur log the wheels' own spin (the fold from
++	// fold_start, the unfold, the run-down; 0 when they stand)
++	if (Mode != ERJMode::Drive)
++		return FString::Printf(TEXT("car,0,0,0,0,0,0,0,0,0,%.4f,%.4f,%.4f,nan,nan,nan,nan,0,0,nan,nan"),
++			(Def && Def->Car.Wheels.Num() > 2) ? SpinW[2] * (Def->Car.Wheels[2].SpinSignUE < 0.f ? -1.f : 1.f) : 0.f, ShownStepDeg[2], BlurA);
+ 	const URJMovement* M = RJMove();
+ 	const FRJCarModel& K = M->Car;
+ 	const URJMovement::FCarStepLog& L = M->CarLast;
+@@ -2499,7 +2686,10 @@ const TCHAR* ARJCarCharacter::CarLogHeader()
+ 		// Lambo finish (transforms): the V12 model (sound rpm, load, gain dB, the louder band, limiter, master fade, low-pass Hz), the tyre
+ 		// roll / squeal / wind / off-load volumes; the stage meshes' StageFade (43, 34, 32) and LampOn; cruise-hold / run-hold on
+ 		TEXT("car_eng_rpm,car_eng_load,car_eng_db,car_eng_band,car_eng_lim,car_eng_fade,car_eng_lpf,car_roll_vol,car_squeal_vol,car_wind_vol,car_off_vol,")
+-		TEXT("car_fade43,car_fade34,car_fade32,car_lamp,car_cruise,car_runhold,car_tfcam_w");
++		TEXT("car_fade43,car_fade34,car_fade32,car_lamp,car_cruise,car_runhold,car_tfcam_w,")
++		// Lambo finish (repair_cpp): the wheels outside Drive (0 none / 1 rolling / 2 running down), the spin-blur rim opacity shown (max of the
++		// four), the tyre smoke (max rate 0..1, wheels smoking), the car guns' light (0..1), a ground unfold in water (A18)
++		TEXT("car_tf_spin,car_blur_rim,car_smoke,car_smoke_n,car_gun_light,car_wunfold");
+ }
+ 
+ FString ARJCarCharacter::CarLogNeutral()
+@@ -2509,7 +2699,7 @@ FString ARJCarCharacter::CarLogNeutral()
+ 		TEXT("0,0,0,0,0,0,0,0,0,-1,0,0,0,0,-1,0,1,0,0,0,0,")
+ 		TEXT("0,0,0,0,0,nan,0,1,nan,")
+ 		TEXT("0,0,0,0,nan,0,0,0,0,nan,0,0,0,nan,")
+-		TEXT("0,0,0,0,0,0,0,0,0,0,0,1,1,1,1,0,0,-1");
++		TEXT("0,0,0,0,0,0,0,0,0,0,0,1,1,1,1,0,0,-1,0,0,0,0,0,0");
+ }
+ 
+ FString ARJCarCharacter::CarLogCols() const
+@@ -2539,8 +2729,8 @@ FString ARJCarCharacter::CarLogCols() const
+ 	else S += TEXT(",nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan");
+ 	const int32 Kspk = (Def && Def->Car.Wheels.Num() > 0) ? (Def->Car.Wheels[0].KSpokes > 0 ? Def->Car.Wheels[0].KSpokes : 40) : 40;
+ 	S += FString::Printf(TEXT(",%.4f,%.4f,%.4f,%.4f,%.4f,%.4f,%d,%.4f,%.4f,%.4f"), bD ? Travel[0] : 0.f, bD ? Travel[1] : 0.f,
+-		bD ? Travel[2] : 0.f, bD ? Travel[3] : 0.f, bD ? GPitch : 0.f, bD ? GRoll : 0.f, Kspk, bD ? ShownStepDeg[0] : 0.f,
+-		bD ? ShownStepDeg[3] : 0.f, bD ? TrueStepDeg[2] : 0.f);
++		bD ? Travel[2] : 0.f, bD ? Travel[3] : 0.f, bD ? GPitch : 0.f, bD ? GRoll : 0.f, Kspk, (bD || TfSpinState) ? ShownStepDeg[0] : 0.f,
++		(bD || TfSpinState) ? ShownStepDeg[3] : 0.f, (bD || TfSpinState) ? TrueStepDeg[2] : 0.f);
+ 	// 2A fix columns (nan outside Drive / without a readback)
+ 	auto Nf = [](float X) { return FMath::IsFinite(X) ? FString::Printf(TEXT("%.3f"), X) : FString(TEXT("nan")); };
+ 	const bool bCam = bD && FMath::IsFinite(CarCamAt.X);
+@@ -2553,7 +2743,7 @@ FString ARJCarCharacter::CarLogCols() const
+ 		S += FString::Printf(TEXT(",%.4f,%.4f,%.4f,%.3f,%.3f,%.3f"), O[1].SteerDeg, O[2].SteerDeg, O[3].SteerDeg, HubW.X, HubW.Y, HubW.Z);
+ 	}
+ 	else S += TEXT(",nan,nan,nan,nan,nan,nan");
+-	S += FString::Printf(TEXT(",%d"), bD ? CapDiv : 0);
++	S += FString::Printf(TEXT(",%d"), (bD || TfSpinState) ? CapDiv : 0);
+ 	// 2B1 columns
+ 	const bool bHit = bD && ContactSeq != LoggedContactSeq, bLand = bD && LandSeq != LoggedLandSeq;
+ 	LoggedContactSeq = ContactSeq; LoggedLandSeq = LandSeq;
+@@ -2595,5 +2785,7 @@ FString ARJCarCharacter::CarLogCols() const
+ 		EngFade, EngLpf, TyreRollVol, TyreSquealVol, WindVol, OffloadVol, StageFadeNow[0], StageFadeNow[3], StageFadeNow[4], LampOnNow,
+ 		bCruise ? 1 : 0, (bRunHold && Mode == ERJMode::Robot) ? 1 : 0);
+ 	S += FString::Printf(TEXT(",%.4f"), bTfCam ? TfCamW : -1.f);   // the transform camera's chase-rig weight (-1 = no blend running)
++	// Lambo finish (repair_cpp): items 1, 5, 8, 2
++	S += FString::Printf(TEXT(",%d,%.4f,%.4f,%d,%.3f,%d"), TfSpinState, BlurRimLog, SmokeLog, SmokeN, GunLightNow, (Mode == ERJMode::Unfold && bCarGroundUnfold && bUnfoldInWater) ? 1 : 0);
+ 	return S;
+ }
+diff --git a/Source/RobotJetWorld/Private/RJCarCharacterFix.cpp b/Source/RobotJetWorld/Private/RJCarCharacterFix.cpp
+new file mode 100644
+index 0000000..28f1ca5
+--- /dev/null
++++ b/Source/RobotJetWorld/Private/RJCarCharacterFix.cpp
+@@ -0,0 +1,173 @@
++// ARJCarCharacter, Lambo finish round, wave 3b, role "repair_cpp" (docs/briefs/lambo_finish/repair_cpp.md: the independent check's
++// C++ items, docs/status/check_lambo_final.md): the water depth under the car (item 2), the tyre smoke (item 5) and the car guns' muzzle
++// flash and light on the body (item 8). The car only: nothing here runs on the jet (the jet has no ARJCarCharacter), rule J.
++#include "RJCarCharacter.h"
++#include "RobotJetWorld.h"
++#include "RJMovement.h"
++#include "RJTransformerDef.h"
++#include "RJGameConfig.h"
++#include "RJCombatComponent.h"
++#include "RJFxComponent.h"
++#include "NiagaraComponent.h"
++#include "NiagaraSystem.h"
++#include "Components/PointLightComponent.h"
++#include "Components/SkeletalMeshComponent.h"
++#include "Engine/World.h"
++
++float ARJCarCharacter::WaterDepthHere() const
++{
++	// as TickContacts' depth: the water surface (an RJJet-channel hit) above the bed (RJGround) under the actor (m; 0 = dry)
++	if (!GetWorld()) return 0.f;
++	FCollisionQueryParams Q(SCENE_QUERY_STAT(RJCarWaterHere), false, this);
++	FHitResult Wh, Gh;
++	const FVector Loc = GetActorLocation();
++	const bool bW = GetWorld()->LineTraceSingleByChannel(Wh, Loc + FVector(0.f, 0.f, 500.f), Loc - FVector(0.f, 0.f, 3000.f), RJ_ECC_JET, Q);
++	const bool bG = GetWorld()->LineTraceSingleByChannel(Gh, Loc + FVector(0.f, 0.f, 500.f), Loc - FVector(0.f, 0.f, 3000.f), RJ_ECC_GROUND, Q);
++	return (bW && bG && Wh.ImpactPoint.Z > Gh.ImpactPoint.Z + 5.f) ? float(Wh.ImpactPoint.Z - Gh.ImpactPoint.Z) / 100.f : 0.f;
++}
++
++// ---- item 5 (SPEC_LAMBO rule 38 "smoke + squeal while slip > 8 deg", 5.5 "a drift with tyre smoke"): light grey tyre smoke from the
++// sliding tyres' contact patches: the rear pair while the body slips more than 8 deg (a drift) or the rear wheels spin at a launch, all
++// four in a slide (more than 20 deg); the rate from the slip. NS_TyreSmoke (Tools/fx/fx_systems_car.py): world-space light grey puffs,
++// user floats Rate 0..1 and Scale; one looping component per wheel, kept at that tyre's contact patch
++static constexpr float SmokeSlipRear = 8.f, SmokeSlipFront = 20.f, SmokeSlipSpan = 20.f;
++
++void ARJCarCharacter::TickTyreSmoke(float Dt)
++{
++	const URJMovement* M = RJMove();
++	const FRJCarModel& K = M->Car;
++	const bool bDrive = Mode == ERJMode::Drive && CarCrashPhase == 0;
++	const float S = FMath::Abs(FMath::RadiansToDegrees(K.Slip));
++	const float Vms = GetVelocity().Size2D() / 100.f;
++	const bool bGround = bDrive && M->IsMovingOnGround();
++	// the launch wheelspin (the squeal's own case, lambo_sound model 11: gear 1, the pedal > 0.9, < 6 m/s)
++	const float Spin = (bGround && K.Gear == 1 && !K.bReverse && M->CarTh > 0.9f && Vms < 6.f) ? 0.6f * (1.f - Vms / 6.f) : 0.f;
++	const float Fade = FMath::Clamp(Vms / 3.f, 0.f, 1.f);   // a slide below walking pace raises no smoke
++	SmokeLog = 0.f;
++	int32 NOn = 0;
++	for (int32 i = 0; i < 4; ++i)
++	{
++		const bool bRear = i >= 2;
++		float R = 0.f;
++		if (bGround && bGroundHit[i])
++		{
++			R = FMath::Clamp((S - (bRear ? SmokeSlipRear : SmokeSlipFront)) / SmokeSlipSpan, 0.f, 1.f) * Fade;
++			if (bRear) R = FMath::Max(R, Spin);
++			if (R > 0.f && R < 0.05f) R = 0.05f;   // past the threshold the smoke shows (rule 38: slip > 8 deg = smoke)
++		}
++		SmokeRate[i] = R;
++		SmokeLog = FMath::Max(SmokeLog, R);
++		if (R > 0.f) ++NOn;
++	}
++	SmokeN = NOn;
++	if (SmokeComps.Num() == 0)
++	{
++		if (SmokeLog <= 0.f || bSmokeLoadTried) return;
++		bSmokeLoadTried = true;
++		UNiagaraSystem* Sys = LoadObject<UNiagaraSystem>(nullptr, TEXT("/Game/RobotJet/FX/NS_TyreSmoke.NS_TyreSmoke"), nullptr, LOAD_NoWarn | LOAD_Quiet);
++		if (!Sys) { UE_LOG(LogRJ, Warning, TEXT("car %s: no /Game/RobotJet/FX/NS_TyreSmoke: the tyre smoke is logged, not shown"), *GetName()); return; }
++		for (int32 i = 0; i < 4; ++i)
++		{
++			UNiagaraComponent* C = NewObject<UNiagaraComponent>(this, *FString::Printf(TEXT("TyreSmoke%d"), i));
++			C->SetAsset(Sys);
++			C->SetAutoActivate(false);
++			C->SetUsingAbsoluteLocation(true); C->SetUsingAbsoluteRotation(true);
++			C->SetupAttachment(GetRootComponent());
++			C->RegisterComponent();
++			C->SetVariableFloat(TEXT("Rate"), 0.f);
++			C->SetVariableFloat(TEXT("Scale"), 1.f);
++			SmokeComps.Add(C);
++		}
++		UE_LOG(LogRJ, Display, TEXT("car %s: tyre smoke %s on 4 wheels"), *GetName(), *Sys->GetName());
++	}
++	// each component at its tyre's contact patch (the posed hub of the last wheel readback, down by the radius onto the ground traced there)
++	URJAnimInstance* A = RJAnim();
++	FRJWheelOut O[4]; FTransform MW; uint64 Fr = 0;
++	const bool bO = A && A->LastWheelOut(O, MW, Fr);
++	for (int32 i = 0; i < SmokeComps.Num() && i < 4; ++i)
++	{
++		UNiagaraComponent* C = SmokeComps[i];
++		if (!C) continue;
++		const float R = SmokeRate[i];
++		if (R > 0.f && bO && O[i].bValid && Def && i < Def->Car.Wheels.Num())
++		{
++			const FVector Hub = MW.TransformPosition(O[i].HubCS);
++			const FVector At(Hub.X, Hub.Y, bGroundHit[i] ? GroundZ[i] + 8.f : Hub.Z - Def->Car.Wheels[i].RadiusCm + 8.f);
++			C->SetWorldLocationAndRotation(At, FRotator(0.f, GetActorRotation().Yaw, 0.f));
++			if (!C->IsActive()) C->Activate(true);
++		}
++		C->SetVariableFloat(TEXT("Rate"), R);
++		if (R <= 0.f && C->IsActive() && SmokeRateLast[i] <= 0.f) C->Deactivate();   // (one frame at 0 first: the last puffs leave)
++		SmokeRateLast[i] = R;
++	}
++}
++
++// ---- item 8 (A9 on screen; the check's failure 11: no muzzle flash seen from the chase camera): the car guns fire from CarGun_L / _R in the
++// front intakes, below the bonnet line the chase camera looks over. Each round now (a) flashes NS_JetMuzzle (Fire 1) at the muzzle pushed
++// MuzzleAhead cm along the barrel, past the nose where the chase camera sees it, and (b) pulses a short warm light on the bonnet that lights
++// the car's front and the road from behind. The jet keeps its own (rule J)
++static constexpr float MuzzleAhead = 260.f;      // cm in front of the intake socket: past the bonnet's front edge
++static constexpr float GunLightPulse = 0.045f;   // s per round (the guns fire every ~0.05 s: a flicker while firing)
++
++void ARJCarCharacter::TickGunFlash(float Dt)
++{
++	if (!Combat || !Def) return;
++	const bool bCarGuns = Combat->InCarGuns();
++	const int32 Shots = Combat->Shots;
++	const bool bNew = bCarGuns && Shots > GunShotsSeen;
++	GunShotsSeen = Shots;
++	if (bNew) { GunFlashT = WorldTime; ++GunFlashRounds; }
++	const float Since = WorldTime - GunFlashT;
++	const bool bOn = bCarGuns && Since < 0.12f;   // the guns' flicker holds between rounds
++	// the light on the bonnet: on with each round, out over the pulse
++	if (!GunLight && bNew)
++	{
++		GunLight = NewObject<UPointLightComponent>(this, TEXT("CarGunLight"));
++		GunLight->SetupAttachment(MeshPivot);
++		GunLight->SetRelativeLocation(FVector(Def->Car.BodyHalfCm.X * 0.95f, 0.f, 2.f * Def->Car.BodyHalfCm.Z * 0.85f));
++		GunLight->SetCastShadows(false);
++		GunLight->SetLightColor(FLinearColor(1.f, 0.62f, 0.28f));
++		GunLight->SetAttenuationRadius(650.f);
++		GunLight->SetIntensityUnits(ELightUnits::Candelas);
++		GunLight->SetIntensity(0.f);
++		GunLight->RegisterComponent();
++	}
++	GunLightNow = (bCarGuns && Since < GunLightPulse) ? 1.f - Since / GunLightPulse : 0.f;
++	if (GunLight)
++	{
++		GunLight->SetIntensity(GunLightNow * 2500.f);
++		GunLight->SetVisibility(GunLightNow > 0.f);
++	}
++	// the flash: two NS_JetMuzzle components (looping, Fire 0..1, +X = the barrel), placed ahead of each intake every frame
++	if (GunFlashComps.Num() == 0)
++	{
++		if (!bNew) return;
++		UNiagaraSystem* Sys = Combat->SysJetMuzzle ? Combat->SysJetMuzzle.Get()
++			: LoadObject<UNiagaraSystem>(nullptr, TEXT("/Game/RobotJet/FX/NS_JetMuzzle.NS_JetMuzzle"), nullptr, LOAD_NoWarn | LOAD_Quiet);
++		if (!Sys) return;
++		for (int32 i = 0; i < 2; ++i)
++		{
++			UNiagaraComponent* C = NewObject<UNiagaraComponent>(this, *FString::Printf(TEXT("CarGunFlash%d"), i));
++			C->SetAsset(Sys);
++			C->SetAutoActivate(false);
++			C->SetUsingAbsoluteLocation(true); C->SetUsingAbsoluteRotation(true);
++			C->SetupAttachment(GetRootComponent());
++			C->RegisterComponent();
++			C->SetVariableFloat(TEXT("Fire"), 0.f);
++			GunFlashComps.Add(C);
++		}
++	}
++	const FVector Nose = MeshPivot->GetForwardVector();
++	for (int32 i = 0; i < GunFlashComps.Num(); ++i)
++	{
++		UNiagaraComponent* C = GunFlashComps[i];
++		if (!C) continue;
++		const FName Sock = i == 0 ? FName(TEXT("CarGun_L")) : FName(TEXT("CarGun_R"));
++		FVector Mz = MeshPivot->GetComponentLocation() + Nose * (Def->Car.BodyHalfCm.X + 20.f);
++		if (Jet32 && Jet32->DoesSocketExist(Sock)) Mz = Jet32->GetSocketLocation(Sock);
++		C->SetWorldLocationAndRotation(Mz + Nose * MuzzleAhead, Nose.Rotation());
++		if (bOn && !C->IsActive()) C->Activate(true);
++		C->SetVariableFloat(TEXT("Fire"), bOn ? 1.f : 0.f);
++		if (!bOn && C->IsActive() && Since > 0.6f) C->Deactivate();
++	}
++}
+diff --git a/Source/RobotJetWorld/Private/RJCarCharacterTf.cpp b/Source/RobotJetWorld/Private/RJCarCharacterTf.cpp
+index d70e874..d32f493 100644
+--- a/Source/RobotJetWorld/Private/RJCarCharacterTf.cpp
++++ b/Source/RobotJetWorld/Private/RJCarCharacterTf.cpp
+@@ -444,6 +444,7 @@ void ARJCarCharacter::StartTfCam(float FromW, float ToW, float Dur, bool bFromCa
+ 	if (bAI) return;
+ 	bTfCam = true; TfCamT0 = WorldTime; TfCamDur = FMath::Max(Dur, 0.1f); TfCamFrom = FromW; TfCamTo = ToW; TfCamW = FromW;
+ 	bTfCamFixed = bFromCarRig;
++	bTfCamZInit = false;   // (repair_cpp, item 9 d: the camera height's rate limit starts from this blend's first frame)
+ 	// the base camera stays on the ROBOT rig while this blend runs (its jet-rig blend is not the car's chase rig)
+ 	CamBlend = 0.f; CamBlendFrom = CamBlendTo = 0.f; CamBlendDur = 0.f;
+ 	LastEventNames += FString::Printf(TEXT("car_tfcam:%.2f:%.2f:%.3f "), FromW, ToW, TfCamDur);
+@@ -496,7 +497,17 @@ void ARJCarCharacter::TickTfCam(float Dt)
+ 		CArm = ArmRot.Quaternion(); CRel = FRotator(-6.f, 0.f, 0.f);
+ 		CFov = FMath::Lerp(70.f, 84.f, CarSmooth01Tf(Spd / 9700.f));
+ 	}
+-	const FVector Lc = FMath::Lerp(RLoc, CLoc, TfCamW);
++	FVector Lc = FMath::Lerp(RLoc, CLoc, TfCamW);
++	// Lambo finish (repair_cpp, item 9 d; spec 39 "no snap at fold / unfold: pivot height step <= 15 cm per frame at 60 fps"): the camera's
++	// height moves at most 14.5 cm per 60 fps frame beyond the body's own FALL this frame (a free fall - the 240 m air fold - is followed at
++	// its own speed); the unfold's kick-up raised the clip's centroid, and the camera on it, 16.3-17.8 cm in a frame. The few cm it lags at
++	// that kick are caught up within frames (the body's rise slows): nothing is left when the blend hands over to a rig
++	{
++		const float MaxStep = 14.5f * Dt * 60.f;
++		const float Fall = FMath::Min(float(GetVelocity().Z), 0.f) * Dt;
++		if (bTfCamZInit) Lc.Z = FMath::Clamp(Lc.Z, TfCamZ + Fall - MaxStep, TfCamZ + MaxStep);
++		TfCamZ = float(Lc.Z); bTfCamZInit = true;
++	}
+ 	const FQuat Qa = FQuat::Slerp(RArm, CArm, TfCamW).GetNormalized();
+ 	const FRotator Rl(FMath::Lerp(RRel.Pitch, CRel.Pitch, TfCamW), FMath::Lerp(RRel.Yaw, CRel.Yaw, TfCamW), FMath::Lerp(RRel.Roll, CRel.Roll, TfCamW));
+ 	Boom->SetWorldRotation(Qa);
+diff --git a/Source/RobotJetWorld/Private/RJCharacterModes.cpp b/Source/RobotJetWorld/Private/RJCharacterModes.cpp
+index 1ae188f..fccd97c 100644
+--- a/Source/RobotJetWorld/Private/RJCharacterModes.cpp
++++ b/Source/RobotJetWorld/Private/RJCharacterModes.cpp
+@@ -1479,7 +1479,8 @@ void ARJCharacter::BeginLanding(const FVector& ImpactVel)
+ 		}
+ 	}
+ 	else LandFadeZ = 0.f;
+-	SetActorRotation(FRotator(0.f, bBackDrift ? ActorYaw : TurnFacing(Dir.Rotation().Yaw, FaceDt), 0.f));   // before the absorb (rule 8)
++	// (Lambo finish, repair_cpp item 6: the car robot's roll leaves the turn to the roll's own tick this frame; the jet: unchanged)
++	SetActorRotation(FRotator(0.f, (bBackDrift || (LandKind == ERJLand::Roll && !LandRollTurnsAtTouchdown())) ? ActorYaw : TurnFacing(Dir.Rotation().Yaw, FaceDt), 0.f));   // before the absorb (rule 8)
+ 	AbsorbJump(C0);
+ 	if (!bLandLoco) Clock.PrevT = -1e-4f;   // the touchdown event (t = 0) fires even when the overshoot starts the clip later (a locomotion landing: its own footfall only)
+ 	bClockFresh = true;     // started at the sub-frame overshoot inside the movement tick: no second advance this frame
+diff --git a/Source/RobotJetWorld/Private/RJGameMode.cpp b/Source/RobotJetWorld/Private/RJGameMode.cpp
+index 07be16f..ac2168a 100644
+--- a/Source/RobotJetWorld/Private/RJGameMode.cpp
++++ b/Source/RobotJetWorld/Private/RJGameMode.cpp
+@@ -588,7 +588,7 @@ void ARJGameMode::RunBot(ARJCharacter* C, float Dt)
+ 		return StepT > 0.5f && Agl < TargetAgl * 1.4f && Vz <= 50.f && Vz > -250.f && FMath::Abs(C->WorldAttitude().Pitch) < 4.f;
+ 	};
+ 
+-	if (RunBotControls(C, Dt, I) || RunBotCombat(C, Dt, I) || RunBotCar(C, Dt, I) || RunBotSwitch(C, Dt, I) || RunBotCarTf(C, Dt, I)) { /* P44 scenarios (RJGameModeBotsControls.cpp / RJGameModeBotsCombat.cpp); Lambo car scenarios (RJGameModeBotsCar.cpp, RJGameModeBotsCarTf.cpp) */ }
++	if (RunBotControls(C, Dt, I) || RunBotCombat(C, Dt, I) || RunBotCar(C, Dt, I) || RunBotSwitch(C, Dt, I) || RunBotCarTf(C, Dt, I) || RunBotCarFix(C, Dt, I)) { /* P44 scenarios (RJGameModeBotsControls.cpp / RJGameModeBotsCombat.cpp); Lambo car scenarios (RJGameModeBotsCar.cpp, RJGameModeBotsCarTf.cpp) */ }
+ 	else if (Scenario == TEXT("film"))
+ 	{
+ 		// m3 brief 9: on L_World the bot keeps to the middle of the avenue from the pull-out on (the landing, the run and the
+diff --git a/Source/RobotJetWorld/Private/RJGameModeBotsCarFix.cpp b/Source/RobotJetWorld/Private/RJGameModeBotsCarFix.cpp
+new file mode 100644
+index 0000000..a082cff
+--- /dev/null
++++ b/Source/RobotJetWorld/Private/RJGameModeBotsCarFix.cpp
+@@ -0,0 +1,265 @@
++// Lambo finish, role "repair_cpp" (wave 3b, item 4; the independent check's failure 5): the car scenarios SPEC_LAMBO 4.5 names that
++// did not exist (car_first_minutes lives in RJGameModeBotsCombat.cpp: its roof part is first_minutes'). -rjchar=car, map T (L_Test) unless
++// the suite line says W; each places the car robot / the car with TestPlaceRobot / TestPlaceVehicle, never reads the real mouse, keyboard
++// or pad, and marks its phases in the events column (fx_<...> tokens) for Tools/test/rules_car_fix.py.
++//   car_fold_walk_L / _R  walk (W + the walk key) 3 s, press F just after the LEFT / RIGHT walk footstep: the dash -> the in-stride fold
++//                    (3.6: no hop fold), Drive 3 s (W = throttle), unfold, run; twice
++//   car_fold_air     (0) a running jump, F at the jump's apex: the air fold (entered at fold_start, 3.6 item 6), Drive, the landing;
++//                    (1) run off a spawned 6 m platform, F 0.3 s after its edge; (2) a ground unfold at 20 m/s and F again 0.2 s into it:
++//                    one queued reverse (3.8: the in-stride fold once the robot runs)
++//   car_probe_kb / car_probe_pad  the jet's held-input probe on the car robot (4 directions x 4 s, the circle, the reversal, the from-rest
++//                    A / S holds) and then the car: W / RT 4 s, the stick / A-D held left 3 s and right 3 s with the throttle, the brake into
++//                    reverse, the handbrake at speed, a steering circle, the look input around the car (07:297)
++//   car_topspeed_hold  the car placed at 97 m/s, full throttle 10 s with small steer inputs (4.5: rules 34, 35, 39)
++//   car_gap          the car at 10 m/s at a 1.5 m gap between two posts (RJ_PropSolid): blocked (4.5)
++#include "RJGameMode.h"
++#include "RobotJetWorld.h"
++#include "RJCharacter.h"
++#include "RJCarCharacter.h"
++#include "RJMovement.h"
++#include "RJClipData.h"
++#include "RJTuning.h"
++#include "RJTransformerDef.h"
++#include "Engine/World.h"
++
++static const TCHAR* GCarFixScenarios[] = { TEXT("car_fold_walk_L"), TEXT("car_fold_walk_R"), TEXT("car_fold_air"), TEXT("car_probe_kb"),
++	TEXT("car_probe_pad"), TEXT("car_topspeed_hold"), TEXT("car_gap") };
++
++/** the clip ClipRole (Walk / Run) is the clock clip and its time is within Win s after its footstep event of Side */
++static bool LocoFootJustDown(const ARJCharacter* C, const TCHAR* ClipRole, const TCHAR* Side, float Win = 0.05f)
++{
++	const URJClipData* Cl = C->ClipFor(ClipRole);
++	if (!Cl || C->ClipName() != Cl->ClipName.ToString()) return false;
++	const float T = C->ClipTime(), L = FMath::Max(Cl->GetLength(), 1e-3f);
++	for (const FRJClipEvent& E : Cl->Events)
++		if (E.Name == FName(TEXT("footstep")) && E.Side == FName(Side))
++		{
++			const float D = FMath::Fmod(T - E.T + 2.f * L, L);
++			return D >= 0.f && D <= Win;
++		}
++	return false;
++}
++
++/** the stick on a straight line (P0, unit F; + = right of it), as the car bots' CarHoldLine */
++static void FixHoldLine(FRJInput& I, const ARJCharacter* C, const FVector& P0, const FVector& F, float Max = 0.35f)
++{
++	const FVector Rt(-F.Y, F.X, 0.f);
++	const float E = FVector::DotProduct(C->GetActorLocation() - P0, Rt) / 100.f;
++	const float ED = FVector::DotProduct(C->GetVelocity(), Rt) / 100.f;
++	I.Move.X = FMath::Clamp(-0.35f * E - 0.25f * ED, -Max, Max);
++}
++
++static void FixHoldSpeed(FRJInput& I, float SpdMs, float WantMs)
++{
++	I.Boost = FMath::Clamp(0.4f + 1.0f * (WantMs - SpdMs), 0.f, 1.f);
++	I.Brake = FMath::Clamp(0.5f * (SpdMs - WantMs - 0.5f), 0.f, 0.8f);
++	if (I.Brake > 0.f) I.Boost = 0.f;
++}
++
++bool ARJGameMode::RunBotCarFix(ARJCharacter* C, float Dt, FRJInput& I)
++{
++	bool bMine = false;
++	for (const TCHAR* S : GCarFixScenarios) if (Scenario == S) { bMine = true; break; }
++	if (!bMine) return false;
++	auto Next = [this](int32 S) { Step = S; StepT = 0.f; };
++	auto Mark = [C](const FString& Tok) { C->LastEventNames += Tok + TEXT(" "); };
++	ARJCarCharacter* Car = Cast<ARJCarCharacter>(C);
++	if (!Car)
++	{
++		if (Step == 0) { Note(FString::Printf(TEXT("RJTEST unsupported: %s needs the car robot (-rjchar=car), got %s"), *Scenario, *C->GetClass()->GetName())); Next(999); }
++		return true;
++	}
++	const ERJMode M = C->GetMode();
++	const float V = C->GetVelocity().Size2D();
++	const URJTuning& Tu = C->Tu();
++	auto PlaceRobot = [&](float Xm, float Ym, float Yaw, float SpeedCm)
++	{
++		const FVector B(Xm * 100.f, Ym * 100.f, 0.f);
++		const float Gz = GroundZ(B, 3000.f, 200000.f);
++		C->TestPlaceRobot(FVector(B.X, B.Y, (Gz > -1e8f ? Gz : 0.f) + C->GroundStartZ()), Yaw, SpeedCm);
++		C->SetBotCamYaw(Yaw);
++		FixP0 = B; FixF = FRotator(0.f, Yaw, 0.f).Vector();
++	};
++	auto PlaceCar = [&](float Xm, float Ym, float Yaw, float SpeedCm)
++	{
++		FVector Loc(Xm * 100.f, Ym * 100.f, 0.f);
++		const float Gz = GroundZ(Loc, 3000.f, 200000.f);
++		Loc.Z = (Gz > -1e8f ? Gz : 0.f) + 300.f;
++		C->TestPlaceVehicle(Loc, Yaw, SpeedCm);
++		C->SetBotCamYaw(Yaw);
++		FixP0 = FVector(Loc.X, Loc.Y, 0.f); FixF = FRotator(0.f, Yaw, 0.f).Vector();
++	};
++
++	// ------------------------------------------------------------------------------------------------ car_fold_walk_L / _R
++	if (Scenario == TEXT("car_fold_walk_L") || Scenario == TEXT("car_fold_walk_R"))
++	{
++		const bool bR = Scenario == TEXT("car_fold_walk_R");
++		const TCHAR* Side = bR ? TEXT("R") : TEXT("L");
++		const int32 K = Step / 10;
++		if (K >= 2) return true;
++		switch (Step % 10)
++		{
++		case 0:
++			if (K == 0) PlaceRobot(-6000.f, bR ? -3160.f : -3120.f, 0.f, 0.f);
++			Mark(FString::Printf(TEXT("fx_case:%d"), K)); Next(Step + 1);
++			break;
++		case 1:   // walk (W + the walk key), then F just after the push foot's walk footstep
++			I.Move.Y = 1.f; I.bWalk = true;
++			if (StepT >= 3.f && M == ERJMode::Robot && LocoFootJustDown(C, TEXT("Walk"), Side))
++			{
++				I.bTransform = true; Mark(FString::Printf(TEXT("fx_press_fold_walk:%s:%.1f"), Side, V)); Next(Step + 1);
++			}
++			else if (StepT > 12.f) { Note(TEXT("car_fold_walk: no press at the walk footstep")); Next(Step + 3); }
++			break;
++		case 2:   // the dash -> the fold -> Drive; W stays held (the throttle in Drive)
++			I.Move.Y = M == ERJMode::Drive ? 0.f : 1.f;
++			if (M == ERJMode::Drive) I.Boost = 1.f;
++			if (M == ERJMode::Drive && C->ModeTime > 3.f) { I.bTransform = true; Mark(FString::Printf(TEXT("fx_press_unfold:%.1f"), V)); Next(Step + 1); }
++			else if (StepT > 12.f) { Note(TEXT("car_fold_walk: no Drive")); Next(Step + 2); }
++			break;
++		case 3:   // the unfold into the run
++			I.Move.Y = M == ERJMode::Drive ? 0.f : 1.f; I.Boost = M == ERJMode::Drive ? 1.f : 0.f;
++			if (M == ERJMode::Robot && C->ModeTime > 2.f) { Mark(TEXT("fx_running")); Next(Step + 1); }
++			else if (StepT > 10.f) Next(Step + 1);
++			break;
++		case 4: if (StepT > 1.5f) Next(K * 10 + 10); break;   // stop, the next case
++		default: break;
++		}
++		return true;
++	}
++
++	// ------------------------------------------------------------------------------------------------ car_fold_air
++	if (Scenario == TEXT("car_fold_air"))
++	{
++		switch (Step)
++		{
++		// (0) a running jump, F at the apex
++		case 0: PlaceRobot(-6000.f, -3200.f, 0.f, 0.f); Mark(TEXT("fx_case:0")); Next(1); break;
++		case 1: I.Move.Y = 1.f; if (StepT >= 3.f && M == ERJMode::Robot && V > Tu.RunBandMin) { I.bJump = true; Mark(TEXT("fx_jump")); Next(2); } break;
++		case 2:
++			I.Move.Y = 1.f;
++			if (M == ERJMode::Fall && C->GetVelocity().Z <= 0.f) { I.bTransform = true; Mark(FString::Printf(TEXT("fx_press_air:%.1f:%.1f"), V, C->GetVelocity().Z)); Next(3); }
++			else if (StepT > 3.f) { Note(TEXT("car_fold_air: no apex")); Next(4); }
++			break;
++		case 3: I.Boost = M == ERJMode::Drive ? 1.f : 0.f; I.Move.Y = M == ERJMode::Drive ? 0.f : 1.f; if (StepT > 4.f) Next(4); break;
++		case 4: I.Brake = V > 5.f ? 1.f : 0.f; if (V <= 5.f || StepT > 6.f) Next(10); break;
++		// (1) off a 6 m platform's edge (spawned: 60 x 20 m, its top 6 m up), F 0.3 s after leaving it
++		case 10:
++		{
++			const FVector B(-6000.f * 100.f, -3240.f * 100.f, 0.f);
++			const float Gz = GroundZ(B, 3000.f, 200000.f);
++			const float G = Gz > -1e8f ? Gz : 0.f;
++			SpawnBox(FVector(B.X, B.Y, G + 300.f), FVector(3000.f, 1000.f, 300.f), TEXT("RJ_World"));
++			C->TestPlaceRobot(FVector(B.X - 2600.f, B.Y, G + 600.f + C->GroundStartZ()), 0.f, 0.f);
++			C->SetBotCamYaw(0.f);
++			Mark(FString::Printf(TEXT("fx_case:1 fx_ledge:%.0f:%.0f"), (B.X + 3000.f) / 100.f, (G + 600.f) / 100.f)); Next(11);
++			break;
++		}
++		case 11: I.Move.Y = 1.f; if (M == ERJMode::Fall) { Mark(TEXT("fx_left_ledge")); Next(12); } else if (StepT > 8.f) Next(14); break;
++		case 12: I.Move.Y = 1.f; if (StepT >= 0.3f) { I.bTransform = true; Mark(FString::Printf(TEXT("fx_press_air:%.1f:%.1f"), V, C->GetVelocity().Z)); Next(13); } break;
++		case 13: I.Boost = M == ERJMode::Drive ? 1.f : 0.f; I.Move.Y = M == ERJMode::Drive ? 0.f : 1.f; if (StepT > 4.f) Next(14); break;
++		case 14: I.Brake = V > 5.f ? 1.f : 0.f; if (V <= 5.f || StepT > 6.f) Next(20); break;
++		// (2) a ground unfold at 20 m/s, F again 0.2 s into it: the queued reverse
++		case 20: PlaceCar(-6000.f, -3280.f, 0.f, 2000.f); Mark(TEXT("fx_case:2")); Next(21); break;
++		case 21: FixHoldSpeed(I, V / 100.f, 20.f); FixHoldLine(I, C, FixP0, FixF); if (StepT >= 1.f && M == ERJMode::Drive && C->ModeTime > 0.5f) { I.bTransform = true; Mark(TEXT("fx_press_unfold")); Next(22); } break;
++		case 22: I.Move.Y = 1.f; if (StepT >= 0.2f && M == ERJMode::Unfold) { I.bTransform = true; Mark(TEXT("fx_press_during_unfold")); Next(23); } else if (StepT > 1.f) Next(23); break;
++		case 23: I.Move.Y = M == ERJMode::Drive ? 0.f : 1.f; I.Boost = M == ERJMode::Drive ? 1.f : 0.f; if (StepT > 6.f) { Mark(TEXT("fx_done")); Next(24); } break;
++		case 24: I.Brake = (M == ERJMode::Drive && V > 5.f) ? 1.f : 0.f; break;
++		default: break;
++		}
++		return true;
++	}
++
++	// ------------------------------------------------------------------------------------------------ car_probe_kb / car_probe_pad
++	if (Scenario == TEXT("car_probe_kb") || Scenario == TEXT("car_probe_pad"))
++	{
++		I.bPad = Scenario == TEXT("car_probe_pad");
++		const FVector2D Dirs[] = { FVector2D(0, 1), FVector2D(-1, 0), FVector2D(0, -1), FVector2D(1, 0) };
++		// the robot: the jet probe's on-foot part (RJGameMode.cpp probe_kb / probe_pad steps 0-6, 60-63) on the car robot
++		if (Step == 0)
++		{
++			BotStart = StreetStart + FVector(0.f, -160000.f, 405.f); BotYaw = 0.f;
++			bool bAir = false;
++			if (!GetWorld()->GetMapName().Contains(TEXT("L_Test")) && !bPlaceholder && !FindTestStart(SpawnName.IsEmpty() ? TEXT("Street") : SpawnName, BotStart, BotYaw, bAir))
++			{ BotStart = C->GetActorLocation(); BotYaw = C->GetActorRotation().Yaw; }
++			const float Gz = GroundZ(FVector(BotStart.X, BotStart.Y, 0.f), 3000.f, 200000.f);
++			C->TestPlaceRobot(FVector(BotStart.X, BotStart.Y, (Gz > -1e8f ? Gz : 0.f) + C->GroundStartZ()), BotYaw, 0.f);
++			Mark(TEXT("fx_probe_robot")); Next(1);
++		}
++		else if (Step >= 1 && Step <= 4) { I.Move = Dirs[Step - 1]; if (StepT > 4.f) Next(Step + 1); }
++		else if (Step == 5) { const float A = StepT * 1.2f; I.Move = FVector2D(FMath::Sin(A), FMath::Cos(A)); if (StepT > 6.f) Next(6); }
++		else if (Step == 6) { I.Move = FVector2D(0.f, StepT < 2.f ? 1.f : -1.f); if (StepT > 5.f) Next(60); }
++		else if (Step == 60 || Step == 62) { if (StepT > 2.f) Next(Step + 1); }
++		else if (Step == 61) { I.Move = FVector2D(-1.f, 0.f); if (StepT > 3.5f) Next(62); }
++		else if (Step == 63) { I.Move = FVector2D(0.f, -1.f); if (StepT > 3.5f) Next(70); }
++		// the car: placed on the same street at rest (+300 cm, it settles), then each held input
++		else if (Step == 70)
++		{
++			const float Gz = GroundZ(FVector(BotStart.X, BotStart.Y, 0.f), 3000.f, 200000.f);
++			C->TestPlaceVehicle(FVector(BotStart.X, BotStart.Y, (Gz > -1e8f ? Gz : 0.f) + 300.f), BotYaw, 0.f);
++			C->SetBotCamYaw(BotYaw);
++			FixP0 = FVector(BotStart.X, BotStart.Y, 0.f); FixF = FRotator(0.f, BotYaw, 0.f).Vector();
++			Mark(TEXT("fx_probe_car")); Next(71);
++		}
++		else if (Step == 71) { I.Boost = 1.f; if (StepT > 4.f) { Mark(TEXT("fx_probe_left")); Next(72); } }              // W / RT
++		else if (Step == 72) { I.Boost = 0.6f; I.Move.X = -1.f; if (StepT > 3.f) { Mark(TEXT("fx_probe_right")); Next(73); } }   // A / stick left
++		else if (Step == 73) { I.Boost = 0.6f; I.Move.X = 1.f; if (StepT > 3.f) { Mark(TEXT("fx_probe_brake")); Next(74); } }    // D / stick right
++		else if (Step == 74) { I.Brake = 1.f; if (StepT > 5.f) { Mark(TEXT("fx_probe_fwd")); Next(75); } }                       // S / LT: brake, then reverse
++		else if (Step == 75) { I.Boost = 1.f; if (StepT > 4.f) { Mark(TEXT("fx_probe_handbrake")); Next(76); } }
++		else if (Step == 76) { I.Boost = 0.5f; I.Yaw = 1.f; I.Move.X = -0.6f; if (StepT > 2.f) { Mark(TEXT("fx_probe_release")); Next(77); } }   // Space / RB
++		else if (Step == 77) { I.Boost = 0.4f; if (StepT > 2.f) { Mark(TEXT("fx_probe_circle")); Next(78); } }
++		else if (Step == 78) { const float A = StepT * 1.2f; I.Boost = 0.5f; I.Move.X = 0.8f * FMath::Sin(A); if (StepT > 6.f) { Mark(TEXT("fx_probe_look")); Next(79); } }
++		else if (Step == 79) { const float A = StepT * 1.2f; I.Boost = 0.3f; I.Look = FVector2D(FMath::Sin(A), FMath::Cos(A)) * (I.bPad ? 0.6f : 0.4f); if (StepT > 6.f) { Mark(TEXT("fx_probe_stop")); Next(80); } }
++		else if (Step == 80) { I.Brake = V > 5.f ? 1.f : 0.f; if (StepT > 4.f) { Mark(TEXT("fx_done")); Next(81); } }
++		return true;
++	}
++
++	// ------------------------------------------------------------------------------------------------ car_topspeed_hold
++	if (Scenario == TEXT("car_topspeed_hold"))
++	{
++		switch (Step)
++		{
++		case 0: PlaceCar(-6000.f, -2100.f, 0.f, 9700.f); Mark(TEXT("fx_top_go")); Next(1); break;
++		case 1:
++			I.Boost = 1.f;
++			I.Move.X = 0.06f * FMath::Sin(StepT * 1.3f) + 0.04f * FMath::Sin(StepT * 3.1f);   // small steer inputs
++			if (StepT >= 10.f) { Mark(FString::Printf(TEXT("fx_top_end:%.2f"), V / 100.f)); Next(2); }
++			break;
++		case 2: I.Brake = V > 5.f ? 1.f : 0.f; if (V <= 5.f) { Mark(TEXT("fx_done")); Next(3); } break;
++		default: break;
++		}
++		return true;
++	}
++
++	// ------------------------------------------------------------------------------------------------ car_gap
++	if (Scenario == TEXT("car_gap"))
++	{
++		// two posts (RJ_PropSolid, 30 x 30 cm, 2 m tall) with a 1.5 m gap between them, 60 m ahead on a clear L_Test lane; the car (2 m
++		// wide) held at 10 m/s on the gap's centre line: blocked
++		static const float GapCm = 150.f, PostHalf = 15.f;
++		switch (Step)
++		{
++		case 0:
++		{
++			PlaceCar(-6000.f, -2200.f, 0.f, 1000.f);
++			const FVector Px = FixP0 + FixF * 6000.f;
++			const float Gz = GroundZ(Px, 3000.f, 200000.f);
++			const float G = Gz > -1e8f ? Gz : 0.f;
++			const FVector Rt(-FixF.Y, FixF.X, 0.f);
++			for (const float S : { -1.f, 1.f })
++				SpawnBox(FVector(Px.X, Px.Y, G + 100.f) + Rt * S * (0.5f * GapCm + PostHalf), FVector(PostHalf, PostHalf, 100.f), TEXT("RJ_PropSolid"));
++			Mark(FString::Printf(TEXT("fx_gap_posts:%.1f:%.1f:%.1f:%.1f"), Px.X, Px.Y, GapCm, FixF.Rotation().Yaw));
++			Next(1);
++			break;
++		}
++		case 1:
++			FixHoldSpeed(I, V / 100.f, 10.f); FixHoldLine(I, C, FixP0, FixF);
++			if (StepT > 9.f) { Mark(TEXT("fx_gap_end")); Next(2); }
++			break;
++		case 2: I.Brake = V > 5.f ? 1.f : 0.f; if (StepT > 2.f) { Mark(TEXT("fx_done")); Next(3); } break;
++		default: break;
++		}
++		return true;
++	}
++	return true;
++}
+diff --git a/Source/RobotJetWorld/Private/RJGameModeBotsCombat.cpp b/Source/RobotJetWorld/Private/RJGameModeBotsCombat.cpp
+index 0044fb1..0826ada 100644
+--- a/Source/RobotJetWorld/Private/RJGameModeBotsCombat.cpp
++++ b/Source/RobotJetWorld/Private/RJGameModeBotsCombat.cpp
+@@ -1,6 +1,7 @@
+ // P44-combat bot scenarios + CSV columns (cpp_combat; SPEC v3 5.6, 6.4, 7.6, 8.3, 9.6). Every scenario marks its phases in the
+ // events column (tokens k_<name>) for Tools/test/rules_p44_combat.py (rules 19-22).
+ #include "RJGameMode.h"
++#include "RJClipData.h"   // (repair_cpp: car_first_minutes reads A_Run's footsteps)
+ #include "RobotJetWorld.h"
+ #include "RJCharacter.h"
+ #include "RJCombatComponent.h"
+@@ -58,6 +59,7 @@ bool ARJGameMode::RunBotCombat(ARJCharacter* C, float Dt, FRJInput& I)
+ 		TEXT("jet_guns_target"), TEXT("jet_guns_overheat"), TEXT("player_death_respawn"), TEXT("knockdown"),
+ 		TEXT("enemy_jet_duel"), TEXT("enemy_ground_assault"), TEXT("enemy_roofguard"), TEXT("enemy_stuck_escape"), TEXT("enemy_full_4"),
+ 		TEXT("blaster_aim"), TEXT("blaster_hip"), TEXT("first_minutes"),   // P46-cam
++		TEXT("car_first_minutes"),   // Lambo finish (repair_cpp, item 4): the roof part is first_minutes' (RunBotP46Cam), the rest RunCarFirstMinutesTail
+ 		TEXT("crash_p47_a0"), TEXT("crash_p47_a30"), TEXT("crash_p47_a60"), TEXT("crash_p47_low"), TEXT("crash_p47_terrain"), TEXT("crash_p47_stick") };   // P47-crash
+ 	bool bMine = false;
+ 	for (const TCHAR* S : Mine) if (Scenario == S) { bMine = true; break; }
+@@ -466,7 +468,7 @@ namespace RJP46
+ bool ARJGameMode::RunBotP46Cam(ARJCharacter* C, float Dt, FRJInput& I)
+ {
+ 	using namespace RJP46;
+-	if (Scenario != TEXT("blaster_aim") && Scenario != TEXT("blaster_hip") && Scenario != TEXT("first_minutes")) return false;
++	if (Scenario != TEXT("blaster_aim") && Scenario != TEXT("blaster_hip") && Scenario != TEXT("first_minutes") && Scenario != TEXT("car_first_minutes")) return false;
+ 	auto Next = [this](int32 S) { Step = S; StepT = 0.f; };
+ 	auto Mark = [C](const FString& Tok) { C->LastEventNames += Tok + TEXT(" "); };
+ 	const ERJMode M = C->GetMode();
+@@ -536,6 +538,8 @@ bool ARJGameMode::RunBotP46Cam(ARJCharacter* C, float Dt, FRJInput& I)
+ 				E->Combat->HP, FVector::Dist(E->GetActorLocation(), C->GetActorLocation()) / 100.f, E->GetSpeed() / 100.f, E->AGL() / 100.f, E->GetInput().Fire); }
+ 		Note(FString::Printf(TEXT("first_minutes step %d: player m%d hp%.0f at %s shooters %d%s"), Step, int32(M), C->Combat->HP, *C->GetActorLocation().ToCompactString(), Director->ShootersNow(), *S));
+ 	}
++	// Lambo finish (repair_cpp, item 4): car_first_minutes = this roof part (steps 0-6) on the car robot, then its own tail (the jet steps never run)
++	if (Scenario == TEXT("car_first_minutes") && Step >= 7) return RunCarFirstMinutesTail(C, Dt, I);
+ 	switch (Step)
+ 	{
+ 	case 0:
+@@ -757,3 +761,114 @@ bool ARJGameMode::RunBotP46Cam(ARJCharacter* C, float Dt, FRJInput& I)
+ 	}
+ 	return true;
+ }
++
++// ================================================================================================ Lambo finish (repair_cpp, item 4)
++// car_first_minutes (SPEC_LAMBO 4.5: "spawn, run, fold, city loop, unfold, fight", gates all incl. 17; the check's failure 4 case kept):
++// the roof part is first_minutes' (steps 0-6 on the car robot: run, turn, stop, aim + shoot the roof enemy, the punch combo, run off the
++// roof edge and the AIR fold); then (7) the car falls the 240 m in Drive to the drop crash (A7) and the robot gets up; (8) a placement on
++// the hero avenue (test_starts Street: 324 m free ahead); (9) run 3 s, the fold on the left push foot; (10) the avenue in Drive at 30 m/s
++// for 7 s with the stick on the lane, brake to 16 m/s; (11) the unfold into the run; (12) a ground enemy 45 m ahead: aim + fire, close
++// in, the punch combo; (13) done. Tokens car_fm_<phase> mark the phases
++bool ARJGameMode::RunCarFirstMinutesTail(ARJCharacter* C, float Dt, FRJInput& I)
++{
++	using namespace RJP46;
++	auto Next = [this](int32 S) { Step = S; StepT = 0.f; };
++	auto Mark = [C](const FString& Tok) { C->LastEventNames += Tok + TEXT(" "); };
++	const ERJMode M = C->GetMode();
++	const float V = C->GetVelocity().Size2D();
++	switch (Step)
++	{
++	case 7:
++		// the air fold off the roof -> Drive in the air -> the drop crash -> the get-up
++		if (StepT <= Dt * 1.5f) Mark(TEXT("car_fm_fall"));
++		if (M == ERJMode::Crash && Sub == 0) { Sub = 1; Mark(TEXT("car_fm_crash")); }
++		if (Sub == 1 && M == ERJMode::Robot && C->ModeTime > 1.f) { Sub = 0; Mark(TEXT("car_fm_up")); Next(8); }
++		if (StepT > 25.f) { Note(TEXT("car_first_minutes: no crash / get-up within 25 s")); Sub = 0; Next(8); }
++		break;
++	case 8:
++	{
++		bool bAir = false;
++		if (!FindTestStart(TEXT("Street"), BotStart, BotYaw, bAir)) { BotStart = C->GetActorLocation(); BotYaw = C->GetActorRotation().Yaw; }
++		C->TestPlaceRobot(BotStart, BotYaw, 0.f);
++		C->SetBotCamRot(BotYaw, -15.f);
++		FixP0 = FVector(BotStart.X, BotStart.Y, 0.f); FixF = FRotator(0.f, BotYaw, 0.f).Vector();
++		Mark(TEXT("car_fm_street")); Next(9);
++		break;
++	}
++	case 9:
++	{
++		// run, then the fold just after the left push foot (A_Run's footstep L)
++		I.Move = StickToward(C, BotYaw, 1.f);
++		bool bFoot = false;
++		if (const URJClipData* Run = C->ClipFor(TEXT("Run")))
++			if (C->ClipName() == Run->ClipName.ToString())
++				for (const FRJClipEvent& E : Run->Events)
++					if (E.Name == FName(TEXT("footstep")) && E.Side == FName(TEXT("L")))
++					{
++						const float L = FMath::Max(Run->GetLength(), 1e-3f), D = FMath::Fmod(C->ClipTime() - E.T + 2.f * L, L);
++						bFoot = D >= 0.f && D <= 0.05f;
++					}
++		if (StepT > 3.f && M == ERJMode::Robot && V > C->Tu().RunBandMin && bFoot) { I.bTransform = true; Mark(TEXT("car_fm_fold")); Next(10); }
++		else if (StepT > 10.f) { Note(TEXT("car_first_minutes: no fold press")); Next(13); }
++		break;
++	}
++	case 10:
++	{
++		// the avenue in Drive: W = the throttle, the stick on the lane; 30 m/s for 7 s, then brake to 16 m/s
++		if (M != ERJMode::Drive) { I.Move = StickToward(C, BotYaw, 1.f); if (StepT > 6.f) Next(13); break; }
++		const FVector Rt(-FixF.Y, FixF.X, 0.f);
++		const float E = FVector::DotProduct(C->GetActorLocation() - FixP0, Rt) / 100.f, ED = FVector::DotProduct(C->GetVelocity(), Rt) / 100.f;
++		I.Move.X = FMath::Clamp(-0.35f * E - 0.25f * ED, -0.35f, 0.35f);
++		const float Want = C->ModeTime < 7.f ? 30.f : 16.f, Vm = V / 100.f;
++		I.Boost = FMath::Clamp(0.4f + 1.f * (Want - Vm), 0.f, 1.f);
++		I.Brake = FMath::Clamp(0.5f * (Vm - Want - 0.5f), 0.f, 0.8f);
++		if (I.Brake > 0.f) I.Boost = 0.f;
++		if (C->ModeTime > 7.f && FMath::Abs(Vm - 16.f) < 1.f) { I.Boost = 0.f; I.Brake = 0.f; I.bTransform = true; Mark(FString::Printf(TEXT("car_fm_unfold:%.1f"), Vm)); Next(11); }
++		else if (C->ModeTime > 14.f) { I.bTransform = true; Mark(TEXT("car_fm_unfold_late")); Next(11); }
++		break;
++	}
++	case 11:
++		// the unfold into the run (W held), then stop
++		I.Move = StepT < 2.5f ? StickToward(C, BotYaw, 1.f) : FVector2D::ZeroVector;
++		if (StepT > 3.5f && M == ERJMode::Robot)
++		{
++			const FVector At = C->GetActorLocation() + FixF * 4500.f + FVector(-FixF.Y, FixF.X, 0.f) * 600.f;
++			ARJEnemy* E = Director ? Director->SpawnOne(1, At, (C->GetActorLocation() - At).Rotation().Yaw, false, 0.f) : nullptr;
++			if (E) { E->bDummy = true; GTarget = E; }
++			Mark(TEXT("car_fm_fight")); Next(12);
++		}
++		else if (StepT > 10.f) Next(13);
++		break;
++	case 12:
++	{
++		// aim + fire 1 s, close in, three punches
++		ARJCharacter* Tg = GTarget.Get();
++		ARJEnemy* TgE = Cast<ARJEnemy>(Tg);
++		if (!Tg || Tg->IsDead()) { Mark(TEXT("car_fm_done")); Next(13); break; }
++		if (StepT < 2.6f)
++		{
++			I.bAim = true;
++			CamToward(C, Chest(Tg), Dt, 150.f);
++			I.Fire = (StepT > 1.1f && StepT < 1.75f) ? 1.f : 0.f;
++			break;
++		}
++		const FVector To = Tg->GetActorLocation() - C->GetActorLocation();
++		if (Sub == 0)
++		{
++			CamToward(C, Chest(Tg), Dt, 120.f, -8.f);
++			I.Move = StickToward(C, To.Rotation().Yaw, To.Size2D() > 2500.f ? 1.f : 0.5f);
++			if (To.Size2D() < 0.85f * C->Tu().MeleeMagnetRange) { Sub = 1; GPhaseT0 = StepT; Mark(TEXT("car_fm_punch")); }
++			if (StepT > 9.f) { Sub = 1; GPhaseT0 = StepT; }
++		}
++		else
++		{
++			const float Tp = StepT - GPhaseT0;
++			if (Sub < 4 && Tp >= (Sub - 1) * 0.6f) { I.bMeleeEdge = true; ++Sub; }
++			if (Tp > 5.f) { if (TgE) TgE->bDummy = false; Sub = 0; Mark(TEXT("car_fm_done")); Next(13); }
++		}
++		break;
++	}
++	default: break;
++	}
++	return true;
++}
+diff --git a/Source/RobotJetWorld/Private/RJGameModeSwitch.cpp b/Source/RobotJetWorld/Private/RJGameModeSwitch.cpp
+index 67400f8..b54c892 100644
+--- a/Source/RobotJetWorld/Private/RJGameModeSwitch.cpp
++++ b/Source/RobotJetWorld/Private/RJGameModeSwitch.cpp
+@@ -222,27 +222,15 @@ void ARJGameMode::DoSwap(ARJCharacter* From, ARJCharacter* To, const FVector& At
+ 	To->InheritFrameClock(From);
+ 	if (To->Combat && From->Combat) { To->Combat->HP = FMath::Clamp(HpFrac, 0.f, 1.f) * To->Combat->MaxHP; To->Combat->LastDamageT = -100.f; }
+ 	if (bBot) To->SetBotInput(Pend);
+-	// the camera: the view of the last rendered frame (the old robot's camera) is held by a camera actor and the camera manager blends
+-	// it into the new pawn's arm over SwitchCamBlend (a hidden parked pawn is not a usable view target: the manager fell back to its
+-	// eyes, a view from inside the new robot, lw_cam1)
++	// the camera (Lambo finish, repair_cpp item 7, lead decision D73): a CUT on the dip's black frame, straight onto the new pawn's own
++	// camera (its rig restarts in PlaceForSwitch: the robot arm behind the body at the old view's yaw), so the picture comes back on the
++	// new character's normal chase view. The old 0.4 s blend from the old view (SwitchCamBlend, a camera actor) opened car -> jet on a
++	// cropped close-up of the jet and pulled back, jet -> car far and pushed in (the check's failure 10): the camera "breathed" at every
++	// switch. DA_Car's SwitchCamBlend is no longer read
+ 	if (PC && PC->PlayerCameraManager)
+ 	{
+-		const FMinimalViewInfo Pov = PC->PlayerCameraManager->GetCameraCacheView();
+-		ACameraActor* CA = SwitchCamActor.Get();
+-		if (!CA)
+-		{
+-			FActorSpawnParameters Sp; Sp.SpawnCollisionHandlingOverride = ESpawnActorCollisionHandlingMethod::AlwaysSpawn;
+-			CA = GetWorld()->SpawnActor<ACameraActor>(Pov.Location, Pov.Rotation, Sp);
+-			SwitchCamActor = CA;
+-		}
+-		if (CA)
+-		{
+-			CA->SetActorLocationAndRotation(Pov.Location, Pov.Rotation);
+-			CA->GetCameraComponent()->SetFieldOfView(Pov.FOV);
+-			if (From->Cam) CA->GetCameraComponent()->PostProcessSettings = From->Cam->PostProcessSettings;
+-			PC->SetViewTarget(CA);
+-		}
+-		PC->SetViewTargetWithBlend(To, D ? D->SwitchCamBlend : 0.4f, VTBlend_Cubic);
++		PC->SetViewTarget(To);
++		From->LastEventNames += TEXT("char_cam_cut ");   // (the swap row: the old pawn's, as char_swap; the new pawn's tokens of this frame are not logged)
+ 	}
+ 	OtherChar = From;
+ 	LastSwitchT = T; HintT0 = T; ++SwitchCount;
+diff --git a/Source/RobotJetWorld/Public/RJCarCharacter.h b/Source/RobotJetWorld/Public/RJCarCharacter.h
+index da0c398..cd55710 100644
+--- a/Source/RobotJetWorld/Public/RJCarCharacter.h
++++ b/Source/RobotJetWorld/Public/RJCarCharacter.h
+@@ -322,6 +322,8 @@ protected:
+ 	bool bCamSlopeEaseNext = false;                // the chase rig's first ground slope after a fold's switch in the air eases
+ 	float TfCamFov = 70.f;
+ 	bool bTfCamFixed = false;            // the unfold: the car rig's last pose (relative); the fold: the chase rig's rest pose
++	float TfCamZ = 0.f;                  // repair_cpp (item 9 d): the transform camera's last height (its rate limit)
++	bool bTfCamZInit = false;
+ 	ERJMode LastTfMode = ERJMode::Robot;
+ 	/** start a blend from the car-rig weight FromW to ToW over Dur s of real time (the base camera stays on the robot rig meanwhile) */
+ 	void StartTfCam(float FromW, float ToW, float Dur, bool bFromCarRig);
+@@ -337,4 +339,52 @@ protected:
+ 	// ---- item 11: the slow-roll / debug side camera in Drive (-rjdbgcam) ----
+ 	bool bDbgCam = false;
+ 	FString DbgCamSpec;
++
++	// ================================================================================================ Lambo finish, wave 3b (repair_cpp:
++	// RJCarCharacterFix.cpp). The car robot only: no jet path calls any of this (rule J)
++	// ---- item 1 (SPEC_LAMBO 2.7, F5, rule 35): the wheels outside Drive. From the fold's fold_start every wheel rolls at the ground speed
++	// (vL / r) so each tyre already rolls when it touches; through an unfold a tyre on the ground keeps rolling at the ground speed and one
++	// off the ground runs down by friction (rate x exp(-dt / SpinFrictionTau)); the shown angle keeps advancing from where it was (never a
++	// snap back to the clip's angle), capped as in Drive (0.35 x 360 / k per frame), the spin-blur rim of a visible car stage with it ----
++	/** each wheel's spin rate outside Drive (rad/s; + = the model's sign, spin_sign_ue x rolling forward) and its uncapped angle (rad) */
++	float SpinW[4] = { 0.f, 0.f, 0.f, 0.f };
++	double TfUnc[4] = { 0.0, 0.0, 0.0, 0.0 };
++	/** this frame's wheel state outside Drive (logged car_tf_spin): 0 none (Drive, or no spin), 1 rolling (a tyre on the ground / the fold
++	 *  from fold_start), 2 running down by friction (no tyre on the ground) */
++	int32 TfSpinState = 0;
++	/** the wheel post-pass outside Drive: the part bones of the visible stages spin about their own hubs (no steer, no travel) */
++	void FillWheelSpinOffDrive(FRJPoseInput& P);
++	/** the fold's fold_start time of the playing clip (clip seconds; a clip without the event: its take-off, else 0) */
++	float FoldStartT() const;
++	/** a wheel's tyre on the ground during the ground unfold (the posed hub of the last evaluation within r + 5 cm of the ground under it) */
++	bool TyreDownNow(int32 i) const;
++	/** the spin-blur rim's own stage (the stage of the wheel's first stage_hubs part) shown this frame: its StageFade opacity (0 hidden) */
++	float BlurRimStageA(int32 i) const;
++	// ---- item 2 (A18): deep water auto-unfolds the real car (the drag keeps acting on the unfolding body) ----
++	bool bWaterUnfold = false;          // this ground unfold was started by deep water
++	bool bWaterUnfoldReq = false;       // deep water this frame: the next Drive tick unfolds (the press path)
++	bool bWaterNoRoom = false;          // the auto-unfold found no room for the robot: the push-back as before (A18's other mode)
++	bool bUnfoldInWater = false;        // this frame's ground unfold is in water (A18's drag acts on it; logged car_wunfold)
++	float WaterUnfoldV = 0.f;           // the speed it started at (cm/s, logged)
++	/** Lambo finish (repair_cpp, item 6): the car robot's landing roll turns its facing in the roll's tick only (rule 13) */
++	virtual bool LandRollTurnsAtTouchdown() const override { return false; }
++	/** the water's depth under the actor (m; 0 dry): the RJJet-channel surface above the RJGround bed */
++	float WaterDepthHere() const;
++	// ---- item 5 (rule 38, 5.5): tyre smoke from the sliding tyres' contact patches ----
++	UPROPERTY() TArray<TObjectPtr<class UNiagaraComponent>> SmokeComps;
++	float SmokeRate[4] = { 0.f, 0.f, 0.f, 0.f };   // this frame's smoke rate per wheel (0..1, logged car_smoke as the max)
++	float SmokeRateLast[4] = { 0.f, 0.f, 0.f, 0.f };
++	float SmokeLog = 0.f;
++	float BlurRimLog = 0.f;                         // item 1: the spin-blur rims' shown opacity this frame (max of the four; logged car_blur_rim)
++	int32 SmokeN = 0;                               // wheels smoking this frame (logged car_smoke_n)
++	bool bSmokeLoadTried = false;
++	void TickTyreSmoke(float Dt);
++	// ---- item 8 (A9 on screen): the car guns' muzzle flash where the chase camera sees it, and a short light on the body ----
++	UPROPERTY() TObjectPtr<class UPointLightComponent> GunLight;
++	UPROPERTY() TArray<TObjectPtr<class UNiagaraComponent>> GunFlashComps;
++	float GunFlashT = -10.f, GunLightNow = 0.f;
++	int32 GunShotsSeen = 0, GunFlashRounds = 0;
++	void TickGunFlash(float Dt);
++	// ---- item 11: a falling car keeps its attitude, levelled gently (logged car_air_level) ----
++	float AirLevelT = 0.f;              // s in the air this flight
+ };
+diff --git a/Source/RobotJetWorld/Public/RJCharacter.h b/Source/RobotJetWorld/Public/RJCharacter.h
+index f3f5b49..73aaccb 100644
+--- a/Source/RobotJetWorld/Public/RJCharacter.h
++++ b/Source/RobotJetWorld/Public/RJCharacter.h
+@@ -447,6 +447,10 @@ protected:
+ 	/** Lambo finish (transforms, rule 24): TickFootLock engages a walk / run foot's lock this many frames before the clip's foot-flat
+ 	 *  begins (the jet: 1, the frame the shown pose lags the clock) */
+ 	virtual float FootLockAheadFrames() const { return 1.f; }
++	/** Lambo finish (repair_cpp, item 6, rule 13): a landing ROLL's touchdown frame turns the facing toward the (clear-path) roll heading in
++	 *  BeginLanding as well as in the roll's own tick of the same frame (the jet: true, two turns of 12 deg; the car robot's 15.35 deg rate
++	 *  made 30.7 deg in one frame: false = the roll's tick alone turns it, at the facing rate) */
++	virtual bool LandRollTurnsAtTouchdown() const { return true; }
+ 	/** the body offset of that pivot (mesh space; zero for the jet): PosedCentroidLocal computes it from the centroid it returns, TickPose
+ 	 *  hands it to the pose input */
+ 	mutable FVector LeanPivotOff = FVector::ZeroVector;
+diff --git a/Source/RobotJetWorld/Public/RJCombatComponent.h b/Source/RobotJetWorld/Public/RJCombatComponent.h
+index ee67bad..bf8a48a 100644
+--- a/Source/RobotJetWorld/Public/RJCombatComponent.h
++++ b/Source/RobotJetWorld/Public/RJCombatComponent.h
+@@ -83,6 +83,7 @@ public:
+ 	static int32 IdOf(const ARJCharacter* C);
+ 
+ private:
++	friend class ARJCarCharacter;   // Lambo finish (repair_cpp, item 8): the car's muzzle flash reads InCarGuns / SysJetMuzzle (no behaviour)
+ 	TWeakObjectPtr<ARJCharacter> Owner;
+ 	/** Lambo phase 1: the owner's per-pawn tuning (ARJCharacter::Tu; the CDO without an owner) */
+ 	const URJTuning& Tu() const;
+diff --git a/Source/RobotJetWorld/Public/RJGameMode.h b/Source/RobotJetWorld/Public/RJGameMode.h
+index 9b62614..83a30b1 100644
+--- a/Source/RobotJetWorld/Public/RJGameMode.h
++++ b/Source/RobotJetWorld/Public/RJGameMode.h
+@@ -100,6 +100,14 @@ private:
+ 	/** Lambo finish (transforms role, RJGameModeBotsCarTf.cpp; SPEC_LAMBO 4.5): car_fold_run_L / _R, car_fold_stand, car_unfold_15 / _40 /
+ 	 *  _97, car_unfold_air, car_cycle, car_jump, car_slow_roll (-rjchar=car); false = not one of them */
+ 	bool RunBotCarTf(ARJCharacter* C, float Dt, FRJInput& I);
++	/** Lambo finish (repair_cpp, item 4; RJGameModeBotsCarFix.cpp): the spec's missing car scenarios of SPEC_LAMBO 4.5: car_fold_walk_L /
++	 *  _R, car_fold_air, car_probe_kb / car_probe_pad, car_topspeed_hold, car_gap (-rjchar=car); false = not one of them */
++	bool RunBotCarFix(ARJCharacter* C, float Dt, FRJInput& I);
++	/** car_first_minutes after the jet's first_minutes roof part (RJGameModeBotsCombat.cpp): the air fold off the tower, the 240 m fall and
++	 *  the drop crash, the get-up, then the street: run, fold, the hero avenue in Drive, unfold, a fight */
++	bool RunCarFirstMinutesTail(ARJCharacter* C, float Dt, FRJInput& I);
++	FVector FixP0 = FVector::ZeroVector, FixF = FVector(1.f, 0.f, 0.f);
++	float FixV = 0.f;
+ 	int32 TfCase = 0;
+ 	float TfT = 0.f, TfV = 0.f, TfThr = 0.f;
+ 	FVector TfP0 = FVector::ZeroVector;
+diff --git a/Tools/fx/fx_systems.py b/Tools/fx/fx_systems.py
+index 92850a4..549f5ae 100644
+--- a/Tools/fx/fx_systems.py
++++ b/Tools/fx/fx_systems.py
+@@ -633,6 +633,8 @@ SPECS['NS_VaporCone'] = dict(user=[('Intensity', 1.0), ('Scale', 1.0)], emitters
+ 
+ # P44 (SPEC_V3_P44 11.4): combat, crash and explosion effects, in their own file (same helpers, same SPECS)
+ exec(open(f'{RJ_ROOT}/Tools/fx/fx_systems_p44.py').read())
++# Lambo finish (repair_cpp, item 5): the car's tyre smoke, in its own file (same helpers, same SPECS)
++exec(open(f'{RJ_ROOT}/Tools/fx/fx_systems_car.py').read())
+ 
+ 
+ # ------------------------------------------------------------------------------------------------ builder
+diff --git a/Tools/fx/fx_systems_car.py b/Tools/fx/fx_systems_car.py
+new file mode 100644
+index 0000000..2e1b462
+--- /dev/null
++++ b/Tools/fx/fx_systems_car.py
+@@ -0,0 +1,21 @@
++# Robot Jet World fx, Lambo finish round (wave 3b, role "repair_cpp", item 5): the car's tyre smoke (SPEC_LAMBO rule 38 "smoke +
++# squeal while slip > 8 deg", 5.5 "a drift with tyre smoke"). exec'd at the end of fx_systems.py like fx_systems_p44.py: it shares that
++# file's helpers (puffs, wpos, r, s, f, ...) and adds to its SPECS. Built by the same builder (build_systems.sh <tag> NS_TyreSmoke).
++#
++# NS_TyreSmoke: LOOPING, WORLD-space light grey puffs from a component the car keeps at a sliding tyre's contact patch (C++
++# ARJCarCharacter::TickTyreSmoke, one component per wheel), +X = the car's heading, +Z = up, local z 0 = the road. User floats:
++# Rate 0..1 (the slip past its threshold; 0 = nothing spawns), Scale (1 = the 4.6 m Lamborghini). Light grey (0.80, 0.80, 0.82), never
++# the brown dust (NS_FootDust / NS_LandDust): sprites 0.55-1.05 m growing x(0.55 + 3 sqrt(age)), soft (fade in 6 %, out over the last
++# 55 % of a 1.6-2.8 s life), hugging the road and rising slowly (buoyancy 18 cm/s^2, drag 1.4 /s), a quarter of the car's velocity
++# inherited, the spawns spread back along the component's motion this frame (a 35 m/s drift leaves a continuous ribbon). Rate (18 + 110
++# Rate)/s x (1 + min(|v| / 20 m/s, 2)).
++TS_V = [('Emitter.S', 'L:User.Scale'), ('Emitter.R', 'L:User.Rate')]
++TS_B = ((-50000, -50000, -50000), (50000, 50000, 50000))
++SPECS['NS_TyreSmoke'] = dict(user=[('Rate', 0.0), ('Scale', 1.0)], emitters=[
++    puffs('Smoke', 0, r(1.6, 2.8), wpos('float3(%s, %s, %s) * Emitter.S' % (s(25), s(15), r(0, 15))) + TRAIL_BACK,
++          'Engine.Owner.Velocity * 0.25 + float3(%s, %s, %s)' % (s(80), s(80), r(20, 70)), '%s * Emitter.S' % r(55, 105), 3.0,
++          'float3(0.80, 0.80, 0.82) * %s' % r(0.92, 1.04), '0.42 * saturate(Emitter.R * 1.5 + 0.25)', TS_V, drag=1.4, buoy=18.0,
++          fade_io=(0.06, 0.55),
++          rate='=(18.0 + 110.0 * Emitter.R) * step(0.01, Emitter.R) * (1.0 + min(length(Engine.Owner.Velocity) / 2000.0, 2.0))',
++          loop=FOREVER, bounds=TS_B),
++])
+diff --git a/Tools/fx/import_tyre_smoke.py b/Tools/fx/import_tyre_smoke.py
+new file mode 100644
+index 0000000..a5a3873
+--- /dev/null
++++ b/Tools/fx/import_tyre_smoke.py
+@@ -0,0 +1,27 @@
++"""Lambo finish (repair_cpp, item 5): load and resave the ONE new system /Game/RobotJet/FX/NS_TyreSmoke in the main project (copied from the
++fx side project by import_tyre_smoke.sh; nothing else under /Game/RobotJet/FX is touched: the jet's systems stay byte-equal) and report
++its user parameters. -> Tools/ue/content/_out/import_tyre_smoke.json"""
++import os as _rj_os  # public copy: RJ_ROOT = the repo root, found from this file's own location
++def _rj_root(d=_rj_os.path.dirname(_rj_os.path.abspath(__file__))):
++    while not _rj_os.path.isfile(_rj_os.path.join(d, "RobotJetWorld.uproject")):
++        if _rj_os.path.dirname(d) == d:
++            raise RuntimeError("Robot Jet World root (RobotJetWorld.uproject) not found above " + __file__)
++        d = _rj_os.path.dirname(d)
++    return d
++RJ_ROOT = _rj_root()
++import sys, os
++sys.path.insert(0, f"{RJ_ROOT}/Tools/ue/content")
++import unreal
++import rjlib
++REP = rjlib.Report("import_tyre_smoke")
++P = "/Game/RobotJet/FX/NS_TyreSmoke"
++try:
++    a = unreal.load_asset(P)
++    REP.check("loaded", a is not None)
++    if a is not None:
++        REP.check("class", a.get_class().get_name())
++        rjlib.EAL.save_loaded_asset(a, only_if_is_dirty=False)
++        REP.check("saved", True)
++except Exception as ex:
++    REP.err("load", ex)
++REP.save()
+diff --git a/Tools/fx/import_tyre_smoke.sh b/Tools/fx/import_tyre_smoke.sh
+new file mode 100755
+index 0000000..a528dfb
+--- /dev/null
++++ b/Tools/fx/import_tyre_smoke.sh
+@@ -0,0 +1,10 @@
++#!/bin/bash
++# Lambo finish (repair_cpp, item 5): copy the fx side project's NS_TyreSmoke (built by Tools/fx/build_systems.sh <tag> NS_TyreSmoke from
++# Tools/fx/fx_systems_car.py) into the main project's Content/RobotJet/FX/ (only that file: the jet's FX stay as they are), under the
++# project lock, then load / resave it in the main project (run_py.sh). Usage: Tools/fx/import_tyre_smoke.sh <tag>
++RJ_ROOT="$(CDPATH= cd -- "$(dirname -- "$0")" && while [ ! -f RobotJetWorld.uproject ]; do [ "$PWD" = / ] && exit 1; cd ..; done; pwd)" || { echo "Robot Jet World root not found above $0" >&2; exit 1; }  # public copy: the repo root, from this script's location
++R="$RJ_ROOT"; SRC="$HOME/RobotJetWorld_fx/Content/RobotJet/FX/NS_TyreSmoke.uasset"; TAG=${1:-tyresmoke}
++[ -f "$SRC" ] || { echo "no $SRC (build it first)"; exit 2; }
++python3 "$R/Tools/ue/ue_lock.py" --wait 900 /bin/cp "$SRC" "$R/Content/RobotJet/FX/NS_TyreSmoke.uasset" || exit $?
++echo "copied $(stat -f %z "$R/Content/RobotJet/FX/NS_TyreSmoke.uasset") bytes"
++"$R/Tools/ue/run_py.sh" "$R/Tools/fx/import_tyre_smoke.py" "$TAG"
+diff --git a/Tools/test/check_rules_car.py b/Tools/test/check_rules_car.py
+index 8121c3a..014bb2f 100644
+--- a/Tools/test/check_rules_car.py
++++ b/Tools/test/check_rules_car.py
+@@ -120,9 +120,91 @@ def _car_anim(rows):
+     return res, fails
+ 
+ 
+-check_rules.check = _car_check
++def _rule9_car(rows, res, fails, f):
++    """repair_cpp (item 9; the check: "rule 9 FAIL (the jet's 12 m/s thresholds, unscaled: the car's roll at vh 10 m/s is right for x f)"):
++    check_rules.py rule 9 with SPEC_LAMBO 4.1's car constants on a car run: speeds x f (12 m/s -> 12 f, the 0.5 m/s margins x f, the
++    0.5 m/s 'stopped' x f), times x f (0.30 s, 1.3 s), accelerations x 1 (25 m/s^2), the 50 % share x 1. The jet runs keep check_rules.py"""
++    LAND, ROBOT = check_rules.LAND, check_rules.ROBOT
++    tele = set(i for i, r in enumerate(rows) if 'teleport' in r['ev'])
++    fails[9] = []
++    lands = 0
++    n = len(rows)
++    T12, Hi, Lo, T6 = 12.0 * f, 12.5 * f, 11.5 * f, 6.5 * f
++    for i in range(1, n):
++        r, q = rows[i], rows[i - 1]
++        if r['mode'] != LAND or q['mode'] == LAND or r['land'] in (4, 5) or i in tele:
++            continue
++        lands += 1
++        vz, vh, k = -q['vz'] / 100.0, q['speed_h'] / 100.0, r['land']
++        name = {1: 'roll', 2: 'light', 3: 'heavy', 6: 'stumble'}.get(k, str(k))
++        bad = None
++        if vz > Hi and vh < Lo and k != 3: bad = 'heavy'
++        elif vz > Hi and vh > Hi and k not in (1, 6): bad = 'roll (or stumble without room)'
++        elif vz < Lo and vh < Lo and k != 2: bad = 'light'
++        elif T6 < vz < Lo and vh > Hi and k not in (1, 2): bad = 'roll (or light without room)'
++        if bad:
++            fails[9].append(f"t={r['t']:.3f} touchdown vz {vz:.1f} vh {vh:.1f} m/s -> {name}, want {bad} (car: thresholds x f {f:.3f})")
++        if k == 3:
++            later = [x for x in rows[i:i + 60] if x['t'] - r['t'] >= 0.30 * f]
++            if later and later[0]['speed_h'] > 50 * f:
++                fails[9].append(f"t={r['t']:.3f} heavy landing still at {later[0]['speed_h'] / 100:.1f} m/s {0.30 * f:.2f} s after touchdown (skid)")
++        if k == 6:
++            seg = [x for x in rows[i:i + 120] if x['t'] - r['t'] <= 1.3 * f and x['mode'] in (LAND, ROBOT)]
++            for a in range(len(seg)):
++                b = next((c for c in range(a, len(seg)) if seg[c]['t'] - seg[a]['t'] >= 0.1), None)
++                if b is None: break
++                dec = (seg[a]['speed_h'] - seg[b]['speed_h']) / 100.0 / (seg[b]['t'] - seg[a]['t'])
++                if dec > 25.0:
++                    fails[9].append(f"t={seg[a]['t']:.3f} stumble sheds {dec:.1f} m/s^2 (> 25: a slam stop)"); break
++            if seg and min(x['speed_h'] for x in seg) > 0.5 * q['speed_h']:
++                fails[9].append(f"t={r['t']:.3f} stumble kept > 50 % of {vh:.1f} m/s for {1.3 * f:.2f} s")
++            bad_clip = [x for x in seg if x['mode'] == LAND and x['clip'] not in ('A_Run', 'A_Walk', 'A_Idle')]
++            if bad_clip:
++                fails[9].append(f"t={bad_clip[0]['t']:.3f} stumble plays {bad_clip[0]['clip']} (in place at {bad_clip[0]['speed_h'] / 100:.1f} m/s)")
++    res[9] = (('PASS' if not fails[9] else 'FAIL') + ' (car: speed thresholds x f)') if lands else 'N/A (no landing)'
++
++
++import rules_p44_controls  # noqa: E402
++_controls_check = rules_p44_controls.check
++
++
++def _car_controls(rows):
++    """rules 16-18 as rules_p44_controls.py, except rule 17's stick_wiggle head-bone lateral limit on a car run: 0.5 m x s (SPEC_LAMBO 4.1:
++    "rule 17's head lateral offset 0.5 m -> 0.5 m x s (lean 3 deg unchanged)"; repair_cpp item 9 b: it stayed 50 cm)"""
++    res, fails = _controls_check(rows)
++    car = sum(1 for r in rows if r.get('char') == 'car') > len(rows) // 2
++    if not car:
++        return res, fails
++    lim = 50.0 * CAR_S
++    keep = [x for x in fails.get(17, []) if not x.startswith('stick_wiggle: head-bone lateral offset')]
++    hl = []
++    for r in rows:
++        if 'c_wiggle' in r['ev']:
++            for t in r['ev']:
++                if t.startswith('c_headlat='):
++                    try: hl.append(abs(float(t.split('=')[1])))
++                    except ValueError: pass
++    if hl and max(hl) > lim: keep.append(f"stick_wiggle: head-bone lateral offset {max(hl):.0f} cm (car limit {lim:.1f} = 50 x s)")
++    fails[17] = keep
++    if str(res.get(17, '')).startswith(('PASS', 'FAIL')):
++        res[17] = ('PASS' if not keep else 'FAIL') + res[17][res[17].index(' '):] + (f' [car: the wiggle limit {lim:.1f} cm = 50 x s]' if hl else '')
++    return res, fails
++
++
++_jet_car_check = _car_check
++
++
++def _car_check_all(rows):
++    res, fails = _jet_car_check(rows)
++    if sum(1 for r in rows if r.get('char') == 'car') > len(rows) // 2:
++        _rule9_car(rows, res, fails, math.sqrt(CAR_S))
++    return res, fails
++
++
++check_rules.check = _car_check_all
+ rules_p44_combat.check = _car_combat
+ rules_p46_anim.check = _car_anim
++rules_p44_controls.check = _car_controls
+ 
+ if __name__ == '__main__':
+     check_rules.main()
+diff --git a/Tools/test/rules_car.py b/Tools/test/rules_car.py
+index 674640f..1f5019e 100644
+--- a/Tools/test/rules_car.py
++++ b/Tools/test/rules_car.py
+@@ -181,6 +181,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+ import rules_car_crash   # v4 (2B2): walls, crashes, rams (rule 40)
+ import rules_car_world   # Lambo finish (world role): 41, 19f, a9, b7, 40r (rules_car_world.py)
+ import rules_car_tf      # Lambo finish (transforms role): 42e / 42k, 7-10, 14, 28-33, 39t, 44 (rules_car_tf.py)
++import rules_car_fix     # Lambo finish (repair_cpp role): the new 4.5 scenarios' own rules (rules_car_fix.py)
+ import re
+ 
+ 
+@@ -252,6 +253,28 @@ def marks(rows, tok):
+ 
+ SIGNS = spin_signs(f'{RJ_ROOT}/SourceArt/car/proxy/wheels_proxy.json')
+ 
++# Lambo finish (repair_cpp, item 12): "PENDING" meant "the column it reads is measured in a later phase"; every phase is built now, so a
++# rule that finds NO rows of its kind in a run is N/A there (the run does not exercise it: a pure on-foot stretch, a car that never
++# touches the ground), except on the scenarios SPEC_LAMBO 4.5 names as that rule's gate, where finding no rows is a FAIL (the run failed to
++# exercise what it exists for). The gates (4.5's table; the prefixes match the CSV names):
++GATES = {
++    '34': ('car_fold_walk_', 'car_fold_run_', 'car_fold_air', 'car_launch', 'car_topspeed_hold', 'car_brake', 'car_reverse', 'car_slope',
++           'car_kerbs', 'car_ramp_jump', 'car_cycle'),
++    '35': ('car_launch', 'car_topspeed_hold', 'car_brake', 'car_unfold_15', 'car_unfold_40', 'car_unfold_97', 'car_cycle'),
++    '36': ('car_launch', 'car_corner_', 'car_slalom', 'car_reverse', 'car_probe_'),
++    '37': ('car_brake', 'car_corner_', 'car_slalom'),
++    '38': ('car_drift_',),
++    '39': ('car_topspeed_hold', 'car_corner_', 'car_slalom', 'car_drift_', 'car_reverse', 'car_slope', 'car_kerbs', 'car_props',
++           'car_ramp_jump', 'car_wall_', 'car_probe_', 'car_cycle'),
++}
++
++
++def nodata(scen, rule):
++    """the status of a rule that found no rows of its kind in this run: FAIL on its 4.5 gate scenarios, else N/A (item 12)"""
++    m = re.match(r'(\d+)', str(rule))
++    base = m.group(1) if m else str(rule)
++    return 'FAIL' if any(k in scen for k in GATES.get(base, ())) else 'N/A'
++
+ 
+ class Out:
+     def __init__(self):
+@@ -307,21 +330,33 @@ def check(path, o, wb, radii):
+             r['car_rfl_cm'] = r['car_rfr_cm'] = r.get('car_wf_cm', 'nan'); r['car_rrl_cm'] = r['car_rrr_cm'] = r.get('car_wr_cm', 'nan')
+     rules_car_world.check(scen, rows, load_cues(path), o)
+     rules_car_tf.check(scen, rows, load_cues(path), o, path)
+-    # Lambo finish: the switch / first-launch / fight scenarios are on foot (or switch robots): no Drive gate on them
+-    if any(k in scen for k in ('car_switch', 'car_first_launch', 'car_enemies', 'car_relatch', 'car_fold_', 'car_unfold_', 'car_cycle', 'car_jump', 'melee_combo')):   # (+ transforms' scenarios; melee_combo: the jet's on-foot combo as the car robot, lead 14:25)
++    rules_car_fix.check(scen, rows, o)
++    # Lambo finish (repair_cpp, item 9 e; the check's test change (e)): the transforms' scenarios used to return here, so every Drive rule
++    # below (34-39, rule 35's wheels) never ran on the real car's folds / unfolds / cycle. Now only the ON-FOOT scenarios (no Drive part)
++    # skip; the MIXED ones (robot and Drive parts) run every Drive rule on their Drive rows (drive_rows: each return to Drive starts a new
++    # segment, like a placement) and only the pure Drive scenarios keep the "never leaves Drive" check
++    ON_FOOT = ('car_switch', 'car_first_launch', 'car_jump', 'melee_combo')
++    MIXED = ('car_fold_', 'car_unfold_', 'car_cycle', 'car_relatch', 'car_enemies', 'car_probe_', 'car_first_minutes', 'first_minutes',
++             'car_water', 'car_gap')
++    first = next((i for i, r in enumerate(rows) if r['mode'] == '10'), None)
++    if any(k in scen for k in ON_FOOT) or (first is None and any(k in scen for k in MIXED)):
+         dmax = max((fnum(r['speed_h']) for r in rows if r['mode'] == '10'), default=0.0) / 100.0
+         o.add(scen, 'drive', 'PASS' if dmax <= VMAX * 1.001 else 'FAIL', f'(on foot / switch scenario) max Drive speed {dmax:.3f} m/s (cap 97.097)')
+         return
+     # ---- drive: mode and the hard cap
+-    first = next((i for i, r in enumerate(rows) if r['mode'] == '10'), None)
+     if first is None:
+         o.add(scen, 'drive', 'FAIL', 'never in Drive (mode 10)'); return
+     # Lambo finish: after the real car's crash (car_crash_path:robot) the car is the robot (40r judges those rows)
+     rob = next((i for i, r in enumerate(rows) if 'car_crash_path:robot' in r['events'].split()), None)
+     bad = [r['frame'] for r in rows[first:rob] if r['mode'] != '10']
+-    vmax = max(fnum(r['speed_h']) for r in rows[first:]) / 100.0
+-    o.add(scen, 'drive', 'PASS' if not bad and vmax <= VMAX * 1.001 else 'FAIL',
+-          f'{len(rows) - first} Drive rows from frame {rows[first]["frame"]}; non-Drive rows after it {len(bad)}; max speed {vmax:.3f} m/s (cap 97.097)')
++    vmax = max(fnum(r['speed_h']) for r in rows[first:] if r['mode'] == '10') / 100.0
++    if any(k in scen for k in MIXED):
++        nd = sum(1 for r in rows if r['mode'] == '10')
++        o.add(scen, 'drive', 'PASS' if vmax <= VMAX * 1.001 else 'FAIL',
++              f'(mixed robot / Drive scenario) {nd} Drive rows, {len(bad)} other rows after the first; max Drive speed {vmax:.3f} m/s (cap 97.097)')
++    else:
++        o.add(scen, 'drive', 'PASS' if not bad and vmax <= VMAX * 1.001 else 'FAIL',
++              f'{len(rows) - first} Drive rows from frame {rows[first]["frame"]}; non-Drive rows after it {len(bad)}; max speed {vmax:.3f} m/s (cap 97.097)')
+     dr = rows[first:]
+     drc = dr   # v4: all Drive rows (the crash rules)
+     dr = drive_rows(dr)
+@@ -384,14 +419,14 @@ def check(path, o, wb, radii):
+         # v1: against the SIGNED forward speed vL (v0 compared with the unsigned speed: 200 % in reverse, car_reverse)
+         e = abs(fnum(r['wheel_w']) * fnum(r['car_wr_cm']) / 100.0 - fnum(r['car_vl']) / 100.0) / v
+         worst = max(worst, e); n += 1
+-    o.add(scen, '35a', 'PASS' if n and worst <= 0.03 else ('PENDING' if not n else 'FAIL'),
++    o.add(scen, '35a', 'PASS' if n and worst <= 0.03 else (nodata(scen, '35a') if not n else 'FAIL'),
+           f'free rolling |wheel_w r - v| / v worst {100 * worst:.4f} % over {n} rows (<= 3 %)')
+     # ---- 35 (b) engineering-20 on the log, per wheel and placement segment
+     cols = ('car_ang_fl', 'car_ang_fr', 'car_ang_rl', 'car_ang_rr')
+     rcols = ('car_rfl_cm', 'car_rfr_cm', 'car_rrl_cm', 'car_rrr_cm')   # (Lambo finish: per wheel)
+     have = all(c in dr[0] for c in cols + ('car_wf_cm',))
+     if not have:
+-        o.add(scen, '35b', 'PENDING', 'no per-wheel uncapped angle / radius columns')
++        o.add(scen, '35b', nodata(scen, '35b'), 'no per-wheel uncapped angle / radius columns')
+     else:
+         worst, nseg = 0.0, 0
+         for seg in segments(dr):
+@@ -406,9 +441,10 @@ def check(path, o, wb, radii):
+                     integ += fnum(r['car_vl']) / 100.0 * fnum(r['car_dt']) / (fnum(r[rc]) / 100.0)
+                     e = abs(abs(fnum(r[c]) - a0) - abs(math.degrees(integ)))
+                     worst = max(worst, e)
+-        o.add(scen, '35b', 'PASS' if nseg and worst <= 0.5 else ('PENDING' if not nseg else 'FAIL'),
++        o.add(scen, '35b', 'PASS' if nseg and worst <= 0.5 else (nodata(scen, '35b') if not nseg else 'FAIL'),
+               f'uncapped spin angle vs integral vL dt / r: worst {worst:.4f} deg over {nseg} segments x 4 wheels (<= 0.5 deg; the pose half: 2A2)')
+     v1_rules(scen, dr, o)
++    rule38b(scen, dr, o)   # Lambo finish (repair_cpp, item 5): the tyre smoke on every run
+     # ---- v2 (2A fix)
+     rule36(scen, dr, o, wb)          # D50
+     if 'car_ang_fl' in dr[0]:
+@@ -427,7 +463,7 @@ def check(path, o, wb, radii):
+     if 'drop_roof' in scen:
+         rule_rampjump(scen, dr, o, tok='car_droproof:', D=0.0, tag='drop')
+     if 'car_water' in scen:
+-        rule_water(scen, dr, o, wb)
++        rule_water(scen, dr, o, wb, drc)
+     if 'car_props' in scen:
+         rule_props(scen, drc, o)   # (v4: with the crash rows: the 40 m/s hit's row starts the crash)
+     # ---- v4 (2B2): walls, crashes (rule 40), rams
+@@ -505,7 +541,8 @@ def check(path, o, wb, radii):
+         o.add(scen, '42a', 'PASS' if not jet else 'FAIL', f'jet engine cues (jet_*, not the guns) in the cue log: {len(jet)} ({os.path.basename(cues)})')
+     else:
+         o.add(scen, '42a', 'PASS', f'no cue log written ({os.path.basename(cues)} absent: no cue played at all, so no jet_* loop)')
+-    o.add(scen, '42b', 'PENDING', 'car cues (ignite / gear_shift / squeal / engine rpm) come with DA_AudioCues_Car in phase 5')
++    # (42b, 'the car cues come with phase 5', removed by repair_cpp (item 12): the car cues are built and judged by rules_car_tf.py: 42e
++    # (engine rpm, gear_shift, squeal), 42k (the Drive landing keys), 7 (fold / lock / unfold / unfold_lock); r9D's folds have no ignite)
+ 
+ 
+ # ---- v2 (2A fix) ----------------------------------------------------------------------------------------------------------
+@@ -661,7 +698,7 @@ def rule35d(scen, dr, o):
+                 if abs(fwd) > 0.5 and darc * fwd < 0:
+                     wrong += 1
+     if not nseg:
+-        o.add(scen, '35d', 'PENDING', 'no Drive rows with a model step'); return
++        o.add(scen, '35d', nodata(scen, '35d'), 'no Drive rows with a model step'); return
+     o.add(scen, '35d', 'PASS' if tol_worst <= 0.0 and wrong == 0 else 'FAIL',
+           f'uncapped wheel arc vs the actor travel along the body: cumulative worst {worst:.3f} cm over {nrow} rows x 4 wheels, {nseg} segments '
+           f'(<= 0.5 deg x r + 0.1 cm = {0.5 * math.pi / 180 * 38.04 + 0.1:.3f} cm rear); wrong-direction frames {wrong}')
+@@ -691,7 +728,7 @@ def rule35v(scen, dr, o):
+         elif abs(app) < 1e-3: still += 1
+         i += div
+     if not nwin:
+-        o.add(scen, '35v', 'PENDING', 'no rolling rows with the cap divisor column'); return
++        o.add(scen, '35v', nodata(scen, '35v'), 'no rolling rows with the cap divisor column (or none above 1 m/s)'); return
+     o.add(scen, '35v', 'PASS' if not (back or still or over) else 'FAIL',
+           f'shown rim per captured frame: {nwin} windows; beyond 0.45 x 360 / k {over}; apparent backward {back}; standing still {still}')
+ 
+@@ -705,7 +742,7 @@ def rule39f(scen, dr, o):
+     sys.path.insert(0, f'{RJ_ROOT}/Tools/lambo')
+     import cam_frame
+     if 'car_cam_x' not in dr[0]:
+-        o.add(scen, '39f', 'PENDING', 'no camera pose columns'); return
++        o.add(scen, '39f', nodata(scen, '39f'), 'no camera pose columns'); return
+     t = [fnum(r['t']) for r in dr]
+     tele, look = -1e9, -1e9
+     n, bad_b, bad_in, worst_b, worst_s = 0, [], [], 9.0, 9.0
+@@ -740,7 +777,7 @@ def rule39f(scen, dr, o):
+         if m['behind'] or side < 0.0: bad_in.append(r['frame'])
+         if m['bottom'] < 0.08: bad_b.append(r['frame'])
+     if not n:
+-        o.add(scen, '39f', 'PENDING', 'no follow-camera rows'); return
++        o.add(scen, '39f', nodata(scen, '39f'), 'no follow-camera rows'); return
+     o.add(scen, '39f', 'PASS' if not bad_b and not bad_in else 'FAIL',
+           f'car on screen over {n} rows: lowest corner above the bottom edge worst {worst_b:.3f} of the frame height (>= 0.08), '
+           f'rows below {len(bad_b)}; top / side margin worst {worst_s:.3f} (>= 0), rows outside {len(bad_in)}'
+@@ -774,7 +811,57 @@ def rule38(scen, dr, o):
+         res.append(f'press at {v0:.1f} m/s: held |slip| {min(held) if held else float("nan"):.2f}..{max(held) if held else float("nan"):.2f} deg (15-55); '
+                    f'release -> < 5 deg after {t5 if t5 is None else round(t5, 3)} s (<= 1.5); speed loss worst {100 * loss:.2f} %/s (<= 15)')
+     o.add(scen, 38, 'PASS' if ok else 'FAIL', ' | '.join(res))
+-    o.add(scen, '38b', 'PENDING', 'smoke + squeal while slip > 8 deg: tyre smoke FX and the squeal cue come with 2B / phase 5')
++
++
++def rule38b(scen, dr, o):
++    """Lambo finish (repair_cpp, item 5; written before the first smoke run from rule 38 "smoke + squeal while slip > 8 deg" and the C++
++    design of ARJCarCharacter::TickTyreSmoke): on every Drive row on the ground (car_air 0, no crash) above 3 m/s, judged on rows whose
++    previous row is the same case (the smoke reads the model's slip of the step before the row: one frame of latency):
++      |slip| > 8 deg -> tyre smoke on (car_smoke > 0) from at least the rear pair (car_smoke_n >= 2) and the squeal loop up
++      (car_squeal_vol > 0.05, after its 0.08 s one-pole rise: from 0.3 s into the slide);
++      |slip| > 20 deg (a slide) -> all four smoke (car_smoke_n 4);
++      |slip| < 5 deg, no launch wheelspin (gear 1, car_throttle > 0.9, < 6 m/s) -> no smoke (car_smoke 0).
++    No row with |slip| > 8 deg in a run: N/A (FAIL on the drift scenarios, rule 38's gate)."""
++    if 'car_smoke' not in (dr[0] if dr else {}):
++        o.add(scen, '38b', nodata(scen, '38b'), 'no tyre smoke columns'); return
++    n8 = n20 = nq = nclean = 0
++    bad8, bad20, badq, badclean = [], [], [], []
++    slide_t0 = None
++    prev = None
++    for r in dr:
++        ok = int(fnum(r.get('car_crash', 0), 0)) == 0 and int(fnum(r.get('car_air', 0), 0)) == 0 and fnum(r['speed_h']) > 300.0 \
++            and 'teleport' not in r['events'].split()
++        s = abs(fnum(r['slip'])) if ok else float('nan')
++        t = fnum(r['t'])
++        if ok and s > 8.0:
++            slide_t0 = t if slide_t0 is None else slide_t0
++        else:
++            slide_t0 = None
++        if prev is not None and ok and not math.isnan(prev):
++            sm, nn = fnum(r['car_smoke'], 0.0), int(fnum(r['car_smoke_n'], 0))
++            if s > 8.0 and prev > 8.0:
++                n8 += 1
++                if sm <= 0.0 or nn < 2: bad8.append(f"t={t:.2f} slip {s:.1f} smoke {sm:.2f} on {nn}")
++                if slide_t0 is not None and t - slide_t0 >= 0.3:
++                    nq += 1
++                    if fnum(r.get('car_squeal_vol', 0.0), 0.0) <= 0.05: badq.append(f"t={t:.2f} slip {s:.1f} squeal {fnum(r.get('car_squeal_vol', 0.0)):.3f}")
++            if s > 20.0 and prev > 20.0:
++                n20 += 1
++                if nn < 4: bad20.append(f"t={t:.2f} slip {s:.1f} smoke on {nn} wheels")
++            spin = int(fnum(r['gear'], 0)) == 1 and fnum(r['car_throttle'], 0.0) > 0.9 and fnum(r['speed_h']) < 600.0
++            if s < 5.0 and prev < 5.0 and not spin:
++                nclean += 1
++                if sm > 0.0: badclean.append(f"t={t:.2f} slip {s:.1f} smoke {sm:.2f}")
++        prev = s
++    if not n8:
++        o.add(scen, '38b', nodata(scen, '38b'), f'no ground row with |slip| > 8 deg (the smoke rule needs a slide; {nclean} clean rows, smoke on {len(badclean)} of them)')
++        if badclean: o.add(scen, '38c0', 'FAIL', f'smoke without a slip: {badclean[:3]}')
++        return
++    ok = not bad8 and not bad20 and not badq and not badclean
++    o.add(scen, '38b', 'PASS' if ok else 'FAIL',
++          f'slip > 8 deg rows {n8} (smoke from >= 2 wheels: {n8 - len(bad8)}), slip > 20 deg rows {n20} (all four: {n20 - len(bad20)}), '
++          f'squeal up after 0.3 s on {nq - len(badq)} of {nq}, no smoke on {nclean - len(badclean)} of {nclean} grip rows'
++          + ('' if ok else ' ' + '; '.join((bad8 + bad20 + badq + badclean)[:4])))
+ 
+ 
+ V6_NO_CLIMB_WINDOW = True
+@@ -1089,7 +1176,7 @@ def first_after(dr, i0, tok, stop=None):
+ def rule39s(scen, dr, o):
+     """39s: never inside an RJ_PropSolid (the body box with a 5 cm inset, the camera point)"""
+     if 'car_solid_pen' not in dr[0]:
+-        o.add(scen, '39s', 'PENDING', 'no 2B1 columns'); return
++        o.add(scen, '39s', nodata(scen, '39s'), 'no 2B1 columns'); return
+     pen = [r['frame'] for r in dr if fnum(r['car_solid_pen']) > 0]
+     cam = [r['frame'] for r in dr if fnum(r['car_cam_solid']) > 0]
+     o.add(scen, '39s', 'PASS' if not pen and not cam else 'FAIL',
+@@ -1240,7 +1327,7 @@ def rule_rampjump(scen, dr, o, tok='car_ramp_go:', D=10.0, tag='ramp'):
+         o.add(scen, f'{tag}:{name}', 'PASS' if ok else 'FAIL', '; '.join(res))
+ 
+ 
+-def rule_water(scen, dr, o, wb):
++def rule_water(scen, dr, o, wb, allrows=None):
+     t = [fnum(r['t']) for r in dr]
+     for i0, r0 in enumerate(dr):
+         go = toks(r0, 'car_water_go:')
+@@ -1274,18 +1361,51 @@ def rule_water(scen, dr, o, wb):
+         ok &= n > 0 and worst <= 0.01
+         res.append(f'drag on the surface (A18 2 + 0.02 v^2 + the 3.1 resistances - GL) worst {100 * worst:.3f} % over {n} rows (<= 1 %)')
+         idp = next((j for j in range(iin, iend) if toks(dr[j], 'car_water_deep:')), None)
+-        if idp is not None:
++        pb = idp is not None and 'car_water_pushback' in ' '.join(dr[j]['events'] for j in range(idp, min(idp + 3, iend)))
++        if idp is not None and pb:
++            # the push-back (A18's push-back mode; the proxy, which has no robot clips to unfold into)
+             d = float(toks(dr[idp], 'car_water_deep:')[0].split(':')[1])
+             n2 = sum(1 for j in range(idp, iend) if fnum(dr[j]['car_water']) == 2)
+             ist = next((j for j in range(idp, iend) if fnum(dr[j]['speed_h']) <= 30.0), None)
+             ok &= d >= 0.6 and n2 > 0 and ist is not None
+-            pb = 'car_water_pushback' in ' '.join(dr[j]['events'] for j in range(idp, min(idp + 3, iend)))
+             res.append(f'deeper than 0.6 m at {d:.2f} m: push-back rows {n2}, stopped {"%.2f s later" % (t[ist] - t[idp]) if ist is not None else "NEVER"}; '
+-                       f'{"car_water_pushback (no robot clips on the proxy)" if pb else "car_unfold_req"}')
++                       'car_water_pushback (no robot clips on the proxy)')
++        elif idp is not None:
++            # Lambo finish (repair_cpp, item 2, A18 default "auto-unfold", 3.2; written before the first auto-unfold run): deeper than 0.6 m the
++            # real car unfolds into the wading robot (car_unfold_req, then car_water_unfold and car_unfold_start within 2 frames), never the
++            # push-back (no car_water 2 row) and never a dead stop: from the deep row to the unfold's end the speed falls at most at A18's drag
++            # 2 + 0.02 v^2 m/s^2 (+ 5 % + 0.5 m/s^2) and never rises (0.1 m/s); rules 30-33 judge that unfold (rules_car_tf.py, rule 33's water
++            # clause). After it the wading robot's own rules (P/RJCharacterModes.cpp: <= WadeMaxSpeed, deeper than WadeMaxDepth pushed back)
++            # are reported, not gated (the jet's law, x s / x f)
++            d = float(toks(dr[idp], 'car_water_deep:')[0].split(':')[1])
++            n2 = sum(1 for j in range(idp, iend) if fnum(dr[j]['car_water']) == 2)
++            A = allrows if allrows is not None else dr
++            ta = [fnum(r['t']) for r in A]
++            kd = next((k for k in range(len(A)) if A[k] is dr[idp] or (A[k]['frame'] == dr[idp]['frame'])), None)
++            ku = None if kd is None else next((k for k in range(kd, min(kd + 4, len(A))) if toks(A[k], 'car_water_unfold:') and toks(A[k], 'car_unfold_start:')), None)
++            ok &= d >= 0.6 and n2 == 0 and ku is not None
++            if ku is None:
++                res.append(f'deeper than 0.6 m at {d:.2f} m: NO auto-unfold within 3 frames (push-back rows {n2})')
++            else:
++                ke = next((k for k in range(ku + 1, len(A)) if int(fnum(A[k].get('car_wunfold', 0), 0)) == 0 or A[k]['mode'] != '5'), len(A) - 1)
++                worst, gain = 0.0, 0.0
++                for k in range(kd + 1, ke):
++                    v0, v1 = fnum(A[k - 1]['speed_h']) / 100.0, fnum(A[k]['speed_h']) / 100.0
++                    dtk = max(ta[k] - ta[k - 1], 1e-4)
++                    a = (v0 - v1) / dtk
++                    lim = 1.05 * (2.0 + 0.02 * v0 * v0) + 0.5
++                    worst = max(worst, a / lim); gain = max(gain, v1 - v0)
++                ok &= worst <= 1.0 and gain <= 0.1
++                # after the unfold: the wading robot (reported)
++                kr = next((k for k in range(ke, len(A)) if fnum(A[k]['speed_h']) <= 30.0), None)
++                after = max(((fnum(A[k - 1]['speed_h']) - fnum(A[k]['speed_h'])) / 100.0 / max(ta[k] - ta[k - 1], 1e-4) for k in range(ke + 1, min(ke + 90, len(A)))), default=0.0)
++                res.append(f'deeper than 0.6 m at {d:.2f} m at {fnum(dr[idp]["speed_h"]) / 100:.1f} m/s: auto-unfold {ta[ku] - ta[kd]:.3f} s later '
++                           f'(push-back rows {n2}); through the unfold ({ta[ke] - ta[ku]:.2f} s, {fnum(A[ku]["speed_h"]) / 100:.1f} -> {fnum(A[ke]["speed_h"]) / 100:.1f} m/s) '
++                           f'the deceleration worst {100 * worst:.0f} % of A18\'s drag (<= 100), gain {gain:.2f} m/s (<= 0.1); then the wading robot '
++                           f'(reported): worst {after:.1f} m/s^2, standing {"%.2f s after the unfold" % (ta[kr] - ta[ke]) if kr is not None else "not in the log"}')
+         else:
+             res.append('never deeper than 0.6 m')
+         o.add(scen, f'water:{name}', 'PASS' if ok else 'FAIL', '; '.join(res))
+-    o.add(scen, 'water:unfold', 'PENDING', 'auto-unfold deeper than 0.6 m into the wading robot (A18) and rules 30-33 on it: phase 4 (A_UnfoldRun; the proxy has no robot clips)')
+ 
+ 
+ def rule_props(scen, dr, o):
+@@ -1362,7 +1482,7 @@ def v1_rules(scen, dr, o):
+     """the 2A2 rules (see the module docstring, v1)"""
+     have = 'car_pang_fl' in dr[0]
+     if not have:
+-        o.add(scen, '34', 'PENDING', 'no 2A2 readback columns'); return
++        o.add(scen, '34', nodata(scen, '34'), 'no 2A2 readback columns'); return
+     t = [fnum(r['t']) for r in dr]
+     tele = [i for i, r in enumerate(dr) if 'teleport' in r['events'].split()]
+     def since_tele(i):
+@@ -1433,7 +1553,7 @@ def v1_rules(scen, dr, o):
+                 continue
+             n += 1; worst = max(worst, abs(g[k]))
+             if abs(g[k]) > 3.0: bad.append(r['frame'])
+-    o.add(scen, 34, 'PASS' if n and not bad and not stopped_bad and stop_long[0] <= 0.5 else ('PENDING' if not n else 'FAIL'),
++    o.add(scen, 34, 'PASS' if n and not bad and not stopped_bad and stop_long[0] <= 0.5 else (nodata(scen, '34') if not n else 'FAIL'),
+           f'gap worst {worst:.3f} cm over {n} wheel-rows (+-3 cm); beyond: {len(bad)} rows; at the travel stop: {at_stop} wheel-rows, beyond 8 cm: {len(stopped_bad)}, '
+           f'longest stop run outside an impact {stop_long[0]:.3f} s (<= 0.5; frame {stop_long[1]}); '
+           f'airborne rows {air} (+ single wheels off the ground at the droop stop {wheel_air}); placement settling (0.3 s) beyond 3 cm: {settle_bad} wheel-rows (reported)'
+@@ -1467,7 +1587,7 @@ def v1_rules(scen, dr, o):
+             rb_worst = max(rb_worst, abs(wrap180(fnum(seg[j]['car_pang_rl']) - fnum(seg[j]['car_pin_rl']))))
+             hub_worst = max(hub_worst, fnum(seg[j]['car_hubdrift']))
+     ok = nrow and worst <= 0.5 and rb_worst <= 0.01 and hub_worst <= 0.05
+-    o.add(scen, '35p', 'PASS' if ok else ('PENDING' if not nrow else 'FAIL'),
++    o.add(scen, '35p', 'PASS' if ok else (nodata(scen, '35p') if not nrow else 'FAIL'),
+           f'UE half of P5: posed uncapped part-bone angle vs integral vL dt / r worst {worst:.4f} deg over {nrow} rows x 4 wheels (<= 0.5); '
+           f'readback vs its input {rb_worst:.5f} deg (<= 0.01); part hub drift {hub_worst:.5f} cm (<= 0.05); eval lag rows {dict(sorted(lags.items()))}')
+     # ---- 35c the shown rim
+@@ -1494,7 +1614,7 @@ def v1_rules(scen, dr, o):
+             vb_worst = max(vb_worst, abs(wrap180(fnum(r['car_vang_rl']) - fnum(prev['car_vang_rl']) - SIGNS[2] * fnum(src['wheel_step_deg']))))
+         prev = r
+     if not nrow:
+-        o.add(scen, '35c', 'PENDING', 'no shown-rim rows')
++        o.add(scen, '35c', nodata(scen, '35c'), 'no shown-rim rows')
+     else:
+         o.add(scen, '35c', 'PASS' if not over and not back and not hb_bad and vb_worst <= 0.05 else 'FAIL',
+               f'shown step beyond 0.45 x 360 / k ({0.45 * 360 / kk:.2f} deg, k {kk:.0f}): {over} rows; backward while rolling forward: {back}; '
+@@ -1510,7 +1630,7 @@ def v1_rules(scen, dr, o):
+         worst = max(worst, abs(sp[0] - want)); n += 1
+         if four and not any(math.isnan(x) for x in sp[1:]):
+             worst = max(worst, abs(sp[1] - want)); wrear = max(wrear, abs(sp[2]), abs(sp[3]))
+-    o.add(scen, '36s', 'PASS' if n and worst <= 1.0 and wrear <= 0.05 and four else ('PENDING' if not n else 'FAIL'),
++    o.add(scen, '36s', 'PASS' if n and worst <= 1.0 and wrear <= 0.05 and four else (nodata(scen, '36s') if not n else 'FAIL'),
+           f'posed front group steer (FL{", FR" if four else " only"}) vs the model steer worst {worst:.5f} deg over {n} rows (<= 1 deg); '
+           f'rear group steer worst {wrear:.5f} deg (0: <= 0.05 numeric){"" if four else " NOT LOGGED"}; range of steer_deg '
+           f'{min(fnum(r["steer_deg"]) for r in dr):.2f}..{max(fnum(r["steer_deg"]) for r in dr):.2f}')
+@@ -1542,7 +1662,7 @@ def v1_rules(scen, dr, o):
+             wrev = max(wrev, e)
+             if e > 30.0: rev_bad.append(r['frame'])
+     ok = ncam and not occl and not rate_bad and not step_bad and not rev_bad
+-    o.add(scen, 39, 'PASS' if ok else ('PENDING' if not ncam else 'FAIL'),
++    o.add(scen, 39, 'PASS' if ok else (nodata(scen, '39') if not ncam else 'FAIL'),
+           f'cam_occl rows {len(occl)} of {ncam}; cam yaw rate worst {wrate:.2f} deg/s (<= 120), step worst {wstep:.3f} deg (<= 6); '
+           f'reverse / < 2 m/s rows {nrev}: off behind the body worst {wrev:.2f} deg (<= 30); cam_dist '
+           f'{min((fnum(r["cam_dist"]) for r in dr if not math.isnan(fnum(r["cam_dist"]))), default=float("nan")):.0f}..'
+@@ -1709,7 +1829,7 @@ def rule39v5(scen, drc, o):
+         if math.isnan(d0) or math.isnan(d1) or math.isnan(d2): continue
+         if d0 * d1 < 0 and d1 * d2 < 0 and min(abs(d0), abs(d1), abs(d2)) > 3.0:
+             alt += 1; wf_b = wf_b or c['frame']
+-    o.add(scen, '39a', 'PASS' if n_a and worst_a <= 1.0 else ('PENDING' if not n_a else 'FAIL'),
++    o.add(scen, '39a', 'PASS' if n_a and worst_a <= 1.0 else (nodata(scen, '39a') if not n_a else 'FAIL'),
+           f'arm shortening / (40 cm per 1/60 s + 0.5) worst {worst_a:.3f} (frame {wf_a}) over {n_a} rows')
+     o.add(scen, '39b', 'PASS' if alt == 0 else 'FAIL', f'sign-alternating cam_dist steps > 3 cm: {alt} (first frame {wf_b})')
+     if n_p:
+diff --git a/Tools/test/rules_car_fix.py b/Tools/test/rules_car_fix.py
+new file mode 100644
+index 0000000..d9e290f
+--- /dev/null
++++ b/Tools/test/rules_car_fix.py
+@@ -0,0 +1,131 @@
++#!/usr/bin/env python3
++"""Lambo finish, role "repair_cpp" (wave 3b, item 4; Mon Nov 30 2026): the scenario-specific rules of the car scenarios SPEC_LAMBO 4.5
++names that did not exist before this round (car_fold_walk_L / _R, car_fold_air, car_probe_kb / _pad, car_topspeed_hold, car_gap,
++car_first_minutes). Written from the 4.5 table, 3.6 and 3.8 BEFORE the first run of each scenario; any change after a run is listed in
++docs/status/lambo_repair_cpp.md. Called by rules_car.py for every CSV (check(scen, rows, o)); the general rules of each scenario's gate
++(28-31 / 44 on every fold, 33 on every unfold, 34-39 on every Drive row, 17 / 23 / 24 = 43 on the robot rows) run there as on any run.
++PENDING is never used.
++
++  fx_walk  [car_fold_walk_*] each press at a walk footstep (fx_press_fold_walk:<side>) is followed by the dash path 3.6 item 5 names:
++           Dash (1) -> Fold (2) -> Drive (10) within 4 s, never a Fall (6) row before the Fold (no hop fold, CanHopFold false), and the
++           fold's clip is the push foot's (A_FoldDrive_<side>); both cases
++  fx_air   [car_fold_air] (0) / (1) each press in the air (fx_press_air) enters the fold AT fold_start (3.6 item 6): the first Fold row
++           carries the fold_start event (no airborne Fold row before it), the car reaches Drive and lands (car_land) within 6 s;
++           (2) the press during the ground unfold (fx_press_during_unfold) queues ONE reverse (3.8): the robot runs (a Robot row), then
++           exactly one fold (car_fold_switch) follows within 4 s of the press
++  fx_top   [car_topspeed_hold] from 1 s after fx_top_go to fx_top_end: the speed stays within 95.0-97.1 m/s (held at the top speed
++           with small steer inputs), never airborne, no contact
++  fx_gap   [car_gap] blocked: the car's centre never crosses the posts' line (fx_gap_posts:<x>:<y>:<gap cm>:<yaw>) while between the posts,
++           a 3.9 contact (car_hit) is logged within 7 s, and the speed is below 1 m/s at fx_gap_end (stopped at the posts)
++  fm_phases [car_first_minutes] every phase token in order: car_fm_fall, car_fm_crash, car_fm_up, car_fm_street, car_fm_fold,
++           car_fm_unfold, car_fm_fight, car_fm_done (the roof fight before is first_minutes', judged by the jet's rules 19 / 25 / 26)
++"""
++import math
++
++ROBOT, DASH, FOLD, JET, BRAKE, UNFOLD, FALL, LAND, CRASH, DEAD, DRIVE = range(11)
++
++
++def f(x, d=float('nan')):
++    try:
++        return float(x)
++    except (TypeError, ValueError):
++        return d
++
++
++def ev(r):
++    return r['events'].split()
++
++
++def tok(r, pre):
++    return [t[len(pre):] for t in ev(r) if t.startswith(pre)]
++
++
++def check(scen, rows, o):
++    R = [r for r in rows if r.get('char') == 'car']
++    if not R:
++        return
++    n = len(R)
++    for r in R:
++        r['_m'] = int(f(r['mode'], -1)); r['_t'] = f(r['t'])
++    if 'car_fold_walk_' in scen:
++        fails, rep = [], []
++        presses = [i for i in range(n) if tok(R[i], 'fx_press_fold_walk:')]
++        for i in presses:
++            side = tok(R[i], 'fx_press_fold_walk:')[0].split(':')[0]
++            seq, clip, fall_before = [], None, False
++            for k in range(i, n):
++                if R[k]['_t'] > R[i]['_t'] + 4.0: break
++                m = R[k]['_m']
++                if not seq or seq[-1] != m: seq.append(m)
++                if m == FALL and FOLD not in seq: fall_before = True
++                if m == FOLD and clip is None: clip = R[k]['clip']
++                if m == DRIVE: break
++            ok = DASH in seq and FOLD in seq and DRIVE in seq and seq.index(DASH) < seq.index(FOLD) < seq.index(DRIVE) and not fall_before \
++                and clip == f'A_FoldDrive_{side}'
++            rep.append(f"t={R[i]['_t']:.2f} {side}: modes {seq[:6]} clip {clip}")
++            if not ok: fails.append(rep[-1])
++        o.add(scen, 'fx_walk', 'PASS' if presses and not fails else 'FAIL',
++              f'{len(presses)} walk presses (want 2): ' + '; '.join(rep) + ('' if not fails else ' FAILED: ' + '; '.join(fails[:2])))
++    if 'car_fold_air' in scen:
++        fails, rep = [], []
++        airs = [i for i in range(n) if tok(R[i], 'fx_press_air:')]
++        for i in airs:
++            k0 = next((k for k in range(i, min(i + 120, n)) if R[k]['_m'] == FOLD), None)
++            if k0 is None: fails.append(f"t={R[i]['_t']:.2f}: no Fold within 2 s"); continue
++            if 'fold_start' not in ev(R[k0]): fails.append(f"t={R[k0]['_t']:.3f}: the first Fold row has no fold_start (clip_t {R[k0]['clip_t']})")
++            kd = next((k for k in range(k0, min(k0 + 360, n)) if R[k]['_m'] == DRIVE), None)
++            kl = None if kd is None else next((k for k in range(kd, min(kd + 360, n)) if tok(R[k], 'car_land:')), None)
++            if kd is None or kl is None: fails.append(f"t={R[i]['_t']:.2f}: Drive {kd is not None}, landing {kl is not None} within 6 s")
++            rep.append(f"t={R[i]['_t']:.2f}: fold at clip_t {R[k0]['clip_t']} ({'fold_start' if 'fold_start' in ev(R[k0]) else 'NOT at fold_start'})"
++                       + (f", Drive {R[kd]['_t'] - R[i]['_t']:.2f} s, landing {R[kl]['_t'] - R[i]['_t']:.2f} s" if kd is not None and kl is not None else ''))
++        ip = next((i for i in range(n) if 'fx_press_during_unfold' in ev(R[i])), None)
++        if ip is None: fails.append('case 2: no press during the unfold')
++        else:
++            kr = next((k for k in range(ip, min(ip + 240, n)) if R[k]['_m'] == ROBOT), None)
++            folds = [k for k in range(ip, min(ip + 240, n)) if tok(R[k], 'car_fold_switch:')]
++            if kr is None or len(folds) != 1 or folds[0] < kr: fails.append(f"case 2: robot row {kr is not None}, folds {len(folds)} within 4 s (want 1 after the run)")
++            else: rep.append(f"queued reverse: run at +{R[kr]['_t'] - R[ip]['_t']:.2f} s, fold switch at +{R[folds[0]]['_t'] - R[ip]['_t']:.2f} s")
++        o.add(scen, 'fx_air', 'PASS' if len(airs) >= 2 and not fails else 'FAIL',
++              f'{len(airs)} air presses (want 2): ' + '; '.join(rep) + ('' if not fails else ' FAILED: ' + '; '.join(fails[:3])))
++    if 'car_topspeed_hold' in scen:
++        i0 = next((i for i in range(n) if 'fx_top_go' in ev(R[i])), None)
++        i1 = next((i for i in range(n) if tok(R[i], 'fx_top_end:')), None)
++        if i0 is None or i1 is None:
++            o.add(scen, 'fx_top', 'FAIL', 'no fx_top_go / fx_top_end')
++        else:
++            seg = [r for r in R[i0:i1 + 1] if r['_t'] >= R[i0]['_t'] + 1.0]
++            v = [f(r['speed_h']) / 100.0 for r in seg]
++            air = sum(1 for r in seg if int(f(r.get('car_air', 0), 0)) == 1)
++            hit = sum(1 for r in seg if f(r.get('car_hit_kind', -1), -1) >= 0)
++            ok = seg and min(v) >= 95.0 and max(v) <= 97.1 and not air and not hit
++            o.add(scen, 'fx_top', 'PASS' if ok else 'FAIL', f'{len(seg)} rows: speed {min(v):.2f}..{max(v):.2f} m/s (95.0-97.1), airborne {air}, contacts {hit}')
++    if 'car_gap' in scen:
++        ip = next((i for i in range(n) if tok(R[i], 'fx_gap_posts:')), None)
++        ie = next((i for i in range(n) if 'fx_gap_end' in ev(R[i])), None)
++        if ip is None or ie is None:
++            o.add(scen, 'fx_gap', 'FAIL', 'no fx_gap_posts / fx_gap_end')
++        else:
++            px, py, gap, yaw = (f(x) for x in tok(R[ip], 'fx_gap_posts:')[0].split(':')[:4])
++            fx, fy = math.cos(math.radians(yaw)), math.sin(math.radians(yaw))
++            worst, crossed = -1e9, False
++            for r in R[ip:ie + 1]:
++                dx, dy = f(r['ax']) - px, f(r['ay']) - py
++                along = dx * fx + dy * fy; lat = -dx * fy + dy * fx
++                worst = max(worst, along)
++                if along > 0.0 and abs(lat) < 0.5 * gap: crossed = True
++            hits = [r for r in R[ip:ie + 1] if f(r.get('car_hit_kind', -1), -1) >= 0]
++            vend = f(R[ie]['speed_h']) / 100.0
++            ok = not crossed and hits and vend < 1.0
++            o.add(scen, 'fx_gap', 'PASS' if ok else 'FAIL',
++                  f'blocked: the car centre {"CROSSED" if crossed else "never crossed"} the posts\' line between them (closest {worst:.0f} cm along); '
++                  f'{len(hits)} contact rows (first {hits[0]["events"].split()[0] if hits else "-"}...); speed at the end {vend:.2f} m/s (< 1)')
++    if 'car_first_minutes' in scen:
++        want = ['car_fm_fall', 'car_fm_crash', 'car_fm_up', 'car_fm_street', 'car_fm_fold', 'car_fm_unfold', 'car_fm_fight', 'car_fm_done']
++        seen, at = [], {}
++        for r in R:
++            for t in ev(r):
++                base = t.split(':')[0]
++                if base in want and base not in at:
++                    at[base] = r['_t']; seen.append(base)
++        ok = seen == want
++        o.add(scen, 'fm_phases', 'PASS' if ok else 'FAIL', ' -> '.join(f"{k} {at[k]:.1f}" for k in seen) + ('' if ok else f' (want {want})'))
+diff --git a/Tools/test/rules_car_tf.py b/Tools/test/rules_car_tf.py
+index 32d4732..21b701b 100644
+--- a/Tools/test/rules_car_tf.py
++++ b/Tools/test/rules_car_tf.py
+@@ -146,7 +146,7 @@ def check(scen, rows, cue_rows, o, path=None):
+                     if f(R[j]['car_eng_fade']) <= 1e-4 or R[j]['_m'] == DRIVE: ok = True; break
+                 if not ok: fails.append(f"(a) t={t0:.3f} fade not 0 within 0.4 s of leaving Drive")
+         # (b) rpm tracking, (c) the band's pitch
+-        enter = None; worst = (0.0, 0.0); nb = 0
++        enter = None; worst = (0.0, 0.0); nb = 0; nair_b = 0
+         hist = []
+         for i in range(n):
+             r = R[i]
+@@ -172,14 +172,21 @@ def check(scen, rows, cue_rows, o, path=None):
+                 p = eng / BANDS[b]
+                 if not (0.85 - 1e-3 <= p <= 1.18 + 1e-3) and not (b == 0 and eng < BANDS[0]) and not (b == len(BANDS) - 1 and eng > BANDS[-1]):
+                     fails.append(f"(c) t={r['_t']:.3f} band {b} pitched {p:.3f}")
+-            if r['_t'] - enter < 0.5 or fade < 0.999 or int(f(r['car_air'], 0)) == 1: continue
++            if r['_t'] - enter < 0.5 or fade < 0.999: continue
+             lo = min(x for _, x in hist); hi = max(x for _, x in hist)
+             if hi > 1.02 * lo: continue
++            # (Lambo finish, repair_cpp item 10: the AIR rows are judged too - the model's rpm is the gear's at the wheels' speed from the
++            # first Drive frame, so the sound follows it in the air after a fold; before, the model read idle there while the sound sat on
++            # the launch floor: 1000 vs 3800 rpm)
++            if int(f(r['car_air'], 0)) == 1: nair_b += 1
+             nb += 1
+             err = abs(eng - tgt) / max(tgt, 1.0)
+             if err > worst[0]: worst = (err, r['_t'])
+-        info['rpm'] = f"{nb} steady rows, worst |eng - target| {100 * worst[0]:.2f} % at t={worst[1]:.2f}"
++        info['rpm'] = f"{nb} steady rows ({nair_b} in the air), worst |eng - target| {100 * worst[0]:.2f} % at t={worst[1]:.2f}"
+         if worst[0] > 0.05: fails.append(f"(b) the sound rpm off the model by {100 * worst[0]:.1f} % at t={worst[1]:.3f}")
++        # (repair_cpp, item 9: a run with no steady Drive row does not judge (b): its own row says so, never a pass of the rpm tracking)
++        add(o, scen, '42e_rpm', worst[0] <= 0.05 if nb else True, f"(V12 rpm vs the model: {info['rpm']})", pending=False) if nb else \
++            o.add(scen, '42e_rpm', 'N/A', '(no steady Drive row: the rpm tracking is judged on the runs that hold a speed)')
+         # (d) gear changes and gear_shift
+         shift_t = [R[i]['_t'] for i in range(n) if 'gear_shift' in cues(R[i])]
+         for a, b2 in zip(shift_t, shift_t[1:]):
+@@ -295,7 +302,7 @@ def check(scen, rows, cue_rows, o, path=None):
+     bad = [r['_t'] for r in R if (f(r['car_lamp'], 1.0) != (0.0 if r['_m'] == DEAD else 1.0))]
+     add(o, scen, '9', not bad, f"(LampOn per row: 1, 0 only when Dead)" + ('' if not bad else f" wrong at t={bad[0]:.3f} ({len(bad)} rows)"))
+     # ------------------------------------------------------------------ folds: 28, 14, 29, 44, cruise
+-    fails28, fails14, fails29, fails44, fails10c, rep44 = [], [], [], [], [], []
++    fails28, fails14, fails29, fails44, fails10c, rep44, rep14 = [], [], [], [], [], [], []
+     nfold = 0
+     for i in range(n):
+         if not tokp(R[i], 'car_fold_switch:'): continue
+@@ -327,7 +334,13 @@ def check(scen, rows, cue_rows, o, path=None):
+             if d3 > vdt + 2.0: fails29.append(f"fold switch t={R[i]['_t']:.3f}: centroid moved {d3:.1f} cm vs v dt {vdt:.1f}")
+         # 14 + 29 gaps: the touchdown
+         il = next((k for k in range(i, min(i + 240, n)) if tokp(R[k], 'car_fold_land:')), None)
+-        if il is None:
++        # (repair_cpp, item 9: A14 is the jump fold's own touchdown, the C++ window 2.5 s after the switch (bFoldLandPending); an AIR fold off
++        # a height - first_minutes' tower roof, car_fold_air's ledge - lands later or in the drop crash (A7): not a fold touchdown)
++        sw = tokp(R[i], 'car_fold_switch:')[0].split(':')
++        lnd = next((k for k in range(i + 1, n) if tokp(R[k], 'car_land:') or 'car_crash_path:robot' in ev(R[k]) or R[k]['_m'] != DRIVE), None)
++        if il is None and len(sw) > 2 and sw[2] == '1' and (lnd is None or R[lnd]['_t'] - R[i]['_t'] > 2.5):
++            rep14.append(f"air fold t={R[i]['_t']:.2f}: no touchdown within 2.5 s (" + ("still in the air at the log's end" if lnd is None else f"{R[lnd]['_t'] - R[i]['_t']:.2f} s") + "): not A14's")
++        elif il is None:
+             fails14.append(f"fold switch t={R[i]['_t']:.2f}: no car_fold_land within 4 s")
+         else:
+             e, a, vz = (f(x) for x in tokp(R[il], 'car_fold_land:')[0].split(':')[:3])
+@@ -355,7 +368,7 @@ def check(scen, rows, cue_rows, o, path=None):
+                 if not held: fails10c.append(f"fold t={R[i]['_t']:.2f} (pad): no held ground row ({why})")
+     if nfold:
+         add(o, scen, '28', not fails28, f"({nfold} folds)" + ('' if not fails28 else ' ' + '; '.join(fails28[:3])))
+-        add(o, scen, '14', not fails14, f"(A14: the fold's touchdown keeps the speed)" + ('' if not fails14 else ' ' + '; '.join(fails14[:3])))
++        add(o, scen, '14', not fails14, f"(A14: the fold's touchdown keeps the speed)" + ('' if not rep14 else ' [' + '; '.join(rep14[:2]) + ']') + ('' if not fails14 else ' ' + '; '.join(fails14[:3])))
+         add(o, scen, '29', not fails29, '' if not fails29 else '; '.join(fails29[:3]))
+         add(o, scen, '44', not fails44, f"(D57 take-off -> car alone / -> the first Drive row, s: {', '.join(rep44)})" + ('' if not fails44 else ' ' + '; '.join(fails44[:3])))
+         if any(int(f(R[k]['pad'], 0)) == 1 for k in range(n) if tokp(R[k], 'car_fold_switch:')):
+@@ -412,11 +425,36 @@ def check(scen, rows, cue_rows, o, path=None):
+                 if 'hand_plant' in ev(R[k]) or 'roll_friction' in ev(R[k]) or 'roll_contact' in ev(R[k]) or 'shoulder_hit' in ev(R[k]):
+                     iend = k; break
+         if iend is None: fails33.append(f"unfold t={R[i]['_t']:.2f}: no foot strike"); continue
+-        worst = 0.0
+-        for t, m in means(R, 'speed_h', i, iend + 1):
+-            worst = max(worst, abs(m - v0) / max(v0, 1.0))
+-        rep33.append(f"{v0 / 100:.1f} m/s {100 * worst:.1f} %")
+-        if worst > 0.04: fails33.append(f"unfold t={R[i]['_t']:.2f} at {v0:.0f}: a 0.25 s mean {100 * worst:.1f} % off the press speed")
++        water = bool(tokp(R[i], 'car_unfold_water:'))
++        if water:
++            # (repair_cpp, item 2, A18 / 3.2: an unfold IN WATER wades: the water's drag 2 + 0.02 v^2 m/s^2 keeps acting on the unfolding body
++            # (the car's own drag on the surface): per row the speed falls by that law (5 % + 0.2 m/s^2) and never rises (0.1 m/s), in place of
++            # the hold; written before the first auto-unfold run)
++            worst = 0.0
++            wk = [k for k in range(i + 1, iend + 1) if int(f(R[k].get('car_wunfold', 0), 0)) == 1]
++            for k in wk:
++                if f(R[k]['speed_h']) - f(R[k - 1]['speed_h']) > 10.0: fails33.append(f"water unfold t={R[k]['_t']:.2f}: the speed rose"); break
++            # (0.25 s windows: the mean deceleration against the law at the window's mean speed; per row the 2-decimal speed column steps)
++            a0 = 0
++            while a0 < len(wk):
++                a1 = a0
++                while a1 + 1 < len(wk) and R[wk[a1 + 1]]['_t'] - R[wk[a0]]['_t'] < 0.25 and wk[a1 + 1] == wk[a1] + 1: a1 += 1
++                if a1 > a0 and R[wk[a1]]['_t'] - R[wk[a0]]['_t'] >= 0.2:
++                    va, vb = f(R[wk[a0]]['speed_h']) / 100.0, f(R[wk[a1]]['speed_h']) / 100.0
++                    if vb > 0.5:
++                        vm = 0.5 * (va + vb)
++                        want = 2.0 + 0.02 * vm * vm
++                        got = (va - vb) / max(R[wk[a1]]['_t'] - R[wk[a0]]['_t'], 1e-4)
++                        worst = max(worst, abs(got - want) / want)
++                a0 = a1 + 1
++            rep33.append(f"{v0 / 100:.1f} m/s in water: the drag law {100 * worst:.1f} %")
++            if worst > 0.05 + 1e-3: fails33.append(f"water unfold t={R[i]['_t']:.2f}: the deceleration {100 * worst:.1f} % off A18's drag")
++        else:
++            worst = 0.0
++            for t, m in means(R, 'speed_h', i, iend + 1):
++                worst = max(worst, abs(m - v0) / max(v0, 1.0))
++            rep33.append(f"{v0 / 100:.1f} m/s {100 * worst:.1f} %")
++            if worst > 0.04: fails33.append(f"unfold t={R[i]['_t']:.2f} at {v0:.0f}: a 0.25 s mean {100 * worst:.1f} % off the press speed")
+         # 32: the pitch from the row before the press to the robot alone
+         ip = max(i - 1, 0)
+         for k in range(i, min(i + 240, n)):
+@@ -424,8 +462,8 @@ def check(scen, rows, cue_rows, o, path=None):
+             dp = f(R[k]['pitch']) - f(R[k - 1]['pitch'])
+             if dp > 0.05 + 1e-3 and int(f(R[k]['pitch_input'], 0)) == 0: fails32.append(f"t={R[k]['_t']:.3f} pitch rose {dp:.3f} deg"); break
+             if int(f(R[k]['stages'], 0)) == 1: break
+-        # 10r run-hold
+-        if v0 > WALK:
++        # 10r run-hold (none in water: the wading run's rules take over, A18 / 3.2; repair_cpp item 2)
++        if v0 > WALK and not tokp(R[i], 'car_unfold_water:'):
+             ir = next((k for k in range(i, min(i + 900, n)) if R[k]['_m'] == ROBOT), None)
+             if ir is None: fails10r.append(f"unfold t={R[i]['_t']:.2f}: no robot row"); continue
+             hd = f(R[i - 1]['yaw']) if i > 0 else f(R[i]['yaw'])
+@@ -468,13 +506,73 @@ def check(scen, rows, cue_rows, o, path=None):
+             dp = abs(f(R[k]['cam_pitch']) - f(R[k - 1]['cam_pitch']))
+             # the camera's own height step beyond the body's vertical move the same way (a camera that eases while the body hops - the
+             # fold's take-off: the body +13.7 cm, the camera -1.6 cm in that frame - is no camera step; tg2 / tf12 t 19.50)
+-            dc, db = f(R[k]['cam_z']) - f(R[k - 1]['cam_z']), f(R[k]['cz']) - f(R[k - 1]['cz'])
+-            dz = max(abs(dc) - abs(db), 0.0) if dc * db > 0.0 else abs(dc)
++            # (repair_cpp, item 9 d: the LITERAL spec 39 height step, <= 15 cm per 60 fps frame, as the check asked; the transforms role's
++            # "beyond the body's own step" turned the unfold's 17.5-17.8 cm/frame into a pass: the camera now smooths its own height)
++            # (a step DOWN is judged beyond the body's own fall that frame (vz < 0: a free fall - the 240 m air fold off a roof - is followed at
++            # its own speed); a step UP and any step of a body that does not fall: the literal 15 cm. The C++ limits exactly that)
++            dc = f(R[k]['cam_z']) - f(R[k - 1]['cam_z'])
++            fall = min(f(R[k]['vz'], 0.0), 0.0) * max(f(R[k]['dt'], 1 / 60), 1e-4)
++            dz = dc if dc >= 0.0 else max(-dc + fall, 0.0)
+             sc = (1.0 / 60.0) / max(f(R[k]['dt'], 1 / 60), 1e-4)
+             if max(dy, dp) * sc > worst39[0]: worst39 = (max(dy, dp) * sc, R[k]['_t'], worst39[2], worst39[3])
+             if dz * sc > worst39[2]: worst39 = (worst39[0], worst39[1], dz * sc, R[k]['_t'])
+             if max(dy, dp) * sc > 6.0: fails39.append(f"t={R[k]['_t']:.3f} camera turned {max(dy, dp):.1f} deg in a frame")
+-            if dz * sc > 15.0: fails39.append(f"t={R[k]['_t']:.3f} camera height stepped {dz:.1f} cm beyond the body's")
++            if dz * sc > 15.0: fails39.append(f"t={R[k]['_t']:.3f} camera height stepped {dz:.1f} cm in a frame")
++    # ------------------------------------------------------------------ 35u / 35f the wheels through the transforms (repair_cpp, item 1)
++    # Written before the first run from SPEC_LAMBO 2.7 ("The spin KEEPS running through an unfold and runs down by friction once the tyre
++    # leaves the ground ... no frame where the shown rim slows below 50 % of its rolling rate or turns backward"), F5 ("the runtime spins
++    # every wheel at vL / r from fold_start") and rule 35; the check found the rims frozen on the unfold's first frame and the Drive gate
++    # skip hid it (now gone, rules_car.py).
++    #   35u [every ground unfold] from the press row to the last row the car stage (bit 16) is shown: each shown rim step (wheel_step_deg =
++    #       rear left, car_vstep_fl, car_vstep_rr) >= 0.5 x min(its rolling step v dt / r, the runtime cap 0.35 x 360 / k per captured frame)
++    #       and never backward (< 0); <= 0.45 x 360 / k (rule 35's strobe limit); the spin-blur rim shown (car_blur_rim >= 0.5) on every
++    #       such row whose TRUE step (car_tstep_rl) is at or above the cap (the rim would strobe without it)
++    #   35f [every fold] from the fold_start event to the switch row: |wheel_w r - v| <= 3 % of v (v = speed_h > 1 m/s; r = car_wr_cm)
++    fails35u, fails35f, rep35u = [], [], []
++    nu35 = nf35 = 0
++    for i in range(n):
++        if not tokp(R[i], 'car_unfold_start:'): continue
++        nu35 += 1
++        last = None
++        for k in range(i, min(i + 240, n)):
++            if R[k]['_m'] not in (UNFOLD, DRIVE) and k > i: break
++            if int(f(R[k]['stages'], 0)) & 16: last = k
++        if last is None: fails35u.append(f"unfold t={R[i]['_t']:.2f}: the car stage never shown"); continue
++        worst = 9.0; nbl = 0
++        for k in range(i, last + 1):
++            r = R[k]
++            kk = max(int(f(r.get('car_kspk', 40), 40)), 1)
++            cdiv = max(int(f(r.get('car_cap_div', 1), 1)), 1)
++            cap = 0.35 * 360.0 / kk / cdiv
++            rad = max(f(r.get('car_wr_cm', 38.0), 38.0), 1.0)
++            roll = math.degrees(f(r['speed_h']) / rad * max(f(r['dt'], 1 / 60), 1e-4)) * (1.0 / cdiv if cdiv > 1 else 1.0)
++            want = 0.5 * min(roll, cap)
++            for c in ('wheel_step_deg', 'car_vstep_fl', 'car_vstep_rr'):
++                st = f(r[c], 0.0)
++                if st < -1e-4: fails35u.append(f"t={r['_t']:.3f} {c} {st:.2f} deg: backward"); break
++                if st > 0.45 * 360.0 / kk + 1e-3: fails35u.append(f"t={r['_t']:.3f} {c} {st:.2f} deg > 0.45 x 360 / {kk}"); break
++                if want > 0.0: worst = min(worst, st / want * 0.5)
++                if st < want - 1e-3: fails35u.append(f"t={r['_t']:.3f} {c} {st:.2f} deg < 0.5 x min(rolling {roll:.2f}, cap {cap:.2f})"); break
++            if f(r.get('car_tstep_rl', 0.0), 0.0) >= cap - 1e-3 and int(f(r['stages'], 0)) == 16:
++                nbl += 1
++                if f(r.get('car_blur_rim', 0.0), 0.0) < 0.5: fails35u.append(f"t={r['_t']:.3f} no spin-blur rim at the true step {f(r['car_tstep_rl']):.2f} deg (blur {f(r.get('car_blur_rim', 0.0)):.2f})")
++        rep35u.append(f"{f(R[i]['speed_h']) / 100:.1f} m/s: {last - i + 1} car rows, slowest shown {worst:.2f} of the rolling / cap rate, blur rim on {nbl} strobe rows")
++    for i in range(n):
++        if not tokp(R[i], 'car_fold_switch:'): continue
++        j = i
++        while j > 0 and R[j - 1]['_m'] == FOLD: j -= 1
++        k0 = next((k for k in range(j, i + 1) if 'fold_start' in ev(R[k])), None)
++        if k0 is None: continue
++        nf35 += 1
++        for k in range(k0 + 1, i + 1):   # (the fold_start row's own wheels: set the next frame)
++            v = f(R[k]['speed_h']) / 100.0
++            if v <= 1.0: continue
++            e = abs(f(R[k]['wheel_w']) * f(R[k].get('car_wr_cm', 38.0), 38.0) / 100.0 - v) / v
++            if e > 0.03: fails35f.append(f"fold t={R[k]['_t']:.3f}: wheel_w r {f(R[k]['wheel_w']) * f(R[k].get('car_wr_cm', 38.0)) / 100:.2f} vs v {v:.2f} m/s"); break
++    if nu35:
++        add(o, scen, '35u', not fails35u, '(the wheels through the unfold: ' + '; '.join(rep35u) + ')' + ('' if not fails35u else ' ' + '; '.join(fails35u[:3])))
++    if nf35:
++        add(o, scen, '35f', not fails35f, f'({nf35} folds: the wheels roll at v / r from fold_start)' + ('' if not fails35f else ' ' + '; '.join(fails35f[:3])))
+     if win:
+         add(o, scen, '39t', not fails39, f"({len(win)} transforms; worst turn {worst39[0]:.2f} deg/frame t={worst39[1]:.2f}, height step {worst39[2]:.1f} cm t={worst39[3]:.2f})"
+             + ('' if not fails39 else ' ' + '; '.join(fails39[:3])))
+diff --git a/Tools/test/rules_car_world.py b/Tools/test/rules_car_world.py
+index 3e45a7c..657c550 100644
+--- a/Tools/test/rules_car_world.py
++++ b/Tools/test/rules_car_world.py
+@@ -180,26 +180,34 @@ def rule41(scen, rows, cues, o):
+             if r['mode'] == '0' and r['stages'] != '1':
+                 badk.append(f"t={r['t']} stages {r['stages']}"); break
+     add(o, scen, '41k', swaps and not badk, f'rows after a swap with more than the robot stage shown: {badk[:3] or "none"}')
+-    # (l) the camera blend between the two arm lengths (3.9: Possess + 0.4 s): the view (the camera manager's POV, pov_*) never comes closer
+-    #     to the robot than 0.8 x the nearer of the two arms (no view from inside it), starts where the old view was (<= 1 m from the last
+-    #     pre-swap view) and reaches the new robot's own camera (cam_*) within 0.4 s + 3 frames (<= 5 cm)
++    # (l) Lambo finish (repair_cpp, item 7; lead decision D73, the check's failure 10; written before the first run of the cut): the switch
++    #     camera CUTS on the dip's black frame: the view (the camera manager's POV, pov_*) is the new robot's own camera (cam_*, <= 1 cm)
++    #     from the swap row on, the dip is black (>= 0.95) on every row where the POV jumps (a step > 1 m), and when the picture is back
++    #     (the first row after the swap with dip < 0.95) the view is the new robot's chase view: its distance to the robot (ax / ay / az)
++    #     within 25 % of where it settles 1 s later (no push-in / pull-back: the old 0.4 s blend opened car -> jet 7 m too close)
+     badl = []
+     if 'pov_x' in rows[0]:
+         def P(r, k): return (f(r[k + '_x']), f(r[k + '_y']), f(r[k + '_z']))
+         def A(r): return (f(r['ax']), f(r['ay']), f(r['az']))
+         for i in swaps:
+-            if i < 2 or i + 30 >= n:
++            if i < 2 or i + 70 >= n:
+                 continue
+-            a_old = math.dist(P(rows[i - 1], 'pov'), A(rows[i - 1]))
+-            seg = [r for r in rows[i + 1:] if f(r['t']) <= f(rows[i]['t']) + 0.4 + 3.5 / 60.0]
+-            a_new = math.dist(P(seg[-1], 'cam'), A(seg[-1])) if seg else float('nan')
+-            lim = 0.8 * min(a_old, a_new)
+-            near = min((math.dist(P(r, 'pov'), A(r)) for r in rows[i + 1:i + 30]), default=float('nan'))
+-            start = math.dist(P(rows[i + 2], 'pov'), P(rows[i], 'pov')) if i + 2 < n else float('nan')
+-            end = math.dist(P(seg[-1], 'pov'), P(seg[-1], 'cam')) if seg else float('nan')
+-            if not (near >= lim and start <= 100.0 + f(rows[i + 1]['speed_h']) * 0.05 and end <= 5.0):
+-                badl.append(f"t={rows[i]['t']}: nearest view {near:.0f} cm (>= {lim:.0f}), start step {start:.0f} cm, end {end:.1f} cm")
+-        add(o, scen, '41l', swaps and not badl, f'the switch camera blend over {len(swaps)} swaps: {badl[:3] or "from the old view, never inside the robot, onto the new arm in 0.4 s"}')
++            if 'char_cam_cut' not in rows[i + 1]['events'].split() and 'char_cam_cut' not in rows[i]['events'].split():
++                badl.append(f"t={rows[i]['t']}: no char_cam_cut"); continue
++            for r in rows[i + 1:i + 20]:
++                if math.dist(P(r, 'pov'), P(r, 'cam')) > 1.0:
++                    badl.append(f"t={r['t']}: the view {math.dist(P(r, 'pov'), P(r, 'cam')):.0f} cm off the new robot's camera"); break
++            for k in range(i, i + 20):
++                if math.dist(P(rows[k + 1], 'pov'), P(rows[k], 'pov')) > 100.0 + f(rows[k + 1]['speed_h']) * 0.05 and f(rows[k + 1]['dip'], 0.0) < 0.95:
++                    badl.append(f"t={rows[k + 1]['t']}: the view jumped {math.dist(P(rows[k + 1], 'pov'), P(rows[k], 'pov')):.0f} cm on a visible frame (dip {f(rows[k + 1]['dip']):.2f})"); break
++            kb = next((k for k in range(i + 1, i + 30) if f(rows[k]['dip'], 1.0) < 0.95), None)
++            if kb is None: badl.append(f"t={rows[i]['t']}: the dip never comes back"); continue
++            tb = f(rows[kb]['t'])
++            ks = next((k for k in range(kb, n) if f(rows[k]['t']) >= tb + 1.0), None)
++            if ks is None or any(toks(r, 'char_swap:') for r in rows[kb:ks + 1]): continue
++            d0, d1 = math.dist(P(rows[kb], 'pov'), A(rows[kb])), math.dist(P(rows[ks], 'pov'), A(rows[ks]))
++            if abs(d0 - d1) > 0.25 * d1: badl.append(f"t={rows[i]['t']}: back at {d0:.0f} cm from the robot, settles at {d1:.0f} cm 1 s later")
++        add(o, scen, '41l', swaps and not badl, f'the switch camera over {len(swaps)} swaps: {badl[:3] or "a cut on the black frame onto the new robot chase view"}')
+     # (j) A19 bAutoCarCard: the car's control card shows by itself for 5 s after the first fold of the session (car_card on the car's rows)
+     i0 = next((i for i, r in enumerate(rows) if 'car_first_fold' in r['events'].split()), None)
+     if i0 is not None:
+diff --git a/Tools/test/rules_p46_anim_car.py b/Tools/test/rules_p46_anim_car.py
+index cbb993e..1661abd 100644
+--- a/Tools/test/rules_p46_anim_car.py
++++ b/Tools/test/rules_p46_anim_car.py
+@@ -36,6 +36,7 @@ INPLACE_LAND = {'A_LandHeavy', 'A_LandLight'}   # P46-repair: in-place landings:
+ NAMES = ('body', 'foot_l', 'foot_r', 'hand_l', 'hand_r')
+ DOWN_BAND = 12.0                 # rule 24: a foot is down within this of the planted height (cm; the jet's)
+ DOWN_BAND_CAR = 12.0 * 0.6114    # (car copy) the car robot rows' band: 12 x s
++SCALE_S = 0.6114                 # (car copy, repair_cpp item 9 b) the car's s: rule 24's slide limits x s on car robot contacts
+ 
+ 
+ def _tok(r, key):
+@@ -199,25 +200,30 @@ def check(rows):
+                     # the FOOT bone ~30 cm; v9: 116-141 cm); a contact in an in-place landing (A_LandHeavy / A_LandLight, no roll, no
+                     # punch) is counted and reported on its own (open item); other pivots / clips stay reported
+                     inplace = (seg[5] - LOCO_CLIPS - {'landing crossfade'}) and (seg[5] - LOCO_CLIPS - {'landing crossfade'}) <= INPLACE_LAND
+-                    if yr > PIVOT_RATE and d > 15.0:
++                    # (car copy, repair_cpp item 9 b; SPEC_LAMBO 4.1 "lengths x s (e.g. the 25 cm foot-slide limit of rules_p46_anim.py),
++                    # speeds x f, rates x 1 / f": on a car robot contact the 15 / 25 / 40 cm limits are x s (9.2 / 15.3 / 24.5 cm), the
++                    # pivot's 5 m/s start speed x f and its 300 deg/s turn rate x 1 / f; the transforms role scaled only the band)
++                    car = rows[seg[0]].get('char') == 'car'
++                    ks, kf = (SCALE_S, math.sqrt(SCALE_S)) if car else (1.0, 1.0)
++                    if yr > PIVOT_RATE / kf and d > 15.0 * ks:
+                         pivots.append(msg + f" during a {yr:.0f} deg/s run pivot")
+-                        if d > 40.0 and seg[4] > 500.0: fails[24].append(msg + f" during a {yr:.0f} deg/s run pivot")
++                        if d > 40.0 * ks and seg[4] > 500.0 * kf: fails[24].append(msg + f" during a {yr:.0f} deg/s run pivot (limit {40.0 * ks:.1f} cm)")
+                     elif inplace:
+                         # (counted and named; still report-only: the reach foot's step back under the body in the touchdown
+                         # crossfade is an open P46-repair item, see cpp_interfaces "P46 repair")
+-                        if d > 15.0: inplace_rep.append(msg + ' (' + '/'.join(sorted(seg[5] - LOCO_CLIPS)) + ')')
++                        if d > 15.0 * ks: inplace_rep.append(msg + ' (' + '/'.join(sorted(seg[5] - LOCO_CLIPS)) + ')')
+                     elif not seg[5] <= LOCO_CLIPS:
+-                        if d > 15.0: landing.append(msg + ' (' + '/'.join(sorted(seg[5] - LOCO_CLIPS)) + ')')
++                        if d > 15.0 * ks: landing.append(msg + ' (' + '/'.join(sorted(seg[5] - LOCO_CLIPS)) + ')')
+                     else:
+                         if d > worst[0]: worst = (d, t0, side)
+-                        if d > 25.0: fails[24].append(msg)
+-                        elif d > 15.0: reported.append(msg)
++                        if d > 25.0 * ks: fails[24].append(msg + (f' (car limit {25.0 * ks:.1f} cm = 25 x s)' if car else ''))
++                        elif d > 15.0 * ks: reported.append(msg)
+                 seg = None
+     if contacts == 0:
+         res[24] = 'N/A (no planted contacts on foot)'
+         return res, fails
+     res[24] = ('PASS' if not fails[24] else 'FAIL') + \
+-        f" ({contacts} contacts; worst slide {worst[0]:.1f} cm (foot {worst[2]} t={worst[1]:.2f}); {len(reported)} over 15 cm" + \
++        f" ({contacts} contacts; worst slide {worst[0]:.1f} cm (foot {worst[2]} t={worst[1]:.2f}); {len(reported)} over 15 cm (x s on car rows)" + \
+         (': ' + '; '.join(reported[:4]) if reported else '') + \
+         (f"; REPORT {len(pivots)} contact(s) in a run pivot (the body turns > {PIVOT_RATE:.0f} deg/s about the capsule, the planted "
+          f"foot skids): " + '; '.join(pivots[:3]) if pivots else '') + \

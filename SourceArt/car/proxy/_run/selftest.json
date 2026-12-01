@@ -1,0 +1,69 @@
+{
+ "version": "1.0",
+ "groups": [
+  "TORSO",
+  "HOOD",
+  "FWHEEL_L",
+  "FWHEEL_R",
+  "RWHEEL_L",
+  "RWHEEL_R"
+ ],
+ "parts": 8,
+ "sole_rest_cm": {
+  "L": [
+   96.19113159179688,
+   53.783809661865234,
+   161.32801818847656
+  ],
+  "R": [
+   -80.5546646118164,
+   124.3690414428711,
+   179.7529296875
+  ]
+ },
+ "bones": 18,
+ "rest_roundoff": 3.814697265625e-06,
+ "sample_s_per_frame": 5.665692416104403e-05,
+ "centroid_vs_tracks_m": null,
+ "sole_z_cm_f1_3": {
+  "L": [
+   2.33,
+   2.33,
+   2.33,
+   2.33,
+   2.33,
+   2.33,
+   2.33,
+   2.33,
+   2.33,
+   2.33,
+   2.33
+  ],
+  "R": [
+   9.03,
+   9.03,
+   9.03,
+   9.03,
+   9.03,
+   9.03,
+   9.03,
+   9.03,
+   9.03,
+   9.03,
+   9.03
+  ]
+ },
+ "nonrigid": 3.5762786865234375e-07,
+ "export": {
+  "result": [
+   "FINISHED"
+  ],
+  "seconds": 0.01,
+  "bytes": 139084
+ },
+ "total_s": 0.01967597007751465,
+ "config": "~/RobotJetWorld/Tools/blender/car/proxy_car/configs/proxy_car.json",
+ "expect_bones": 18,
+ "bones_ok": true,
+ "blend": "~/RobotJetWorld/SourceArt/car/proxy/src/ProxyCar_master.blend"
+}

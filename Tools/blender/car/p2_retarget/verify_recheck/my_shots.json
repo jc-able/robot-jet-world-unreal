@@ -1,0 +1,219 @@
+[
+{
+"name": "run_L_k026",
+"clip": "A_Run",
+"t": 0.21666666666666667,
+"focus": "roll",
+"side": "L"
+},
+{
+"name": "run_L_k027",
+"clip": "A_Run",
+"t": 0.225,
+"focus": "roll",
+"side": "L"
+},
+{
+"name": "run_L_k028",
+"clip": "A_Run",
+"t": 0.23333333333333334,
+"focus": "roll",
+"side": "L"
+},
+{
+"name": "run_L_k029",
+"clip": "A_Run",
+"t": 0.24166666666666667,
+"focus": "roll",
+"side": "L"
+},
+{
+"name": "run_L_k030",
+"clip": "A_Run",
+"t": 0.25,
+"focus": "roll",
+"side": "L"
+},
+{
+"name": "run_L_k031",
+"clip": "A_Run",
+"t": 0.25833333333333336,
+"focus": "roll",
+"side": "L"
+},
+{
+"name": "run_L_k032",
+"clip": "A_Run",
+"t": 0.26666666666666666,
+"focus": "roll",
+"side": "L"
+},
+{
+"name": "run_L_k033",
+"clip": "A_Run",
+"t": 0.275,
+"focus": "roll",
+"side": "L"
+},
+{
+"name": "run_L_k034",
+"clip": "A_Run",
+"t": 0.2833333333333333,
+"focus": "roll",
+"side": "L"
+},
+{
+"name": "run_L_k035",
+"clip": "A_Run",
+"t": 0.2916666666666667,
+"focus": "roll",
+"side": "L"
+},
+{
+"name": "run_L_k036",
+"clip": "A_Run",
+"t": 0.3,
+"focus": "roll",
+"side": "L"
+},
+{
+"name": "run_L_k037",
+"clip": "A_Run",
+"t": 0.30833333333333335,
+"focus": "roll",
+"side": "L"
+},
+{
+"name": "run_L_k038",
+"clip": "A_Run",
+"t": 0.31666666666666665,
+"focus": "roll",
+"side": "L"
+},
+{
+"name": "run_L_k039",
+"clip": "A_Run",
+"t": 0.325,
+"focus": "roll",
+"side": "L"
+},
+{
+"name": "roll_L_k084",
+"clip": "A_LandRoll",
+"t": 0.7,
+"focus": "knee",
+"side": "L"
+},
+{
+"name": "roll_L_k086",
+"clip": "A_LandRoll",
+"t": 0.7166666666666667,
+"focus": "knee",
+"side": "L"
+},
+{
+"name": "roll_L_k087",
+"clip": "A_LandRoll",
+"t": 0.725,
+"focus": "knee",
+"side": "L"
+},
+{
+"name": "roll_L_k088",
+"clip": "A_LandRoll",
+"t": 0.7333333333333333,
+"focus": "knee",
+"side": "L"
+},
+{
+"name": "roll_L_k089",
+"clip": "A_LandRoll",
+"t": 0.7416666666666667,
+"focus": "knee",
+"side": "L"
+},
+{
+"name": "roll_L_k090",
+"clip": "A_LandRoll",
+"t": 0.75,
+"focus": "knee",
+"side": "L"
+},
+{
+"name": "roll_L_k091",
+"clip": "A_LandRoll",
+"t": 0.7583333333333333,
+"focus": "knee",
+"side": "L"
+},
+{
+"name": "roll_L_k092",
+"clip": "A_LandRoll",
+"t": 0.7666666666666667,
+"focus": "knee",
+"side": "L"
+},
+{
+"name": "roll_L_k093",
+"clip": "A_LandRoll",
+"t": 0.775,
+"focus": "knee",
+"side": "L"
+},
+{
+"name": "roll_body_k040",
+"clip": "A_LandRoll",
+"t": 0.3333333333333333,
+"focus": "roll",
+"side": "R"
+},
+{
+"name": "roll_body_k044",
+"clip": "A_LandRoll",
+"t": 0.36666666666666664,
+"focus": "roll",
+"side": "R"
+},
+{
+"name": "roll_body_k046",
+"clip": "A_LandRoll",
+"t": 0.38333333333333336,
+"focus": "roll",
+"side": "R"
+},
+{
+"name": "roll_body_k048",
+"clip": "A_LandRoll",
+"t": 0.4,
+"focus": "roll",
+"side": "R"
+},
+{
+"name": "roll_body_k052",
+"clip": "A_LandRoll",
+"t": 0.43333333333333335,
+"focus": "roll",
+"side": "R"
+},
+{
+"name": "roll_body_k054",
+"clip": "A_LandRoll",
+"t": 0.45,
+"focus": "roll",
+"side": "R"
+},
+{
+"name": "roll_body_k056",
+"clip": "A_LandRoll",
+"t": 0.4666666666666667,
+"focus": "roll",
+"side": "R"
+},
+{
+"name": "roll_body_k057",
+"clip": "A_LandRoll",
+"t": 0.475,
+"focus": "roll",
+"side": "R"
+}
+]

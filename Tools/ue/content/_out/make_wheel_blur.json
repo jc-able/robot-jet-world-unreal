@@ -1,0 +1,18 @@
+{
+ "script": "make_wheel_blur",
+ "started": "2026-11-28 16:52:22",
+ "log": [
+  "    0.0 asset /Game/RobotJet/Car/Proxy/Materials/M_WheelBlur created"
+ ],
+ "errors": [],
+ "checks": {
+  "color": [
+   0.0953,
+   0.0953,
+   0.0981
+  ],
+  "exists": true
+ },
+ "seconds": 3.7,
+ "ok": true
+}

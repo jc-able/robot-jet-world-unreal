@@ -1,0 +1,22 @@
+memgate: granted 6 GB (budget was 65.3 GB, available 90.9, reserve 25.6)
+FBX version: 7400
+[    0.3s] character imported
+FBX version: 7400
+[    0.9s] A_FoldDrive_L: worst 0.00115 cm, frames_ok True, vis True, all-key vis mismatches 6
+FBX version: 7400
+[    1.4s] A_CarPose: worst 0.00036 cm, frames_ok True, vis True, all-key vis mismatches 0
+FBX version: 7400
+[    2.1s] A_FoldDrive_R: worst 0.00855 cm, frames_ok True, vis True, all-key vis mismatches 6
+FBX version: 7400
+[    2.9s] A_UnfoldRun_R: worst 0.00587 cm, frames_ok True, vis True, all-key vis mismatches 6
+FBX version: 7400
+[    3.8s] A_UnfoldRun_L: worst 0.00617 cm, frames_ok True, vis True, all-key vis mismatches 6
+[    3.9s] junctions
+[    8.9s] wheels car hold
+[   19.0s] wheels stage hubs
+[   19.0s] sockets
+[   19.4s] centroid sign
+VERIFY_DONE {"round_trip": true, "visibility_6keys": true, "junctions": true, "wheels_on_circle": true, "contact_z": true, "sockets": true} worst 0.00855
+Blender 5.2.2 LTS (hash d13f752e3b9c built 2026-09-15 01:49:19)
+
+Blender quit

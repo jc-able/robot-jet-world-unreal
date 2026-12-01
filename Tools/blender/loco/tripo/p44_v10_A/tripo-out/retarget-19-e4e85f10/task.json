@@ -1,0 +1,25 @@
+{
+  "task_id": "e4e85f10-6ab2-41b6-bb2b-d232aaecb62e",
+  "type": "animate_retarget",
+  "status": "success",
+  "input": {
+    "animations": [
+      "preset:biped:box_01",
+      "preset:biped:box_02",
+      "preset:biped:box_03",
+      "preset:biped:front_kick_01",
+      "preset:biped:hit_to_head"
+    ],
+    "out_format": "glb",
+    "original_model_id": "3493ffda-438c-4547-83be-69e0f0b2ae7b"
+  },
+  "output_fields": [
+    "model_url"
+  ],
+  "credits_consumed": 50,
+  "created_at": "2026-11-27T15:47:12.140551Z",
+  "completed_at": "2026-11-27T15:47:19.120624Z",
+  "files": [
+    "model.glb"
+  ]
+}

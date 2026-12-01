@@ -1,0 +1,519 @@
+{
+ "duration_s": 46.0,
+ "master_gain_db": 0.2,
+ "limiter_max_gain_reduction_db": -3.21,
+ "I_lufs": -15.4,
+ "true_peak_dbtp": -1.3,
+ "LRA_lu": 10.2,
+ "sections": {
+  "blaster": {
+   "t": [
+    0.8,
+    3.5
+   ],
+   "M_max_lufs": -11.8
+  },
+  "overheat": {
+   "t": [
+    3.3,
+    5.2
+   ],
+   "M_max_lufs": -15.6
+  },
+  "punch_combo": {
+   "t": [
+    5.4,
+    7.6
+   ],
+   "M_max_lufs": -11.4
+  },
+  "explosion_45m": {
+   "t": [
+    8.0,
+    10.5
+   ],
+   "M_max_lufs": -6.2
+  },
+  "hits_taken": {
+   "t": [
+    11.0,
+    12.3
+   ],
+   "M_max_lufs": -17.1
+  },
+  "jet_cruise": {
+   "t": [
+    13.0,
+    14.4
+   ],
+   "M_max_lufs": -21.7
+  },
+  "jet_guns": {
+   "t": [
+    14.5,
+    17.8
+   ],
+   "M_max_lufs": -14.5
+  },
+  "missile": {
+   "t": [
+    18.0,
+    21.8
+   ],
+   "M_max_lufs": -11.4
+  },
+  "crash_impact": {
+   "t": [
+    23.9,
+    24.8
+   ],
+   "M_max_lufs": -10.0
+  },
+  "crash_fall": {
+   "t": [
+    24.4,
+    27.85
+   ],
+   "M_max_lufs": -12.5
+  },
+  "crash_land": {
+   "t": [
+    27.85,
+    28.8
+   ],
+   "M_max_lufs": -9.5
+  },
+  "getup_back": {
+   "t": [
+    29.2,
+    31.3
+   ],
+   "M_max_lufs": -17.2
+  },
+  "landing_147": {
+   "t": [
+    33.95,
+    34.54
+   ],
+   "M_max_lufs": -8.9
+  },
+  "roll_chain_typed": {
+   "t": [
+    34.96,
+    36.92
+   ],
+   "M_max_lufs": -14.4
+  },
+  "run": {
+   "t": [
+    36.62,
+    45.0
+   ],
+   "M_max_lufs": -16.3
+  }
+ },
+ "checks": {
+  "loudest_player_section": "landing_147",
+  "landing_minus_loudest_other_player_lu": 0.6,
+  "explosion_45m_minus_landing_lu": 2.7,
+  "roll_types": [
+   1,
+   3,
+   1,
+   2,
+   3,
+   2,
+   1,
+   3,
+   2
+  ],
+  "pass": true
+ },
+ "events": [
+  [
+   0.0,
+   "loop robot_idle_hum",
+   0.0
+  ],
+  [
+   0.0,
+   "loop city_street",
+   -4.0
+  ],
+  [
+   1.0,
+   "blaster_deploy",
+   0.0
+  ],
+  [
+   1.3,
+   "blaster_fire",
+   0.0
+  ],
+  [
+   1.35,
+   "blaster_impact",
+   -3.5
+  ],
+  [
+   1.467,
+   "blaster_fire",
+   0.0
+  ],
+  [
+   1.517,
+   "blaster_impact",
+   -3.5
+  ],
+  [
+   1.633,
+   "blaster_fire",
+   0.0
+  ],
+  [
+   1.683,
+   "blaster_impact",
+   -3.5
+  ],
+  [
+   1.8,
+   "blaster_fire",
+   0.0
+  ],
+  [
+   1.85,
+   "blaster_impact",
+   -3.5
+  ],
+  [
+   1.967,
+   "blaster_fire",
+   0.0
+  ],
+  [
+   2.017,
+   "blaster_impact",
+   -3.5
+  ],
+  [
+   2.133,
+   "blaster_fire",
+   0.0
+  ],
+  [
+   2.183,
+   "blaster_impact",
+   -3.5
+  ],
+  [
+   2.3,
+   "blaster_fire",
+   0.0
+  ],
+  [
+   2.35,
+   "blaster_impact",
+   -3.5
+  ],
+  [
+   2.467,
+   "blaster_fire",
+   0.0
+  ],
+  [
+   2.517,
+   "blaster_impact",
+   -3.5
+  ],
+  [
+   2.633,
+   "blaster_fire",
+   0.0
+  ],
+  [
+   2.683,
+   "blaster_impact",
+   -3.5
+  ],
+  [
+   2.8,
+   "blaster_fire",
+   0.0
+  ],
+  [
+   2.85,
+   "blaster_impact",
+   -3.5
+  ],
+  [
+   2.967,
+   "blaster_fire",
+   0.0
+  ],
+  [
+   3.017,
+   "blaster_impact",
+   -3.5
+  ],
+  [
+   3.133,
+   "blaster_fire",
+   0.0
+  ],
+  [
+   3.183,
+   "blaster_impact",
+   -3.5
+  ],
+  [
+   3.3,
+   "blaster_overheat",
+   0.0
+  ],
+  [
+   5.8,
+   "punch_whoosh",
+   0.0
+  ],
+  [
+   5.8,
+   "punch_hit",
+   0.0
+  ],
+  [
+   5.8,
+   "hitmarker",
+   0.0
+  ],
+  [
+   6.45,
+   "punch_whoosh",
+   0.0
+  ],
+  [
+   6.45,
+   "punch_hit",
+   0.0
+  ],
+  [
+   6.45,
+   "hitmarker",
+   0.0
+  ],
+  [
+   7.15,
+   "punch_whoosh",
+   0.0
+  ],
+  [
+   7.15,
+   "punch_hit",
+   2.5
+  ],
+  [
+   7.15,
+   "hitmarker",
+   0.0
+  ],
+  [
+   8.2,
+   "explosion_big",
+   0.0
+  ],
+  [
+   8.2,
+   "enemy_down",
+   0.0
+  ],
+  [
+   11.2,
+   "hit_taken",
+   0.0
+  ],
+  [
+   11.7,
+   "hit_taken",
+   0.0
+  ],
+  [
+   12.5,
+   "loop jet_roar",
+   0.0
+  ],
+  [
+   12.5,
+   "loop jetbed_original",
+   0.0
+  ],
+  [
+   12.5,
+   "loop air_rush",
+   0.0
+  ],
+  [
+   14.6,
+   "loop jet_guns",
+   0.0
+  ],
+  [
+   16.6,
+   "jet_guns_tail",
+   0.0
+  ],
+  [
+   18.0,
+   "loop missile_seek",
+   0.0
+  ],
+  [
+   19.0,
+   "missile_lock",
+   0.0
+  ],
+  [
+   19.6,
+   "missile_launch",
+   0.0
+  ],
+  [
+   21.6,
+   "missile_hit",
+   -23.5
+  ],
+  [
+   21.6,
+   "explosion_big",
+   -20.0
+  ],
+  [
+   21.6,
+   "enemy_down",
+   0.0
+  ],
+  [
+   24.0,
+   "crash_impact",
+   0.0
+  ],
+  [
+   24.06,
+   "crash_unfold",
+   0.0
+  ],
+  [
+   27.9,
+   "crash_land",
+   0.0
+  ],
+  [
+   29.2,
+   "getup_back",
+   0.0
+  ],
+  [
+   28.4,
+   "loop robot_idle_hum",
+   0.0
+  ],
+  [
+   24.5,
+   "loop city_street",
+   -4.0
+  ],
+  [
+   32.583,
+   "unfold",
+   0.0
+  ],
+  [
+   32.8,
+   "loop wind_fall",
+   0.0
+  ],
+  [
+   36.619,
+   "footstep_hard",
+   0.0
+  ],
+  [
+   37.073,
+   "footstep_hard",
+   0.0
+  ],
+  [
+   37.528,
+   "footstep_hard",
+   0.0
+  ],
+  [
+   37.982,
+   "footstep_hard",
+   0.0
+  ],
+  [
+   38.437,
+   "footstep_hard",
+   0.0
+  ],
+  [
+   38.891,
+   "footstep_hard",
+   0.0
+  ],
+  [
+   39.346,
+   "footstep_hard",
+   0.0
+  ],
+  [
+   39.801,
+   "footstep_hard",
+   0.0
+  ],
+  [
+   40.255,
+   "footstep_hard",
+   0.0
+  ],
+  [
+   40.71,
+   "footstep_hard",
+   0.0
+  ],
+  [
+   41.164,
+   "footstep_hard",
+   0.0
+  ],
+  [
+   41.619,
+   "footstep_hard",
+   0.0
+  ],
+  [
+   42.073,
+   "footstep_hard",
+   0.0
+  ],
+  [
+   42.528,
+   "footstep_hard",
+   0.0
+  ],
+  [
+   42.982,
+   "footstep_hard",
+   0.0
+  ],
+  [
+   43.437,
+   "footstep_hard",
+   0.0
+  ],
+  [
+   43.891,
+   "footstep_hard",
+   0.0
+  ]
+ ]
+}

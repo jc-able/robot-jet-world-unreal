@@ -1,0 +1,81 @@
+{
+ "script": "assign_prop_solid",
+ "started": "2026-11-28 18:00:00",
+ "log": [
+  "    0.7 loaded actor descs 604",
+  "    0.7 components 1790",
+  "    1.3 saved dirty map packages True"
+ ],
+ "errors": [],
+ "checks": {
+  "changed_components_instances": {
+   "car_bus -> RJ_PropSolid": [
+    12,
+    139
+   ],
+   "car_sedan -> RJ_PropSolid": [
+    12,
+    1376
+   ],
+   "car_suv -> RJ_PropSolid": [
+    12,
+    942
+   ],
+   "car_taxi -> RJ_PropSolid": [
+    12,
+    536
+   ],
+   "car_van -> RJ_PropSolid": [
+    12,
+    517
+   ]
+  },
+  "target_mesh_collision": {
+   "car_bus": {
+    "box": 1,
+    "convex": 0,
+    "sphere": 0,
+    "capsule": 0,
+    "trace_flag": "<CollisionTraceFlag.CTF_USE_DEFAULT: 0>"
+   },
+   "car_sedan": {
+    "box": 1,
+    "convex": 0,
+    "sphere": 0,
+    "capsule": 0,
+    "trace_flag": "<CollisionTraceFlag.CTF_USE_DEFAULT: 0>"
+   },
+   "car_suv": {
+    "box": 1,
+    "convex": 0,
+    "sphere": 0,
+    "capsule": 0,
+    "trace_flag": "<CollisionTraceFlag.CTF_USE_DEFAULT: 0>"
+   },
+   "car_taxi": {
+    "box": 1,
+    "convex": 0,
+    "sphere": 0,
+    "capsule": 0,
+    "trace_flag": "<CollisionTraceFlag.CTF_USE_DEFAULT: 0>"
+   },
+   "car_van": {
+    "box": 1,
+    "convex": 0,
+    "sphere": 0,
+    "capsule": 0,
+    "trace_flag": "<CollisionTraceFlag.CTF_USE_DEFAULT: 0>"
+   }
+  },
+  "diff": {
+   "components_before": 1790,
+   "components_after": 1790,
+   "changed": 60,
+   "unexpected": [],
+   "unexpected_n": 0,
+   "new_components": []
+  }
+ },
+ "seconds": 1.3,
+ "ok": true
+}

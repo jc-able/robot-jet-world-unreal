@@ -1,0 +1,273 @@
+{
+ "tag": "scale0",
+ "eps": 0.0,
+ "frames": [
+  440,
+  500
+ ],
+ "bones": {
+  "root": 1,
+  "groups": 17,
+  "parts": 670,
+  "total": 688
+ },
+ "group_parent": {
+  "TORSO": null,
+  "CANOPY": "TORSO",
+  "HEAD": "TORSO",
+  "WING_L": "TORSO",
+  "WING_R": "TORSO",
+  "UPPERARM_L": "TORSO",
+  "FOREARM_L": "UPPERARM_L",
+  "HAND_L": "FOREARM_L",
+  "UPPERARM_R": "TORSO",
+  "FOREARM_R": "UPPERARM_R",
+  "HAND_R": "FOREARM_R",
+  "THIGH_L": "TORSO",
+  "SHIN_L": "THIGH_L",
+  "FOOT_L": "SHIN_L",
+  "THIGH_R": "TORSO",
+  "SHIN_R": "THIGH_R",
+  "FOOT_R": "SHIN_R"
+ },
+ "part_name_samples": {
+  "Robot_Seg": [
+   "R_000",
+   "R_001",
+   "R_002"
+  ],
+  "Stage41_Seg": [
+   "S41_000",
+   "S41_001",
+   "S41_002"
+  ],
+  "Stage42_Seg": [
+   "S42_000",
+   "S42_001",
+   "S42_002"
+  ],
+  "Stage34_Seg": [
+   "S34_000",
+   "S34_001",
+   "S34_002"
+  ],
+  "Jet_Seg": [
+   "J_000",
+   "J_001",
+   "J_002"
+  ]
+ },
+ "custom_normals": {
+  "Robot_Seg": 169,
+  "Stage41_Seg": 117,
+  "Stage42_Seg": 134,
+  "Stage34_Seg": 127,
+  "Jet_Seg": 123
+ },
+ "negative_det_parts": [],
+ "timing_s": {
+  "loaded": 0.01,
+  "sampled": 0.2,
+  "rest computed": 0.25,
+  "master render 445": 0.46,
+  "master render 452": 0.58,
+  "master render 455": 0.69,
+  "master render 470": 0.8,
+  "nose bend shape": 0.81,
+  "armature built": 0.87,
+  "meshes built": 2.02,
+  "baked": 2.24,
+  "exported": 3.18
+ },
+ "fade_on_but_hide_render": 0,
+ "visibility": {
+  "Robot_Seg": [
+   453,
+   454,
+   455,
+   456,
+   457,
+   458,
+   459,
+   460,
+   461,
+   462,
+   463,
+   464,
+   465,
+   466,
+   467,
+   468,
+   469,
+   470,
+   471,
+   472,
+   473,
+   474,
+   475,
+   476,
+   477,
+   478,
+   479,
+   480,
+   481,
+   482,
+   483,
+   484,
+   485,
+   486,
+   487,
+   488,
+   489,
+   490,
+   491,
+   492,
+   493,
+   494,
+   495,
+   496,
+   497,
+   498,
+   499,
+   500
+  ],
+  "Stage41_Seg": [
+   451,
+   452,
+   453
+  ],
+  "Stage42_Seg": [
+   449,
+   450,
+   451
+  ],
+  "Stage34_Seg": [
+   445,
+   446,
+   447,
+   448,
+   449
+  ],
+  "Jet_Seg": [
+   440,
+   441,
+   442,
+   443,
+   444,
+   445
+  ]
+ },
+ "nose_angle_deg": {
+  "440": -40.0,
+  "441": -40.0,
+  "442": -40.0,
+  "443": -40.0,
+  "444": -40.0,
+  "445": -40.0,
+  "446": -40.0,
+  "447": -40.0,
+  "448": -40.0,
+  "449": -40.0,
+  "450": -40.0,
+  "451": -40.0,
+  "452": -40.0,
+  "453": -40.0,
+  "454": -38.88,
+  "455": -25.92,
+  "456": -8.64
+ },
+ "part_scale_constancy_max_rel_dev": 8.198425396754257e-07,
+ "part_local_vs_chain_rest_outside_window_max_dev": 2.4452805519104004e-05,
+ "stage_scale_k": {
+  "Robot_Seg": 8.0,
+  "Stage41_Seg": 5.94826,
+  "Stage42_Seg": 6.97944,
+  "Stage34_Seg": 7.81385,
+  "Jet_Seg": 8.25539
+ },
+ "nosebend_shape": {
+  "verts": 468,
+  "max_disp_cm": 94.02
+ },
+ "edit_bone_rest_roundoff_max": 1.1205673217773438e-05,
+ "meshes": {
+  "SK_Robot43": {
+   "verts": 21889,
+   "tris": 21846,
+   "vertex_groups": 169,
+   "materials": 8,
+   "shape_keys": [
+    "Basis",
+    "NoseBend"
+   ],
+   "custom_normals": true
+  },
+  "SK_Stage41": {
+   "verts": 15078,
+   "tris": 19205,
+   "vertex_groups": 117,
+   "materials": 1,
+   "shape_keys": [],
+   "custom_normals": true
+  },
+  "SK_Stage42": {
+   "verts": 16079,
+   "tris": 19240,
+   "vertex_groups": 134,
+   "materials": 1,
+   "shape_keys": [],
+   "custom_normals": true
+  },
+  "SK_Stage34": {
+   "verts": 16033,
+   "tris": 18929,
+   "vertex_groups": 127,
+   "materials": 1,
+   "shape_keys": [],
+   "custom_normals": true
+  },
+  "SK_Jet32": {
+   "verts": 13897,
+   "tris": 18708,
+   "vertex_groups": 123,
+   "materials": 1,
+   "shape_keys": [],
+   "custom_normals": true
+  }
+ },
+ "material_face_usage": {
+  "SK_Robot43": {
+   "tripo_part_0_material": 6044,
+   "tripo_part_4_material": 2178,
+   "tripo_part_2_material": 4106,
+   "tripo_part_1_material": 4118,
+   "tripo_part_3_material": 2282,
+   "tripo_part_5_material": 1576,
+   "tripo_part_7_material": 768,
+   "tripo_part_6_material": 774
+  },
+  "SK_Stage41": {
+   "tripo_node_99fd92b4-2bed-4e57-8167-ad045f994825_material": 19205
+  },
+  "SK_Stage42": {
+   "tripo_node_9a9a0ed8-d3b8-4808-830e-ed5f2d48bd27_material": 19240
+  },
+  "SK_Stage34": {
+   "tripo_node_ce3b152b-c87c-43c5-b94b-c75dbe57520d_material": 18929
+  },
+  "SK_Jet32": {
+   "tripo_node_52f58da8-29ea-4faf-84af-e9117fba3ac8_material": 18708
+  }
+ },
+ "pose_nonrigid_max_scale_dev": 9.5367431640625e-07,
+ "bone_keys": 419680,
+ "export": {
+  "result": [
+   "FINISHED"
+  ],
+  "seconds": 0.94,
+  "fbx": "<scratchpad>/wf1/char_export_test/robot_scale0.fbx",
+  "bytes": 13879756
+ },
+ "total_s": 3.2
+}

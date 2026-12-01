@@ -1,0 +1,359 @@
+{
+ "clip": "A_GetUpBack",
+ "char": "car",
+ "fps": 120,
+ "duration": 1.54167,
+ "frames_film": null,
+ "keys": 186,
+ "carrier_speed": 0.987,
+ "loop": false,
+ "push_foot": null,
+ "takeoff_time": null,
+ "switch_t": null,
+ "phases": [
+  {
+   "t0": 0.0,
+   "t1": 1.54167,
+   "kind": "ground"
+  }
+ ],
+ "boundaries": [],
+ "end_body": null,
+ "stages": {
+  "43": [
+   [
+    0.0,
+    1.54167
+   ]
+  ],
+  "41": [],
+  "34": [],
+  "32": []
+ },
+ "events": [
+  {
+   "t": 0.0,
+   "name": "getup_start"
+  },
+  {
+   "t": 0.30833,
+   "name": "plant",
+   "side": "L"
+  },
+  {
+   "t": 0.30833,
+   "name": "plant",
+   "side": "R"
+  },
+  {
+   "t": 0.38542,
+   "name": "hand_plant",
+   "side": "R"
+  },
+  {
+   "t": 0.61667,
+   "name": "hand_lift",
+   "side": "R"
+  },
+  {
+   "t": 0.65521,
+   "name": "getup"
+  },
+  {
+   "t": 1.23333,
+   "name": "run_ok"
+  },
+  {
+   "t": 1.23333,
+   "name": "can_move"
+  },
+  {
+   "t": 1.54167,
+   "name": "stand"
+  }
+ ],
+ "morph": {},
+ "centroid": [
+  [
+   0.0,
+   0.95,
+   -10.54,
+   64.92
+  ],
+  [
+   0.04167,
+   0.66,
+   -15.81,
+   65.65
+  ],
+  [
+   0.08333,
+   -0.72,
+   -20.51,
+   68.24
+  ],
+  [
+   0.125,
+   -1.06,
+   -25.26,
+   70.64
+  ],
+  [
+   0.16667,
+   -1.23,
+   -31.49,
+   76.05
+  ],
+  [
+   0.20833,
+   -1.15,
+   -35.88,
+   79.39
+  ],
+  [
+   0.25,
+   -0.98,
+   -37.02,
+   83.44
+  ],
+  [
+   0.29167,
+   -1.01,
+   -35.31,
+   88.99
+  ],
+  [
+   0.33333,
+   -1.01,
+   -33.24,
+   96.74
+  ],
+  [
+   0.375,
+   -1.36,
+   -29.38,
+   102.57
+  ],
+  [
+   0.41667,
+   -2.88,
+   -21.81,
+   107.66
+  ],
+  [
+   0.45833,
+   -3.99,
+   -12.33,
+   111.33
+  ],
+  [
+   0.5,
+   -4.66,
+   -0.1,
+   114.75
+  ],
+  [
+   0.54167,
+   -7.62,
+   13.02,
+   115.69
+  ],
+  [
+   0.58333,
+   -12.44,
+   24.75,
+   112.0
+  ],
+  [
+   0.625,
+   -16.34,
+   35.88,
+   111.57
+  ],
+  [
+   0.66667,
+   -20.08,
+   46.5,
+   110.97
+  ],
+  [
+   0.70833,
+   -23.46,
+   55.8,
+   110.98
+  ],
+  [
+   0.75,
+   -25.52,
+   62.55,
+   113.16
+  ],
+  [
+   0.79167,
+   -25.81,
+   67.23,
+   117.32
+  ],
+  [
+   0.83333,
+   -24.69,
+   69.52,
+   122.48
+  ],
+  [
+   0.875,
+   -23.04,
+   70.3,
+   129.05
+  ],
+  [
+   0.91667,
+   -20.77,
+   70.3,
+   136.39
+  ],
+  [
+   0.95833,
+   -17.97,
+   69.96,
+   143.94
+  ],
+  [
+   1.0,
+   -14.85,
+   68.9,
+   151.79
+  ],
+  [
+   1.04167,
+   -11.62,
+   66.33,
+   160.14
+  ],
+  [
+   1.08333,
+   -8.54,
+   62.65,
+   168.37
+  ],
+  [
+   1.125,
+   -5.89,
+   58.46,
+   176.32
+  ],
+  [
+   1.16667,
+   -3.72,
+   54.76,
+   185.69
+  ],
+  [
+   1.20833,
+   -2.13,
+   50.34,
+   198.67
+  ],
+  [
+   1.25,
+   -1.28,
+   44.45,
+   214.19
+  ],
+  [
+   1.29167,
+   -0.99,
+   37.44,
+   229.44
+  ],
+  [
+   1.33333,
+   -0.95,
+   29.87,
+   242.02
+  ],
+  [
+   1.375,
+   -1.12,
+   22.38,
+   250.5
+  ],
+  [
+   1.41667,
+   -1.38,
+   15.53,
+   254.4
+  ],
+  [
+   1.45833,
+   -1.3,
+   9.57,
+   254.73
+  ],
+  [
+   1.5,
+   -1.29,
+   4.56,
+   254.24
+  ],
+  [
+   1.54167,
+   -1.36,
+   0.3,
+   254.24
+  ]
+ ],
+ "centroid_space": "cm relative to root, UE component space (Blender x, -y, z): +Y = forward (read as is: DA_Car.bSidecarYIsUE = true)",
+ "foot_flat": {
+  "L": [
+   [
+    0.30833,
+    1.54167
+   ]
+  ],
+  "R": [
+   [
+    0.30833,
+    1.54167
+   ]
+  ]
+ },
+ "foot_contact": {
+  "L": [
+   [
+    0.30833,
+    1.54167
+   ]
+  ],
+  "R": [
+   [
+    0.30833,
+    1.54167
+   ]
+  ]
+ },
+ "ground_cm": 0.0,
+ "fixes": [],
+ "derived_from": "jet A_GetUpBack (SourceArt/character/loco/A_GetUpBack.fbx) via p12_retarget/retarget_groups.py (r8B), s_r 0.59177, k' 0.77083",
+ "supine": true,
+ "can_move_t": 1.23333,
+ "notes": "car robot A_GetUpBack (P12 group-level retarget of the jet's A_GetUpBack, lambo_p12 / lambo_moves; s_r 0.59177, time x k' 0.77083) on the r8B skeleton (export_loco_car.py). root is keyed identity (in place); move the actor at carrier_speed (play rate = v / carrier_speed on ground). Only stage 43 (the robot) is visible.",
+ "export": {
+  "tag": "r8B",
+  "tool": "Tools/blender/car/export/export_loco_car.py",
+  "source": "~/RobotJetWorld/SourceArt/car/p12_retarget/r8B/clips/A_GetUpBack.json",
+  "source_kind": "p12",
+  "source_sha256": "edcd6c1dc0e849307f6de704b28a0c071814c241201d7f341b34aab33d8edb26",
+  "keys": 186,
+  "bones": 424,
+  "body_bone": "RIG_WORLD = the chain origin",
+  "nonrigid": 3.5762786865234375e-07,
+  "loc_offsets": [
+   "SHOULDER_L",
+   "SHOULDER_R",
+   "UPPERARM_L",
+   "UPPERARM_R"
+  ],
+  "pods_off": null
+ }
+}

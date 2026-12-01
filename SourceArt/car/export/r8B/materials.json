@@ -1,0 +1,315 @@
+{
+ "normal_convention": "OpenGL (+Y green) as authored by Tripo (NormalGL); UE expects DirectX: flip green at import",
+ "mask": "R roughness, G metallic, B coat weight (linear, 8-bit PNG), from the SPEC_LAMBO 5.3 surface classes; texels no class claims keep the Tripo ORM roughness / metallic with coat 0",
+ "classes": {
+  "_source": "SPEC_LAMBO 5.3 starting values (R roughness, G metallic, B coat); unclassified texels keep the Tripo ORM",
+  "paint": {
+   "mask": [
+    0.35,
+    0.7,
+    1.0
+   ],
+   "hue_halfwidth": 0.04,
+   "sat_pct": 10,
+   "hue_stage": "32",
+   "ref_s_min": 0.3,
+   "ref_v_min": 0.3,
+   "v_min": 0.15,
+   "note": "paint hue = median hue of the vehicle stage's saturated texels; sat floor = the 10th percentile of the clearly painted texels (hue band, s >= ref_s_min, v >= ref_v_min) of each stage"
+  },
+  "glass": {
+   "mask": [
+    0.05,
+    0.0,
+    1.0
+   ],
+   "v_max": 0.12,
+   "s_max": 0.25
+  },
+  "graphite": {
+   "mask": [
+    0.5,
+    0.7,
+    0.1
+   ],
+   "s_max": 0.15,
+   "v_min": 0.12,
+   "v_max": 0.6
+  },
+  "rim": {
+   "mask": [
+    0.3,
+    0.9,
+    0.3
+   ],
+   "v_max": 0.25
+  },
+  "tyre": {
+   "mask": [
+    0.85,
+    0.0,
+    0.0
+   ],
+   "r_frac": 0.8
+  },
+  "lamp": {
+   "mask": [
+    0.1,
+    0.0,
+    1.0
+   ],
+   "v_min": 0.8,
+   "s_max": 0.2,
+   "head_groups": [
+    "HOOD"
+   ],
+   "tail_rear_frac": 0.12,
+   "stages": [
+    "32",
+    "43"
+   ],
+   "note": "face-level: a face whose basecolor (UV centroid + corners) is high value / low saturation, on a head_groups part (Y headlamps; on the robot the Y chest lamps) or in the rear tail_rear_frac of the car length (tail lamps)"
+  }
+ },
+ "slots": {
+  "MS_Car43": {
+   "mesh": "SK_CarRobot43",
+   "stage": "43",
+   "basecolor": {
+    "file": "T_MS_Car43_basecolor.jpg",
+    "size": [
+     4096,
+     4096
+    ],
+    "colorspace": "sRGB",
+    "sha256": "9e9cde39b2062f32e74ecb5620b4b2b53012ddd89f803944eec295d638133601"
+   },
+   "normal": {
+    "file": "T_MS_Car43_normal.jpg",
+    "size": [
+     4096,
+     4096
+    ],
+    "colorspace": "Non-Color",
+    "sha256": "1ebcc846d26e2cf32294d034baf85f0a607f88844a5978d29d3b0b03339622cf"
+   },
+   "mask": {
+    "file": "T_MS_Car43_mask.png",
+    "size": [
+     2048,
+     2048
+    ],
+    "colorspace": "Non-Color",
+    "class_pct": {
+     "orm": 41.86,
+     "paint": 25.32,
+     "glass": 0.59,
+     "graphite": 20.59,
+     "rim": 8.38,
+     "tyre": 3.27
+    },
+    "paint_sat_min": 0.8252,
+    "mean_rgb": [
+     0.3114,
+     0.497,
+     0.3067
+    ]
+   }
+  },
+  "MS_Car41": {
+   "mesh": "SK_CarStage41",
+   "stage": "41",
+   "basecolor": {
+    "file": "T_MS_Car41_basecolor.jpg",
+    "size": [
+     4096,
+     4096
+    ],
+    "colorspace": "sRGB",
+    "sha256": "4fee3a6c76edeace582b14feb3f50710c957a5c200d07c566efcba8ae366e5b8"
+   },
+   "normal": {
+    "file": "T_MS_Car41_normal.jpg",
+    "size": [
+     4096,
+     4096
+    ],
+    "colorspace": "Non-Color",
+    "sha256": "691474e735bc9dfe66804c0514a3823d491dfa5884c75c043eaa0f28de981f04"
+   },
+   "mask": {
+    "file": "T_MS_Car41_mask.png",
+    "size": [
+     2048,
+     2048
+    ],
+    "colorspace": "Non-Color",
+    "class_pct": {
+     "orm": 49.17,
+     "paint": 19.14,
+     "glass": 1.53,
+     "graphite": 20.61,
+     "rim": 7.0,
+     "tyre": 2.54
+    },
+    "paint_sat_min": 0.7903,
+    "mean_rgb": [
+     0.2572,
+     0.565,
+     0.251
+    ]
+   }
+  },
+  "MS_Car34": {
+   "mesh": "SK_CarStage34",
+   "stage": "34",
+   "basecolor": {
+    "file": "T_MS_Car34_basecolor.jpg",
+    "size": [
+     4096,
+     4096
+    ],
+    "colorspace": "sRGB",
+    "sha256": "f8fdc1374af9aad6da72fcae0e414091b3c547ee8a1a8128a4ac8dd845fd9db9"
+   },
+   "normal": {
+    "file": "T_MS_Car34_normal.jpg",
+    "size": [
+     4096,
+     4096
+    ],
+    "colorspace": "Non-Color",
+    "sha256": "bbde027d61654171b9fd6f3660da81bbde3215f9969188669b7cb73d1ce7dd9a"
+   },
+   "mask": {
+    "file": "T_MS_Car34_mask.png",
+    "size": [
+     2048,
+     2048
+    ],
+    "colorspace": "Non-Color",
+    "class_pct": {
+     "orm": 50.53,
+     "paint": 18.88,
+     "glass": 1.71,
+     "graphite": 23.25,
+     "rim": 4.05,
+     "tyre": 1.59
+    },
+    "paint_sat_min": 0.7601,
+    "mean_rgb": [
+     0.2378,
+     0.3808,
+     0.2437
+    ]
+   }
+  },
+  "MS_Car32": {
+   "mesh": "SK_Car32",
+   "stage": "32",
+   "basecolor": {
+    "file": "T_MS_Car32_basecolor.jpg",
+    "size": [
+     4096,
+     4096
+    ],
+    "colorspace": "sRGB",
+    "sha256": "4b235a9f615814bb4c593451133e56938485583481e6f4f792ef15ccc2c16614"
+   },
+   "normal": {
+    "file": "T_MS_Car32_normal.jpg",
+    "size": [
+     4096,
+     4096
+    ],
+    "colorspace": "Non-Color",
+    "sha256": "cda68e711626c25bf040994375765eb180b8d4139e0bf3465df6ead4bb8d050c"
+   },
+   "mask": {
+    "file": "T_MS_Car32_mask.png",
+    "size": [
+     2048,
+     2048
+    ],
+    "colorspace": "Non-Color",
+    "class_pct": {
+     "orm": 44.79,
+     "paint": 25.88,
+     "glass": 0.54,
+     "graphite": 17.55,
+     "rim": 7.38,
+     "tyre": 3.86
+    },
+    "paint_sat_min": 0.7125,
+    "mean_rgb": [
+     0.3473,
+     0.5194,
+     0.3055
+    ]
+   }
+  },
+  "M_Graphite_Mech_34": {
+   "mesh": "SK_CarStage34",
+   "stage": "34",
+   "second_section_of": "MS_Car34",
+   "basecolor_linear": [
+    0.214,
+    0.2234,
+    0.2429
+   ],
+   "master_roughness": 0.42,
+   "master_metallic": 0.25,
+   "mask_constant": [
+    0.5,
+    0.7,
+    0.1
+   ],
+   "normal": {
+    "file": "T_MS_Car34_normal.jpg",
+    "shared_with": "MS_Car34"
+   },
+   "ue": "MI_Graphite (lambo_p10 round-7 item 5): constant colour, the stage's own normal atlas"
+  },
+  "M_Graphite_Mech_41": {
+   "mesh": "SK_CarStage41",
+   "stage": "41",
+   "second_section_of": "MS_Car41",
+   "basecolor_linear": [
+    0.214,
+    0.2234,
+    0.2429
+   ],
+   "master_roughness": 0.42,
+   "master_metallic": 0.25,
+   "mask_constant": [
+    0.5,
+    0.7,
+    0.1
+   ],
+   "normal": {
+    "file": "T_MS_Car41_normal.jpg",
+    "shared_with": "MS_Car41"
+   },
+   "ue": "MI_Graphite (lambo_p10 round-7 item 5): constant colour, the stage's own normal atlas"
+  },
+  "MS_CarLamp": {
+   "meshes": [
+    "SK_Car32",
+    "SK_CarRobot43"
+   ],
+   "faces": {
+    "SK_CarRobot43": 109,
+    "SK_CarStage41": 0,
+    "SK_CarStage34": 0,
+    "SK_Car32": 22
+   },
+   "ue": "M_CarLamp: emissive through a dynamic instance (SPEC 5.3); keeps the stage's UVs, so it may sample T_MS_Car<id>_basecolor",
+   "mask_constant": [
+    0.1,
+    0.0,
+    1.0
+   ]
+  }
+ },
+ "paint_hue": 0.5223
+}

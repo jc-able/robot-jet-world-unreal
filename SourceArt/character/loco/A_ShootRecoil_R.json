@@ -1,0 +1,143 @@
+{
+ "clip": "A_ShootRecoil_R",
+ "fps": 120,
+ "duration": 0.3,
+ "frames_film": null,
+ "keys": 37,
+ "carrier_speed": 0.0,
+ "loop": false,
+ "push_foot": null,
+ "takeoff_time": null,
+ "switch_t": null,
+ "phases": [
+  {
+   "t0": 0.0,
+   "t1": 0.3,
+   "kind": "ground"
+  }
+ ],
+ "boundaries": [],
+ "end_body": null,
+ "stages": {
+  "43": [
+   [
+    0.0,
+    0.3
+   ]
+  ],
+  "41": [],
+  "42": [],
+  "34": [],
+  "32": []
+ },
+ "events": [
+  {
+   "t": 0.0,
+   "name": "fire",
+   "side": "R"
+  },
+  {
+   "t": 0.035,
+   "name": "recoil_peak",
+   "side": "R"
+  }
+ ],
+ "morph": {
+  "NoseBend": [
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.3,
+    0.0
+   ]
+  ]
+ },
+ "centroid": [
+  [
+   0.0,
+   0.09,
+   1.84,
+   438.52
+  ],
+  [
+   0.04167,
+   -0.21,
+   -4.3,
+   437.68
+  ],
+  [
+   0.08333,
+   -0.07,
+   -1.53,
+   438.06
+  ],
+  [
+   0.125,
+   0.0,
+   -0.01,
+   438.27
+  ],
+  [
+   0.16667,
+   0.04,
+   0.82,
+   438.38
+  ],
+  [
+   0.20833,
+   0.06,
+   1.28,
+   438.45
+  ],
+  [
+   0.25,
+   0.08,
+   1.63,
+   438.49
+  ],
+  [
+   0.29167,
+   0.09,
+   1.84,
+   438.52
+  ]
+ ],
+ "centroid_space": "cm relative to root, UE component space (Blender x, -y, z): +Y = forward (the leader mesh has yaw -90, so actor +X)",
+ "foot_flat": {
+  "L": [
+   [
+    0.0,
+    0.3
+   ]
+  ],
+  "R": [
+   [
+    0.0,
+    0.3
+   ]
+  ]
+ },
+ "foot_contact": {
+  "L": [
+   [
+    0.0,
+    0.3
+   ]
+  ],
+  "R": [
+   [
+    0.0,
+    0.3
+   ]
+  ]
+ },
+ "foot_contact_note": "foot_flat = sole flat on the ground (lock the foot); foot_contact = heel strike -> toe-off (includes the heel rocker and the heel rise, where the foot pivots about its heel / toe)",
+ "ground_cm": 0.0,
+ "fixes": [],
+ "derived_from": "procedural",
+ "notes": "A_ShootRecoil_R (P44 J5 5.3): one blaster shot's kick, ADDITIVE on the upper body (reference = frame 0 = A_ShootAim_R frame 0): the right arm kicks up (upper arm 6, forearm 5, hand 4 deg) in 0.035 s and decays (70 ms), the torso rocks back 1.5 deg and turns 1.2 deg, the body 6 cm back; back to frame 0 by 0.30 s (6 shots/s = one per 0.167 s: restart it per shot). root is keyed identity (in place); move the actor at carrier_speed (play rate = v / carrier_speed on ground). Only stage 43 (the robot) is visible.",
+ "layer": "upper",
+ "additive_ref": "frame 0 (== A_ShootAim_R frame 0)"
+}

@@ -1,0 +1,126 @@
+{
+ "clip": "A_CarPose",
+ "char": "car",
+ "fps": 120,
+ "duration": 0.5,
+ "keys": 61,
+ "carrier_speed": 14.2796,
+ "loop": true,
+ "push_foot": null,
+ "takeoff_time": -1,
+ "switch_t": -1,
+ "phases": [
+  {
+   "t0": 0.0,
+   "t1": 0.5,
+   "kind": "ground"
+  }
+ ],
+ "boundaries": [],
+ "end_body": {
+  "pitch_deg": -0.0,
+  "roll_deg": 0.0,
+  "yaw_deg": 0.0,
+  "convention": "UE FRotator of the actor (forward +X, + pitch = nose up), from the four tyre bottoms"
+ },
+ "stages": {
+  "32": [
+   [
+    0.0,
+    0.5
+   ]
+  ]
+ },
+ "events": [],
+ "morph": {},
+ "centroid": [
+  [
+   0.0,
+   -0.0,
+   0.0,
+   58.38
+  ],
+  [
+   0.04167,
+   -0.0,
+   -0.0,
+   58.38
+  ],
+  [
+   0.08333,
+   -0.0,
+   -0.0,
+   58.38
+  ],
+  [
+   0.125,
+   -0.0,
+   -0.0,
+   58.38
+  ],
+  [
+   0.16667,
+   -0.0,
+   -0.0,
+   58.38
+  ],
+  [
+   0.20833,
+   -0.0,
+   -0.0,
+   58.38
+  ],
+  [
+   0.25,
+   -0.0,
+   -0.0,
+   58.38
+  ],
+  [
+   0.29167,
+   -0.0,
+   -0.0,
+   58.38
+  ],
+  [
+   0.33333,
+   -0.0,
+   -0.0,
+   58.38
+  ],
+  [
+   0.375,
+   -0.0,
+   -0.0,
+   58.38
+  ],
+  [
+   0.41667,
+   -0.0,
+   -0.0,
+   58.38
+  ],
+  [
+   0.45833,
+   -0.0,
+   -0.0,
+   58.38
+  ],
+  [
+   0.5,
+   -0.0,
+   -0.0,
+   58.38
+  ]
+ ],
+ "centroid_space": "cm relative to root, UE component space (Blender x, -y, z)",
+ "foot_flat": {
+  "L": [],
+  "R": []
+ },
+ "ground_cm": 0.0,
+ "rules": {
+  "failed": [],
+  "pass": true
+ }
+}

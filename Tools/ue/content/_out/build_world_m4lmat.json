@@ -1,0 +1,67 @@
+{
+ "script": "build_world_m4lmat",
+ "started": "2026-11-27 04:45:31",
+ "log": [
+  "    0.0 steps ['lmat']",
+  "    1.3 M_Landscape rebuilt nodes 99"
+ ],
+ "errors": [],
+ "checks": {
+  "phys_mats": {
+   "PM_Hard": true,
+   "PM_Soft": true,
+   "PM_Snow": true,
+   "PM_Water": true
+  },
+  "textures": {
+   "grass": [
+    "albedo",
+    "normal",
+    "roughness"
+   ],
+   "rock": [
+    "albedo",
+    "normal",
+    "roughness"
+   ],
+   "snow": [
+    "albedo",
+    "normal",
+    "roughness"
+   ],
+   "sand": [
+    "albedo",
+    "normal",
+    "roughness"
+   ],
+   "rock_ground": [
+    "albedo",
+    "normal",
+    "roughness"
+   ]
+  },
+  "forest_floor": {
+   "mask": true,
+   "tint": [
+    0.48,
+    0.55,
+    0.42
+   ],
+   "strength": 1.0
+  },
+  "landscape_material_errors": [],
+  "rock_look": {
+   "size_m": 4.0,
+   "far_mul": 9.0,
+   "strength": 1.0,
+   "slope_lo": 0.84,
+   "slope_w": 0.14,
+   "rough": 0.8,
+   "warp": 0.55,
+   "macro": 0.7,
+   "strata": 0.9
+  }
+ },
+ "seconds": 1.3,
+ "ok": true
+}

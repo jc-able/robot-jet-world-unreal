@@ -1,0 +1,736 @@
+{
+ "about": "ElevenLabs sound-effects API generations (POST /v1/sound-generation, model eleven_text_to_sound_v2, output pcm_48000 = 16-bit stereo 48 kHz), made 2026-11-27 for P40 by the p40_audio role. Files here are the used ones, losslessly stored as FLAC exactly as received. Credits = the API's character-cost header.",
+ "model": "eleven_text_to_sound_v2",
+ "generations": {
+  "cruise_b": {
+   "prompt": "Fighter jet engine at steady cruise thrust, recorded close behind the aircraft in flight: continuous deep turbine roar, smooth broadband exhaust rumble, faint high compressor whine, perfectly constant level and pitch, no pass-by, no doppler, no wind gusts",
+   "duration_s": 24,
+   "loop": true,
+   "prompt_influence": 0.6,
+   "credits": 264,
+   "file": "el_cruise_b.flac",
+   "used_for": "loop_jet_roar_cruise (jet_roar), loop_engine_sub, ignite_* turbine, airbrake/engine_cut spool-downs"
+  },
+  "idle_a": {
+   "prompt": "Fighter jet engine idling on the ground: steady turbine whine and soft low exhaust hum, constant level and pitch, no spool up, no spool down",
+   "duration_s": 24,
+   "loop": true,
+   "prompt_influence": 0.6,
+   "credits": 264,
+   "file": "el_idle_a.flac",
+   "used_for": "loop_jet_whistle_idle, loop_jet_turbine_whine, ignite_* spool-up whistle"
+  },
+  "idle_b": {
+   "prompt": "Military jet turbine engine running at idle: smooth constant high-pitched compressor whine over a gentle rumbling exhaust, steady, no changes",
+   "duration_s": 24,
+   "loop": true,
+   "prompt_influence": 0.6,
+   "credits": 264,
+   "file": "el_idle_b.flac",
+   "used_for": "loop_jet_idle (jet_idle)"
+  },
+  "mil_a": {
+   "prompt": "Fighter jet engine at full military power heard from close behind in flight: intense steady roar of hot exhaust with a screaming turbine, huge constant broadband power, no doppler, no pass-by, constant level",
+   "duration_s": 24,
+   "loop": true,
+   "prompt_influence": 0.6,
+   "credits": 264,
+   "file": "el_mil_a.flac",
+   "used_for": "loop_jet_roar_bright, loop_jet_whistle_high"
+  },
+  "mil_b": {
+   "prompt": "Powerful jet engine at maximum dry thrust, steady and constant: loud tearing exhaust roar, deep body and bright turbine scream, no changes in level, no pass-by",
+   "duration_s": 24,
+   "loop": true,
+   "prompt_influence": 0.6,
+   "credits": 264,
+   "file": null,
+   "used_for": "not used (auditioned, rejected by measurement)"
+  },
+  "ab_a": {
+   "prompt": "Fighter jet afterburner roaring continuously, heard close behind the nozzle: a huge deep thunderous roar with heavy low-end rumble, crackling and popping, steady and constant, no doppler, no pass-by",
+   "duration_s": 24,
+   "loop": true,
+   "prompt_influence": 0.65,
+   "credits": 264,
+   "file": "el_ab_a.flac",
+   "used_for": "loop_jet_afterburner (crackle layer)"
+  },
+  "ab_b": {
+   "prompt": "Continuous afterburner roar of a supersonic fighter jet in flight: violent crackling, rumbling, tearing exhaust with powerful sub bass, constant intensity, no doppler, no pass-by",
+   "duration_s": 24,
+   "loop": true,
+   "prompt_influence": 0.65,
+   "credits": 264,
+   "file": "el_ab_b.flac",
+   "used_for": "loop_jet_afterburner (body layer)"
+  },
+  "ign_a": {
+   "prompt": "Fighter jet afterburner lighting up: a sudden deep thump and whoosh as the afterburner ignites, blooming into a thunderous crackling roar",
+   "duration_s": 3.5,
+   "loop": false,
+   "prompt_influence": 0.6,
+   "credits": 38,
+   "file": "el_ign_a.flac",
+   "used_for": "afterburner_ignite bloom"
+  },
+  "ign_b": {
+   "prompt": "Afterburner kick-in on a fighter jet: sharp boom-whoosh ignition followed by a rising crackling roar of full afterburner",
+   "duration_s": 3.5,
+   "loop": false,
+   "prompt_influence": 0.6,
+   "credits": 38,
+   "file": null,
+   "used_for": "not used (auditioned, rejected by measurement)"
+  },
+  "boom_a": {
+   "prompt": "Sonic boom from a supersonic fighter jet: a sharp loud double boom, two thunderous cracks about 0.4 seconds apart, huge low-end punch, then a rolling rumble echo",
+   "duration_s": 4,
+   "loop": false,
+   "prompt_influence": 0.7,
+   "credits": 44,
+   "file": null,
+   "used_for": "not used (auditioned, rejected by measurement)"
+  },
+  "boom_b": {
+   "prompt": "Real sonic boom recorded outdoors: BOOM-BOOM, two very sharp explosive cracks less than half a second apart with deep bass, followed by a long rumbling echo off buildings",
+   "duration_s": 4,
+   "loop": false,
+   "prompt_influence": 0.7,
+   "credits": 44,
+   "file": "el_boom_b.flac",
+   "used_for": "sonic_boom body + echo, second-boom rumble"
+  },
+  "boom_c": {
+   "prompt": "Double sonic boom, two sharp N-wave cracks 0.4 seconds apart, extremely loud and deep, short rumble tail",
+   "duration_s": 3,
+   "loop": false,
+   "prompt_influence": 0.75,
+   "credits": 33,
+   "file": null,
+   "used_for": "not used (auditioned, rejected by measurement)"
+  },
+  "wind_fall": {
+   "prompt": "Strong steady wind rushing past at high speed during a skydiving free fall, constant roaring air, no gusts, no voices",
+   "duration_s": 24,
+   "loop": true,
+   "prompt_influence": 0.6,
+   "credits": 264,
+   "file": "el_wind_fall.flac",
+   "used_for": "loop_wind_fall"
+  },
+  "wind_high": {
+   "prompt": "Wind on a skyscraper rooftop high above a city: steady breeze with soft gusts and light whistling, no voices",
+   "duration_s": 24,
+   "loop": true,
+   "prompt_influence": 0.5,
+   "credits": 264,
+   "file": "el_wind_high.flac",
+   "used_for": "loop_wind_gusts_high"
+  },
+  "city": {
+   "prompt": "Distant city street ambience from a sidewalk: steady traffic hum, cars passing far away, very occasional distant car horn, no voices, no music",
+   "duration_s": 30,
+   "loop": true,
+   "prompt_influence": 0.5,
+   "credits": 330,
+   "file": "el_city.flac",
+   "used_for": "loop_city_street"
+  },
+  "flyby_a": {
+   "prompt": "Fighter jet flying past very close and fast: roaring approach, loud pass-by with a strong doppler shift, then receding roar",
+   "duration_s": 5,
+   "loop": false,
+   "prompt_influence": 0.6,
+   "credits": 55,
+   "file": "el_flyby_a.flac",
+   "used_for": "flyby pass-by layer"
+  },
+  "flyby_b": {
+   "prompt": "Military jet low fly-by: rising roar, a tearing whoosh as it passes overhead with doppler drop, then fading away",
+   "duration_s": 5,
+   "loop": false,
+   "prompt_influence": 0.6,
+   "credits": 55,
+   "file": null,
+   "used_for": "not used (auditioned, rejected by measurement)"
+  },
+  "cruise_a": {
+   "prompt": "Steady fighter jet engine at cruise power heard from just behind the aircraft in flight: a constant deep turbine roar with smooth broadband jet exhaust rumble and a soft high turbine whine, constant level, no pass-by, no doppler, no wind gusts",
+   "duration_s": 20,
+   "loop": true,
+   "prompt_influence": 0.6,
+   "credits": 220,
+   "file": null,
+   "used_for": "not used (auditioned, rejected by measurement)"
+  },
+  "boomcrack_1": {
+   "prompt": "Sonic boom of a supersonic fighter jet heard from the ground: two extremely sharp, loud cracks like close thunder claps or rifle shots, about 0.4 seconds apart (ba-BANG), a crisp bright crack with a deep thump under it, then a short rolling rumble",
+   "duration_s": 3.0,
+   "loop": false,
+   "prompt_influence": 0.7,
+   "credits": 33,
+   "file": "el_boomcrack_1.flac",
+   "used_for": "sonic_boom crack 2 (its first strike, 250 Hz-6 kHz, shaped to ~0.1 s), P41",
+   "made": "2026-11-27 by the p41_sound role"
+  },
+  "boomcrack_2": {
+   "prompt": "Double sonic boom: crack-crack, two violent sharp explosive bangs 0.4 seconds apart, a bright snapping crack with punchy midrange, then a brief rolling rumble fading out",
+   "duration_s": 3.0,
+   "loop": false,
+   "prompt_influence": 0.7,
+   "credits": 33,
+   "file": null,
+   "used_for": "not used (auditioned, rejected by measurement: no single sharp strike, 87 % sub-bass)",
+   "made": "2026-11-27 by the p41_sound role"
+  },
+  "boomcrack_3": {
+   "prompt": "A supersonic jet breaks the sound barrier overhead: a sudden loud double whip-crack boom, two sharp punchy hits close together, crisp and bright, short tail",
+   "duration_s": 3.0,
+   "loop": false,
+   "prompt_influence": 0.7,
+   "credits": 33,
+   "file": "el_boomcrack_3.flac",
+   "used_for": "sonic_boom crack 1 (its first strike, 250 Hz-6 kHz, shaped to ~0.1 s), P41",
+   "made": "2026-11-27 by the p41_sound role"
+  }
+ },
+ "credits_total": 3275,
+ "p44": {
+  "about": "P44 generations (Tools/audio/gen_p44.py, same API call and model as P40, output pcm_48000 stereo), made 2026-11-27 by the P44 audio role for the combat/crash cues the original videos have no sound for (SPEC_V3_P44 11.3 'Generated'). Used files are kept here as FLAC exactly as received; rejected takes are listed with file null. Credits = the API's character-cost header.",
+  "generations": {
+   "punch_hit_a": {
+    "prompt": "A massive metal robot fist punching the armored chest of another metal robot: a heavy deep metallic clang and crunch of armor plates, short and powerful",
+    "duration_s": 1.5,
+    "loop": false,
+    "prompt_influence": 0.6,
+    "credits": 17,
+    "made": "2026-11-27 10:48",
+    "file": "el_p44_punch_hit_a.flac",
+    "used_for": "punch_hit variant 2 (cross)"
+   },
+   "crash_glass_a": {
+    "prompt": "A giant metal robot jet slams into the glass facade of an office tower: a violent crunch of shattering window glass and cracking concrete, metal panels buckling, then glass shards raining down. No music.",
+    "duration_s": 3.0,
+    "loop": false,
+    "prompt_influence": 0.6,
+    "credits": 33,
+    "made": "2026-11-27 10:48",
+    "file": "el_p44_crash_glass_a.flac",
+    "used_for": "crash_impact stack: glass + facade crunch (from 0.72 s, high-passed)"
+   },
+   "crash_glass_b": {
+    "prompt": "Huge heavy impact into a skyscraper's glass curtain wall: explosive smash of breaking glass panes, a deep concrete crack and tearing steel, falling glass debris tinkling down",
+    "duration_s": 3.0,
+    "loop": false,
+    "prompt_influence": 0.6,
+    "credits": 33,
+    "made": "2026-11-27 10:48",
+    "file": "el_p44_crash_glass_b.flac",
+    "used_for": "crash_impact stack: facade body (low-passed)"
+   },
+   "crash_scrape_a": {
+    "prompt": "An enormous metal robot crashes onto its back on asphalt and slides a short way: a heavy body slam, a harsh grinding metal-on-concrete scrape with skittering debris, then it stops",
+    "duration_s": 2.5,
+    "loop": false,
+    "prompt_influence": 0.6,
+    "credits": 28,
+    "made": "2026-11-27 10:48",
+    "file": "el_p44_crash_scrape_a.flac",
+    "used_for": "crash_land stack: back slide scrape"
+   },
+   "punch_whoosh_a": {
+    "prompt": "A fast heavy robotic arm throwing a punch: a short servo motor whir rising into a sharp air whoosh, no impact",
+    "duration_s": 1.0,
+    "loop": false,
+    "prompt_influence": 0.65,
+    "credits": 11,
+    "made": "2026-11-27 10:48",
+    "file": "el_p44_punch_whoosh_a.flac",
+    "used_for": "punch_whoosh servo whoosh"
+   },
+   "punch_hit_b": {
+    "prompt": "Heavy steel fist impact on thick metal armor: a punchy low thud with a bright metallic crack and a short ringing rattle of plates",
+    "duration_s": 1.5,
+    "loop": false,
+    "prompt_influence": 0.6,
+    "credits": 17,
+    "made": "2026-11-27 10:48",
+    "file": "el_p44_punch_hit_b.flac",
+    "used_for": "punch_hit variants 1 (jab) and 3 (hook, at 0.88)"
+   },
+   "blaster_fire_a": {
+    "prompt": "Four separate sci-fi plasma blaster shots from a robot's arm cannon, each a punchy energetic zap with a bright electric crack and a short low thump, evenly spaced with silence between the shots",
+    "duration_s": 4.0,
+    "loop": false,
+    "prompt_influence": 0.6,
+    "credits": 44,
+    "made": "2026-11-27 10:48",
+    "file": null,
+    "used_for": "not used: one continuous zap, not separate shots (replaced by blaster_shot_1-3)"
+   },
+   "blaster_impact_a": {
+    "prompt": "Four separate plasma energy bolts hitting a concrete wall, evenly spaced: each a sizzling electric burst with crackle and a small crumble of debris, silence between",
+    "duration_s": 4.0,
+    "loop": false,
+    "prompt_influence": 0.6,
+    "credits": 44,
+    "made": "2026-11-27 10:48",
+    "file": null,
+    "used_for": "not used: one continuous sizzle (replaced by blaster_hit_1-2)"
+   },
+   "blaster_overheat_a": {
+    "prompt": "An overheated robotic arm cannon venting: a loud pressurized steam hiss burst that fades out, then a few metallic ticks as it cools down",
+    "duration_s": 2.0,
+    "loop": false,
+    "prompt_influence": 0.6,
+    "credits": 22,
+    "made": "2026-11-27 10:48",
+    "file": "el_p44_blaster_overheat_a.flac",
+    "used_for": "blaster_overheat vent hiss"
+   },
+   "jet_guns_loop_a": {
+    "prompt": "A fighter jet's rotary cannon firing continuously: the rapid fierce buzzing brrrt of a 20 mm gatling gun, constant rate and level, steady, no start and no stop",
+    "duration_s": 6.0,
+    "loop": true,
+    "prompt_influence": 0.65,
+    "credits": 66,
+    "made": "2026-11-27 10:48",
+    "file": "el_p44_jet_guns_loop_a.flac",
+    "used_for": "loop_jet_guns (jet_guns) + loop_jet_guns_distant (low-passed)"
+   },
+   "jet_guns_tail_a": {
+    "prompt": "The end of a fighter jet gatling cannon burst: the last rounds, then the spinning barrels winding down with a mechanical whine while the gunfire echo fades away",
+    "duration_s": 2.5,
+    "loop": false,
+    "prompt_influence": 0.6,
+    "credits": 28,
+    "made": "2026-11-27 10:48",
+    "file": null,
+    "used_for": "not used: steady firing to the end, no spin-down (replaced by jet_guns_tail_b)"
+   },
+   "gun_impact_a": {
+    "prompt": "Four separate short bursts of cannon rounds striking concrete and metal, evenly spaced: sharp ricochets, pings, cracks and debris, silence between",
+    "duration_s": 4.0,
+    "loop": false,
+    "prompt_influence": 0.6,
+    "credits": 44,
+    "made": "2026-11-27 10:48",
+    "file": "el_p44_gun_impact_a.flac",
+    "used_for": "gun_impact variant 3 (first 0.55 s)"
+   },
+   "missile_launch_a": {
+    "prompt": "An air-to-air missile launching from a fighter jet: a sharp ignition pop and a fierce rocket motor whoosh rushing away into the distance",
+    "duration_s": 2.5,
+    "loop": false,
+    "prompt_influence": 0.6,
+    "credits": 28,
+    "made": "2026-11-27 10:48",
+    "file": "el_p44_missile_launch_a.flac",
+    "used_for": "missile_launch whoosh"
+   },
+   "explosion_big_a": {
+    "prompt": "A huge mid-air explosion of a giant metal robot jet: a deep thunderous blast and fireball roar, metal debris scattering and raining down, rolling echo over a city",
+    "duration_s": 5.0,
+    "loop": false,
+    "prompt_influence": 0.6,
+    "credits": 55,
+    "made": "2026-11-27 10:49",
+    "file": "el_p44_explosion_big_a.flac",
+    "used_for": "explosion_big stack (fireball, debris rain, echo) + missile_hit blast"
+   },
+   "explosion_big_b": {
+    "prompt": "A massive fiery explosion destroying a large armored machine: a powerful deep boom, crackling fireball, shrapnel and burning debris falling for seconds, long rumbling tail",
+    "duration_s": 5.0,
+    "loop": false,
+    "prompt_influence": 0.6,
+    "credits": 55,
+    "made": "2026-11-27 10:49",
+    "file": "el_p44_explosion_big_b.flac",
+    "used_for": "explosion_big stack (blast) + enemy_down distant thump"
+   },
+   "blaster_shot_1": {
+    "prompt": "A single short punchy sci-fi plasma blaster shot: a bright electric zap with a sharp crack and a low thump, very short tail, then silence",
+    "duration_s": 0.6,
+    "loop": false,
+    "prompt_influence": 0.7,
+    "credits": 7,
+    "made": "2026-11-27 10:49",
+    "file": "el_p44_blaster_shot_1.flac",
+    "used_for": "blaster_fire variant 1"
+   },
+   "blaster_shot_2": {
+    "prompt": "One energetic laser cannon shot from a robot's arm: a quick descending electric pew with a punchy low kick, short, then silence",
+    "duration_s": 0.6,
+    "loop": false,
+    "prompt_influence": 0.7,
+    "credits": 7,
+    "made": "2026-11-27 10:49",
+    "file": "el_p44_blaster_shot_2.flac",
+    "used_for": "blaster_fire variant 2"
+   },
+   "blaster_shot_3": {
+    "prompt": "A single heavy plasma rifle blast: a crackling electric burst with a deep punch, short and tight, then silence",
+    "duration_s": 0.6,
+    "loop": false,
+    "prompt_influence": 0.7,
+    "credits": 7,
+    "made": "2026-11-27 10:49",
+    "file": "el_p44_blaster_shot_3.flac",
+    "used_for": "blaster_fire variant 3"
+   },
+   "blaster_hit_1": {
+    "prompt": "A single plasma energy bolt hitting a concrete wall: a short sizzling electric burst and a small crumble of debris, then silence",
+    "duration_s": 0.8,
+    "loop": false,
+    "prompt_influence": 0.7,
+    "credits": 9,
+    "made": "2026-11-27 10:49",
+    "file": "el_p44_blaster_hit_1.flac",
+    "used_for": "blaster_impact variants 1 and 3 (at 0.86)"
+   },
+   "blaster_hit_2": {
+    "prompt": "One laser bolt striking a metal panel: a sharp electric zap-crack with sparks fizzing out, short, then silence",
+    "duration_s": 0.8,
+    "loop": false,
+    "prompt_influence": 0.7,
+    "credits": 9,
+    "made": "2026-11-27 10:49",
+    "file": "el_p44_blaster_hit_2.flac",
+    "used_for": "blaster_impact variant 2"
+   },
+   "gun_hit_1": {
+    "prompt": "A single burst of three cannon rounds hitting concrete: quick sharp cracks and chips of debris, short, then silence",
+    "duration_s": 0.6,
+    "loop": false,
+    "prompt_influence": 0.7,
+    "credits": 7,
+    "made": "2026-11-27 10:49",
+    "file": "el_p44_gun_hit_1.flac",
+    "used_for": "gun_impact variant 1"
+   },
+   "gun_hit_2": {
+    "prompt": "A short burst of cannon rounds striking a steel plate: sharp metallic pings and a ricochet whine, then silence",
+    "duration_s": 0.6,
+    "loop": false,
+    "prompt_influence": 0.7,
+    "credits": 7,
+    "made": "2026-11-27 10:50",
+    "file": "el_p44_gun_hit_2.flac",
+    "used_for": "gun_impact variants 2 and 4 (at 1.12)"
+   },
+   "jet_guns_tail_b": {
+    "prompt": "A gatling gun's barrels spinning down after the firing stops: a whirring electric motor winding down from fast to slow to silence, with a fading gunfire echo",
+    "duration_s": 2.0,
+    "loop": false,
+    "prompt_influence": 0.7,
+    "credits": 22,
+    "made": "2026-11-27 10:50",
+    "file": "el_p44_jet_guns_tail_b.flac",
+    "used_for": "jet_guns_tail (from 0.45 s)"
+   }
+  },
+  "credits_total": 600
+ },
+ "p48": {
+  "about": "P48 generations (Tools/audio/gen_p48.py, same API call and model as P40/P44, output pcm_48000 stereo), made 2026-11-27 by the p48_sound role for JC's P48 gun-sound request (standing permission P41). Used files are kept here as FLAC exactly as received (clipped runs are restored at build time by p48_guns.declip, the files stay untouched); rejected takes are listed with file null. Credits = the API's character-cost header. No Higgsfield credits spent.",
+  "generations": {
+   "shot_50cal_a": {
+    "prompt": "A single .50 caliber anti-materiel rifle shot fired outdoors: an extremely loud sharp supersonic crack with a deep powerful boom you feel in your chest, then a short echo off distant buildings. One shot only.",
+    "duration_s": 1.2,
+    "loop": false,
+    "prompt_influence": 0.7,
+    "credits": 13,
+    "made": "2026-11-27 19:22",
+    "file": "el_p48_shot_50cal_a.flac",
+    "used_for": "blaster_fire variant 4 blast body; jet_guns round 5 report"
+   },
+   "shot_50cal_b": {
+    "prompt": "One heavy .50 BMG sniper rifle gunshot, close up, outdoors: violent muzzle blast, sharp crack, deep low thump, a short slap-back echo, then silence",
+    "duration_s": 1.2,
+    "loop": false,
+    "prompt_influence": 0.7,
+    "credits": 13,
+    "made": "2026-11-27 19:22",
+    "file": null,
+    "used_for": "not used: quiet and soft (peak -16.7 dBFS, 145 ms attack, no crack)"
+   },
+   "shot_cannon_c": {
+    "prompt": "A single shot from a heavy 25 mm autocannon outdoors: a hard punchy bang with a deep low boom and a metallic mechanical clack of the action, short echo, then silence",
+    "duration_s": 1.2,
+    "loop": false,
+    "prompt_influence": 0.7,
+    "credits": 13,
+    "made": "2026-11-27 19:22",
+    "file": "el_p48_shot_cannon_c.flac",
+    "used_for": "blaster_fire variants 1 and 6 (at 0.93) blast body + presence; jet_guns rounds 1 and 6 report"
+   },
+   "shot_rifle_d": {
+    "prompt": "A single high caliber rifle shot: a loud cracking report with a heavy bass punch and the metallic clack of the bolt, short outdoor reverb, then silence",
+    "duration_s": 1.0,
+    "loop": false,
+    "prompt_influence": 0.7,
+    "credits": 11,
+    "made": "2026-11-27 19:22",
+    "file": "el_p48_shot_rifle_d.flac",
+    "used_for": "blaster_fire variant 3 blast body; jet_guns round 2 report"
+   },
+   "shot_hmg_e": {
+    "prompt": "One single round from a .50 cal heavy machine gun: a sharp loud bang with a deep chest-thumping low end, very short tail, then silence",
+    "duration_s": 0.8,
+    "loop": false,
+    "prompt_influence": 0.7,
+    "credits": 9,
+    "made": "2026-11-27 19:22",
+    "file": "el_p48_shot_hmg_e.flac",
+    "used_for": "blaster_fire variant 5 blast body (first report only); jet_guns round 3 report"
+   },
+   "shot_street_f": {
+    "prompt": "A single powerful gunshot from a large caliber rifle fired in a city street: a sharp crack and a deep boom echoing briefly off the buildings, then silence",
+    "duration_s": 1.5,
+    "loop": false,
+    "prompt_influence": 0.7,
+    "credits": 17,
+    "made": "2026-11-27 19:22",
+    "file": "el_p48_shot_street_f.flac",
+    "used_for": "blaster_fire variant 2 blast body; jet_guns round 4 report"
+   },
+   "action_a": {
+    "prompt": "The heavy mechanical action of a large caliber gun cycling after a shot: a quick hard metallic clack-clack of steel parts sliding and locking, no gunshot",
+    "duration_s": 0.6,
+    "loop": false,
+    "prompt_influence": 0.7,
+    "credits": 7,
+    "made": "2026-11-27 19:22",
+    "file": "el_p48_action_a.flac",
+    "used_for": "blaster_fire action clack (+62 ms, every variant); jet_guns_tail slowing barrel clicks"
+   },
+   "cannon_round_a": {
+    "prompt": "A single round fired from a 30 mm aircraft autocannon, one shot only: a hard heavy explosive bang with a deep thump, very short, then silence",
+    "duration_s": 0.6,
+    "loop": false,
+    "prompt_influence": 0.75,
+    "credits": 7,
+    "made": "2026-11-27 19:22",
+    "file": "el_p48_cannon_round_a.flac",
+    "used_for": "jet_guns round 5 low body"
+   },
+   "cannon_round_b": {
+    "prompt": "One single 30 mm cannon shot from a fighter jet, heard close: a punchy deep boom with a sharp crack, tight and short, then silence",
+    "duration_s": 0.6,
+    "loop": false,
+    "prompt_influence": 0.75,
+    "credits": 7,
+    "made": "2026-11-27 19:22",
+    "file": "el_p48_cannon_round_b.flac",
+    "used_for": "jet_guns rounds 1, 3, 6 low body"
+   },
+   "cannon_round_c": {
+    "prompt": "One heavy autocannon round fired: a short violent boom with a bright crack and a deep low punch, no echo, then silence",
+    "duration_s": 0.5,
+    "loop": false,
+    "prompt_influence": 0.75,
+    "credits": 6,
+    "made": "2026-11-27 19:22",
+    "file": "el_p48_cannon_round_c.flac",
+    "used_for": "jet_guns rounds 2, 4 low body"
+   },
+   "cannon_burst_d": {
+    "prompt": "A heavy 30 mm autocannon firing a steady burst at twenty rounds per second: every shot a distinct deep heavy bang, rapid thudding, constant rate and level, no start and no stop",
+    "duration_s": 3.0,
+    "loop": true,
+    "prompt_influence": 0.7,
+    "credits": 33,
+    "made": "2026-11-27 19:23",
+    "file": null,
+    "used_for": "not used: no distinct rounds (envelope period 45 ms with autocorrelation 0.26; 59 % below 120 Hz, 6 % in 300 Hz-7 kHz)"
+   },
+   "gun_spin_e": {
+    "prompt": "The electric motor and rotating barrels of a gatling cannon spinning fast: a steady mechanical whir and rattle of the rotating mechanism, constant pitch, no gunshots",
+    "duration_s": 3.0,
+    "loop": true,
+    "prompt_influence": 0.7,
+    "credits": 33,
+    "made": "2026-11-27 19:23",
+    "file": null,
+    "used_for": "not used: its rattle runs at 14.7 clicks/s and would beat against the 20 rounds/s grid"
+   },
+   "cannon_tail_f": {
+    "prompt": "A 30 mm gatling cannon burst ending: the last three heavy rounds, then the barrels spinning down with a whirring whine, and the gunfire echo rolling away across a city, then silence",
+    "duration_s": 2.5,
+    "loop": false,
+    "prompt_influence": 0.65,
+    "credits": 28,
+    "made": "2026-11-27 19:23",
+    "file": null,
+    "used_for": "not used: a continuous clipped roar (3.8 % of samples at full scale), no last rounds"
+   },
+   "metal_hit_a": {
+    "prompt": "A single heavy bullet striking a thick steel armor plate: a sharp loud metallic tang and clank with a short bright ringing over a low thud, then silence",
+    "duration_s": 0.8,
+    "loop": false,
+    "prompt_influence": 0.7,
+    "credits": 9,
+    "made": "2026-11-27 19:23",
+    "file": "el_p48_metal_hit_a.flac",
+    "used_for": "bullet_hit_metal variant 1"
+   },
+   "metal_hit_b": {
+    "prompt": "One high caliber round hitting the steel armor of a giant robot: a hard metallic clang with a short inharmonic ring, then silence",
+    "duration_s": 0.8,
+    "loop": false,
+    "prompt_influence": 0.7,
+    "credits": 9,
+    "made": "2026-11-27 19:23",
+    "file": "el_p48_metal_hit_b.flac",
+    "used_for": "bullet_hit_metal variants 3 and 8 (at 1.08, + owned ricochet)"
+   },
+   "metal_hit_c": {
+    "prompt": "A bullet slamming into a thick metal plate: a hard punchy steel clank, a bright metallic ping that rings briefly, short, then silence",
+    "duration_s": 0.7,
+    "loop": false,
+    "prompt_influence": 0.7,
+    "credits": 8,
+    "made": "2026-11-27 19:23",
+    "file": "el_p48_metal_hit_c.flac",
+    "used_for": "bullet_hit_metal variant 5"
+   },
+   "metal_hit_d": {
+    "prompt": "Heavy machine gun round impact on armored steel: a sharp crack-tang of metal with a dull low thump and a quick metallic ring, then silence",
+    "duration_s": 0.7,
+    "loop": false,
+    "prompt_influence": 0.7,
+    "credits": 8,
+    "made": "2026-11-27 19:23",
+    "file": "el_p48_metal_hit_d.flac",
+    "used_for": "bullet_hit_metal variant 7"
+   },
+   "ricochet_a": {
+    "prompt": "A bullet hitting a steel plate and ricocheting away: a sharp metallic ping-tang followed by a fast whizzing ricochet whine, then silence",
+    "duration_s": 1.0,
+    "loop": false,
+    "prompt_influence": 0.7,
+    "credits": 11,
+    "made": "2026-11-27 19:23",
+    "file": "el_p48_ricochet_a.flac",
+    "used_for": "bullet_hit_metal variant 2 (its own ricochet whine)"
+   },
+   "ricochet_b": {
+    "prompt": "Bullet impact on metal armor with a ricochet: a hard metallic clank and a descending whistling zing of the round flying off, then silence",
+    "duration_s": 1.0,
+    "loop": false,
+    "prompt_influence": 0.7,
+    "credits": 11,
+    "made": "2026-11-27 19:23",
+    "file": "el_p48_ricochet_b.flac",
+    "used_for": "bullet_hit_metal variant 6 (+ owned ricochet glide)"
+   },
+   "ricochet_c": {
+    "prompt": "A rifle round glancing off a steel tank: a bright metallic spang and a short ricochet whine flying away, then silence",
+    "duration_s": 0.9,
+    "loop": false,
+    "prompt_influence": 0.7,
+    "credits": 10,
+    "made": "2026-11-27 19:23",
+    "file": "el_p48_ricochet_c.flac",
+    "used_for": "bullet_hit_metal variant 4 (its second strike + ricochet, from 0.38 s)"
+   },
+   "concrete_hit_a": {
+    "prompt": "A single high caliber bullet hitting a concrete wall: a sharp hard crack and a burst of chipped concrete debris and dust falling, short, then silence",
+    "duration_s": 0.9,
+    "loop": false,
+    "prompt_influence": 0.7,
+    "credits": 10,
+    "made": "2026-11-27 19:23",
+    "file": null,
+    "used_for": "not used: near silent (peak -31 dBFS)"
+   },
+   "concrete_hit_b": {
+    "prompt": "One heavy rifle round slamming into concrete: a punchy crack, chunks of concrete breaking off and small debris skittering, then silence",
+    "duration_s": 0.9,
+    "loop": false,
+    "prompt_influence": 0.7,
+    "credits": 10,
+    "made": "2026-11-27 19:23",
+    "file": "el_p48_concrete_hit_b.flac",
+    "used_for": "blaster_impact variants 1 and 3 (at 0.86); gun_impact rounds"
+   },
+   "ground_hit_c": {
+    "prompt": "A heavy bullet impact in the ground of a city street: a punchy thud and crack of asphalt with gravel and debris scattering, short, then silence",
+    "duration_s": 0.9,
+    "loop": false,
+    "prompt_influence": 0.7,
+    "credits": 10,
+    "made": "2026-11-27 19:23",
+    "file": "el_p48_ground_hit_c.flac",
+    "used_for": "blaster_impact variants 2 and 4 (at 1.12); gun_impact rounds"
+   },
+   "ricochet_d": {
+    "prompt": "Real field recording: a rifle bullet striking a thick steel plate and ricocheting off: a hard metallic smack, then a short ragged whizzing ricochet as the deformed bullet tumbles away, realistic, no music, then silence",
+    "duration_s": 1.0,
+    "loop": false,
+    "prompt_influence": 0.7,
+    "credits": 11,
+    "made": "2026-11-27 20:28",
+    "file": "el_p48_ricochet_d.flac",
+    "used_for": "bullet_hit_metal variant 8 (k = 7; P48 review fix: replaces metal_hit_b at 1.08 + the owned synthetic whine): several inharmonic partials gliding down over broadband noise",
+    "round": "crash round p48_audio_int item 4 (P48 review fix)"
+   },
+   "ricochet_e": {
+    "prompt": "A heavy machine gun round glancing off armored steel at close range: a sharp metal spang and a brief noisy tearing whiz of the ricochet flying away, realistic war recording, then silence",
+    "duration_s": 1.0,
+    "loop": false,
+    "prompt_influence": 0.7,
+    "credits": 11,
+    "made": "2026-11-27 20:28",
+    "file": "el_p48_ricochet_e.flac",
+    "used_for": "bullet_hit_metal variant 6 (k = 5; P48 review fix: replaces ricochet_b + the owned synthetic whine): a tumbling fragment, broadband flutter at the tumble rate + a short low glide",
+    "round": "crash round p48_audio_int item 4 (P48 review fix)"
+   },
+   "ricochet_f": {
+    "prompt": "Bullet ricochet off a steel wall, close: a bright metallic ping-crack immediately followed by a fast fluttering whirr of the fragment flying off, realistic, then silence",
+    "duration_s": 0.9,
+    "loop": false,
+    "prompt_influence": 0.7,
+    "credits": 10,
+    "made": "2026-11-27 20:28",
+    "file": null,
+    "used_for": "not used: one strong harmonic glide (peak prominence 49.6 dB, flatness 0.002) = close to the sci-fi zap signature the review flagged",
+    "round": "crash round p48_audio_int item 4 (P48 review fix)"
+   },
+   "ricochet_g": {
+    "prompt": "A single round bouncing off a steel armor plate: a metallic clang and a short realistic ricochet zip, a real gunfight recording, not a laser, not science fiction, then silence",
+    "duration_s": 0.9,
+    "loop": false,
+    "prompt_influence": 0.7,
+    "credits": 10,
+    "made": "2026-11-27 20:28",
+    "file": null,
+    "used_for": "not used: no ricochet whine (broadband clang + noise only, flatness 0.219)",
+    "round": "crash round p48_audio_int item 4 (P48 review fix)"
+   }
+  },
+  "credits_total": 335,
+  "credits_cap": 2500,
+  "account_character_count": {
+   "before": 10111,
+   "after": 10404
+  },
+  "superseded_p44": {
+   "files": [
+    "el_p44_blaster_shot_1.flac",
+    "el_p44_blaster_shot_2.flac",
+    "el_p44_blaster_shot_3.flac",
+    "el_p44_blaster_hit_1.flac",
+    "el_p44_blaster_hit_2.flac",
+    "el_p44_gun_hit_1.flac",
+    "el_p44_gun_hit_2.flac",
+    "el_p44_gun_impact_a.flac",
+    "el_p44_jet_guns_loop_a.flac",
+    "el_p44_jet_guns_tail_b.flac"
+   ],
+   "note": "since P48 the build no longer uses these P44 takes (blaster_fire, blaster_impact, gun_impact, loop jet_guns, jet_guns_tail are P48 sounds now); kept in git for history and the A/B demo (SourceArt/audio/ab_p48_old/)"
+  },
+  "credits_review_fix": 42
+ }
+}

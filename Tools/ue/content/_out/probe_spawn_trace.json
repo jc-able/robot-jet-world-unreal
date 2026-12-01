@@ -1,0 +1,104 @@
+{
+ "script": "probe_spawn_trace",
+ "started": "2026-11-27 01:19:59",
+ "log": [],
+ "errors": [],
+ "checks": {
+  "traces": {
+   "L_Test": {
+    "ECC_VISIBILITY_complexFalse": [],
+    "ECC_VISIBILITY_complexTrue": [],
+    "start_m": [
+     -40.0,
+     0.0,
+     244.05
+    ],
+    "actors_under_start": [
+     {
+      "label": "Ground_W",
+      "mesh": "Cube",
+      "profile": "RJ_World",
+      "enabled": "<CollisionEnabled.QUERY_AND_PHYSICS: 3>",
+      "top_m": 0.0,
+      "trace_flag": "<CollisionTraceFlag.CTF_USE_DEFAULT: 0>",
+      "simple_shapes": 1,
+      "phys_state": "?"
+     },
+     {
+      "label": "Tower",
+      "mesh": "Cube",
+      "profile": "RJ_World",
+      "enabled": "<CollisionEnabled.QUERY_AND_PHYSICS: 3>",
+      "top_m": 240.0,
+      "trace_flag": "<CollisionTraceFlag.CTF_USE_DEFAULT: 0>",
+      "simple_shapes": 1,
+      "phys_state": "?"
+     }
+    ]
+   },
+   "L_World": {
+    "ECC_VISIBILITY_complexFalse": [
+     [
+      "LandscapeStreamingProxy_8RXH9CRFYVKLL8GAA74NPT2GP_1016_1_1_0",
+      -0.05
+     ]
+    ],
+    "ECC_VISIBILITY_complexTrue": [
+     [
+      "LandscapeStreamingProxy_8RXH9CRFYVKLL8GAA74NPT2GP_1016_1_1_0",
+      -0.05
+     ]
+    ],
+    "start_m": [
+     0.0,
+     -1000.0,
+     244.05
+    ],
+    "actors_under_start": [
+     {
+      "label": "SM_City_Ground_xp00_ym02",
+      "mesh": "SM_City_Ground_xp00_ym02",
+      "profile": "RJ_World",
+      "enabled": "<CollisionEnabled.QUERY_AND_PHYSICS: 3>",
+      "top_m": 0.32,
+      "trace_flag": "<CollisionTraceFlag.CTF_USE_COMPLEX_AS_SIMPLE: 3>",
+      "simple_shapes": 1,
+      "phys_state": "?"
+     },
+     {
+      "label": "SM_City_Ground_xm01_ym02",
+      "mesh": "SM_City_Ground_xm01_ym02",
+      "profile": "RJ_World",
+      "enabled": "<CollisionEnabled.QUERY_AND_PHYSICS: 3>",
+      "top_m": 0.15,
+      "trace_flag": "<CollisionTraceFlag.CTF_USE_COMPLEX_AS_SIMPLE: 3>",
+      "simple_shapes": 1,
+      "phys_state": "?"
+     },
+     {
+      "label": "SM_City_TowerParapet",
+      "mesh": "SM_City_TowerParapet",
+      "profile": "RJ_Parapet",
+      "enabled": "<CollisionEnabled.QUERY_AND_PHYSICS: 3>",
+      "top_m": 241.18,
+      "trace_flag": "<CollisionTraceFlag.CTF_USE_COMPLEX_AS_SIMPLE: 3>",
+      "simple_shapes": 1,
+      "phys_state": "?"
+     },
+     {
+      "label": "SM_City_Tower",
+      "mesh": "SM_City_Tower",
+      "profile": "RJ_World",
+      "enabled": "<CollisionEnabled.QUERY_AND_PHYSICS: 3>",
+      "top_m": 285.0,
+      "trace_flag": "<CollisionTraceFlag.CTF_USE_COMPLEX_AS_SIMPLE: 3>",
+      "simple_shapes": 1,
+      "phys_state": "?"
+     }
+    ]
+   }
+  }
+ },
+ "seconds": 0.6,
+ "ok": true
+}

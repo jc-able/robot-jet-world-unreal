@@ -1,0 +1,254 @@
+{
+ "centroid_chain": [
+  0.0,
+  0.014552,
+  -0.021903
+ ],
+ "c_car_m": 0.55658,
+ "rig_world_z_m": 0.5565825812585596,
+ "scale": 4.891,
+ "pivots_hold_chain_rig": {
+  "TORSO": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "HOOD": [
+   0.0,
+   -0.134552,
+   0.021903
+  ],
+  "FWHEEL_L": [
+   0.14773,
+   -0.240482,
+   0.007123
+  ],
+  "FWHEEL_R": [
+   -0.14773,
+   -0.240482,
+   0.007123
+  ],
+  "RWHEEL_L": [
+   0.14219,
+   0.271083,
+   0.003983
+  ],
+  "RWHEEL_R": [
+   -0.14219,
+   0.271083,
+   0.003983
+  ]
+ },
+ "pivots_rest_chain_rig": {
+  "TORSO": [
+   0.0,
+   0.0,
+   0.06
+  ],
+  "HOOD": [
+   0.0,
+   -0.084552,
+   0.141903
+  ],
+  "FWHEEL_L": [
+   0.22773,
+   -0.090482,
+   0.207123
+  ],
+  "FWHEEL_R": [
+   -0.22773,
+   -0.090482,
+   0.207123
+  ],
+  "RWHEEL_L": [
+   0.18219,
+   0.171083,
+   -0.046017
+  ],
+  "RWHEEL_R": [
+   -0.18219,
+   0.171083,
+   -0.046017
+  ]
+ },
+ "hold_rot_deg": {
+  "TORSO": [
+   90.0,
+   0.0,
+   8.0
+  ],
+  "HOOD": [
+   75.0,
+   -12.0,
+   20.0
+  ],
+  "FWHEEL_L": [
+   30.0,
+   -50.0,
+   75.0
+  ],
+  "FWHEEL_R": [
+   -35.0,
+   40.0,
+   -70.0
+  ],
+  "RWHEEL_L": [
+   60.0,
+   20.0,
+   -110.0
+  ],
+  "RWHEEL_R": [
+   -55.0,
+   -25.0,
+   100.0
+  ]
+ },
+ "steer": {
+  "clip": "A_WheelSteerTest",
+  "f0": 30,
+  "f1": 78,
+  "amp_deg": 28.0,
+  "groups": [
+   "FWHEEL_L",
+   "FWHEEL_R"
+  ]
+ },
+ "parts": {
+  "PX_CABIN": {
+   "group": "TORSO",
+   "verts": 8,
+   "faces": 6,
+   "mark_faces": 0,
+   "origin_chain": [
+    0.0,
+    0.035448,
+    0.083503
+   ],
+   "part_rel_deg": 0.0
+  },
+  "PX_CHASSIS": {
+   "group": "TORSO",
+   "verts": 8,
+   "faces": 6,
+   "mark_faces": 0,
+   "origin_chain": [
+    0.0,
+    -0.015552,
+    -0.034947
+   ],
+   "part_rel_deg": 0.0
+  },
+  "PX_DECK": {
+   "group": "TORSO",
+   "verts": 8,
+   "faces": 6,
+   "mark_faces": 0,
+   "origin_chain": [
+    0.0,
+    0.340298,
+    0.046903
+   ],
+   "part_rel_deg": 0.0
+  },
+  "PX_FWHEEL_L": {
+   "group": "FWHEEL_L",
+   "verts": 66,
+   "faces": 80,
+   "mark_faces": 6,
+   "origin_chain": [
+    0.17773,
+    -0.265482,
+    -0.037877
+   ],
+   "part_rel_deg": 18.0
+  },
+  "PX_FWHEEL_R": {
+   "group": "FWHEEL_R",
+   "verts": 66,
+   "faces": 80,
+   "mark_faces": 6,
+   "origin_chain": [
+    -0.17773,
+    -0.265482,
+    -0.037877
+   ],
+   "part_rel_deg": 22.0
+  },
+  "PX_HOOD": {
+   "group": "HOOD",
+   "verts": 8,
+   "faces": 6,
+   "mark_faces": 0,
+   "origin_chain": [
+    0.0,
+    -0.320402,
+    0.034403
+   ],
+   "part_rel_deg": 0.0
+  },
+  "PX_RWHEEL_L": {
+   "group": "RWHEEL_L",
+   "verts": 66,
+   "faces": 80,
+   "mark_faces": 6,
+   "origin_chain": [
+    0.17719,
+    0.291083,
+    -0.036017
+   ],
+   "part_rel_deg": 16.0
+  },
+  "PX_RWHEEL_R": {
+   "group": "RWHEEL_R",
+   "verts": 66,
+   "faces": 80,
+   "mark_faces": 6,
+   "origin_chain": [
+    -0.17719,
+    0.291083,
+    -0.036017
+   ],
+   "part_rel_deg": 25.0
+  }
+ },
+ "lowest_vertex_world_m": -3.487803041934967e-07,
+ "wheels_cm": {
+  "FWHEEL_L": {
+   "hub_world_cm": [
+    86.928,
+    -129.847,
+    37.132
+   ],
+   "radius_cm": 37.132,
+   "width_cm": 33.675
+  },
+  "FWHEEL_R": {
+   "hub_world_cm": [
+    -86.928,
+    -129.847,
+    37.132
+   ],
+   "radius_cm": 37.132,
+   "width_cm": 33.675
+  },
+  "RWHEEL_L": {
+   "hub_world_cm": [
+    86.664,
+    142.369,
+    38.042
+   ],
+   "radius_cm": 38.042,
+   "width_cm": 44.435
+  },
+  "RWHEEL_R": {
+   "hub_world_cm": [
+    -86.664,
+    142.369,
+    38.042
+   ],
+   "radius_cm": 38.042,
+   "width_cm": 44.435
+  }
+ },
+ "mesh_height_cm": 126.6281
+}

@@ -1,0 +1,145 @@
+{
+ "fbx": "<scratchpad>/wf1/char_export_test/robot_eps0.0001.fbx",
+ "tag": "eps0.0001",
+ "import_s": 0.74,
+ "import_result": [
+  "FINISHED"
+ ],
+ "armature": {
+  "name": "Armature",
+  "bones": 688,
+  "scale": [
+   0.009999999776482582,
+   0.009999999776482582,
+   0.009999999776482582
+  ],
+  "root_bones": [
+   "root"
+  ],
+  "action": "Armature|clip_unfold_land_440_500",
+  "frame_range": [
+   440.0,
+   500.0
+  ]
+ },
+ "meshes": {
+  "SK_Jet32": {
+   "verts": 13897,
+   "vgroups": 123,
+   "parent": "Armature",
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "materials": 1,
+   "shape_keys": []
+  },
+  "SK_Robot43": {
+   "verts": 21889,
+   "vgroups": 169,
+   "parent": "Armature",
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "materials": 8,
+   "shape_keys": [
+    "Basis",
+    "NoseBend"
+   ]
+  },
+  "SK_Stage34": {
+   "verts": 16033,
+   "vgroups": 127,
+   "parent": "Armature",
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "materials": 1,
+   "shape_keys": []
+  },
+  "SK_Stage41": {
+   "verts": 15078,
+   "vgroups": 117,
+   "parent": "Armature",
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "materials": 1,
+   "shape_keys": []
+  },
+  "SK_Stage42": {
+   "verts": 16079,
+   "vgroups": 134,
+   "parent": "Armature",
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "materials": 1,
+   "shape_keys": []
+  }
+ },
+ "bad_weight_verts": 0,
+ "frames": {
+  "445": {
+   "visible_parts": 250,
+   "hidden_parts": 420,
+   "max_vertex_error_m": 0.0004862725897940226,
+   "worst_part": "J_007",
+   "mean_part_max_error_m": 0.00017858235949748592,
+   "hidden_parts_not_collapsed(>1cm)": [],
+   "n_hidden_not_collapsed": 0,
+   "largest_hidden_extent_m": 0.000364678282883357,
+   "vertex_count_mismatch": []
+  },
+  "452": {
+   "visible_parts": 117,
+   "hidden_parts": 553,
+   "max_vertex_error_m": 0.0004005623151258605,
+   "worst_part": "S41_090",
+   "mean_part_max_error_m": 0.00016375081334779292,
+   "hidden_parts_not_collapsed(>1cm)": [],
+   "n_hidden_not_collapsed": 0,
+   "largest_hidden_extent_m": 0.00034667142734802475,
+   "vertex_count_mismatch": []
+  },
+  "455": {
+   "visible_parts": 169,
+   "hidden_parts": 501,
+   "max_vertex_error_m": 0.04725470303404346,
+   "worst_part": "R_001",
+   "mean_part_max_error_m": 0.0004602847130696279,
+   "hidden_parts_not_collapsed(>1cm)": [],
+   "n_hidden_not_collapsed": 0,
+   "largest_hidden_extent_m": 0.0003824029046704425,
+   "vertex_count_mismatch": []
+  },
+  "470": {
+   "visible_parts": 169,
+   "hidden_parts": 501,
+   "max_vertex_error_m": 0.0005703050719592884,
+   "worst_part": "R_107",
+   "mean_part_max_error_m": 0.00022196269045338514,
+   "hidden_parts_not_collapsed(>1cm)": [],
+   "n_hidden_not_collapsed": 0,
+   "largest_hidden_extent_m": 0.00038830436690142473,
+   "vertex_count_mismatch": []
+  }
+ },
+ "nosebend_values": {
+  "452": 1.0,
+  "453": 1.0,
+  "454": 0.972,
+  "455": 0.648,
+  "456": 0.216,
+  "457": 0.0
+ }
+}

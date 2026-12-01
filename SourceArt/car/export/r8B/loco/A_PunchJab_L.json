@@ -1,0 +1,237 @@
+{
+ "clip": "A_PunchJab_L",
+ "char": "car",
+ "fps": 120,
+ "duration": 0.73333,
+ "frames_film": null,
+ "keys": 89,
+ "carrier_speed": 0.0,
+ "loop": false,
+ "push_foot": null,
+ "takeoff_time": null,
+ "switch_t": null,
+ "phases": [
+  {
+   "t0": 0.0,
+   "t1": 0.73333,
+   "kind": "ground"
+  }
+ ],
+ "boundaries": [],
+ "end_body": null,
+ "stages": {
+  "43": [
+   [
+    0.0,
+    0.73333
+   ]
+  ],
+  "41": [],
+  "34": [],
+  "32": []
+ },
+ "events": [
+  {
+   "t": 0.0,
+   "name": "windup",
+   "side": "L"
+  },
+  {
+   "t": 0.09394,
+   "name": "whoosh",
+   "side": "L"
+  },
+  {
+   "t": 0.18658,
+   "name": "hit",
+   "side": "L"
+  },
+  {
+   "t": 0.23158,
+   "name": "footstep",
+   "side": "L"
+  },
+  {
+   "t": 0.45675,
+   "name": "recover",
+   "side": "L"
+  },
+  {
+   "t": 0.55965,
+   "name": "footstep",
+   "side": "R"
+  }
+ ],
+ "morph": {},
+ "centroid": [
+  [
+   0.0,
+   -18.48,
+   -68.58,
+   257.07
+  ],
+  [
+   0.04167,
+   -17.6,
+   -56.37,
+   261.71
+  ],
+  [
+   0.08333,
+   -13.49,
+   -39.22,
+   259.99
+  ],
+  [
+   0.125,
+   -9.83,
+   -21.67,
+   256.17
+  ],
+  [
+   0.16667,
+   -1.83,
+   -6.36,
+   256.9
+  ],
+  [
+   0.20833,
+   -1.8,
+   4.8,
+   257.33
+  ],
+  [
+   0.25,
+   3.09,
+   12.13,
+   248.72
+  ],
+  [
+   0.29167,
+   3.62,
+   18.96,
+   247.74
+  ],
+  [
+   0.33333,
+   3.83,
+   22.52,
+   247.05
+  ],
+  [
+   0.375,
+   4.09,
+   23.84,
+   247.17
+  ],
+  [
+   0.41667,
+   4.07,
+   23.5,
+   247.11
+  ],
+  [
+   0.45833,
+   3.55,
+   21.73,
+   246.6
+  ],
+  [
+   0.5,
+   2.37,
+   18.1,
+   246.27
+  ],
+  [
+   0.54167,
+   0.9,
+   14.64,
+   242.92
+  ],
+  [
+   0.58333,
+   -1.5,
+   8.58,
+   247.53
+  ],
+  [
+   0.625,
+   -7.46,
+   -0.42,
+   248.61
+  ],
+  [
+   0.66667,
+   -11.79,
+   -9.47,
+   257.15
+  ],
+  [
+   0.70833,
+   -13.26,
+   -19.86,
+   261.97
+  ],
+  [
+   0.73333,
+   -14.88,
+   -26.23,
+   264.84
+  ]
+ ],
+ "centroid_space": "cm relative to root, UE component space (Blender x, -y, z): +Y = forward (read as is: DA_Car.bSidecarYIsUE = true)",
+ "foot_flat": {
+  "L": [
+   [
+    0.23333,
+    0.55833
+   ]
+  ],
+  "R": [
+   [
+    0.56667,
+    0.625
+   ]
+  ]
+ },
+ "foot_contact": {
+  "L": [
+   [
+    0.23158,
+    0.56608
+   ]
+  ],
+  "R": [
+   [
+    0.55965,
+    0.63041
+   ]
+  ]
+ },
+ "ground_cm": 0.0,
+ "fixes": [],
+ "derived_from": "jet A_PunchJab_L (SourceArt/character/loco/A_PunchJab_L.fbx) via p12_retarget/retarget_groups.py (r8B), s_r 0.59177, k' 0.77193",
+ "layer": "full",
+ "hit_limb": "HAND_L",
+ "hit_t": 0.2,
+ "hit_reach_m": 2.045,
+ "notes": "car robot A_PunchJab_L (P12 group-level retarget of the jet's A_PunchJab_L, lambo_p12 / lambo_moves; s_r 0.59177, time x k' 0.77193) on the r8B skeleton (export_loco_car.py). root is keyed identity (in place); move the actor at carrier_speed (play rate = v / carrier_speed on ground). Only stage 43 (the robot) is visible.",
+ "export": {
+  "tag": "r8B",
+  "tool": "Tools/blender/car/export/export_loco_car.py",
+  "source": "~/RobotJetWorld/SourceArt/car/p12_retarget/r8B/clips/A_PunchJab_L.json",
+  "source_kind": "p12",
+  "source_sha256": "3a06093657ab40ebaf2c1a3c98fecc77fbd799eba5b35dc22c3ebaf9b3f4ad0d",
+  "keys": 89,
+  "bones": 424,
+  "body_bone": "RIG_WORLD = the chain origin",
+  "nonrigid": 3.5762786865234375e-07,
+  "loc_offsets": [
+   "SHOULDER_L",
+   "SHOULDER_R",
+   "UPPERARM_L",
+   "UPPERARM_R"
+  ],
+  "pods_off": null
+ }
+}

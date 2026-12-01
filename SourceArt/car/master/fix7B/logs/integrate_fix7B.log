@@ -1,0 +1,15 @@
+[1] extract ~/MiamiBlueTransformer/07_chain/car/fix7B/plan_final/TransformerChain_car_lab_p3.blend (cache was empty )
+[2] build clips
+[3] rules
+  A_FoldDrive_L FAIL ['COMP']
+  A_FoldDrive_R FAIL ['COMP']
+  A_CarPose PASS []
+  A_UnfoldRun_R FAIL ['COMP']
+  A_UnfoldRun_L FAIL ['COMP']
+[4] blends
+[5] render fold 62 330
+[5] render landing 250 426
+[5] render unfold 428 804
+[5] render unfoldL 842 1218
+[5] sheet 126 306
+DONE 641.4 s FAIL (see clips/*_rules.json)

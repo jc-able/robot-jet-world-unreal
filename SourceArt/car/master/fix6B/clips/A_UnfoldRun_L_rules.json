@@ -1,0 +1,579 @@
+{
+ "F1": {
+  "pass_": true,
+  "root_speed_max_dev": 9.823253321883385e-13
+ },
+ "F2": {
+  "pass_": true,
+  "first_vs_carpose_cm": 0.0,
+  "last_vs_run_cm": 0.0,
+  "run_key": 74
+ },
+ "F3": {
+  "pass_": true,
+  "az_min_g": -1.0,
+  "az_max_g": 5.841,
+  "az_max_outside_impulses_g": 0.0,
+  "impulse_peak_ground_g": {
+   "kick": 6.841,
+   "landing stance 1": 5.316,
+   "landing stance 2": 3.718
+  },
+  "impulse_cap_ground_g": 7.0,
+  "a20_g": 1.5,
+  "over": [],
+  "keys_judged": [
+   0,
+   233
+  ],
+  "unsupported_push": [],
+  "n_unsupported": 0,
+  "support_ik_deficit_cm": 0.0,
+  "note": "D55: the kick and the landing catch are impulsive pushes (<= ~7 g peak, never pulling); A20 elsewhere"
+ },
+ "LANDRUN": {
+  "pass_": true,
+  "strike_foot_min_before_final_descent_cm": 40.8,
+  "final_descent_s": 0.175,
+  "final_descent_from_cm": 64.7,
+  "near_cm": 15.0,
+  "other_foot_min_cm": 18.1,
+  "strike_foot_z_cm_last_12_keys": [
+   44.9,
+   41.1,
+   37.0,
+   33.0,
+   29.1,
+   25.6,
+   21.7,
+   17.6,
+   13.4,
+   9.3,
+   5.3,
+   1.3
+  ],
+  "what": "D55: the legs come down into a running stride and the robot lands running: no foot skims the road before its strike, the strike foot never re-lifts"
+ },
+ "SOLE": {
+  "pass_": true,
+  "strike_sole_drift_cm": 0.0,
+  "strike_t": 1.3833
+ },
+ "F11": {
+  "pass_": false,
+  "rot_worst": {
+   "ratio": 1.06,
+   "k": 219,
+   "group": "THIGH_L"
+  },
+  "vert_worst": {
+   "ratio": 1.094,
+   "k": 220,
+   "group": "THIGH_L"
+  },
+  "n_over": 4,
+  "over": [
+   [
+    169,
+    "RWHEEL_L",
+    "rot",
+    1.01
+   ],
+   [
+    169,
+    "SHIN_L",
+    "rot",
+    1.01
+   ],
+   [
+    220,
+    "THIGH_L",
+    "vert",
+    1.09
+   ],
+   [
+    221,
+    "THIGH_L",
+    "vert",
+    1.02
+   ]
+  ],
+  "over_all": [
+   [
+    169,
+    "RWHEEL_L",
+    "rot",
+    1.01
+   ],
+   [
+    169,
+    "SHIN_L",
+    "rot",
+    1.01
+   ],
+   [
+    220,
+    "THIGH_L",
+    "vert",
+    1.09
+   ],
+   [
+    221,
+    "THIGH_L",
+    "vert",
+    1.02
+   ]
+  ],
+  "allow_note": "from the strike on a key may step as fast as A_Run itself at the same run key (+0.02); A_Run own max 1.060",
+  "allow_status": "allowance needs the lead OK (p10_check medium)"
+ },
+ "SWAP": {
+  "pass_": true,
+  "overlaps_keys": [
+   5,
+   5,
+   5
+  ],
+  "bad_keys": []
+ },
+ "SWAPC": {
+  "pass_": true,
+  "swaps": [
+   {
+    "swap": "32>34",
+    "k_meet": 56,
+    "centroid_step_cm": 9.8,
+    "sil_p95_cm": 18.9,
+    "old_to_new_max_cm": 38.1,
+    "new_to_old_max_cm": 39.4,
+    "pass_": true
+   },
+   {
+    "swap": "34>41",
+    "k_meet": 99,
+    "centroid_step_cm": 13.0,
+    "sil_p95_cm": 22.1,
+    "old_to_new_max_cm": 44.3,
+    "new_to_old_max_cm": 43.0,
+    "pass_": true
+   },
+   {
+    "swap": "41>43",
+    "k_meet": 120,
+    "centroid_step_cm": 6.5,
+    "sil_p95_cm": 18.3,
+    "old_to_new_max_cm": 48.4,
+    "new_to_old_max_cm": 41.1,
+    "pass_": true
+   }
+  ],
+  "limits": {
+   "step_cm": 15.0,
+   "sil_p95_cm": 25.0,
+   "status": "proposed, lead to confirm"
+  }
+ },
+ "GROUND": {
+  "pass_": true,
+  "min_z_cm": -0.07,
+  "k": 214
+ },
+ "COMP": {
+  "pass_": false,
+  "judged": "literal (fix10)",
+  "n_fail": 79,
+  "worst": {
+   "k": 96,
+   "stage": 34,
+   "groups": [
+    "FWHEEL_L"
+   ],
+   "parts": [
+    "C3_002",
+    "C3_028",
+    "C3_114"
+   ],
+   "gap_cm": 4.9,
+   "key_gap_cm": 0.0,
+   "excess_cm": 4.9,
+   "chain_excess_cm": 4.9,
+   "added_cm": 0.0
+  },
+  "n_clusters": 21,
+  "clusters": [
+   {
+    "stage": 34,
+    "groups": [
+     "FWHEEL_L"
+    ],
+    "parts": [
+     "C3_002",
+     "C3_028",
+     "C3_114"
+    ],
+    "n": 9,
+    "worst_cm": 4.9,
+    "k0": 93,
+    "k1": 101,
+    "in_chain": true,
+    "worst_added_cm": 0.0
+   },
+   {
+    "stage": 34,
+    "groups": [
+     "TORSO"
+    ],
+    "parts": [
+     "C3_087"
+    ],
+    "n": 8,
+    "worst_cm": 3.9,
+    "k0": 94,
+    "k1": 101,
+    "in_chain": true,
+    "worst_added_cm": 0.0
+   },
+   {
+    "stage": 34,
+    "groups": [
+     "THIGH_R"
+    ],
+    "parts": [
+     "C3_093"
+    ],
+    "n": 4,
+    "worst_cm": 3.0,
+    "k0": 63,
+    "k1": 66,
+    "in_chain": true,
+    "worst_added_cm": 0.0
+   },
+   {
+    "stage": 34,
+    "groups": [
+     "TORSO"
+    ],
+    "parts": [
+     "C3_098"
+    ],
+    "n": 21,
+    "worst_cm": 2.7,
+    "k0": 54,
+    "k1": 101,
+    "in_chain": true,
+    "worst_added_cm": 0.0
+   },
+   {
+    "stage": 34,
+    "groups": [
+     "SHIN_L"
+    ],
+    "parts": [
+     "C3_004"
+    ],
+    "n": 10,
+    "worst_cm": 2.6,
+    "k0": 54,
+    "k1": 69,
+    "in_chain": true,
+    "worst_added_cm": 0.0
+   },
+   {
+    "stage": 34,
+    "groups": [
+     "ROOF"
+    ],
+    "parts": [
+     "C3_035"
+    ],
+    "n": 1,
+    "worst_cm": 2.5,
+    "k0": 75,
+    "k1": 75,
+    "in_chain": true,
+    "worst_added_cm": 0.0
+   },
+   {
+    "stage": 43,
+    "groups": [
+     "HEAD"
+    ],
+    "parts": [
+     "CR_026",
+     "CR_035"
+    ],
+    "n": 5,
+    "worst_cm": 2.5,
+    "k0": 135,
+    "k1": 139,
+    "in_chain": true,
+    "worst_added_cm": 2.5
+   },
+   {
+    "stage": 34,
+    "groups": [
+     "SHIN_R"
+    ],
+    "parts": [
+     "C3_100"
+    ],
+    "n": 1,
+    "worst_cm": 2.4,
+    "k0": 64,
+    "k1": 64,
+    "in_chain": true,
+    "worst_added_cm": 0.0
+   },
+   {
+    "stage": 34,
+    "groups": [
+     "FOOT_L"
+    ],
+    "parts": [
+     "C3_117"
+    ],
+    "n": 2,
+    "worst_cm": 2.4,
+    "k0": 67,
+    "k1": 71,
+    "in_chain": true,
+    "worst_added_cm": 0.0
+   },
+   {
+    "stage": 34,
+    "groups": [
+     "FOOT_L"
+    ],
+    "parts": [
+     "C3_101"
+    ],
+    "n": 1,
+    "worst_cm": 2.3,
+    "k0": 66,
+    "k1": 66,
+    "in_chain": true,
+    "worst_added_cm": 0.0
+   },
+   {
+    "stage": 34,
+    "groups": [
+     "SHIN_R"
+    ],
+    "parts": [
+     "C3_103"
+    ],
+    "n": 2,
+    "worst_cm": 2.3,
+    "k0": 70,
+    "k1": 71,
+    "in_chain": true,
+    "worst_added_cm": 0.0
+   },
+   {
+    "stage": 41,
+    "groups": [
+     "UPPERARM_R"
+    ],
+    "parts": [
+     "C1_048"
+    ],
+    "n": 1,
+    "worst_cm": 2.3,
+    "k0": 116,
+    "k1": 116,
+    "in_chain": true,
+    "worst_added_cm": 0.0
+   },
+   {
+    "stage": 34,
+    "groups": [
+     "ROOF"
+    ],
+    "parts": [
+     "C3_077",
+     "C3_116"
+    ],
+    "n": 2,
+    "worst_cm": 2.2,
+    "k0": 70,
+    "k1": 71,
+    "in_chain": true,
+    "worst_added_cm": 0.0
+   },
+   {
+    "stage": 34,
+    "groups": [
+     "THIGH_L"
+    ],
+    "parts": [
+     "C3_065"
+    ],
+    "n": 2,
+    "worst_cm": 2.2,
+    "k0": 87,
+    "k1": 90,
+    "in_chain": true,
+    "worst_added_cm": 0.0
+   },
+   {
+    "stage": 34,
+    "groups": [
+     "FOOT_R"
+    ],
+    "parts": [
+     "C3_043",
+     "C3_049",
+     "C3_113",
+     "C3_122"
+    ],
+    "n": 1,
+    "worst_cm": 2.2,
+    "k0": 89,
+    "k1": 89,
+    "in_chain": true,
+    "worst_added_cm": 0.0
+   },
+   {
+    "stage": 34,
+    "groups": [
+     "TORSO"
+    ],
+    "parts": [
+     "C3_102"
+    ],
+    "n": 1,
+    "worst_cm": 2.1,
+    "k0": 63,
+    "k1": 63,
+    "in_chain": true,
+    "worst_added_cm": 0.0
+   },
+   {
+    "stage": 34,
+    "groups": [
+     "FOREARM_R"
+    ],
+    "parts": [
+     "C3_089"
+    ],
+    "n": 1,
+    "worst_cm": 2.1,
+    "k0": 64,
+    "k1": 64,
+    "in_chain": true,
+    "worst_added_cm": 0.0
+   },
+   {
+    "stage": 34,
+    "groups": [
+     "TORSO"
+    ],
+    "parts": [
+     "C3_082"
+    ],
+    "n": 1,
+    "worst_cm": 2.1,
+    "k0": 66,
+    "k1": 66,
+    "in_chain": true,
+    "worst_added_cm": 0.0
+   },
+   {
+    "stage": 34,
+    "groups": [
+     "TORSO"
+    ],
+    "parts": [
+     "C3_109"
+    ],
+    "n": 1,
+    "worst_cm": 2.1,
+    "k0": 85,
+    "k1": 85,
+    "in_chain": true,
+    "worst_added_cm": 0.0
+   },
+   {
+    "stage": 34,
+    "groups": [
+     "TORSO"
+    ],
+    "parts": [
+     "C3_078"
+    ],
+    "n": 4,
+    "worst_cm": 2.1,
+    "k0": 88,
+    "k1": 101,
+    "in_chain": true,
+    "worst_added_cm": 0.0
+   },
+   {
+    "stage": 41,
+    "groups": [
+     "HOOD"
+    ],
+    "parts": [
+     "C1_069"
+    ],
+    "n": 1,
+    "worst_cm": 2.1,
+    "k0": 115,
+    "k1": 115,
+    "in_chain": true,
+    "worst_added_cm": 0.0
+   }
+  ],
+  "n_added_over_chain": 3,
+  "worst_added": {
+   "k": 138,
+   "stage": 43,
+   "groups": [
+    "HEAD"
+   ],
+   "parts": [
+    "CR_026",
+    "CR_035"
+   ],
+   "gap_cm": 2.5,
+   "key_gap_cm": 0.0,
+   "excess_cm": 2.5,
+   "chain_excess_cm": null,
+   "added_cm": 2.5
+  },
+  "chain_own_fails": 78,
+  "chain_own_worst_cm": 4.9,
+  "limit_cm": 2.0,
+  "keys": 234
+ },
+ "NUMBERS": {
+  "unfold_s": 1.3417,
+  "t_strike": 1.3833,
+  "liftoff_t": 0.3333,
+  "switch_t": 1.025
+ },
+ "swap_steps_cm": [
+  [
+   -0.62,
+   9.11,
+   3.47
+  ],
+  [
+   2.12,
+   -11.58,
+   5.58
+  ],
+  [
+   -0.65,
+   5.2,
+   -3.88
+  ]
+ ],
+ "summary": {
+  "failed": [
+   "F11",
+   "COMP"
+  ],
+  "pass": false
+ }
+}

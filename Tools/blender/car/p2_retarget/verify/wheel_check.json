@@ -1,0 +1,190 @@
+{
+ "wheel_geom": {
+  "L": {
+   "centre_chain": [
+    0.1969,
+    0.016,
+    0.3014
+   ],
+   "axis": [
+    0.87,
+    -0.475,
+    0.132
+   ],
+   "radius_m": 0.364,
+   "half_width_m": 0.114
+  },
+  "R": {
+   "centre_chain": [
+    -0.1965,
+    0.016,
+    0.3014
+   ],
+   "axis": [
+    0.871,
+    0.472,
+    -0.133
+   ],
+   "radius_m": 0.402,
+   "half_width_m": 0.119
+  }
+ },
+ "rest_inside_counts": {
+  "UPPERARM_L": 131,
+  "FOREARM_L": 0,
+  "HAND_L": 0,
+  "UPPERARM_R": 92,
+  "FOREARM_R": 0,
+  "HAND_R": 0
+ },
+ "A_Idle": {
+  "UPPERARM_L in FWHEEL_L": {
+   "deep_cm": 4.64,
+   "t": 2.7667,
+   "n_verts": 21,
+   "of": 744,
+   "keys_with_new_inside": 739,
+   "keys": 739
+  },
+  "FOREARM_L in FWHEEL_L": {
+   "deep_cm": 0.0,
+   "t": null,
+   "n_verts": 0,
+   "of": 672,
+   "keys_with_new_inside": 0,
+   "keys": 739
+  },
+  "HAND_L in FWHEEL_L": {
+   "deep_cm": 0.0,
+   "t": null,
+   "n_verts": 0,
+   "of": 460,
+   "keys_with_new_inside": 0,
+   "keys": 739
+  },
+  "UPPERARM_R in FWHEEL_R": {
+   "deep_cm": 5.06,
+   "t": 0.0167,
+   "n_verts": 11,
+   "of": 598,
+   "keys_with_new_inside": 739,
+   "keys": 739
+  },
+  "FOREARM_R in FWHEEL_R": {
+   "deep_cm": 0.0,
+   "t": null,
+   "n_verts": 0,
+   "of": 614,
+   "keys_with_new_inside": 0,
+   "keys": 739
+  },
+  "HAND_R in FWHEEL_R": {
+   "deep_cm": 0.0,
+   "t": null,
+   "n_verts": 0,
+   "of": 503,
+   "keys_with_new_inside": 0,
+   "keys": 739
+  }
+ },
+ "A_Walk": {
+  "UPPERARM_L in FWHEEL_L": {
+   "deep_cm": 9.22,
+   "t": 0.575,
+   "n_verts": 43,
+   "of": 744,
+   "keys_with_new_inside": 218,
+   "keys": 218
+  },
+  "FOREARM_L in FWHEEL_L": {
+   "deep_cm": 0.0,
+   "t": null,
+   "n_verts": 0,
+   "of": 672,
+   "keys_with_new_inside": 0,
+   "keys": 218
+  },
+  "HAND_L in FWHEEL_L": {
+   "deep_cm": 0.0,
+   "t": null,
+   "n_verts": 0,
+   "of": 460,
+   "keys_with_new_inside": 0,
+   "keys": 218
+  },
+  "UPPERARM_R in FWHEEL_R": {
+   "deep_cm": 11.83,
+   "t": 1.425,
+   "n_verts": 39,
+   "of": 598,
+   "keys_with_new_inside": 218,
+   "keys": 218
+  },
+  "FOREARM_R in FWHEEL_R": {
+   "deep_cm": 0.0,
+   "t": null,
+   "n_verts": 0,
+   "of": 614,
+   "keys_with_new_inside": 0,
+   "keys": 218
+  },
+  "HAND_R in FWHEEL_R": {
+   "deep_cm": 0.0,
+   "t": null,
+   "n_verts": 0,
+   "of": 503,
+   "keys_with_new_inside": 0,
+   "keys": 218
+  }
+ },
+ "A_LandRoll": {
+  "UPPERARM_L in FWHEEL_L": {
+   "deep_cm": 11.39,
+   "t": 0.4917,
+   "n_verts": 91,
+   "of": 744,
+   "keys_with_new_inside": 220,
+   "keys": 220
+  },
+  "FOREARM_L in FWHEEL_L": {
+   "deep_cm": 0.0,
+   "t": null,
+   "n_verts": 0,
+   "of": 672,
+   "keys_with_new_inside": 0,
+   "keys": 220
+  },
+  "HAND_L in FWHEEL_L": {
+   "deep_cm": 0.0,
+   "t": null,
+   "n_verts": 0,
+   "of": 460,
+   "keys_with_new_inside": 0,
+   "keys": 220
+  },
+  "UPPERARM_R in FWHEEL_R": {
+   "deep_cm": 11.86,
+   "t": 1.0083,
+   "n_verts": 37,
+   "of": 598,
+   "keys_with_new_inside": 220,
+   "keys": 220
+  },
+  "FOREARM_R in FWHEEL_R": {
+   "deep_cm": 2.83,
+   "t": 0.3833,
+   "n_verts": 9,
+   "of": 614,
+   "keys_with_new_inside": 17,
+   "keys": 220
+  },
+  "HAND_R in FWHEEL_R": {
+   "deep_cm": 0.0,
+   "t": null,
+   "n_verts": 0,
+   "of": 503,
+   "keys_with_new_inside": 0,
+   "keys": 220
+  }
+ }
+}

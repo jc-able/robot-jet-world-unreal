@@ -1,0 +1,951 @@
+{
+ "cues": {
+  "fold_ground": {
+   "M_max_lufs": -15.5,
+   "target_lufs": -15.5,
+   "true_peak_dbtp": -3.9,
+   "dur_s": 0.936,
+   "starts_s": -0.039,
+   "above_250_share": 0.547,
+   "variants": 1,
+   "layers": [
+    "jet_01_fold_while_running",
+    "jet_03_ka_chunk_chunk_detail",
+    "car_body_rattle"
+   ],
+   "note": "the jet's fold-while-running cut (transform_2) and its ka-chunk detail (transform_4) at x1.08; the jet's long 'fold body that builds' dropped (the car's fold is 0.65 s: P61 'really fast'); a car suspension rattle under it"
+  },
+  "fold_air": {
+   "M_max_lufs": -15.5,
+   "target_lufs": -15.5,
+   "true_peak_dbtp": -3.3,
+   "dur_s": 0.684,
+   "starts_s": -0.043,
+   "above_250_share": 0.475,
+   "variants": 1,
+   "layers": [
+    "jet_01_fold_in_the_air",
+    "jet_03_ka_chunk_chunk_detail",
+    "car_body_rattle"
+   ],
+   "note": "air fold (A6): the jet's fold-in-the-air cut (transform_5) + detail at x1.08 + the car rattle"
+  },
+  "lock_ground": {
+   "M_max_lufs": -20.5,
+   "target_lufs": -20.5,
+   "true_peak_dbtp": -3.3,
+   "dur_s": 0.49,
+   "starts_s": -0.005,
+   "above_250_share": 0.416,
+   "variants": 1,
+   "layers": [
+    "jet_01_parts_lock",
+    "jet_02_metal_ring",
+    "car_body_thunk"
+   ],
+   "note": "the jet's lock snap (lock_3) + metal ring at x1.08 + a car body thunk: the panels close into the Lamborghini"
+  },
+  "lock_air": {
+   "M_max_lufs": -20.5,
+   "target_lufs": -20.5,
+   "true_peak_dbtp": -2.2,
+   "dur_s": 0.49,
+   "starts_s": -0.005,
+   "above_250_share": 0.629,
+   "variants": 1,
+   "layers": [
+    "jet_01_parts_lock",
+    "jet_02_metal_ring",
+    "car_body_thunk"
+   ],
+   "note": "air lock: the jet's lock_1 + ring at x1.08 + the car body thunk"
+  },
+  "unfold": {
+   "M_max_lufs": -14.5,
+   "target_lufs": -14.5,
+   "true_peak_dbtp": -2.0,
+   "dur_s": 0.93,
+   "starts_s": -0.043,
+   "above_250_share": 0.455,
+   "variants": 1,
+   "layers": [
+    "jet_unfold",
+    "jet_whoosh_clank_body",
+    "jet_mechanical_plateau",
+    "car_body_rattle"
+   ],
+   "note": "the jet's unfold cut (transform_1) + whoosh-clank + mechanical plateau at x1.08 (tuck clank dropped) + rattle"
+  },
+  "unfold_lock": {
+   "M_max_lufs": -20.5,
+   "target_lufs": -20.5,
+   "true_peak_dbtp": -5.0,
+   "dur_s": 0.495,
+   "starts_s": -0.005,
+   "above_250_share": 0.603,
+   "variants": 1,
+   "layers": [
+    "jet_01_settle_lock",
+    "jet_02_metal_ring",
+    "jet_03_reach_servo",
+    "car_body_thunk"
+   ],
+   "note": "the jet's settle lock (lock_4) + ring + reach servo at x1.08 + a lighter body thunk"
+  },
+  "crash_unfold": {
+   "M_max_lufs": -16.5,
+   "target_lufs": -16.5,
+   "true_peak_dbtp": -4.9,
+   "dur_s": 0.813,
+   "starts_s": -0.043,
+   "above_250_share": 0.489,
+   "variants": 1,
+   "layers": [
+    "jet_01_emergency_unfold",
+    "jet_02_servo_whir_rushed",
+    "jet_03_hurried_lock"
+   ],
+   "note": "the jet's emergency unfold layers at x1.08 (the car's crash path unfolds into the falling robot)"
+  },
+  "ignite_ground": {
+   "M_max_lufs": -16.0,
+   "target_lufs": -16.0,
+   "true_peak_dbtp": -1.1,
+   "dur_s": 1.35,
+   "starts_s": 0.0,
+   "above_250_share": 0.477,
+   "variants": 1,
+   "layers": [
+    "impact_orig",
+    "suspension_thump",
+    "sub",
+    "tyre_chirp",
+    "springs",
+    "v12_blip"
+   ],
+   "glued_limiter_gr_db": [
+    -2.2
+   ],
+   "note": "wheels down: plays at the fold clip's `ignite` event when the clip has one at wheels-down (r8B has none: see car_fold_land)"
+  },
+  "car_fold_land": {
+   "M_max_lufs": -15.1,
+   "target_lufs": -15.0,
+   "true_peak_dbtp": -1.1,
+   "dur_s": 1.42,
+   "starts_s": 0.0,
+   "above_250_share": 0.597,
+   "variants": 1,
+   "layers": [
+    "impact_orig",
+    "suspension_thump",
+    "body_slam",
+    "sub",
+    "sparks",
+    "tyre_chirp",
+    "debris",
+    "v12_blip"
+   ],
+   "glued_limiter_gr_db": [
+    -3.5
+   ],
+   "note": "the Drive touchdown right after a fold (instead of car_land_*): impact + thump + slam + sparks + chirp + the V12 coming in"
+  },
+  "car_land_light": {
+   "M_max_lufs": -21.0,
+   "target_lufs": -21.0,
+   "true_peak_dbtp": -3.1,
+   "dur_s": 0.486,
+   "starts_s": 0.0,
+   "above_250_share": 0.55,
+   "variants": 1,
+   "layers": [
+    "suspension_thump",
+    "springs",
+    "tyre_chirp"
+   ],
+   "glued_limiter_gr_db": [
+    0.0
+   ],
+   "note": "a kerb drop or a short hop"
+  },
+  "car_land": {
+   "M_max_lufs": -17.0,
+   "target_lufs": -17.0,
+   "true_peak_dbtp": -1.1,
+   "dur_s": 0.76,
+   "starts_s": 0.0,
+   "above_250_share": 0.443,
+   "variants": 1,
+   "layers": [
+    "impact_orig",
+    "suspension_thump",
+    "body_slam",
+    "sub",
+    "tyre_chirp",
+    "springs"
+   ],
+   "glued_limiter_gr_db": [
+    -1.7
+   ],
+   "note": "a jump landing on four wheels"
+  },
+  "car_land_heavy": {
+   "M_max_lufs": -14.0,
+   "target_lufs": -14.0,
+   "true_peak_dbtp": -1.1,
+   "dur_s": 0.76,
+   "starts_s": 0.0,
+   "above_250_share": 0.421,
+   "variants": 1,
+   "layers": [
+    "impact_orig",
+    "suspension_thump",
+    "body_slam",
+    "sub",
+    "sparks",
+    "tyre_chirp",
+    "debris"
+   ],
+   "glued_limiter_gr_db": [
+    -5.8
+   ],
+   "note": "a ramp landing (rule 42: the loudest landing; above car_fold_land and ignite_ground)"
+  },
+  "car_wall_hit": {
+   "M_max_lufs": -16.5,
+   "target_lufs": -16.5,
+   "true_peak_dbtp": -1.7,
+   "dur_s": 0.92,
+   "starts_s": 0.0,
+   "above_250_share": 0.523,
+   "variants": 1,
+   "layers": [
+    "car_crash_short",
+    "body_thunk"
+   ],
+   "glued_limiter_gr_db": [
+    0.0
+   ],
+   "note": "Drive wall hit (instead of the robot's wall_hit)"
+  },
+  "crash_impact": {
+   "M_max_lufs": -14.0,
+   "target_lufs": -14.0,
+   "true_peak_dbtp": -1.9,
+   "dur_s": 3.825,
+   "starts_s": -0.12,
+   "above_250_share": 0.41,
+   "variants": 2,
+   "layers": [
+    "car_crash_metal",
+    "sub"
+   ],
+   "glued_limiter_gr_db": [
+    0.0,
+    -0.3
+   ],
+   "note": "the car hits a wall (the car crash path): a car's metal crash, 2 variants (high-passed 70 Hz)"
+  },
+  "gear_shift": {
+   "M_max_lufs": -23.1,
+   "target_lufs": -23.0,
+   "true_peak_dbtp": -2.4,
+   "dur_s": 0.186,
+   "starts_s": 0.0,
+   "above_250_share": 0.469,
+   "variants": 4,
+   "layers": [
+    "shift_thunk",
+    "shift_click",
+    "exhaust_bark"
+   ],
+   "note": "every gear change (pitch +-4 % per trigger: PitchSpread gear_shift 0.04)"
+  },
+  "char_switch": {
+   "M_max_lufs": -18.0,
+   "target_lufs": -18.0,
+   "true_peak_dbtp": -6.0,
+   "dur_s": 0.45,
+   "starts_s": 0.0,
+   "above_250_share": 0.947,
+   "variants": 1,
+   "layers": [
+    "servo_whoosh",
+    "air",
+    "servo_whir_up",
+    "shimmer"
+   ],
+   "glued_limiter_gr_db": [
+    0.0
+   ],
+   "note": "the character switch (Tab / D-pad Up): an energy-burst whoosh peaking ~0.1 s after the press, the middle of the 0.2 s dip"
+  },
+  "deny": {
+   "M_max_lufs": -22.0,
+   "target_lufs": -22.0,
+   "true_peak_dbtp": -6.2,
+   "dur_s": 0.22,
+   "starts_s": 0.0,
+   "above_250_share": 0.731,
+   "variants": 1,
+   "layers": [
+    "soft_clunk",
+    "servo_down",
+    "body"
+   ],
+   "glued_limiter_gr_db": [
+    0.0
+   ],
+   "note": "the switch refused / the car's CanHopFold() false exit (SPEC 3.6 deny pip): short, soft, never startles"
+  },
+  "tyre_chirp": {
+   "M_max_lufs": -21.0,
+   "target_lufs": -21.0,
+   "true_peak_dbtp": -12.1,
+   "dur_s": 0.32,
+   "starts_s": 0.0,
+   "above_250_share": 0.996,
+   "variants": 1,
+   "layers": [
+    "tyre_chirp"
+   ],
+   "note": "optional: a launch with wheelspin, a hard brake start"
+  },
+  "car_blip": {
+   "M_max_lufs": -16.0,
+   "target_lufs": -16.0,
+   "true_peak_dbtp": -4.9,
+   "dur_s": 1.3,
+   "starts_s": 0.0,
+   "above_250_share": 0.881,
+   "variants": 1,
+   "layers": [
+    "v12_blip"
+   ],
+   "note": "optional: the V12 blip alone (already inside ignite_ground and car_fold_land)"
+  }
+ },
+ "loops": {
+  "car_idle": {
+   "seam_jump": 0.04,
+   "level_step_db": 0.02,
+   "pass": true,
+   "seconds": 7.847,
+   "peak_dbfs": -3.63,
+   "lufs_file": -16.0
+  },
+  "car_e1291": {
+   "seam_jump": 0.02,
+   "level_step_db": 0.01,
+   "pass": true,
+   "seconds": 7.847,
+   "peak_dbfs": -2.68,
+   "lufs_file": -16.0
+  },
+  "car_e1551": {
+   "seam_jump": 0.02,
+   "level_step_db": 0.0,
+   "pass": true,
+   "seconds": 10.436,
+   "peak_dbfs": -5.65,
+   "lufs_file": -16.0
+  },
+  "car_e1938": {
+   "seam_jump": 0.04,
+   "level_step_db": -0.0,
+   "pass": true,
+   "seconds": 10.436,
+   "peak_dbfs": -4.45,
+   "lufs_file": -16.0
+  },
+  "car_low": {
+   "seam_jump": 0.01,
+   "level_step_db": -0.0,
+   "pass": true,
+   "seconds": 10.436,
+   "peak_dbfs": -3.99,
+   "lufs_file": -16.0
+  },
+  "car_e3095": {
+   "seam_jump": 0.02,
+   "level_step_db": 0.01,
+   "pass": true,
+   "seconds": 7.936,
+   "peak_dbfs": -5.57,
+   "lufs_file": -16.0
+  },
+  "car_e3564": {
+   "seam_jump": 0.02,
+   "level_step_db": -0.0,
+   "pass": true,
+   "seconds": 9.923,
+   "peak_dbfs": -4.47,
+   "lufs_file": -16.0
+  },
+  "car_mid": {
+   "seam_jump": 0.05,
+   "level_step_db": 0.02,
+   "pass": true,
+   "seconds": 9.923,
+   "peak_dbfs": -4.45,
+   "lufs_file": -16.0
+  },
+  "car_e5033": {
+   "seam_jump": 0.03,
+   "level_step_db": 0.01,
+   "pass": true,
+   "seconds": 9.917,
+   "peak_dbfs": -4.8,
+   "lufs_file": -16.0
+  },
+  "car_e6168": {
+   "seam_jump": 0.03,
+   "level_step_db": -0.01,
+   "pass": true,
+   "seconds": 8.437,
+   "peak_dbfs": -4.83,
+   "lufs_file": -16.0
+  },
+  "car_e6998": {
+   "seam_jump": 0.02,
+   "level_step_db": -0.0,
+   "pass": true,
+   "seconds": 8.435,
+   "peak_dbfs": -5.55,
+   "lufs_file": -16.0
+  },
+  "car_high": {
+   "seam_jump": 0.04,
+   "level_step_db": -0.01,
+   "pass": true,
+   "seconds": 8.771,
+   "peak_dbfs": -5.59,
+   "lufs_file": -16.0
+  },
+  "car_limiter": {
+   "seam_jump": 0.05,
+   "level_step_db": 0.02,
+   "pass": true,
+   "seconds": 8.771,
+   "peak_dbfs": -3.25,
+   "lufs_file": -16.0
+  },
+  "car_offload": {
+   "seam_jump": 0.0,
+   "level_step_db": 0.01,
+   "pass": true,
+   "seconds": 10.436,
+   "peak_dbfs": -14.75,
+   "lufs_file": -25.0
+  },
+  "tyre_roll": {
+   "seam_jump": 0.0,
+   "level_step_db": -0.0,
+   "pass": true,
+   "seconds": 6.0,
+   "peak_dbfs": -4.48,
+   "lufs_file": -16.0
+  },
+  "tyre_squeal": {
+   "seam_jump": 0.05,
+   "level_step_db": 0.02,
+   "pass": true,
+   "seconds": 3.16,
+   "peak_dbfs": -4.49,
+   "lufs_file": -16.0
+  }
+ },
+ "rule42_levels": {
+  "car_land_heavy > car_fold_land": [
+   -14.0,
+   -15.1,
+   true
+  ],
+  "car_land_heavy > ignite_ground": [
+   -14.0,
+   -16.0,
+   true
+  ],
+  "ignite_ground > lock_ground (its 0.3 s window)": [
+   -16.0,
+   -20.5,
+   true
+  ]
+ },
+ "peaks_ok": true,
+ "phone_ok": {},
+ "cue_loudness": {
+  "ack_fold": {
+   "dur_s": 0.27,
+   "starts_s": 0.0,
+   "M_max_lufs": -23.1,
+   "true_peak_dbtp": -9.8,
+   "sample_peak_dbfs": -9.83,
+   "from": "jet"
+  },
+  "ack_unfold": {
+   "dur_s": 0.275,
+   "starts_s": -0.005,
+   "M_max_lufs": -19.0,
+   "true_peak_dbtp": -4.7,
+   "sample_peak_dbfs": -4.72,
+   "from": "jet"
+  },
+  "afterburner_ignite": null,
+  "airbrake": {
+   "dur_s": 1.6,
+   "starts_s": 0.0,
+   "M_max_lufs": -21.7,
+   "true_peak_dbtp": -7.9,
+   "sample_peak_dbfs": -7.97,
+   "from": "jet"
+  },
+  "blaster_deploy": {
+   "dur_s": 0.345,
+   "starts_s": -0.06,
+   "M_max_lufs": -22.5,
+   "true_peak_dbtp": -7.7,
+   "sample_peak_dbfs": -7.67,
+   "from": "jet"
+  },
+  "blaster_fire": {
+   "dur_s": 1.143,
+   "starts_s": 0.0,
+   "M_max_lufs": -20.2,
+   "true_peak_dbtp": -3.5,
+   "sample_peak_dbfs": -3.58,
+   "from": "jet"
+  },
+  "blaster_impact": {
+   "dur_s": 0.641,
+   "starts_s": 0.0,
+   "M_max_lufs": -22.3,
+   "true_peak_dbtp": -3.2,
+   "sample_peak_dbfs": -3.39,
+   "from": "jet"
+  },
+  "blaster_overheat": {
+   "dur_s": 1.838,
+   "starts_s": -0.005,
+   "M_max_lufs": -20.3,
+   "true_peak_dbtp": -7.3,
+   "sample_peak_dbfs": -7.28,
+   "from": "jet"
+  },
+  "bullet_hit_metal": {
+   "dur_s": 0.472,
+   "starts_s": 0.0,
+   "M_max_lufs": -22.6,
+   "true_peak_dbtp": -5.1,
+   "sample_peak_dbfs": -5.13,
+   "from": "jet"
+  },
+  "car_blip": {
+   "dur_s": 1.3,
+   "starts_s": 0.0,
+   "M_max_lufs": -16.0,
+   "true_peak_dbtp": -4.9,
+   "from": "car"
+  },
+  "car_fold_land": {
+   "dur_s": 1.42,
+   "starts_s": 0.0,
+   "M_max_lufs": -15.1,
+   "true_peak_dbtp": -1.1,
+   "from": "car"
+  },
+  "car_land": {
+   "dur_s": 0.76,
+   "starts_s": 0.0,
+   "M_max_lufs": -17.0,
+   "true_peak_dbtp": -1.1,
+   "from": "car"
+  },
+  "car_land_heavy": {
+   "dur_s": 0.76,
+   "starts_s": 0.0,
+   "M_max_lufs": -14.0,
+   "true_peak_dbtp": -1.1,
+   "from": "car"
+  },
+  "car_land_light": {
+   "dur_s": 0.486,
+   "starts_s": 0.0,
+   "M_max_lufs": -21.0,
+   "true_peak_dbtp": -3.1,
+   "from": "car"
+  },
+  "car_wall_hit": {
+   "dur_s": 0.92,
+   "starts_s": 0.0,
+   "M_max_lufs": -16.5,
+   "true_peak_dbtp": -1.7,
+   "from": "car"
+  },
+  "char_switch": {
+   "dur_s": 0.45,
+   "starts_s": 0.0,
+   "M_max_lufs": -18.0,
+   "true_peak_dbtp": -6.0,
+   "from": "car"
+  },
+  "crash_impact": {
+   "dur_s": 3.825,
+   "starts_s": -0.12,
+   "M_max_lufs": -14.0,
+   "true_peak_dbtp": -1.9,
+   "from": "car"
+  },
+  "crash_land": {
+   "dur_s": 1.547,
+   "starts_s": -0.005,
+   "M_max_lufs": -12.8,
+   "true_peak_dbtp": -6.8,
+   "sample_peak_dbfs": -6.81,
+   "from": "jet"
+  },
+  "crash_unfold": {
+   "dur_s": 0.813,
+   "starts_s": -0.043,
+   "M_max_lufs": -16.5,
+   "true_peak_dbtp": -4.9,
+   "from": "car"
+  },
+  "deny": {
+   "dur_s": 0.22,
+   "starts_s": 0.0,
+   "M_max_lufs": -22.0,
+   "true_peak_dbtp": -6.2,
+   "from": "car"
+  },
+  "enemy_down": {
+   "dur_s": 1.51,
+   "starts_s": -0.005,
+   "M_max_lufs": -20.8,
+   "true_peak_dbtp": -8.4,
+   "sample_peak_dbfs": -8.44,
+   "from": "jet"
+  },
+  "engine_cut": {
+   "dur_s": 0.6,
+   "starts_s": -0.042,
+   "M_max_lufs": -24.7,
+   "true_peak_dbtp": -11.0,
+   "sample_peak_dbfs": -11.34,
+   "from": "jet"
+  },
+  "explosion_big": {
+   "dur_s": 4.032,
+   "starts_s": -0.005,
+   "M_max_lufs": -11.0,
+   "true_peak_dbtp": -5.9,
+   "sample_peak_dbfs": -5.91,
+   "from": "jet"
+  },
+  "flyby": {
+   "dur_s": 2.994,
+   "starts_s": -0.815,
+   "M_max_lufs": -15.8,
+   "true_peak_dbtp": -3.8,
+   "sample_peak_dbfs": -3.75,
+   "from": "jet"
+  },
+  "fold_air": {
+   "dur_s": 0.684,
+   "starts_s": -0.043,
+   "M_max_lufs": -15.5,
+   "true_peak_dbtp": -3.3,
+   "from": "car"
+  },
+  "fold_ground": {
+   "dur_s": 0.936,
+   "starts_s": -0.039,
+   "M_max_lufs": -15.5,
+   "true_peak_dbtp": -3.9,
+   "from": "car"
+  },
+  "footstep_hard": {
+   "dur_s": 0.455,
+   "starts_s": -0.005,
+   "M_max_lufs": -21.0,
+   "true_peak_dbtp": -6.1,
+   "sample_peak_dbfs": -6.14,
+   "from": "jet"
+  },
+  "footstep_snow": {
+   "dur_s": 0.43,
+   "starts_s": -0.005,
+   "M_max_lufs": -23.2,
+   "true_peak_dbtp": -6.7,
+   "sample_peak_dbfs": -6.76,
+   "from": "jet"
+  },
+  "footstep_soft": {
+   "dur_s": 0.43,
+   "starts_s": -0.005,
+   "M_max_lufs": -22.1,
+   "true_peak_dbtp": -6.5,
+   "sample_peak_dbfs": -6.46,
+   "from": "jet"
+  },
+  "footstep_water": {
+   "dur_s": 0.644,
+   "starts_s": -0.005,
+   "M_max_lufs": -23.6,
+   "true_peak_dbtp": -7.9,
+   "sample_peak_dbfs": -8.03,
+   "from": "jet"
+  },
+  "gear_shift": {
+   "dur_s": 0.186,
+   "starts_s": 0.0,
+   "M_max_lufs": -23.1,
+   "true_peak_dbtp": -2.4,
+   "from": "car"
+  },
+  "getup": {
+   "dur_s": 0.727,
+   "starts_s": -0.042,
+   "M_max_lufs": -24.8,
+   "true_peak_dbtp": -10.0,
+   "sample_peak_dbfs": -10.03,
+   "from": "jet"
+  },
+  "getup_back": {
+   "dur_s": 2.015,
+   "starts_s": 0.0,
+   "M_max_lufs": -20.6,
+   "true_peak_dbtp": -7.3,
+   "sample_peak_dbfs": -7.3,
+   "from": "jet"
+  },
+  "gun_impact": {
+   "dur_s": 0.59,
+   "starts_s": 0.0,
+   "M_max_lufs": -24.0,
+   "true_peak_dbtp": -5.6,
+   "sample_peak_dbfs": -5.7,
+   "from": "jet"
+  },
+  "hit_taken": {
+   "dur_s": 0.29,
+   "starts_s": -0.005,
+   "M_max_lufs": -20.7,
+   "true_peak_dbtp": -3.7,
+   "sample_peak_dbfs": -3.84,
+   "from": "jet"
+  },
+  "hitmarker": {
+   "dur_s": 0.07,
+   "starts_s": 0.0,
+   "M_max_lufs": -27.0,
+   "true_peak_dbtp": -11.7,
+   "sample_peak_dbfs": -11.75,
+   "from": "jet"
+  },
+  "ignite_air": null,
+  "ignite_ground": {
+   "dur_s": 1.35,
+   "starts_s": 0.0,
+   "M_max_lufs": -16.0,
+   "true_peak_dbtp": -1.1,
+   "from": "car"
+  },
+  "jet_guns_tail": {
+   "dur_s": 1.568,
+   "starts_s": 0.0,
+   "M_max_lufs": -24.2,
+   "true_peak_dbtp": -6.4,
+   "sample_peak_dbfs": -6.4,
+   "from": "jet"
+  },
+  "jump": {
+   "dur_s": 0.822,
+   "starts_s": -0.005,
+   "M_max_lufs": -21.9,
+   "true_peak_dbtp": -9.2,
+   "sample_peak_dbfs": -9.22,
+   "from": "jet"
+  },
+  "landing": {
+   "dur_s": 1.314,
+   "starts_s": -0.005,
+   "M_max_lufs": -13.6,
+   "true_peak_dbtp": -4.5,
+   "sample_peak_dbfs": -4.5,
+   "from": "jet"
+  },
+  "landing_heavy": {
+   "dur_s": 1.588,
+   "starts_s": -0.005,
+   "M_max_lufs": -10.5,
+   "true_peak_dbtp": -3.1,
+   "sample_peak_dbfs": -3.1,
+   "from": "jet"
+  },
+  "landing_light": {
+   "dur_s": 0.69,
+   "starts_s": -0.005,
+   "M_max_lufs": -19.8,
+   "true_peak_dbtp": -6.9,
+   "sample_peak_dbfs": -6.89,
+   "from": "jet"
+  },
+  "lock_air": {
+   "dur_s": 0.49,
+   "starts_s": -0.005,
+   "M_max_lufs": -20.5,
+   "true_peak_dbtp": -2.2,
+   "from": "car"
+  },
+  "lock_ground": {
+   "dur_s": 0.49,
+   "starts_s": -0.005,
+   "M_max_lufs": -20.5,
+   "true_peak_dbtp": -3.3,
+   "from": "car"
+  },
+  "missile_hit": {
+   "dur_s": 2.002,
+   "starts_s": -0.005,
+   "M_max_lufs": -14.0,
+   "true_peak_dbtp": -7.7,
+   "sample_peak_dbfs": -7.7,
+   "from": "jet"
+  },
+  "missile_launch": {
+   "dur_s": 2.44,
+   "starts_s": -0.005,
+   "M_max_lufs": -15.2,
+   "true_peak_dbtp": -4.5,
+   "sample_peak_dbfs": -4.54,
+   "from": "jet"
+  },
+  "missile_lock": {
+   "dur_s": 0.7,
+   "starts_s": 0.0,
+   "M_max_lufs": -27.0,
+   "true_peak_dbtp": -26.1,
+   "sample_peak_dbfs": -26.1,
+   "from": "jet"
+  },
+  "punch_hit": {
+   "dur_s": 0.891,
+   "starts_s": -0.005,
+   "M_max_lufs": -16.8,
+   "true_peak_dbtp": -2.1,
+   "sample_peak_dbfs": -2.14,
+   "from": "jet"
+  },
+  "punch_whoosh": {
+   "dur_s": 0.557,
+   "starts_s": -0.165,
+   "M_max_lufs": -21.0,
+   "true_peak_dbtp": -7.3,
+   "sample_peak_dbfs": -7.27,
+   "from": "jet"
+  },
+  "pushoff_ground": {
+   "dur_s": 0.905,
+   "starts_s": -0.088,
+   "M_max_lufs": -19.5,
+   "true_peak_dbtp": -5.4,
+   "sample_peak_dbfs": -5.38,
+   "from": "jet"
+  },
+  "pushoff_roof": {
+   "dur_s": 0.905,
+   "starts_s": -0.088,
+   "M_max_lufs": -19.5,
+   "true_peak_dbtp": -7.0,
+   "sample_peak_dbfs": -7.06,
+   "from": "jet"
+  },
+  "roll": {
+   "dur_s": 1.39,
+   "starts_s": 0.245,
+   "M_max_lufs": -14.4,
+   "true_peak_dbtp": -3.5,
+   "sample_peak_dbfs": -3.48,
+   "from": "jet"
+  },
+  "roll_contact": {
+   "dur_s": 0.25,
+   "starts_s": -0.005,
+   "M_max_lufs": -36.6,
+   "true_peak_dbtp": -22.5,
+   "sample_peak_dbfs": -22.68,
+   "from": "jet"
+  },
+  "roll_repeat": {
+   "dur_s": 0.422,
+   "starts_s": 0.245,
+   "M_max_lufs": -23.1,
+   "true_peak_dbtp": -8.3,
+   "sample_peak_dbfs": -8.4,
+   "from": "jet"
+  },
+  "roll_tuck": {
+   "dur_s": 0.475,
+   "starts_s": 0.245,
+   "M_max_lufs": -23.1,
+   "true_peak_dbtp": -9.3,
+   "sample_peak_dbfs": -9.34,
+   "from": "jet"
+  },
+  "skid_scrape": {
+   "dur_s": 0.9,
+   "starts_s": 0.0,
+   "M_max_lufs": -27.5,
+   "true_peak_dbtp": -13.2,
+   "sample_peak_dbfs": -13.22,
+   "from": "jet"
+  },
+  "sonic_boom": {
+   "dur_s": 3.696,
+   "starts_s": 0.0,
+   "M_max_lufs": -11.1,
+   "true_peak_dbtp": 0.3,
+   "sample_peak_dbfs": 1.18,
+   "from": "jet"
+  },
+  "splash": {
+   "dur_s": 2.078,
+   "starts_s": -0.005,
+   "M_max_lufs": -16.2,
+   "true_peak_dbtp": -2.9,
+   "sample_peak_dbfs": -2.94,
+   "from": "jet"
+  },
+  "tyre_chirp": {
+   "dur_s": 0.32,
+   "starts_s": 0.0,
+   "M_max_lufs": -21.0,
+   "true_peak_dbtp": -12.1,
+   "from": "car"
+  },
+  "unfold": {
+   "dur_s": 0.93,
+   "starts_s": -0.043,
+   "M_max_lufs": -14.5,
+   "true_peak_dbtp": -2.0,
+   "from": "car"
+  },
+  "unfold_lock": {
+   "dur_s": 0.495,
+   "starts_s": -0.005,
+   "M_max_lufs": -20.5,
+   "true_peak_dbtp": -5.0,
+   "from": "car"
+  },
+  "wall_hit": {
+   "dur_s": 0.805,
+   "starts_s": -0.005,
+   "M_max_lufs": -15.6,
+   "true_peak_dbtp": 0.1,
+   "sample_peak_dbfs": 0.25,
+   "from": "jet"
+  }
+ }
+}

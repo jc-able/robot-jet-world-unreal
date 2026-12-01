@@ -1,0 +1,12 @@
+[2] build clips
+[3] rules
+  A_FoldDrive_L FAIL ['F11', 'COMP']
+  A_FoldDrive_R FAIL ['F11', 'COMP']
+  A_CarPose PASS []
+  A_UnfoldRun_R FAIL ['F3', 'F11', 'GROUND', 'COMP']
+  A_UnfoldRun_L FAIL ['F3', 'SOLE', 'F11', 'GROUND', 'COMP']
+[4] blends
+[5] render fold 62 276
+[5] render landing 226 479
+[5] render unfold 481 737
+DONE 458.3 s FAIL (see clips/*_rules.json)

@@ -1,0 +1,451 @@
+{
+ "rj_skeleton": "1.0",
+ "config": "~/MiamiBlueTransformer/07_chain/export_tools/configs/car_r8B.json",
+ "master": "~/RobotJetWorld/SourceArt/car/export/r8B/_input/car_master_p10.blend",
+ "master_sha256": "9067e18e6a13aaf8ac42a1e4a1b49b0aa49f828d3a8f217e5dba361682b687c1",
+ "rest_mpi_fix_max": 9.552963256835938,
+ "bones": 424,
+ "bones_expected": 424,
+ "rest_roundoff_cm": 7.62939453125e-06,
+ "groups": [
+  "TORSO",
+  "HEAD",
+  "HOOD",
+  "ROOF",
+  "SHOULDER_L",
+  "FWHEEL_L",
+  "UPPERARM_L",
+  "FOREARM_L",
+  "HAND_L",
+  "SHOULDER_R",
+  "FWHEEL_R",
+  "UPPERARM_R",
+  "FOREARM_R",
+  "HAND_R",
+  "THIGH_L",
+  "SHIN_L",
+  "RWHEEL_L",
+  "FOOT_L",
+  "THIGH_R",
+  "SHIN_R",
+  "RWHEEL_R",
+  "FOOT_R"
+ ],
+ "parts_per_stage": {
+  "43": 68,
+  "41": 73,
+  "34": 128,
+  "32": 129
+ },
+ "timing_s": {
+  "armature": 0.28,
+  "wheels": 3.26,
+  "sockets": 3.26,
+  "lamp faces": 3.45,
+  "meshes": 3.65,
+  "fbx": 3.93,
+  "tex MS_Car43": 5.19,
+  "tex MS_Car41": 6.4,
+  "tex MS_Car34": 7.66,
+  "tex MS_Car32": 8.94
+ },
+ "wheels": {
+  "FWHEEL_L": {
+   "radius_cm": 36.279,
+   "hub_cm": [
+    86.7056,
+    134.4573,
+    36.7537
+   ],
+   "contact_cm": [
+    89.1553,
+    134.2912,
+    0.5579
+   ],
+   "sign": "ok",
+   "k": null,
+   "stage_hub_parts": {
+    "32": [
+     "CV_008",
+     "CV_020"
+    ],
+    "43": [
+     "CR_002"
+    ],
+    "41": [
+     "C1_000"
+    ],
+    "34": [
+     "C3_002",
+     "C3_028",
+     "C3_114"
+    ]
+   }
+  },
+  "FWHEEL_R": {
+   "radius_cm": 37.3084,
+   "hub_cm": [
+    -87.6103,
+    135.2895,
+    38.0307
+   ],
+   "contact_cm": [
+    -91.8701,
+    135.2133,
+    0.9663
+   ],
+   "sign": "ok",
+   "k": null,
+   "stage_hub_parts": {
+    "32": [
+     "CV_004w",
+     "CV_009"
+    ],
+    "43": [
+     "CR_025"
+    ],
+    "41": [
+     "C1_024"
+    ],
+    "34": [
+     "C3_005",
+     "C3_022",
+     "C3_060",
+     "C3_123"
+    ]
+   }
+  },
+  "RWHEEL_L": {
+   "radius_cm": 38.6977,
+   "hub_cm": [
+    86.2244,
+    -137.7091,
+    38.2676
+   ],
+   "contact_cm": [
+    82.6881,
+    -137.6685,
+    -0.2681
+   ],
+   "sign": "ok",
+   "k": null,
+   "stage_hub_parts": {
+    "32": [
+     "CV_000",
+     "CV_014"
+    ],
+    "43": [
+     "CR_001"
+    ],
+    "41": [
+     "C1_009",
+     "C1_011w"
+    ],
+    "34": [
+     "C3_004w",
+     "C3_050",
+     "C3_106",
+     "C3_124"
+    ]
+   }
+  },
+  "RWHEEL_R": {
+   "radius_cm": 38.8151,
+   "hub_cm": [
+    -87.448,
+    -137.8226,
+    37.5843
+   ],
+   "contact_cm": [
+    -82.8242,
+    -137.738,
+    -0.9543
+   ],
+   "sign": "ok",
+   "k": null,
+   "stage_hub_parts": {
+    "32": [
+     "CV_005",
+     "CV_006",
+     "CV_016"
+    ],
+    "43": [
+     "CR_000"
+    ],
+    "41": [
+     "C1_025"
+    ],
+    "34": [
+     "C3_017",
+     "C3_023w",
+     "C3_030",
+     "C3_033"
+    ]
+   }
+  }
+ },
+ "sockets": {
+  "CarGun_L": [
+   "HOOD",
+   [
+    65.1571,
+    22.1651,
+    66.2196
+   ]
+  ],
+  "CarGun_R": [
+   "HOOD",
+   [
+    -64.3493,
+    23.0705,
+    65.0881
+   ]
+  ],
+  "Muzzle_R": [
+   "FOREARM_R",
+   [
+    -44.9959,
+    41.0657,
+    -116.7961
+   ]
+  ],
+  "WheelHub_FWHEEL_L": [
+   "FWHEEL_L",
+   [
+    -0.534,
+    -0.3821,
+    -0.792
+   ]
+  ],
+  "WheelHub_FWHEEL_R": [
+   "FWHEEL_R",
+   [
+    0.2732,
+    -1.0051,
+    -0.0425
+   ]
+  ],
+  "WheelHub_RWHEEL_L": [
+   "RWHEEL_L",
+   [
+    -0.0396,
+    -0.0026,
+    -0.0362
+   ]
+  ],
+  "WheelHub_RWHEEL_R": [
+   "RWHEEL_R",
+   [
+    -0.3993,
+    0.0319,
+    -0.1603
+   ]
+  ]
+ },
+ "lamp_faces": {
+  "43": {
+   "CR_011": 50,
+   "CR_013": 1,
+   "CR_054": 58
+  },
+  "41": {},
+  "34": {},
+  "32": {
+   "CV_018": 2,
+   "CV_075": 13,
+   "CV_103": 7
+  }
+ },
+ "lamp_parts": {
+  "CR_011": {
+   "stage": "43",
+   "group": "HOOD",
+   "where_ue_cm": [
+    44.0,
+    33.8,
+    391.0
+   ],
+   "pose": "bind"
+  },
+  "CR_013": {
+   "stage": "43",
+   "group": "HOOD",
+   "where_ue_cm": [
+    -42.0,
+    33.6,
+    388.3
+   ],
+   "pose": "bind"
+  },
+  "CR_054": {
+   "stage": "43",
+   "group": "HOOD",
+   "where_ue_cm": [
+    -49.5,
+    42.7,
+    395.3
+   ],
+   "pose": "bind"
+  },
+  "CV_018": {
+   "stage": "32",
+   "group": "HOOD",
+   "where_ue_cm": [
+    -6.0,
+    183.8,
+    76.2
+   ],
+   "pose": "A_CarPose"
+  },
+  "CV_075": {
+   "stage": "32",
+   "group": "HOOD",
+   "where_ue_cm": [
+    69.6,
+    205.2,
+    64.6
+   ],
+   "pose": "A_CarPose"
+  },
+  "CV_103": {
+   "stage": "32",
+   "group": "HOOD",
+   "where_ue_cm": [
+    -71.8,
+    201.7,
+    66.1
+   ],
+   "pose": "A_CarPose"
+  }
+ },
+ "meshes": {
+  "SK_CarRobot43": {
+   "stage": "43",
+   "parts": 68,
+   "verts": 28694,
+   "tris": 39148,
+   "vertex_groups": 68,
+   "slots": [
+    "MS_Car43",
+    "MS_CarLamp"
+   ],
+   "faces_per_slot": [
+    39039,
+    109
+   ],
+   "bounds_cm": {
+    "min": [
+     -127.74,
+     -73.64,
+     0.0
+    ],
+    "max": [
+     127.74,
+     73.64,
+     489.1
+    ]
+   }
+  },
+  "SK_CarStage41": {
+   "stage": "41",
+   "parts": 73,
+   "verts": 27653,
+   "tris": 38676,
+   "vertex_groups": 73,
+   "slots": [
+    "MS_Car41",
+    "M_Graphite_Mech_41"
+   ],
+   "faces_per_slot": [
+    29765,
+    8911
+   ],
+   "bounds_cm": {
+    "min": [
+     -138.59,
+     -80.18,
+     -15.17
+    ],
+    "max": [
+     136.0,
+     89.23,
+     488.52
+    ]
+   }
+  },
+  "SK_CarStage34": {
+   "stage": "34",
+   "parts": 128,
+   "verts": 30785,
+   "tris": 38560,
+   "vertex_groups": 128,
+   "slots": [
+    "MS_Car34",
+    "M_Graphite_Mech_34"
+   ],
+   "faces_per_slot": [
+    25682,
+    12878
+   ],
+   "bounds_cm": {
+    "min": [
+     -156.81,
+     -75.29,
+     -20.97
+    ],
+    "max": [
+     130.13,
+     125.05,
+     514.42
+    ]
+   }
+  },
+  "SK_Car32": {
+   "stage": "32",
+   "parts": 129,
+   "verts": 29542,
+   "tris": 37730,
+   "vertex_groups": 129,
+   "slots": [
+    "MS_Car32",
+    "MS_CarLamp"
+   ],
+   "faces_per_slot": [
+    37708,
+    22
+   ],
+   "bounds_cm": {
+    "min": [
+     -155.55,
+     -84.83,
+     -27.17
+    ],
+    "max": [
+     155.91,
+     118.02,
+     505.91
+    ]
+   }
+  }
+ },
+ "tris_per_stage": {
+  "43": 39148,
+  "41": 38676,
+  "34": 38560,
+  "32": 37730
+ },
+ "tris_total": 154114,
+ "fbx": {
+  "path": "~/RobotJetWorld/SourceArt/car/export/r8B/RJ_Character.fbx",
+  "result": [
+   "FINISHED"
+  ],
+  "seconds": 0.28,
+  "bytes": 8428924
+ },
+ "facing": {
+  "robot_head_hood_mean_y_cm": -24.66,
+  "car_nose": "A_CarPose: front wheels at UE +Y (forward) = Blender -Y, see wheels.json hub_cm"
+ },
+ "total_s": 8.9
+}

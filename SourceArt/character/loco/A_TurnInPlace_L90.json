@@ -1,0 +1,509 @@
+{
+ "clip": "A_TurnInPlace_L90",
+ "fps": 120,
+ "duration": 1.71667,
+ "frames_film": null,
+ "keys": 207,
+ "carrier_speed": 0.0,
+ "loop": false,
+ "push_foot": null,
+ "takeoff_time": null,
+ "switch_t": null,
+ "phases": [
+  {
+   "t0": 0.0,
+   "t1": 1.71667,
+   "kind": "ground"
+  }
+ ],
+ "boundaries": [],
+ "end_body": {
+  "pitch_deg": 0.0,
+  "roll_deg": 0.0,
+  "yaw_deg": -90.0,
+  "convention": "UE FRotator yaw of the body at the clip end relative to its start (UE yaw + = clockwise from above = a RIGHT turn); add it to the actor yaw when the clip ends"
+ },
+ "stages": {
+  "43": [
+   [
+    0.0,
+    1.71667
+   ]
+  ],
+  "41": [],
+  "42": [],
+  "34": [],
+  "32": []
+ },
+ "events": [
+  {
+   "t": 1.2833,
+   "name": "footstep",
+   "side": "L"
+  },
+  {
+   "t": 1.375,
+   "name": "footstep",
+   "side": "R"
+  }
+ ],
+ "morph": {
+  "NoseBend": [
+   [
+    0.0,
+    0.0
+   ],
+   [
+    1.71667,
+    0.0
+   ]
+  ]
+ },
+ "centroid": [
+  [
+   0.0,
+   7.39,
+   -108.52,
+   430.86
+  ],
+  [
+   0.04167,
+   7.76,
+   -107.75,
+   431.03
+  ],
+  [
+   0.08333,
+   8.02,
+   -107.1,
+   431.13
+  ],
+  [
+   0.125,
+   8.08,
+   -106.59,
+   430.95
+  ],
+  [
+   0.16667,
+   7.89,
+   -106.6,
+   431.3
+  ],
+  [
+   0.20833,
+   7.47,
+   -107.02,
+   431.74
+  ],
+  [
+   0.25,
+   6.72,
+   -104.34,
+   435.22
+  ],
+  [
+   0.29167,
+   5.45,
+   -101.85,
+   442.39
+  ],
+  [
+   0.33333,
+   4.04,
+   -101.27,
+   449.67
+  ],
+  [
+   0.375,
+   3.54,
+   -101.62,
+   454.05
+  ],
+  [
+   0.41667,
+   3.48,
+   -101.73,
+   458.06
+  ],
+  [
+   0.45833,
+   4.39,
+   -100.76,
+   462.27
+  ],
+  [
+   0.5,
+   6.1,
+   -98.37,
+   467.51
+  ],
+  [
+   0.54167,
+   8.45,
+   -94.82,
+   468.99
+  ],
+  [
+   0.58333,
+   11.1,
+   -90.76,
+   470.7
+  ],
+  [
+   0.625,
+   13.85,
+   -86.11,
+   471.98
+  ],
+  [
+   0.66667,
+   16.47,
+   -80.79,
+   473.53
+  ],
+  [
+   0.70833,
+   18.64,
+   -74.34,
+   474.72
+  ],
+  [
+   0.75,
+   19.18,
+   -66.29,
+   474.7
+  ],
+  [
+   0.79167,
+   18.39,
+   -55.8,
+   473.76
+  ],
+  [
+   0.83333,
+   16.54,
+   -42.22,
+   472.25
+  ],
+  [
+   0.875,
+   13.9,
+   -25.77,
+   470.51
+  ],
+  [
+   0.91667,
+   11.42,
+   -9.39,
+   467.71
+  ],
+  [
+   0.95833,
+   12.14,
+   3.03,
+   464.9
+  ],
+  [
+   1.0,
+   11.07,
+   17.68,
+   463.07
+  ],
+  [
+   1.04167,
+   10.65,
+   32.79,
+   460.78
+  ],
+  [
+   1.08333,
+   10.49,
+   49.02,
+   456.8
+  ],
+  [
+   1.125,
+   5.84,
+   71.69,
+   451.26
+  ],
+  [
+   1.16667,
+   -2.95,
+   91.55,
+   445.7
+  ],
+  [
+   1.20833,
+   -8.71,
+   105.9,
+   440.77
+  ],
+  [
+   1.25,
+   -12.95,
+   114.81,
+   435.15
+  ],
+  [
+   1.29167,
+   -18.45,
+   124.49,
+   428.69
+  ],
+  [
+   1.33333,
+   -19.78,
+   129.89,
+   427.9
+  ],
+  [
+   1.375,
+   -22.05,
+   131.6,
+   423.59
+  ],
+  [
+   1.41667,
+   -23.15,
+   134.56,
+   424.55
+  ],
+  [
+   1.45833,
+   -23.99,
+   136.5,
+   425.87
+  ],
+  [
+   1.5,
+   -24.36,
+   137.59,
+   427.44
+  ],
+  [
+   1.54167,
+   -24.35,
+   137.89,
+   429.16
+  ],
+  [
+   1.58333,
+   -24.38,
+   137.36,
+   430.51
+  ],
+  [
+   1.625,
+   -24.54,
+   136.4,
+   431.53
+  ],
+  [
+   1.66667,
+   -24.73,
+   135.06,
+   432.3
+  ],
+  [
+   1.70833,
+   -24.91,
+   133.38,
+   432.93
+  ]
+ ],
+ "centroid_space": "cm relative to root, UE component space (Blender x, -y, z): +Y = forward (the leader mesh has yaw -90, so actor +X)",
+ "foot_flat": {
+  "L": [
+   [
+    0.0,
+    0.21667
+   ],
+   [
+    1.28333,
+    1.71667
+   ]
+  ],
+  "R": [
+   [
+    0.0,
+    0.26667
+   ],
+   [
+    1.375,
+    1.71667
+   ]
+  ]
+ },
+ "foot_contact": {
+  "L": [
+   [
+    0.0,
+    0.21667
+   ],
+   [
+    1.28333,
+    1.71667
+   ]
+  ],
+  "R": [
+   [
+    0.0,
+    0.26667
+   ],
+   [
+    1.375,
+    1.71667
+   ]
+  ]
+ },
+ "foot_contact_note": "foot_flat = sole flat on the ground (lock the foot); foot_contact = heel strike -> toe-off (includes the heel rocker and the heel rise, where the foot pivots about its heel / toe)",
+ "ground_cm": 0.0,
+ "fixes": [],
+ "derived_from": "Tripo preset:turn (v2.5 rig 91578ad7, task c4f95307) native 1.0-2.3 s, x1.32 slower, mirrored, body yaw scaled x0.462",
+ "notes": "A_TurnInPlace_L90 (P44 J1): turn in place 90 deg to the left by stepping, from Tripo preset:turn (a 185 deg right turn; native 1.0-2.3 s, x1.32 slower, mirrored, every frame's body yaw scaled so the turn ends at exactly 90 deg). The body turns INSIDE the clip (root keyed identity, actor not rotated); at the end add end_body.yaw_deg to the actor yaw and continue with A_Idle. Feet planted flat by the film leg IK between steps (foot_flat); yaw_track_deg = the body yaw over time, UE sign (for a game that prefers to rotate the actor instead). root is keyed identity (in place); move the actor at carrier_speed (play rate = v / carrier_speed on ground). Only stage 43 (the robot) is visible.",
+ "yaw_track_deg": [
+  [
+   0.0,
+   -0.0
+  ],
+  [
+   0.05,
+   -0.06
+  ],
+  [
+   0.1,
+   -0.26
+  ],
+  [
+   0.15,
+   -0.72
+  ],
+  [
+   0.2,
+   -1.53
+  ],
+  [
+   0.25,
+   -2.78
+  ],
+  [
+   0.3,
+   -4.47
+  ],
+  [
+   0.35,
+   -6.64
+  ],
+  [
+   0.4,
+   -9.36
+  ],
+  [
+   0.45,
+   -12.62
+  ],
+  [
+   0.5,
+   -16.55
+  ],
+  [
+   0.55,
+   -21.2
+  ],
+  [
+   0.6,
+   -26.57
+  ],
+  [
+   0.65,
+   -32.42
+  ],
+  [
+   0.7,
+   -38.18
+  ],
+  [
+   0.75,
+   -43.78
+  ],
+  [
+   0.8,
+   -49.28
+  ],
+  [
+   0.85,
+   -54.61
+  ],
+  [
+   0.9,
+   -59.55
+  ],
+  [
+   0.95,
+   -64.11
+  ],
+  [
+   1.0,
+   -68.39
+  ],
+  [
+   1.05,
+   -72.31
+  ],
+  [
+   1.1,
+   -75.92
+  ],
+  [
+   1.15,
+   -79.72
+  ],
+  [
+   1.2,
+   -83.3
+  ],
+  [
+   1.25,
+   -85.99
+  ],
+  [
+   1.3,
+   -87.59
+  ],
+  [
+   1.35,
+   -88.42
+  ],
+  [
+   1.4,
+   -89.06
+  ],
+  [
+   1.45,
+   -89.57
+  ],
+  [
+   1.5,
+   -89.87
+  ],
+  [
+   1.55,
+   -89.96
+  ],
+  [
+   1.6,
+   -89.97
+  ],
+  [
+   1.65,
+   -89.98
+  ],
+  [
+   1.7,
+   -90.0
+  ]
+ ],
+ "layer": "full"
+}

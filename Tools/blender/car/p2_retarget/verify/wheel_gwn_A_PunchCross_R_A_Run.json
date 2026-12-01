@@ -1,0 +1,46 @@
+{
+ "A_PunchCross_R": {
+  "UPPERARM_L in FWHEEL_L": {
+   "deep_cm": 11.13,
+   "t": 0.35,
+   "n": 77
+  },
+  "FWHEEL_L in UPPERARM_L": {
+   "deep_cm": 16.19,
+   "t": 0.4167,
+   "n": 75
+  },
+  "UPPERARM_R in FWHEEL_R": {
+   "deep_cm": 12.48,
+   "t": 0.2333,
+   "n": 87
+  },
+  "FWHEEL_R in UPPERARM_R": {
+   "deep_cm": 15.42,
+   "t": 0.1,
+   "n": 318
+  }
+ },
+ "A_Run": {
+  "UPPERARM_L in FWHEEL_L": {
+   "deep_cm": 9.86,
+   "t": 0.5167,
+   "n": 69
+  },
+  "FWHEEL_L in UPPERARM_L": {
+   "deep_cm": 13.97,
+   "t": 0.2167,
+   "n": 34
+  },
+  "UPPERARM_R in FWHEEL_R": {
+   "deep_cm": 10.27,
+   "t": 0.5833,
+   "n": 36
+  },
+  "FWHEEL_R in UPPERARM_R": {
+   "deep_cm": 12.55,
+   "t": 0.3667,
+   "n": 64
+  }
+ }
+}

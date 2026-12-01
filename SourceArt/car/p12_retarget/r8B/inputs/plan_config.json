@@ -1,0 +1,5683 @@
+{
+ "name": "car (fix7B p11B = p10B + FOOTUP34 held at 30 deg through 34>32 (recheck7), graphite per stage, lifted)",
+ "note": "Miami Blue robot (43) <-> Lamborghini (32) chain, setup v1 (07_chain/car, NOTES_setup.md). Slot ids keep the jet's (SPEC_LAMBO 2.1): 43 robot, 41 mid1, 42 mid2, 34 mid3, 32 car. Chain frame = the robot stage turned -90 deg about Z (Tripo built every stage facing +X; robot and car face -Y now), robot 1.0 tall, centred on its bbox (feet at z -0.5), robot left = +X. Values marked PLACEHOLDER in _todo are for the fit/plan roles to set.",
+ "fps": 24,
+ "font": "/System/Library/Fonts/Supplemental/Arial Bold.ttf",
+ "stages": {
+  "order": [
+   "43",
+   "41",
+   "34",
+   "32"
+  ],
+  "source_id": {
+   "43": "robot",
+   "41": "mid1",
+   "42": "mid2",
+   "34": "mid3",
+   "32": "vehicle"
+  },
+  "prefix": {
+   "43": "CR",
+   "41": "C1",
+   "42": "C2",
+   "34": "C3",
+   "32": "CV"
+  },
+  "seg_collection": {
+   "43": "CarRobot_Seg",
+   "41": "CarMid1_Seg",
+   "42": "CarMid2_Seg",
+   "34": "CarMid3_Seg",
+   "32": "Car_Seg"
+  },
+  "silhouette_collection": "Stage #{s}",
+  "seg_glb": "../../06_parts/{id}/parts.glb (car: imported by scripts/import_raw.py, not by tools/import_stages.py)",
+  "vehicle_seg_glb": "../../06_parts/vehicle/parts.glb",
+  "palette_fbx": "../../05_textures/final/{id}.glb (unsegmented matched model -> ORIG_<s>)",
+  "membership_stage": "43",
+  "import_rotation_z_deg": -90
+ },
+ "groups": {
+  "order": [
+   "TORSO",
+   "HEAD",
+   "HOOD",
+   "ROOF",
+   "SHOULDER_L",
+   "FWHEEL_L",
+   "UPPERARM_L",
+   "FOREARM_L",
+   "HAND_L",
+   "SHOULDER_R",
+   "FWHEEL_R",
+   "UPPERARM_R",
+   "FOREARM_R",
+   "HAND_R",
+   "THIGH_L",
+   "SHIN_L",
+   "RWHEEL_L",
+   "FOOT_L",
+   "THIGH_R",
+   "SHIN_R",
+   "RWHEEL_R",
+   "FOOT_R"
+  ],
+  "parent": {
+   "TORSO": null,
+   "HEAD": "TORSO",
+   "HOOD": "TORSO",
+   "ROOF": "TORSO",
+   "SHOULDER_L": "TORSO",
+   "FWHEEL_L": "SHOULDER_L",
+   "UPPERARM_L": "TORSO",
+   "FOREARM_L": "UPPERARM_L",
+   "HAND_L": "FOREARM_L",
+   "SHOULDER_R": "TORSO",
+   "FWHEEL_R": "SHOULDER_R",
+   "UPPERARM_R": "TORSO",
+   "FOREARM_R": "UPPERARM_R",
+   "HAND_R": "FOREARM_R",
+   "THIGH_L": "TORSO",
+   "SHIN_L": "THIGH_L",
+   "RWHEEL_L": "SHIN_L",
+   "FOOT_L": "SHIN_L",
+   "THIGH_R": "TORSO",
+   "SHIN_R": "THIGH_R",
+   "RWHEEL_R": "SHIN_R",
+   "FOOT_R": "SHIN_R"
+  },
+  "blockout_parent_override": {},
+  "colors_rgb255": {
+   "TORSO": [
+    95,
+    95,
+    95
+   ],
+   "HEAD": [
+    255,
+    0,
+    255
+   ],
+   "HOOD": [
+    255,
+    150,
+    0
+   ],
+   "ROOF": [
+    0,
+    170,
+    255
+   ],
+   "SHOULDER_L": [
+    255,
+    230,
+    0
+   ],
+   "FWHEEL_L": [
+    15,
+    15,
+    15
+   ],
+   "UPPERARM_L": [
+    255,
+    40,
+    40
+   ],
+   "FOREARM_L": [
+    255,
+    150,
+    200
+   ],
+   "HAND_L": [
+    110,
+    0,
+    0
+   ],
+   "SHOULDER_R": [
+    175,
+    160,
+    0
+   ],
+   "FWHEEL_R": [
+    90,
+    30,
+    150
+   ],
+   "UPPERARM_R": [
+    255,
+    110,
+    50
+   ],
+   "FOREARM_R": [
+    190,
+    120,
+    255
+   ],
+   "HAND_R": [
+    90,
+    45,
+    0
+   ],
+   "THIGH_L": [
+    40,
+    200,
+    40
+   ],
+   "SHIN_L": [
+    0,
+    140,
+    100
+   ],
+   "RWHEEL_L": [
+    0,
+    235,
+    235
+   ],
+   "FOOT_L": [
+    0,
+    70,
+    0
+   ],
+   "THIGH_R": [
+    175,
+    240,
+    80
+   ],
+   "SHIN_R": [
+    110,
+    170,
+    50
+   ],
+   "RWHEEL_R": [
+    30,
+    90,
+    170
+   ],
+   "FOOT_R": [
+    60,
+    100,
+    20
+   ]
+  },
+  "colors_linear": {
+   "TORSO": [
+    0.1144,
+    0.1144,
+    0.1144
+   ],
+   "HEAD": [
+    1.0,
+    0.0,
+    1.0
+   ],
+   "HOOD": [
+    1.0,
+    0.305,
+    0.0
+   ],
+   "ROOF": [
+    0.0,
+    0.402,
+    1.0
+   ],
+   "SHOULDER_L": [
+    1.0,
+    0.7913,
+    0.0
+   ],
+   "FWHEEL_L": [
+    0.0048,
+    0.0048,
+    0.0048
+   ],
+   "UPPERARM_L": [
+    1.0,
+    0.0212,
+    0.0212
+   ],
+   "FOREARM_L": [
+    1.0,
+    0.305,
+    0.5776
+   ],
+   "HAND_L": [
+    0.1559,
+    0.0,
+    0.0
+   ],
+   "SHOULDER_R": [
+    0.4287,
+    0.3515,
+    0.0
+   ],
+   "FWHEEL_R": [
+    0.1022,
+    0.013,
+    0.305
+   ],
+   "UPPERARM_R": [
+    1.0,
+    0.1559,
+    0.0319
+   ],
+   "FOREARM_R": [
+    0.5149,
+    0.1878,
+    1.0
+   ],
+   "HAND_R": [
+    0.1022,
+    0.0262,
+    0.0
+   ],
+   "THIGH_L": [
+    0.0212,
+    0.5776,
+    0.0212
+   ],
+   "SHIN_L": [
+    0.0,
+    0.2623,
+    0.1274
+   ],
+   "RWHEEL_L": [
+    0.0,
+    0.8308,
+    0.8308
+   ],
+   "FOOT_L": [
+    0.0,
+    0.0612,
+    0.0
+   ],
+   "THIGH_R": [
+    0.4287,
+    0.8714,
+    0.0802
+   ],
+   "SHIN_R": [
+    0.1559,
+    0.402,
+    0.0319
+   ],
+   "RWHEEL_R": [
+    0.013,
+    0.1022,
+    0.402
+   ],
+   "FOOT_R": [
+    0.0452,
+    0.1274,
+    0.007
+   ]
+  }
+ },
+ "grouping": {
+  "membership_file": "blockout/robot_part_membership.json",
+  "rules": [
+   {
+    "group": "TORSO",
+    "names": [
+     "CR_018",
+     "CR_022",
+     "CR_027",
+     "CR_039",
+     "CR_040",
+     "CR_042",
+     "CR_044",
+     "CR_047",
+     "CR_048",
+     "CR_050",
+     "CR_053",
+     "CR_058",
+     "CR_060"
+    ]
+   },
+   {
+    "group": "HEAD",
+    "names": [
+     "CR_026",
+     "CR_035"
+    ]
+   },
+   {
+    "group": "HOOD",
+    "names": [
+     "CR_011",
+     "CR_013",
+     "CR_031",
+     "CR_033",
+     "CR_054",
+     "CR_056"
+    ]
+   },
+   {
+    "group": "ROOF",
+    "names": [
+     "CR_004",
+     "CR_006",
+     "CR_061"
+    ]
+   },
+   {
+    "group": "SHOULDER_L",
+    "names": [
+     "CR_017",
+     "CR_067"
+    ]
+   },
+   {
+    "group": "FWHEEL_L",
+    "names": [
+     "CR_002"
+    ]
+   },
+   {
+    "group": "UPPERARM_L",
+    "names": [
+     "CR_005"
+    ]
+   },
+   {
+    "group": "FOREARM_L",
+    "names": [
+     "CR_028",
+     "CR_034"
+    ]
+   },
+   {
+    "group": "HAND_L",
+    "names": [
+     "CR_021",
+     "CR_049",
+     "CR_059",
+     "CR_062",
+     "CR_065"
+    ]
+   },
+   {
+    "group": "SHOULDER_R",
+    "names": [
+     "CR_016",
+     "CR_064"
+    ]
+   },
+   {
+    "group": "FWHEEL_R",
+    "names": [
+     "CR_025"
+    ]
+   },
+   {
+    "group": "UPPERARM_R",
+    "names": [
+     "CR_015"
+    ]
+   },
+   {
+    "group": "FOREARM_R",
+    "names": [
+     "CR_019",
+     "CR_036"
+    ]
+   },
+   {
+    "group": "HAND_R",
+    "names": [
+     "CR_038",
+     "CR_041",
+     "CR_046"
+    ]
+   },
+   {
+    "group": "THIGH_L",
+    "names": [
+     "CR_023",
+     "CR_024",
+     "CR_029",
+     "CR_043",
+     "CR_051",
+     "CR_055"
+    ]
+   },
+   {
+    "group": "SHIN_L",
+    "names": [
+     "CR_010",
+     "CR_032",
+     "CR_045",
+     "CR_066"
+    ]
+   },
+   {
+    "group": "RWHEEL_L",
+    "names": [
+     "CR_001"
+    ]
+   },
+   {
+    "group": "FOOT_L",
+    "names": [
+     "CR_009",
+     "CR_012"
+    ]
+   },
+   {
+    "group": "THIGH_R",
+    "names": [
+     "CR_014",
+     "CR_020",
+     "CR_037",
+     "CR_052"
+    ]
+   },
+   {
+    "group": "SHIN_R",
+    "names": [
+     "CR_007",
+     "CR_030",
+     "CR_057",
+     "CR_063"
+    ]
+   },
+   {
+    "group": "RWHEEL_R",
+    "names": [
+     "CR_000"
+    ]
+   },
+   {
+    "group": "FOOT_R",
+    "names": [
+     "CR_003",
+     "CR_008"
+    ]
+   }
+  ],
+  "_note": "explicit lists from scripts/group_robot.py (position + size + PCA disc test, checked on screenshots/robot_groups_*.png)"
+ },
+ "pivots": {
+  "TORSO": [
+   0.0,
+   -0.0498,
+   0.0614
+  ],
+  "HEAD": [
+   0.0,
+   0.0516,
+   0.3825
+  ],
+  "HOOD": [
+   0.0,
+   0.0433,
+   0.3726
+  ],
+  "ROOF": [
+   0.0,
+   0.0652,
+   0.4049
+  ],
+  "SHOULDER": [
+   0.1332,
+   0.0102,
+   0.3456
+  ],
+  "FWHEEL": [
+   0.2073,
+   0.0147,
+   0.3044
+  ],
+  "UPPERARM": [
+   0.1383,
+   0.0217,
+   0.2993
+  ],
+  "FOREARM": [
+   0.2083,
+   0.0332,
+   0.169
+  ],
+  "HAND": [
+   0.2221,
+   -0.0162,
+   0.0285
+  ],
+  "THIGH": [
+   0.0709,
+   -0.0498,
+   0.0614
+  ],
+  "SHIN": [
+   0.0991,
+   0.0061,
+   -0.14
+  ],
+  "RWHEEL": [
+   0.1691,
+   0.0318,
+   -0.2675
+  ],
+  "FOOT": [
+   0.1395,
+   0.035,
+   -0.3611
+  ]
+ },
+ "fitdata": {
+  "stage_export_order": [
+   "41",
+   "42",
+   "34",
+   "32",
+   "43"
+  ],
+  "group_pts_per_area": 9000,
+  "group_pts_clip": [
+   120,
+   900
+  ],
+  "group_grid_h": 0.008,
+  "group_grid_margin": 0.05,
+  "stage_pts": 5000,
+  "stage_sdf_h": 0.01,
+  "stage_grid_margin": 0.1,
+  "part_pts_per_area": 4000,
+  "part_pts_clip": [
+   12,
+   120
+  ],
+  "nohead": {
+   "stage": "43",
+   "hide_group": "HEAD",
+   "box_min": [
+    -0.22,
+    -0.2,
+    -0.05
+   ],
+   "box_max": [
+    0.22,
+    0.2,
+    0.5
+   ],
+   "h": 0.006,
+   "file": "sdf_43_nohead.npz"
+  }
+ },
+ "fit": {
+  "spec": [
+   [
+    "TORSO",
+    "pt"
+   ],
+   [
+    "HEAD",
+    "ps"
+   ],
+   [
+    "HOOD",
+    "ps"
+   ],
+   [
+    "ROOF",
+    "ps"
+   ],
+   [
+    "SHOULDER",
+    "rs"
+   ],
+   [
+    "FWHEEL",
+    "r"
+   ],
+   [
+    "UPPERARM",
+    "rs"
+   ],
+   [
+    "FOREARM",
+    "rs"
+   ],
+   [
+    "HAND",
+    "r"
+   ],
+   [
+    "THIGH",
+    "rs"
+   ],
+   [
+    "SHIN",
+    "rs"
+   ],
+   [
+    "RWHEEL",
+    "r"
+   ],
+   [
+    "FOOT",
+    "rs"
+   ]
+  ],
+  "hidden": {
+   "41": [
+    "HEAD"
+   ],
+   "42": [
+    "HEAD"
+   ],
+   "34": [
+    "HEAD"
+   ],
+   "32": [
+    "HEAD"
+   ]
+  },
+  "tol_fine": [
+   0.006,
+   0.02
+  ],
+  "tol_coarse": [
+   0.015,
+   0.05
+  ],
+  "w_rot": 0.004,
+  "w_slide": 0.06,
+  "w_hid": 3.0,
+  "hidden_inside": 0.012,
+  "body": [
+   "TORSO",
+   "HEAD",
+   "HOOD",
+   "ROOF"
+  ],
+  "multistart": [
+   {
+    "name": "torso",
+    "free": [
+     "TORSO",
+     "HEAD",
+     "HOOD",
+     "ROOF"
+    ],
+    "keep_current": true,
+    "top": 4,
+    "iters": 15,
+    "axes": [
+     [
+      "TORSO",
+      0,
+      [
+       0,
+       30,
+       60,
+       90,
+       120
+      ]
+     ]
+    ]
+   },
+   {
+    "name": "legs",
+    "free": [
+     "THIGH",
+     "SHIN",
+     "FOOT"
+    ],
+    "keep_current": true,
+    "top": 6,
+    "iters": 15,
+    "axes": [
+     [
+      "THIGH",
+      0,
+      [
+       -80,
+       -40,
+       0,
+       40,
+       80
+      ]
+     ],
+     [
+      "SHIN",
+      0,
+      [
+       0,
+       60,
+       120
+      ]
+     ],
+     [
+      "FOOT",
+      0,
+      [
+       0,
+       60
+      ]
+     ]
+    ]
+   },
+   {
+    "name": "arms",
+    "free": [
+     "UPPERARM",
+     "FOREARM",
+     "HAND"
+    ],
+    "keep_current": true,
+    "top": 6,
+    "iters": 15,
+    "axes": [
+     [
+      "UPPERARM",
+      0,
+      [
+       -90,
+       -45,
+       0,
+       45
+      ]
+     ],
+     [
+      "FOREARM",
+      0,
+      [
+       -100,
+       -50,
+       0
+      ]
+     ],
+     [
+      "UPPERARM",
+      1,
+      [
+       0,
+       30
+      ]
+     ]
+    ]
+   },
+   {
+    "name": "shoulders",
+    "free": [
+     "SHOULDER",
+     "FWHEEL"
+    ],
+    "keep_current": true,
+    "top": 4,
+    "iters": 15,
+    "axes": [
+     [
+      "SHOULDER",
+      0,
+      [
+       0,
+       45,
+       90
+      ]
+     ],
+     [
+      "SHOULDER",
+      1,
+      [
+       -20,
+       0,
+       20
+      ]
+     ]
+    ]
+   }
+  ],
+  "init_first_deg": {
+   "TORSO": [
+    30
+   ],
+   "HEAD": [
+    -60
+   ],
+   "HOOD": [
+    20
+   ],
+   "UPPERARM": [
+    -30
+   ],
+   "FOREARM": [
+    -40
+   ],
+   "THIGH": [
+    -40
+   ],
+   "SHIN": [
+    60
+   ]
+  }
+ },
+ "chain_fit": {
+  "min_own_points": 60,
+  "multistart": [
+   {
+    "name": "legs",
+    "free": [
+     "THIGH",
+     "SHIN",
+     "FOOT"
+    ],
+    "keep_current": false,
+    "top": 6,
+    "iters": 15,
+    "axes": [
+     [
+      "THIGH",
+      0,
+      [
+       -50,
+       -25,
+       0,
+       25,
+       50,
+       75
+      ]
+     ],
+     [
+      "SHIN",
+      0,
+      [
+       -50,
+       0,
+       50
+      ]
+     ],
+     [
+      "FOOT",
+      0,
+      [
+       -40,
+       0,
+       40
+      ]
+     ]
+    ]
+   },
+   {
+    "name": "arms",
+    "free": [
+     "UPPERARM",
+     "FOREARM",
+     "HAND"
+    ],
+    "keep_current": false,
+    "top": 6,
+    "iters": 15,
+    "axes": [
+     [
+      "UPPERARM",
+      0,
+      [
+       -60,
+       -30,
+       0,
+       30,
+       60
+      ]
+     ],
+     [
+      "FOREARM",
+      0,
+      [
+       -60,
+       0,
+       60
+      ]
+     ],
+     [
+      "UPPERARM",
+      1,
+      [
+       -30,
+       0,
+       30
+      ]
+     ]
+    ]
+   },
+   {
+    "name": "shoulders",
+    "free": [
+     "SHOULDER",
+     "FWHEEL"
+    ],
+    "keep_current": false,
+    "top": 4,
+    "iters": 15,
+    "axes": [
+     [
+      "SHOULDER",
+      0,
+      [
+       -45,
+       0,
+       45,
+       90
+      ]
+     ],
+     [
+      "SHOULDER",
+      2,
+      [
+       -20,
+       0,
+       20
+      ]
+     ]
+    ]
+   }
+  ]
+ },
+ "refit": {
+  "stage": "41",
+  "rules": {
+   "head_tuck": {
+    "enabled": true,
+    "group": "HEAD",
+    "inside_margin": 0.008,
+    "prior_deg": -60,
+    "w_prior": [
+     0.01,
+     0.03,
+     0.03
+    ],
+    "pitch_deg": [
+     -30,
+     -60,
+     -90,
+     -120
+    ],
+    "slide_y": [
+     -0.02,
+     0.02,
+     0.06
+    ],
+    "slide_z": [
+     -0.04,
+     -0.08,
+     -0.12,
+     -0.16
+    ]
+   },
+   "hand_rule": {
+    "enabled": false,
+    "groups": {
+     "L": "HAND_L",
+     "R": "HAND_R"
+    },
+    "y_below": -0.14,
+    "z_below": -0.03,
+    "abs_x_above": 0.035,
+    "not_labelled": [
+     "HOOD"
+    ],
+    "_note": "jet box; off until the fit role measures the car's mid1 hands (they end at the side intakes / doors)"
+   },
+   "part_match": {
+    "enabled": false,
+    "w_match": 1.2,
+    "c": 0.02,
+    "cap": 600,
+    "pairs": [
+     {
+      "name": "hood",
+      "groups": [
+       "HOOD"
+      ],
+      "labels": [
+       "HOOD"
+      ]
+     },
+     {
+      "name": "roof",
+      "groups": [
+       "ROOF"
+      ],
+      "labels": [
+       "ROOF"
+      ]
+     },
+     {
+      "name": "fwheel_L",
+      "groups": [
+       "FWHEEL_L"
+      ],
+      "labels": [
+       "FWHEEL_L"
+      ]
+     },
+     {
+      "name": "fwheel_R",
+      "groups": [
+       "FWHEEL_R"
+      ],
+      "labels": [
+       "FWHEEL_R"
+      ]
+     },
+     {
+      "name": "rwheel_L",
+      "groups": [
+       "RWHEEL_L"
+      ],
+      "labels": [
+       "RWHEEL_L"
+      ]
+     },
+     {
+      "name": "rwheel_R",
+      "groups": [
+       "RWHEEL_R"
+      ],
+      "labels": [
+       "RWHEEL_R"
+      ]
+     }
+    ],
+    "_note": "SPEC 2.5 pairs; off until the fit role checks mid1's first labels"
+   },
+   "arm_multistart": {
+    "enabled": true,
+    "free": [
+     "UPPERARM",
+     "FOREARM",
+     "HAND"
+    ],
+    "zero_prior": [
+     "UPPERARM",
+     "FOREARM",
+     "HAND"
+    ],
+    "top": 5,
+    "iters": 20,
+    "keep_current": false,
+    "fixed_deg": {
+     "UPPERARM": [
+      null,
+      0,
+      null,
+      0,
+      0,
+      0
+     ],
+     "FOREARM": [
+      null,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "HAND": [
+      0,
+      0,
+      0
+     ]
+    },
+    "axes": [
+     [
+      "UPPERARM",
+      0,
+      [
+       -45,
+       -25,
+       -5
+      ]
+     ],
+     [
+      "UPPERARM",
+      2,
+      [
+       -12,
+       0,
+       12
+      ]
+     ],
+     [
+      "FOREARM",
+      0,
+      [
+       -110,
+       -80,
+       -50
+      ]
+     ]
+    ]
+   }
+  },
+  "tol_mid": [
+   0.012,
+   0.04
+  ],
+  "report_bases": [
+   "SHOULDER",
+   "UPPERARM",
+   "FOREARM",
+   "HAND",
+   "THIGH",
+   "SHIN",
+   "HOOD",
+   "ROOF"
+  ]
+ },
+ "timing": {
+  "TK": {
+   "43": 11,
+   "41": 23,
+   "34": 59,
+   "32": 94
+  },
+  "MEET_LAB": {
+   "43>41": 17.9167,
+   "41>34": 33.0,
+   "34>32": 73.25
+  },
+  "seg_samples": 16,
+  "_note": "lab frame L = 13 + (t - 4.25 s) x 24 (lab 1:1 with fold_a_ground). In-between and car times from the silhouette fit; the robot's own fit is the STANDING pose (0.292 s), so the robot key stays on the stride at 4.25 s until the plan role picks a push-off frame. MEET_LAB = midpoints, last swap on the car's own key. PLACEHOLDERS for the plan role.",
+  "_fit_role": {
+   "robot_key": "1-based f101 (0-based 100), 4.1667 s = lab 11: last push-off frame (the trailing foot is still the lowest point of the side mask; it lifts at f102, the front foot lands at f102). Run pose of the robot rig fitted to it: IoU front 0.747 side 0.725 (fit/run_pose_f101.json, screenshots/fit/run_pose_f101.png)",
+   "lab_to_shot": "k = (TK32 - TK43) / 12 = (94 - 11) / 12 = 6.9167",
+   "meetings": "midpoints of the TKs, then moved to the nearest whole shot frame: shot frames {\"43>41\": 1, \"41>42\": 3, \"42>34\": 6, \"34>32\": 12} -> MEET_LAB = 11 + n k (lab frames may be fractional)",
+   "status": "derived by the fit role; the plan role confirms or changes them and removes meet_env"
+  },
+  "_plan_role": "plan role (Sat Nov 28): TK 43 11 (f101 toe-off, run pose), 41 23, 42 43, 34 59, 32 94 (lab L = 13 + (t - 4.25 s) x 24 = 0-based reference frame L + 89). Game: g = (L - 11) / k, k = (94 - 11) / 12 = 6.9167 (fold = game frames 0..12 = 0.5 s at 24 fps). Meetings on whole game frames 1, 4, 6, 12 (41>42 on game 4: IoU 0.868/0.833 vs 0.825/0.751 on game 3; plan/meet_alt) -> MEET_LAB 11 + n k; the last on the car's own key. meet_env removed (no env override).",
+  "_fixer": "fixer (critic_mech 2): 34>32 meeting moved from the car's own key (game 12, s 1.0) to game 9 (lab 73.25, s 0.407) so the car mesh closes its own doors and legs",
+  "_fix2": "fix2 plan: 42>34 meeting moved to lab 57.4 (s 0.9): with the right leg routed under the body the earlier meeting steps the side coverage +17 % (numpy preview); at s 0.9 the step is -8/+8 %. Game frames come from the lab -> game warp (review/game_warp.json), which puts every meeting on a whole game frame."
+ },
+ "sched": {
+  "43>41": [
+   {
+    "groups": [
+     "HEAD"
+    ],
+    "fn": "smooth",
+    "x": 0.55
+   },
+   {
+    "groups": [
+     "HOOD"
+    ],
+    "fn": "ease_out",
+    "p": 2.2
+   },
+   {
+    "prefix": [
+     "THIGH",
+     "SHIN",
+     "FOOT"
+    ],
+    "fn": "ease_out",
+    "p": 2.4
+   },
+   {
+    "fn": "ease_out",
+    "p": 1.7
+   }
+  ],
+  "34>32": [
+   {
+    "fn": "window",
+    "x0": 0.0,
+    "x1": 0.37,
+    "ease": "smooth"
+   }
+  ],
+  "_fixer": "fixer: 41>42 front-loads the dive (TORSO/HOOD/ROOF/SHOULDER/FWHEEL ease_out 2, critic_fidelity 5); 34>32 shuts the doors early (FOREARM/HAND ease_out 2.5: 95 % by lab 84, critic_fidelity 2) 42>34 legs stay LINEAR (an ease_out there doubled the peak per-frame leg swing on game frames 18-19).",
+  "_fix2": "fix2 plan: 41>42 front-loaded dive (body by s 0.3 = lab 29, arms 0.45, legs 0.5; per-frame front IoU >= 0.6 over lab 24-38 in the numpy preview); 34>32 body groups reach the car key by s 0.37 (lab 72: the swap frames 72/74 differ only by the swap) (every pivot <= 0.005 of the car key at the meeting s 0.407), the doors (FOREARM/HAND, world screw about their own hinge, fix2.door) held open to lab 74 and shut over lab 74-84 (fold_a f164-f174)",
+  "_p3": "p3: 41>42 plain (linear) schedule for every group; its path is shaped by the whole-rig via key at s 0.6 (lab 35 = fold_a f125, fix2.via, fit_via_all.py); 42>34 linear + whole-rig via at 0.5 (the right-leg via of fix2 kept); 34>32 every group but the doors (fix2.door scissor) reaches the car key by s 0.37 (lab 72)",
+  "41>34": [
+   {
+    "prefix": [
+     "THIGH",
+     "SHIN",
+     "FOOT",
+     "RWHEEL"
+    ],
+    "fn": "ease_in",
+    "p": 1.3
+   },
+   {
+    "groups": [
+     "TORSO",
+     "HOOD",
+     "ROOF"
+    ],
+    "fn": "ease_out",
+    "p": 1.5
+   }
+  ]
+ },
+ "meet": {
+  "rigid_stages": {
+   "32": "rigid"
+  },
+  "full_groups": [
+   "HAND_L",
+   "HAND_R",
+   "FOREARM_L",
+   "FOREARM_R"
+  ],
+  "reach": [],
+  "icp_min_d0": 0.0035,
+  "small_diag": 0.06,
+  "small_move": [
+   1.0,
+   35,
+   0.035
+  ],
+  "full_move": [
+   1.0,
+   40,
+   0.05
+  ],
+  "half_move": [
+   0.5,
+   22,
+   0.018
+  ],
+  "near": 0.013,
+  "inside": 0.004,
+  "fold": {
+   "max_diag": 0.1,
+   "exclude_prefix": [
+    "FWHEEL",
+    "RWHEEL"
+   ],
+   "cov_below": 0.6,
+   "angles_deg": [
+    30,
+    60,
+    90,
+    -30,
+    -60,
+    -90
+   ],
+   "retract_below_cov": 0.7,
+   "retract_max_diag": 0.06,
+   "retract_scales": [
+    0.6,
+    0.4,
+    0.25
+   ],
+   "accept_gain": 0.2,
+   "accept_min": 0.7
+  },
+  "swing": {
+   "prefix": [
+    "NONE"
+   ],
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "angles_deg": [],
+   "accept_gain": 0.1
+  }
+ },
+ "meet_v1": {
+  "umeet": {
+   "43>41": 0.5,
+   "41>42": 0.5,
+   "42>34": 0.5,
+   "34>32": 0.5
+  }
+ },
+ "build": {
+  "lab": {
+   "T0": 11,
+   "FADE": 0.5,
+   "T_END": 103
+  },
+  "shot": {
+   "T_LEAP": 44,
+   "T0": 46,
+   "FADE": 0.5,
+   "T_IGNITE": 74,
+   "T_LEVEL": 104,
+   "T_END": 150,
+   "lab_frames_per_shot_frame": 6.9167,
+   "skip_robot_keys_below_u": 0.34,
+   "scale_m_per_unit": 4.891,
+   "roof": 150.0,
+   "afterburners": false,
+   "afterburner_prefix": "FOOT"
+  },
+  "nose_bend": {
+   "enabled": false,
+   "join": [],
+   "into": "",
+   "parts": [],
+   "group": "HOOD",
+   "angle_deg": 0,
+   "lab_from": 13,
+   "lab_to": 33,
+   "deform_axis": "Z",
+   "origin_rot_y_deg": 90
+  },
+  "lab_camera": {
+   "ortho_factor": 1.12,
+   "distance": 6.0,
+   "clip_end": 100,
+   "backdrop_linear": [
+    0.6038,
+    0.5333,
+    0.5149
+   ]
+  },
+  "label_camera": {
+   "ortho_scale": 1.3,
+   "res": 700,
+   "front": [
+    0,
+    -6,
+    0.0
+   ],
+   "side": [
+    6,
+    0.0,
+    0.0
+   ]
+  },
+  "lab_note": "plan role: FADE 0.5 (one overlap frame per swap in the lab too); lab frames 1..103 = reference 0-based 90..192",
+  "game": {
+   "T0": 13,
+   "FADE": 0.5,
+   "T_END": 37,
+   "_note": "real-speed preview: robot key game frame 13, car key 25 (12 frames = 0.5 s), lab cameras"
+  }
+ },
+ "silhouettes": {
+  "res": 800,
+  "ortho": 1.6
+ },
+ "reference": {
+  "width": 854,
+  "height": 480,
+  "split": 427,
+  "split_mode": "per_frame_gap",
+  "split_note": "the car's side view crosses x 427: masks are cut per frame at the widest background gap (scripts/make_ref_masks_car.py, splits in blockout/chain/ref_bboxes.json) and stored full width in absolute px",
+  "fps": 24,
+  "frames": 193,
+  "bg_rgb": [
+   204,
+   193,
+   190
+  ],
+  "thresh": 18,
+  "lab_t0_ref_frame": 102,
+  "frames_glob": "video/fold_frames/r_*.png",
+  "video": "../../02_reference/stride/drafts/fold_a_ground.mp4",
+  "unfold_video": "../../02_reference/stride/drafts/unfold_a_ground.mp4"
+ },
+ "review": {
+  "robot_fold_strip": [
+   13,
+   94,
+   6
+  ]
+ },
+ "car": {
+  "L_car_m": 4.8,
+  "L32_units": 0.9814,
+  "H_m": 4.891,
+  "S_m_per_unit": 4.891,
+  "AIRZ_CM": 244.6,
+  "s_len": 0.6114,
+  "froude_f": 0.7819,
+  "stage_times_fit_s": {
+   "43": 0.2917,
+   "41": 4.6667,
+   "42": 5.5,
+   "34": 6.1667,
+   "32": 7.625
+  },
+  "stage_scale_chain": {
+   "43": 1.0,
+   "41": 0.89942,
+   "42": 1.0449,
+   "34": 1.0487,
+   "32": 0.98136
+  },
+  "iou_front_side": {
+   "43": [
+    0.9122,
+    0.9075
+   ],
+   "41": [
+    0.8353,
+    0.8684
+   ],
+   "42": [
+    0.8522,
+    0.8801
+   ],
+   "34": [
+    0.8856,
+    0.8598
+   ],
+   "32": [
+    0.9248,
+    0.9283
+   ]
+  },
+  "_note": "from scripts/silhouette_fit_car.py + scripts/chain_frame.py (blockout/chain/stage_align.json, import_report.json)",
+  "robot_key_run_pose": {
+   "frame_1based": 101,
+   "t_s": 4.1667,
+   "lab": 11,
+   "iou_front": 0.7465,
+   "iou_side": 0.7249
+  }
+ },
+ "_todo": {
+  "timing": "TK/MEET_LAB set from the fit (robot key 4.25 s is still the stages.json placeholder); plan role decides meetings",
+  "sched/meet/refit/multistart/init_first_deg": "PLACEHOLDER starts for the fit and plan roles",
+  "build.shot": "the jet's cinematic shot set is still code; scale_m_per_unit = H after the fit",
+  "fit_role": "fit role (NOTES_fit.md): TORSO multistart 0-120 + fit_multistart.fit_stage_ms; special rules in fit/rules.json run by scripts/fit_car.py"
+ },
+ "pivots_note": "measured by scripts/group_robot.py: joints = contact centre with the parent (L/R symmetrised, x of a sided base is +L and mirrored -R); wheels = tyre ring centre (hub); TORSO = midpoint of the hips; HOOD = top-back edge of the chest shell; ROOF = top of the back plates",
+ "fix2": {
+  "despin": true,
+  "clamp_gap": 0.006,
+  "fold": true,
+  "door": {
+   "34>32": {
+    "mode": "scissor",
+    "theta_deg": 70,
+    "tilt_deg": 35,
+    "open": {
+     "x0": 0.0,
+     "x1": 0.314
+    },
+    "close": {
+     "x0": 0.46,
+     "x1": 1.0
+    },
+    "hand": "ride",
+    "_p3": "re-check 4 blocker 1: the car's doors on a pure scissor hinge (pivot = the door's front-lower corner from the car's FOREARM samples, axis lateral tilted 25 deg inward, no slide). mid3's doors swing from their splayed key pose onto the car's door opened 70 deg over lab 59-70 (fold_a f149-f160), hold through the swap (lab 73.25), then the car's own doors close about the hinge over lab 76-92 (fold_a f166-f182). HAND (the car's rear haunch) follows the rig with the body (sched). Grid (numpy, p3/logs/grid_door*.log): theta 50/70/75/90 x tilt 8/25/35/45 x hand body/ride; 70/25/body best on meeting IoU + reference IoU lab 66-90 + coverage step.",
+    "pivot_z": 0.035,
+    "pivot_dy": 0.01,
+    "_fix3": "fix3 base (re-check 4, D51): the car's door label = the door panel only (fit/door_split.json); the scissor pivot at the door's front-UPPER hinge (A-pillar base above the front wheel arch, z 0.035, 0.01 behind the door's front edge; numpy sweep scratch/pivot_sweep.py: no door point inside a front tyre at any angle 0-70 deg); the car's intake / haunch parts are TORSO, so HAND (no visible part in 34>32) rides the door",
+    "_fix3_grid": "numpy door_check grid on the hinge plan (scratch/dc_*.json): theta/tilt 60/25 70/25 80/25 70/15 70/35 70/45 80/40; 70/35 best meeting (0.805/0.728) and reference IoU lab 66-90 (0.771/0.681) with the coverage step inside 10 % (-9.2/-9.1); 45 deg tilt raises the door-only IoU to 0.40 but steps -11 %",
+    "_fix6B": "fix6B (D56): the doors close progressively over the whole last segment after the meeting (s 0.46 -> 1.0, smoothstep), not in the last lab frames"
+   }
+  },
+  "move": {
+   "34>32": {
+    "A": [
+     1.0,
+     60,
+     0.08
+    ]
+   }
+  },
+  "hub_ok": {},
+  "via": {},
+  "_note": "fix2 plan role: door = mid3's open doors -> the car's shut doors as one screw about the door's own hinge; move 34>32 A = mid3 goes ALL the way onto the rigid car (both halves of the half caps and more: 60 deg / 0.08, see NOTES_fix2_plan.md); via = the right leg's intermediate key (fit_via.py)",
+  "_p3_note": "fix2 part 3: door = scissor hinge (re-check 4 blocker 1); via 41>42 / 42>34 = whole-rig mid keys fitted to fold_a (fit_via_all.py; 42>34 keeps the fix2 right-leg via for THIGH#R/SHIN#R/FOOT#R); data = p3/fit (mid2 left rear tyre copy, stage shifts), chain = p3/chain_t (tie_parts relabels)",
+  "hinge": {
+   "exempt": [
+    "ROOF",
+    "FOREARM_L",
+    "FOREARM_R"
+   ],
+   "_note": "fix3 base (re-check 9, D51, spec 2.6): between the keys every rs/ps group turns about one point fixed on its parent (plan2.hinge_fix); ROOF and the door rail exempt"
+  },
+  "reattach_ws": [
+   0.125,
+   0.25,
+   0.375,
+   0.5,
+   0.625,
+   0.75,
+   0.875
+  ],
+  "reattach_gap": 0.003,
+  "coherent": {
+   "41>34": {
+    "A": {
+     "cap": [
+      1.0,
+      25.0,
+      0.04
+     ],
+     "skip": [],
+     "chains": [
+      [
+       "THIGH_L",
+       "SHIN_L",
+       "FOOT_L",
+       "RWHEEL_L"
+      ],
+      [
+       "THIGH_R",
+       "SHIN_R",
+       "FOOT_R",
+       "RWHEEL_R"
+      ],
+      [
+       "SHOULDER_L",
+       "FWHEEL_L"
+      ],
+      [
+       "SHOULDER_R",
+       "FWHEEL_R"
+      ],
+      [
+       "UPPERARM_L",
+       "FOREARM_L",
+       "HAND_L"
+      ],
+      [
+       "UPPERARM_R",
+       "FOREARM_R",
+       "HAND_R"
+      ]
+     ]
+    },
+    "B": {
+     "cap": [
+      1.0,
+      25.0,
+      0.04
+     ],
+     "chains": [
+      [
+       "THIGH_L",
+       "SHIN_L",
+       "FOOT_L",
+       "RWHEEL_L"
+      ],
+      [
+       "THIGH_R",
+       "SHIN_R",
+       "FOOT_R",
+       "RWHEEL_R"
+      ],
+      [
+       "SHOULDER_L",
+       "FWHEEL_L"
+      ],
+      [
+       "SHOULDER_R",
+       "FWHEEL_R"
+      ],
+      [
+       "UPPERARM_L",
+       "FOREARM_L",
+       "HAND_L"
+      ],
+      [
+       "UPPERARM_R",
+       "FOREARM_R",
+       "HAND_R"
+      ]
+     ]
+    }
+   }
+  },
+  "rng_states": "~/MiamiBlueTransformer/07_chain/car/fix8B/fit/rng_states_base.json",
+  "_fix3A_note": "fix3 strategy A (NOTES_fix3_A.md): 42>34 meeting lab 57.4 -> 52.0 (game 7 kept); coherent meeting moves (fix2.coherent): 42>34 mid2 = hub + reattach only (no per-part ICP), mid3 = one rigid move per group; 41>42 mid1 = one rigid move per group except the planted right leg; rng_states = the base plan's per-meeting rng states (fit/rng_states_base.json)",
+  "_fix4_note": "fix4 (re-check 5): coherent meeting moves keep limb CHAINS rigid (plan2.group_corrections chains); multi-key vias (plan2.multi_via, fit_via_multi4.py)",
+  "door_match": {
+   "34>32": {
+    "f": 0.85,
+    "_note": "fix4: 70 % of the full door ICP: door-only IoU 0.519/0.514 (100 %: 0.493/0.560), numpy step -3.9/-6.9 (100 %: -8.5/-6.2; render -10.2 front)",
+    "mode": "axis_top"
+   }
+  },
+  "tuck": {
+   "34>32": {
+    "A": {
+     "d90": 0.04,
+     "t": 0.2,
+     "skip": [
+      "FOREARM_L",
+      "FOREARM_R"
+     ],
+     "max_deg": 20
+    }
+   },
+   "41>34": {
+    "A": {
+     "d90": 0.05,
+     "t": 0.2,
+     "max_deg": 20,
+     "skip": [
+      "FOOT_L",
+      "FOOT_R"
+     ],
+     "_fix7B": "mid1 feet not tucked down onto mid3 before the swap (P10 FEETUP -6.1 cm at k95 when they were)"
+    },
+    "B": {
+     "d90": 0.04,
+     "t": 0.2,
+     "max_deg": 20,
+     "skip_parts": [
+      "C3_065"
+     ]
+    }
+   },
+   "_note": "fix4 (re-check 5 items 3/4): plan2.tuck = parts still > d90 from the other mesh at the meeting fold onto it (centroid onto the nearest surface + uncapped ICP, <= t at the centroid), ramped in by the build from the key; 42>34 both sides (mid2 folds onto mid3 before the swap, mid3 unfolds out of mid2 after it), 34>32 mid3 onto the car (doors excluded: door_match)"
+  },
+  "road_guard": [
+   "41>34",
+   "34>32"
+  ],
+  "_fix4cont_note": "fix4 continuation (NOTES_fix4.md section 7): road_guard (plan2.road_guard, margin 0.012 u = 6 cm) lifts any non-wheel part under the tyre plane at the 42>34 / 34>32 meetings; plan2.tuck never tucks a part under the road; tuck at 41>42 (A and B d90 0.05) so mid1's stand-off parts fold onto mid2 before the swap and mid2's unfold out of mid1 after it; 42>34 B d90 0.05 -> 0.035 (A stays 0.05: 0.035 detaches mid2's left rear wheel cluster 2.1 cm in the unfold and adds specks). Gate legs:no_part_under_tyre_plane_from_lab51 (pl/legs_check.py).",
+  "road_guard_margin": 0.012,
+  "subhinge": [
+   {
+    "name": "NOSE41",
+    "seg": "41>34",
+    "stage": "41",
+    "parent": "HOOD",
+    "parts": [
+     "C1_054",
+     "C1_053",
+     "C1_043",
+     "C1_071",
+     "C1_052",
+     "C1_067",
+     "C1_069",
+     "C1_018",
+     "C1_023",
+     "C1_070",
+     "C1_006",
+     "C1_004",
+     "C1_064"
+    ],
+    "pivot": "centroid",
+    "axis_key": [
+     1,
+     0,
+     0
+    ],
+    "knots": [
+     [
+      0.0,
+      -0.0
+     ],
+     [
+      0.1,
+      -12.499
+     ],
+     [
+      0.2,
+      -24.321
+     ],
+     [
+      0.3,
+      -35.426
+     ],
+     [
+      0.4,
+      -45.763
+     ],
+     [
+      0.5,
+      -55.271
+     ],
+     [
+      0.6,
+      -63.87
+     ],
+     [
+      0.7,
+      -71.451
+     ],
+     [
+      0.8,
+      -77.853
+     ],
+     [
+      0.9,
+      -82.796
+     ],
+     [
+      1.0,
+      -85.5
+     ]
+    ]
+   },
+   {
+    "name": "TIE_32_CV_034_3432",
+    "seg": "34>32",
+    "stage": "32",
+    "parent": "UPPERARM_R",
+    "parts": [
+     "CV_034"
+    ],
+    "pivot_key": [
+     -0.11944928020238876,
+     0.06664375215768814,
+     0.10275204479694366
+    ],
+    "axis_key": [
+     0.13707631074516996,
+     0.3179625058757601,
+     -0.9381417195722532
+    ],
+    "knots": [
+     [
+      0.0,
+      3.0
+     ],
+     [
+      0.4,
+      3.0
+     ],
+     [
+      0.42857,
+      3.0
+     ],
+     [
+      0.45714,
+      3.0
+     ],
+     [
+      0.48571,
+      3.0
+     ],
+     [
+      0.51429,
+      3.0
+     ],
+     [
+      0.54286,
+      3.0
+     ],
+     [
+      0.57143,
+      3.0
+     ],
+     [
+      0.6,
+      3.0
+     ],
+     [
+      0.65714,
+      0.0
+     ],
+     [
+      1.0,
+      0.0
+     ]
+    ],
+    "_fit": {
+     "side": "out",
+     "cluster": [
+      "CV_071"
+     ],
+     "frames": [
+      73.0,
+      74.0,
+      75.0,
+      76.0,
+      77.0,
+      78.0,
+      79.0,
+      80.0
+     ],
+     "max_deg": 3.0,
+     "excess_cm": 4.3
+    }
+   },
+   {
+    "name": "TIE_34_C3_025_3432",
+    "seg": "34>32",
+    "stage": "34",
+    "parent": "FOOT_L",
+    "parts": [
+     "C3_025"
+    ],
+    "pivot_key": [
+     0.06171647050488792,
+     0.35046219870819123,
+     0.024693829299351443
+    ],
+    "axis_key": [
+     -0.6057409519393948,
+     -0.5714737391042574,
+     -0.5536205059946341
+    ],
+    "knots": [
+     [
+      0.0,
+      0.0
+     ],
+     [
+      0.05714,
+      -3.0
+     ],
+     [
+      0.08571,
+      -9.0
+     ],
+     [
+      0.11429,
+      -9.0
+     ],
+     [
+      0.14286,
+      -9.0
+     ],
+     [
+      0.2,
+      0.0
+     ]
+    ],
+    "_fit": {
+     "side": "out",
+     "cluster": [
+      "C3_119"
+     ],
+     "frames": [
+      61.0,
+      62.0,
+      63.0,
+      64.0
+     ],
+     "max_deg": 9.0,
+     "excess_cm": 3.7
+    }
+   },
+   {
+    "name": "TIE_34_C3_116_3432",
+    "seg": "34>32",
+    "stage": "34",
+    "parent": "ROOF",
+    "parts": [
+     "C3_116"
+    ],
+    "pivot_key": [
+     0.20412353499885597,
+     -0.15808216891391685,
+     0.027958575469607977
+    ],
+    "axis_key": [
+     0.3376374105619202,
+     -0.9397705570695024,
+     -0.053219160593889196
+    ],
+    "knots": [
+     [
+      0.0,
+      0.0
+     ],
+     [
+      0.25714,
+      0.0
+     ],
+     [
+      0.31429,
+      3.0
+     ],
+     [
+      0.34286,
+      3.0
+     ],
+     [
+      0.37143,
+      3.0
+     ],
+     [
+      0.4,
+      3.0
+     ],
+     [
+      1.0,
+      3.0
+     ]
+    ],
+    "_fit": {
+     "side": "in",
+     "cluster": [
+      "C3_116"
+     ],
+     "frames": [
+      70.0,
+      71.0,
+      72.0,
+      73.0
+     ],
+     "max_deg": 3.0,
+     "excess_cm": 3.4
+    }
+   },
+   {
+    "name": "TIE_34_C3_006_3432",
+    "seg": "34>32",
+    "stage": "34",
+    "parent": "TORSO",
+    "parts": [
+     "C3_006"
+    ],
+    "pivot_key": [
+     0.1830515478717852,
+     -0.2027939460195644,
+     -0.011987128479520943
+    ],
+    "axis_key": [
+     0.0,
+     0.9999999999999998,
+     3.173812475107502e-17
+    ],
+    "knots": [
+     [
+      0.0,
+      0.0
+     ],
+     [
+      0.14286,
+      0.0
+     ],
+     [
+      0.2,
+      3.0
+     ],
+     [
+      0.22857,
+      3.0
+     ],
+     [
+      0.25714,
+      3.0
+     ],
+     [
+      0.28571,
+      3.0
+     ],
+     [
+      0.31429,
+      3.0
+     ],
+     [
+      0.34286,
+      3.0
+     ],
+     [
+      0.37143,
+      3.0
+     ],
+     [
+      0.4,
+      3.0
+     ],
+     [
+      1.0,
+      3.0
+     ]
+    ],
+    "_fit": {
+     "side": "out",
+     "cluster": [
+      "C3_098"
+     ],
+     "frames": [
+      66.0,
+      67.0,
+      68.0,
+      69.0,
+      70.0,
+      71.0,
+      72.0,
+      73.0
+     ],
+     "max_deg": 3.0,
+     "excess_cm": 2.8
+    }
+   },
+   {
+    "name": "TIE_34_C3_014_3432",
+    "seg": "34>32",
+    "stage": "34",
+    "parent": "TORSO",
+    "parts": [
+     "C3_014"
+    ],
+    "pivot_key": [
+     -0.10493565486262892,
+     -0.1141757775430828,
+     -0.09635862769832432
+    ],
+    "axis_key": [
+     -0.9766061146230207,
+     -0.15378573454964362,
+     0.15030118006840132
+    ],
+    "knots": [
+     [
+      0.0,
+      0.0
+     ],
+     [
+      0.11429,
+      0.0
+     ],
+     [
+      0.17143,
+      3.0
+     ],
+     [
+      0.22857,
+      0.0
+     ]
+    ],
+    "_fit": {
+     "side": "out",
+     "cluster": [
+      "C3_093"
+     ],
+     "frames": [
+      65.0
+     ],
+     "max_deg": 3.0,
+     "excess_cm": 2.7
+    }
+   },
+   {
+    "name": "TIE_34_C3_080_3432",
+    "seg": "34>32",
+    "stage": "34",
+    "parent": "FOOT_L",
+    "parts": [
+     "C3_080"
+    ],
+    "pivot_key": [
+     0.0531408544314915,
+     0.49015763504907767,
+     -0.07149575364014166
+    ],
+    "axis_key": [
+     -0.24947275867737978,
+     -0.8304616651286877,
+     0.4980931292736177
+    ],
+    "knots": [
+     [
+      0.0,
+      0.0
+     ],
+     [
+      0.17143,
+      0.0
+     ],
+     [
+      0.22857,
+      3.0
+     ],
+     [
+      0.28571,
+      0.0
+     ]
+    ],
+    "_fit": {
+     "side": "out",
+     "cluster": [
+      "C3_101"
+     ],
+     "frames": [
+      67.0
+     ],
+     "max_deg": 3.0,
+     "excess_cm": 2.6
+    }
+   },
+   {
+    "name": "TIE_34_C3_045_3432",
+    "seg": "34>32",
+    "stage": "34",
+    "parent": "TORSO",
+    "parts": [
+     "C3_045"
+    ],
+    "pivot_key": [
+     0.17161856512094134,
+     -0.3978143374934561,
+     -0.09159411406309748
+    ],
+    "axis_key": [
+     0.12553167707907079,
+     -0.9872455222415031,
+     0.09791872580777065
+    ],
+    "knots": [
+     [
+      0.0,
+      0.0
+     ],
+     [
+      0.2,
+      0.0
+     ],
+     [
+      0.25714,
+      3.0
+     ],
+     [
+      0.28571,
+      3.0
+     ],
+     [
+      0.31429,
+      3.0
+     ],
+     [
+      0.34286,
+      3.0
+     ],
+     [
+      0.37143,
+      3.0
+     ],
+     [
+      0.4,
+      3.0
+     ],
+     [
+      1.0,
+      3.0
+     ]
+    ],
+    "_fit": {
+     "side": "in",
+     "cluster": [
+      "C3_045"
+     ],
+     "frames": [
+      68.0,
+      69.0,
+      70.0,
+      71.0,
+      72.0,
+      73.0
+     ],
+     "max_deg": 3.0,
+     "excess_cm": 2.6
+    }
+   },
+   {
+    "name": "TIE_34_C3_102_3432",
+    "seg": "34>32",
+    "stage": "34",
+    "parent": "TORSO",
+    "parts": [
+     "C3_102"
+    ],
+    "pivot_key": [
+     -0.15313219281390142,
+     0.16790442044343604,
+     -0.06376311420817712
+    ],
+    "axis_key": [
+     1.0,
+     0.0,
+     0.0
+    ],
+    "knots": [
+     [
+      0.0,
+      0.0
+     ],
+     [
+      0.14286,
+      0.0
+     ],
+     [
+      0.2,
+      -3.0
+     ],
+     [
+      0.25714,
+      0.0
+     ]
+    ],
+    "_fit": {
+     "side": "in",
+     "cluster": [
+      "C3_102"
+     ],
+     "frames": [
+      66.0
+     ],
+     "max_deg": 3.0,
+     "excess_cm": 2.4
+    }
+   },
+   {
+    "name": "TIE_34_C3_072_3432",
+    "seg": "34>32",
+    "stage": "34",
+    "parent": "THIGH_R",
+    "parts": [
+     "C3_072"
+    ],
+    "pivot_key": [
+     -0.13537166142777382,
+     0.22896616735006292,
+     0.021626946736312394
+    ],
+    "axis_key": [
+     0.6830722651510986,
+     -0.6515795289257991,
+     0.3299339298498735
+    ],
+    "knots": [
+     [
+      0.0,
+      0.0
+     ],
+     [
+      0.17143,
+      0.0
+     ],
+     [
+      0.22857,
+      -6.0
+     ],
+     [
+      0.31429,
+      -6.0
+     ],
+     [
+      0.37143,
+      0.0
+     ]
+    ],
+    "_fit": {
+     "side": "in",
+     "cluster": [
+      "C3_072"
+     ],
+     "frames": [
+      67.0,
+      70.0
+     ],
+     "max_deg": 6.0,
+     "excess_cm": 2.2
+    }
+   },
+   {
+    "name": "TIE_34_C3_101_3432",
+    "seg": "34>32",
+    "stage": "34",
+    "parent": "FOOT_L",
+    "parts": [
+     "C3_101"
+    ],
+    "pivot_key": [
+     0.17491299854038522,
+     0.45070823233070195,
+     -0.035811942870638575
+    ],
+    "axis_key": [
+     0.10901550165175009,
+     -0.8734329251147888,
+     -0.4745846033375305
+    ],
+    "knots": [
+     [
+      0.0,
+      0.0
+     ],
+     [
+      0.05714,
+      0.0
+     ],
+     [
+      0.11429,
+      3.0
+     ],
+     [
+      0.17143,
+      0.0
+     ]
+    ],
+    "_fit": {
+     "side": "in",
+     "cluster": [
+      "C3_101"
+     ],
+     "frames": [
+      63.0
+     ],
+     "max_deg": 3.0,
+     "excess_cm": 2.1
+    }
+   },
+   {
+    "name": "TIE_34_C3_071_3432",
+    "seg": "34>32",
+    "stage": "34",
+    "parent": "HOOD",
+    "parts": [
+     "C3_071"
+    ],
+    "pivot_key": [
+     -0.1308334832227442,
+     -0.4057373893699858,
+     -0.06398154574605064
+    ],
+    "axis_key": [
+     -0.07236060696452597,
+     -0.618589859989936,
+     -0.782374927817448
+    ],
+    "knots": [
+     [
+      0.0,
+      0.0
+     ],
+     [
+      0.14286,
+      0.0
+     ],
+     [
+      0.2,
+      3.0
+     ],
+     [
+      0.25714,
+      0.0
+     ]
+    ],
+    "_fit": {
+     "side": "in",
+     "cluster": [
+      "C3_071"
+     ],
+     "frames": [
+      66.0
+     ],
+     "max_deg": 3.0,
+     "excess_cm": 2.1
+    }
+   },
+   {
+    "name": "TIE_34_C3_103_3432",
+    "seg": "34>32",
+    "stage": "34",
+    "parent": "SHIN_R",
+    "parts": [
+     "C3_103"
+    ],
+    "pivot_key": [
+     -0.08144763355772949,
+     0.23766513339111212,
+     0.08735239635136659
+    ],
+    "axis_key": [
+     -0.23615684329467532,
+     -0.5598699269082736,
+     -0.7942138316025591
+    ],
+    "knots": [
+     [
+      0.0,
+      0.0
+     ],
+     [
+      0.08571,
+      0.0
+     ],
+     [
+      0.14286,
+      3.0
+     ],
+     [
+      0.2,
+      0.0
+     ]
+    ],
+    "_fit": {
+     "side": "in",
+     "cluster": [
+      "C3_103"
+     ],
+     "frames": [
+      64.0
+     ],
+     "max_deg": 3.0,
+     "excess_cm": 2.0
+    }
+   },
+   {
+    "name": "TIE_34_C3_019_3432",
+    "seg": "34>32",
+    "stage": "34",
+    "parent": "THIGH_L",
+    "parts": [
+     "C3_019"
+    ],
+    "pivot_key": [
+     0.18476460794003902,
+     0.1512228531229793,
+     -0.0589503105562097
+    ],
+    "axis_key": [
+     -0.9667123079179477,
+     0.0027537892680947586,
+     -0.2558509925027118
+    ],
+    "knots": [
+     [
+      0.0,
+      0.0
+     ],
+     [
+      0.11429,
+      0.0
+     ],
+     [
+      0.17143,
+      6.0
+     ],
+     [
+      0.22857,
+      0.0
+     ]
+    ],
+    "_fit": {
+     "side": "out",
+     "cluster": [
+      "C3_119"
+     ],
+     "frames": [
+      65.0
+     ],
+     "max_deg": 6.0,
+     "excess_cm": 5.0,
+     "valid_worst_cm": 2.4
+    }
+   },
+   {
+    "name": "TIE_34_C3_076_3432",
+    "seg": "34>32",
+    "stage": "34",
+    "parent": "ROOF",
+    "parts": [
+     "C3_076"
+    ],
+    "pivot_key": [
+     -0.12983741320186137,
+     -0.20814528895581583,
+     0.06872326873475842
+    ],
+    "axis_key": [
+     1.0,
+     0.0,
+     0.0
+    ],
+    "knots": [
+     [
+      0.0,
+      0.0
+     ],
+     [
+      0.25714,
+      0.0
+     ],
+     [
+      0.31429,
+      3.0
+     ],
+     [
+      0.34286,
+      3.0
+     ],
+     [
+      0.37143,
+      3.0
+     ],
+     [
+      0.4,
+      3.0
+     ],
+     [
+      1.0,
+      3.0
+     ]
+    ],
+    "_fit": {
+     "side": "in",
+     "cluster": [
+      "C3_076"
+     ],
+     "frames": [
+      70.0,
+      71.0,
+      72.0,
+      73.0
+     ],
+     "max_deg": 3.0,
+     "excess_cm": 2.3,
+     "valid_worst_cm": 2.0
+    }
+   },
+   {
+    "name": "TIE_34_C3_077_3432",
+    "seg": "34>32",
+    "stage": "34",
+    "parent": "ROOF",
+    "parts": [
+     "C3_077"
+    ],
+    "pivot_key": [
+     0.10621260998484945,
+     -0.07000594590293466,
+     0.08865143934709291
+    ],
+    "axis_key": [
+     -0.4829484541555857,
+     -0.13454133474701077,
+     0.8652510733152678
+    ],
+    "knots": [
+     [
+      0.0,
+      0.0
+     ],
+     [
+      0.22857,
+      0.0
+     ],
+     [
+      0.28571,
+      3.0
+     ],
+     [
+      0.34286,
+      0.0
+     ]
+    ],
+    "_fit": {
+     "side": "out",
+     "cluster": [
+      "C3_116"
+     ],
+     "frames": [
+      69.0
+     ],
+     "max_deg": 3.0,
+     "excess_cm": 2.0,
+     "valid_worst_cm": 2.0
+    }
+   },
+   {
+    "name": "NOSE34",
+    "seg": "41>34",
+    "stage": "34",
+    "parent": "HOOD",
+    "parts": [
+     "C3_003",
+     "C3_071",
+     "C3_098"
+    ],
+    "pivot": "centroid",
+    "axis_key": [
+     1,
+     0,
+     0
+    ],
+    "knots": [
+     [
+      0.0,
+      85.5
+     ],
+     [
+      0.1,
+      73.001
+     ],
+     [
+      0.2,
+      61.179
+     ],
+     [
+      0.3,
+      50.074
+     ],
+     [
+      0.4,
+      39.737
+     ],
+     [
+      0.5,
+      30.229
+     ],
+     [
+      0.6,
+      21.63
+     ],
+     [
+      0.7,
+      14.049
+     ],
+     [
+      0.8,
+      7.647
+     ],
+     [
+      0.9,
+      2.704
+     ],
+     [
+      1.0,
+      0.0
+     ]
+    ],
+    "pivot_key": [
+     0.0006330532884563768,
+     -0.37695650621137905,
+     -0.028180721730857353
+    ],
+    "_fix7B": "C3_098 (relabelled HOOD in chain7B: it hangs on C3_003) rides the face hinge; pivot pinned to the 2-part centroid"
+   },
+   {
+    "name": "TIE_34_C3_054_4134",
+    "seg": "41>34",
+    "stage": "34",
+    "parent": "ROOF",
+    "parts": [
+     "C3_054"
+    ],
+    "pivot_key": [
+     0.016160429327741352,
+     0.317269986422154,
+     0.057114038061608446
+    ],
+    "axis_key": [
+     0.970921817053809,
+     0.019701336116381696,
+     0.23858474773527832
+    ],
+    "knots": [
+     [
+      0.0,
+      9.0
+     ],
+     [
+      0.30556,
+      9.0
+     ],
+     [
+      0.36111,
+      18.0
+     ],
+     [
+      0.38889,
+      15.0
+     ],
+     [
+      0.41667,
+      12.0
+     ],
+     [
+      0.44444,
+      9.0
+     ],
+     [
+      0.47222,
+      9.0
+     ],
+     [
+      0.5,
+      21.0
+     ],
+     [
+      0.52778,
+      18.0
+     ],
+     [
+      0.55556,
+      12.0
+     ],
+     [
+      0.58333,
+      12.0
+     ],
+     [
+      0.61111,
+      9.0
+     ],
+     [
+      0.63889,
+      18.0
+     ],
+     [
+      0.66667,
+      18.0
+     ],
+     [
+      0.72222,
+      0.0
+     ],
+     [
+      1.0,
+      0.0
+     ]
+    ],
+    "_fit": {
+     "side": "out",
+     "cluster": [
+      "C3_065"
+     ],
+     "frames": [
+      34.0,
+      36.0,
+      37.0,
+      38.0,
+      39.0,
+      40.0,
+      41.0,
+      42.0,
+      43.0,
+      44.0,
+      45.0,
+      46.0,
+      47.0
+     ],
+     "max_deg": 21.0,
+     "excess_cm": 8.3,
+     "valid_worst_cm": 3.5
+    }
+   },
+   {
+    "name": "TIE_34_C3_037_4134",
+    "seg": "41>34",
+    "stage": "34",
+    "parent": "TORSO",
+    "parts": [
+     "C3_037"
+    ],
+    "pivot_key": [
+     -0.02662399010725378,
+     0.42834502841104743,
+     0.014830537065010849
+    ],
+    "axis_key": [
+     -0.6787187969378673,
+     -0.5809525195299122,
+     -0.4492604535159378
+    ],
+    "knots": [
+     [
+      0.72222,
+      0.0
+     ],
+     [
+      0.77778,
+      6.0
+     ],
+     [
+      0.80556,
+      9.0
+     ],
+     [
+      0.83333,
+      9.0
+     ],
+     [
+      0.86111,
+      9.0
+     ],
+     [
+      0.88889,
+      3.0
+     ],
+     [
+      0.94444,
+      0.0
+     ],
+     [
+      1.0,
+      0.0
+     ]
+    ],
+    "_fit": {
+     "side": "in",
+     "cluster": [
+      "C3_021",
+      "C3_037"
+     ],
+     "frames": [
+      51.0,
+      52.0,
+      53.0,
+      54.0,
+      55.0
+     ],
+     "max_deg": 9.0,
+     "excess_cm": 5.2,
+     "valid_worst_cm": 3.1
+    }
+   },
+   {
+    "name": "TIE_34_C3_048_4134",
+    "seg": "41>34",
+    "stage": "34",
+    "parent": "FOOT_R",
+    "parts": [
+     "C3_048"
+    ],
+    "pivot_key": [
+     -0.05606965443201333,
+     0.42937370020221177,
+     -0.043024477665982074
+    ],
+    "axis_key": [
+     4.5821200680662566e-07,
+     -2.9010308163787546e-07,
+     0.9999992972070495
+    ],
+    "knots": [
+     [
+      0.0,
+      -6.0
+     ],
+     [
+      0.27778,
+      -6.0
+     ],
+     [
+      0.30556,
+      -12.0
+     ],
+     [
+      0.33333,
+      -9.0
+     ],
+     [
+      0.36111,
+      -9.0
+     ],
+     [
+      0.38889,
+      -6.0
+     ],
+     [
+      0.41667,
+      -6.0
+     ],
+     [
+      0.47222,
+      -3.0
+     ],
+     [
+      0.52778,
+      0.0
+     ],
+     [
+      1.0,
+      0.0
+     ]
+    ],
+    "_fit": {
+     "side": "in",
+     "cluster": [
+      "C3_043",
+      "C3_048",
+      "C3_049",
+      "C3_113",
+      "C3_122"
+     ],
+     "frames": [
+      33.0,
+      34.0,
+      35.0,
+      36.0,
+      37.0,
+      38.0,
+      40.0
+     ],
+     "max_deg": 12.0,
+     "excess_cm": 3.5,
+     "valid_worst_cm": 3.1
+    }
+   },
+   {
+    "name": "TIE_34_C3_070_4134",
+    "seg": "41>34",
+    "stage": "34",
+    "parent": "ROOF",
+    "parts": [
+     "C3_070"
+    ],
+    "pivot_key": [
+     0.044205620814532484,
+     0.02889553750995666,
+     0.028832315181849137
+    ],
+    "axis_key": [
+     -0.2028616395396102,
+     0.2860326159175396,
+     0.936500126314696
+    ],
+    "knots": [
+     [
+      0.0,
+      15.0
+     ],
+     [
+      0.27778,
+      15.0
+     ],
+     [
+      0.30556,
+      9.0
+     ],
+     [
+      0.33333,
+      9.0
+     ],
+     [
+      0.36111,
+      9.0
+     ],
+     [
+      0.38889,
+      9.0
+     ],
+     [
+      0.41667,
+      9.0
+     ],
+     [
+      0.44444,
+      6.0
+     ],
+     [
+      0.47222,
+      9.0
+     ],
+     [
+      0.5,
+      3.0
+     ],
+     [
+      0.52778,
+      9.0
+     ],
+     [
+      0.58333,
+      0.0
+     ],
+     [
+      1.0,
+      0.0
+     ]
+    ],
+    "_fit": {
+     "side": "out",
+     "cluster": [
+      "C3_087"
+     ],
+     "frames": [
+      33.0,
+      34.0,
+      35.0,
+      36.0,
+      37.0,
+      38.0,
+      39.0,
+      40.0,
+      41.0,
+      42.0
+     ],
+     "max_deg": 15.0,
+     "excess_cm": 3.1,
+     "valid_worst_cm": 3.1
+    }
+   },
+   {
+    "name": "TIE_34_C3_066_4134",
+    "seg": "41>34",
+    "stage": "34",
+    "parent": "FOOT_L",
+    "parts": [
+     "C3_066"
+    ],
+    "pivot_key": [
+     0.06289931901081258,
+     0.452796851466419,
+     -0.015631684229181285
+    ],
+    "axis_key": [
+     0.32363048355009766,
+     0.3871615686259538,
+     0.8633467289703735
+    ],
+    "knots": [
+     [
+      0.0,
+      -6.0
+     ],
+     [
+      0.27778,
+      -6.0
+     ],
+     [
+      0.30556,
+      -6.0
+     ],
+     [
+      0.33333,
+      -3.0
+     ],
+     [
+      0.36111,
+      -3.0
+     ],
+     [
+      0.38889,
+      -3.0
+     ],
+     [
+      0.44444,
+      0.0
+     ],
+     [
+      1.0,
+      0.0
+     ]
+    ],
+    "_fit": {
+     "side": "out",
+     "cluster": [
+      "C3_004"
+     ],
+     "frames": [
+      33.0,
+      34.0,
+      35.0,
+      36.0,
+      37.0
+     ],
+     "max_deg": 6.0,
+     "excess_cm": 3.1,
+     "valid_worst_cm": 2.0
+    }
+   },
+   {
+    "name": "TIE_34_C3_119_3432",
+    "seg": "34>32",
+    "stage": "34",
+    "parent": "FOOT_L",
+    "parts": [
+     "C3_119"
+    ],
+    "pivot_key": [
+     0.15697099821053098,
+     0.2628782879041539,
+     0.0660874198649316
+    ],
+    "axis_key": [
+     0.8422359259223351,
+     0.5325786072591678,
+     0.08365740253808936
+    ],
+    "knots": [
+     [
+      0.0,
+      0.0
+     ],
+     [
+      0.11429,
+      0.0
+     ],
+     [
+      0.17143,
+      6.0
+     ],
+     [
+      0.22857,
+      0.0
+     ]
+    ],
+    "_fit": {
+     "side": "in",
+     "cluster": [
+      "C3_119"
+     ],
+     "frames": [
+      65.0
+     ],
+     "max_deg": 6.0,
+     "excess_cm": 2.9,
+     "valid_worst_cm": 2.8
+    }
+   },
+   {
+    "name": "TIE_34_C3_012_3432",
+    "seg": "34>32",
+    "stage": "34",
+    "parent": "THIGH_R",
+    "parts": [
+     "C3_012"
+    ],
+    "pivot_key": [
+     -0.028847287769750124,
+     0.0887124400648979,
+     0.16731590911274025
+    ],
+    "axis_key": [
+     6.694491982085283e-08,
+     4.405703892445564e-08,
+     1.000000015713248
+    ],
+    "knots": [
+     [
+      0.0,
+      0.0
+     ],
+     [
+      0.11429,
+      0.0
+     ],
+     [
+      0.17143,
+      9.0
+     ],
+     [
+      0.2,
+      9.0
+     ],
+     [
+      0.22857,
+      6.0
+     ],
+     [
+      0.28571,
+      0.0
+     ]
+    ],
+    "_fit": {
+     "side": "out",
+     "cluster": [
+      "C3_093"
+     ],
+     "frames": [
+      65.0,
+      66.0,
+      67.0
+     ],
+     "max_deg": 9.0,
+     "excess_cm": 2.8,
+     "valid_worst_cm": 2.6
+    }
+   },
+   {
+    "name": "TIE_34_C3_080_4134",
+    "seg": "41>34",
+    "stage": "34",
+    "parent": "FOOT_L",
+    "parts": [
+     "C3_080"
+    ],
+    "pivot_key": [
+     0.12569299111568855,
+     0.4531555821340868,
+     -0.06802094532184151
+    ],
+    "axis_key": [
+     -4.5821200664142025e-07,
+     -2.9010308172171505e-07,
+     0.9999992972070496
+    ],
+    "knots": [
+     [
+      0.52778,
+      0.0
+     ],
+     [
+      0.58333,
+      3.0
+     ],
+     [
+      0.63889,
+      0.0
+     ],
+     [
+      1.0,
+      0.0
+     ]
+    ],
+    "_fit": {
+     "side": "out",
+     "cluster": [
+      "C3_043",
+      "C3_048",
+      "C3_049",
+      "C3_113",
+      "C3_122"
+     ],
+     "frames": [
+      44.0
+     ],
+     "max_deg": 3.0,
+     "excess_cm": 2.5,
+     "valid_worst_cm": 2.3
+    }
+   },
+   {
+    "name": "TIE_34_C3_039_3432",
+    "seg": "34>32",
+    "stage": "34",
+    "parent": "TORSO",
+    "parts": [
+     "C3_039"
+    ],
+    "pivot_key": [
+     -0.12672083486572758,
+     0.134401379073912,
+     -0.07511959344801133
+    ],
+    "axis_key": [
+     0.5117386078478134,
+     -0.24201720300147772,
+     0.8243489981126458
+    ],
+    "knots": [
+     [
+      0.0,
+      0.0
+     ],
+     [
+      0.17143,
+      0.0
+     ],
+     [
+      0.22857,
+      9.0
+     ],
+     [
+      0.25714,
+      15.0
+     ],
+     [
+      0.28571,
+      15.0
+     ],
+     [
+      0.31429,
+      15.0
+     ],
+     [
+      0.34286,
+      15.0
+     ],
+     [
+      0.37143,
+      15.0
+     ],
+     [
+      0.4,
+      15.0
+     ],
+     [
+      1.0,
+      15.0
+     ]
+    ],
+    "_fit": {
+     "side": "out",
+     "cluster": [
+      "C3_102"
+     ],
+     "frames": [
+      67.0,
+      68.0,
+      69.0,
+      70.0,
+      71.0,
+      72.0,
+      73.0
+     ],
+     "max_deg": 15.0,
+     "excess_cm": 2.4,
+     "valid_worst_cm": 2.4
+    }
+   },
+   {
+    "name": "TIE_34_C3_117_3432",
+    "seg": "34>32",
+    "stage": "34",
+    "parent": "FOOT_L",
+    "parts": [
+     "C3_117"
+    ],
+    "pivot_key": [
+     0.1425398790730402,
+     0.42875095190475393,
+     0.04252013104321192
+    ],
+    "axis_key": [
+     -0.7859306007391818,
+     -0.507481101161451,
+     -0.3532363312507498
+    ],
+    "knots": [
+     [
+      0.0,
+      0.0
+     ],
+     [
+      0.22857,
+      0.0
+     ],
+     [
+      0.28571,
+      3.0
+     ],
+     [
+      0.34286,
+      0.0
+     ]
+    ],
+    "_fit": {
+     "side": "in",
+     "cluster": [
+      "C3_117"
+     ],
+     "frames": [
+      69.0
+     ],
+     "max_deg": 3.0,
+     "excess_cm": 2.4,
+     "valid_worst_cm": 2.0
+    }
+   },
+   {
+    "name": "TIE_34_C3_004_4134",
+    "seg": "41>34",
+    "stage": "34",
+    "parent": "SHIN_L",
+    "parts": [
+     "C3_004"
+    ],
+    "pivot_key": [
+     0.14669703405984066,
+     0.24433342847575348,
+     -0.09849711634295245
+    ],
+    "axis_key": [
+     0.9999999869843565,
+     6.696650002439997e-08,
+     -7.88745830655497e-08
+    ],
+    "knots": [
+     [
+      0.66667,
+      0.0
+     ],
+     [
+      0.72222,
+      3.0
+     ],
+     [
+      0.80556,
+      9.0
+     ],
+     [
+      0.86111,
+      0.0
+     ],
+     [
+      1.0,
+      0.0
+     ]
+    ],
+    "_fit": {
+     "side": "in",
+     "cluster": [
+      "C3_004"
+     ],
+     "frames": [
+      49.0,
+      52.0
+     ],
+     "max_deg": 9.0,
+     "excess_cm": 2.4,
+     "valid_worst_cm": 2.0
+    }
+   },
+   {
+    "name": "TIE_34_C3_003_3432",
+    "seg": "34>32",
+    "stage": "34",
+    "parent": "HOOD",
+    "parts": [
+     "C3_003"
+    ],
+    "pivot_key": [
+     -0.21015591623062907,
+     -0.20565504747267643,
+     -0.07104413635603773
+    ],
+    "axis_key": [
+     0.0,
+     1.0,
+     1.1858470765020684e-16
+    ],
+    "knots": [
+     [
+      0.0,
+      0.0
+     ],
+     [
+      0.11429,
+      0.0
+     ],
+     [
+      0.17143,
+      -3.0
+     ],
+     [
+      0.22857,
+      0.0
+     ]
+    ],
+    "_fit": {
+     "side": "out",
+     "cluster": [
+      "C3_071"
+     ],
+     "frames": [
+      65.0
+     ],
+     "max_deg": 3.0,
+     "excess_cm": 2.4,
+     "valid_worst_cm": 2.3
+    }
+   },
+   {
+    "name": "TIE_34_C3_013_3432",
+    "seg": "34>32",
+    "stage": "34",
+    "parent": "SHIN_R",
+    "parts": [
+     "C3_013"
+    ],
+    "pivot_key": [
+     -0.10176860458860117,
+     0.12770286647492088,
+     0.18283305571229805
+    ],
+    "axis_key": [
+     0.9999999870114249,
+     -6.794808041773246e-08,
+     7.88377656891551e-08
+    ],
+    "knots": [
+     [
+      0.0,
+      0.0
+     ],
+     [
+      0.14286,
+      0.0
+     ],
+     [
+      0.2,
+      3.0
+     ],
+     [
+      0.25714,
+      0.0
+     ]
+    ],
+    "_fit": {
+     "side": "out",
+     "cluster": [
+      "C3_072"
+     ],
+     "frames": [
+      66.0
+     ],
+     "max_deg": 3.0,
+     "excess_cm": 2.3,
+     "valid_worst_cm": 2.0
+    }
+   },
+   {
+    "name": "TIE_34_C3_007_4134",
+    "seg": "41>34",
+    "stage": "34",
+    "parent": "ROOF",
+    "parts": [
+     "C3_007"
+    ],
+    "pivot_key": [
+     0.014547614202462856,
+     -0.08720251597625897,
+     0.0626865367226438
+    ],
+    "axis_key": [
+     0.6063799329762519,
+     0.08537181441882068,
+     -0.7905789162187844
+    ],
+    "knots": [
+     [
+      0.55556,
+      0.0
+     ],
+     [
+      0.61111,
+      9.0
+     ],
+     [
+      0.63889,
+      9.0
+     ],
+     [
+      0.66667,
+      9.0
+     ],
+     [
+      0.72222,
+      0.0
+     ],
+     [
+      1.0,
+      0.0
+     ]
+    ],
+    "_fit": {
+     "side": "out",
+     "cluster": [
+      "C3_035"
+     ],
+     "frames": [
+      45.0,
+      46.0,
+      47.0
+     ],
+     "max_deg": 9.0,
+     "excess_cm": 2.3,
+     "valid_worst_cm": 2.2
+    }
+   },
+   {
+    "name": "TIE_34_C3_117_4134",
+    "seg": "41>34",
+    "stage": "34",
+    "parent": "FOOT_L",
+    "parts": [
+     "C3_117"
+    ],
+    "pivot_key": [
+     0.07187163790570356,
+     0.41852480311659296,
+     -0.009097006811972331
+    ],
+    "axis_key": [
+     0.32855323440407297,
+     0.9259232580748542,
+     0.1863278692634901
+    ],
+    "knots": [
+     [
+      0.52778,
+      0.0
+     ],
+     [
+      0.58333,
+      3.0
+     ],
+     [
+      0.63889,
+      0.0
+     ],
+     [
+      1.0,
+      0.0
+     ]
+    ],
+    "_fit": {
+     "side": "out",
+     "cluster": [
+      "C3_004"
+     ],
+     "frames": [
+      44.0
+     ],
+     "max_deg": 3.0,
+     "excess_cm": 2.2,
+     "valid_worst_cm": 0.0
+    }
+   },
+   {
+    "name": "TIE_34_C3_072_4134",
+    "seg": "41>34",
+    "stage": "34",
+    "parent": "THIGH_R",
+    "parts": [
+     "C3_072"
+    ],
+    "pivot_key": [
+     -0.0932590716620282,
+     0.14266965610786989,
+     0.10810788689245046
+    ],
+    "axis_key": [
+     0.9999999855519147,
+     -3.3643374235061416e-08,
+     6.760762677089867e-08
+    ],
+    "knots": [
+     [
+      0.61111,
+      0.0
+     ],
+     [
+      0.66667,
+      -3.0
+     ],
+     [
+      0.72222,
+      0.0
+     ],
+     [
+      1.0,
+      0.0
+     ]
+    ],
+    "_fit": {
+     "side": "in",
+     "cluster": [
+      "C3_072"
+     ],
+     "frames": [
+      47.0
+     ],
+     "max_deg": 3.0,
+     "excess_cm": 2.1,
+     "valid_worst_cm": 2.0
+    }
+   },
+   {
+    "name": "TIE_34_C3_069_3432",
+    "seg": "34>32",
+    "stage": "34",
+    "parent": "FOOT_L",
+    "parts": [
+     "C3_069"
+    ],
+    "pivot_key": [
+     -0.05824220038888001,
+     0.37048562767386295,
+     0.013706465700789164
+    ],
+    "axis_key": [
+     0.04431741370207767,
+     -0.6210535128170135,
+     0.7825140364058815
+    ],
+    "knots": [
+     [
+      0.0,
+      0.0
+     ],
+     [
+      0.05714,
+      0.0
+     ],
+     [
+      0.11429,
+      3.0
+     ],
+     [
+      0.17143,
+      0.0
+     ]
+    ],
+    "_fit": {
+     "side": "in",
+     "cluster": [
+      "C3_069"
+     ],
+     "frames": [
+      63.0
+     ],
+     "max_deg": 3.0,
+     "excess_cm": 2.0,
+     "valid_worst_cm": 2.0
+    }
+   },
+   {
+    "name": "TIE_34_C3_100_3432",
+    "seg": "34>32",
+    "stage": "34",
+    "parent": "SHIN_R",
+    "parts": [
+     "C3_100"
+    ],
+    "pivot_key": [
+     -0.13695430995721597,
+     0.2164569905398879,
+     0.06696804511268208
+    ],
+    "axis_key": [
+     -0.35467373618232173,
+     -0.7219709900894589,
+     -0.5941079840525241
+    ],
+    "knots": [
+     [
+      0.0,
+      0.0
+     ],
+     [
+      0.11429,
+      0.0
+     ],
+     [
+      0.17143,
+      3.0
+     ],
+     [
+      0.22857,
+      0.0
+     ]
+    ],
+    "_fit": {
+     "side": "in",
+     "cluster": [
+      "C3_100"
+     ],
+     "frames": [
+      65.0
+     ],
+     "max_deg": 3.0,
+     "excess_cm": 2.0,
+     "valid_worst_cm": 0.0
+    }
+   },
+   {
+    "name": "TIE_34_C3_082_3432",
+    "seg": "34>32",
+    "stage": "34",
+    "parent": "TORSO",
+    "parts": [
+     "C3_082"
+    ],
+    "pivot_key": [
+     0.201974423840392,
+     0.06932588753333462,
+     0.002426143900794056
+    ],
+    "axis_key": [
+     0.0,
+     -8.487916279479762e-18,
+     1.0
+    ],
+    "knots": [
+     [
+      0.0,
+      0.0
+     ],
+     [
+      0.2,
+      0.0
+     ],
+     [
+      0.25714,
+      3.0
+     ],
+     [
+      0.31429,
+      0.0
+     ]
+    ],
+    "_fit": {
+     "side": "in",
+     "cluster": [
+      "C3_082"
+     ],
+     "frames": [
+      68.0
+     ],
+     "max_deg": 3.0,
+     "excess_cm": 2.0,
+     "valid_worst_cm": 2.0
+    }
+   },
+   {
+    "name": "TIE_34_C3_112_4134",
+    "seg": "41>34",
+    "stage": "34",
+    "parent": "ROOF",
+    "parts": [
+     "C3_112"
+    ],
+    "pivot_key": [
+     0.04579866362101968,
+     0.049200912262462995,
+     0.07489958388259527
+    ],
+    "axis_key": [
+     0.5343544248640237,
+     0.16751744775681862,
+     0.8284945654285469
+    ],
+    "knots": [
+     [
+      0.0,
+      12.0
+     ],
+     [
+      0.27778,
+      12.0
+     ],
+     [
+      0.30556,
+      6.0
+     ],
+     [
+      0.33333,
+      6.0
+     ],
+     [
+      0.36111,
+      12.0
+     ],
+     [
+      0.38889,
+      6.0
+     ],
+     [
+      0.41667,
+      6.0
+     ],
+     [
+      0.44444,
+      12.0
+     ],
+     [
+      0.47222,
+      12.0
+     ],
+     [
+      0.5,
+      12.0
+     ],
+     [
+      0.52778,
+      12.0
+     ],
+     [
+      0.55556,
+      18.0
+     ],
+     [
+      0.61111,
+      0.0
+     ],
+     [
+      1.0,
+      0.0
+     ]
+    ],
+    "_fit": {
+     "side": "out",
+     "cluster": [
+      "C3_087"
+     ],
+     "frames": [
+      33.0,
+      34.0,
+      35.0,
+      36.0,
+      37.0,
+      38.0,
+      39.0,
+      40.0,
+      41.0,
+      42.0,
+      43.0
+     ],
+     "max_deg": 18.0,
+     "excess_cm": 4.2,
+     "valid_worst_cm": 3.2
+    }
+   },
+   {
+    "name": "TIE_34_C3_038_4134",
+    "seg": "41>34",
+    "stage": "34",
+    "parent": "THIGH_L",
+    "parts": [
+     "C3_038"
+    ],
+    "pivot_key": [
+     0.13272712847803478,
+     0.12019318382040375,
+     0.16743575952293704
+    ],
+    "axis_key": [
+     -0.585505160560725,
+     0.0628102515638993,
+     0.8082318011580246
+    ],
+    "knots": [
+     [
+      0.30556,
+      0.0
+     ],
+     [
+      0.36111,
+      12.0
+     ],
+     [
+      0.44444,
+      12.0
+     ],
+     [
+      0.52778,
+      12.0
+     ],
+     [
+      0.58333,
+      0.0
+     ],
+     [
+      1.0,
+      0.0
+     ]
+    ],
+    "_fit": {
+     "side": "out",
+     "cluster": [
+      "C3_065"
+     ],
+     "frames": [
+      36.0,
+      39.0,
+      42.0
+     ],
+     "max_deg": 12.0,
+     "excess_cm": 3.2,
+     "valid_worst_cm": 2.6
+    }
+   },
+   {
+    "name": "TIE_34_C3_116_4134",
+    "seg": "41>34",
+    "stage": "34",
+    "parent": "ROOF",
+    "parts": [
+     "C3_116"
+    ],
+    "pivot_key": [
+     0.23822387610881024,
+     -0.14640660612611783,
+     0.07651761902031852
+    ],
+    "axis_key": [
+     0.0,
+     0.9999999941350248,
+     -2.7970195533328406e-17
+    ],
+    "knots": [
+     [
+      0.0,
+      -6.0
+     ],
+     [
+      0.27778,
+      -6.0
+     ],
+     [
+      0.30556,
+      -3.0
+     ],
+     [
+      0.33333,
+      -6.0
+     ],
+     [
+      0.36111,
+      -6.0
+     ],
+     [
+      0.38889,
+      -6.0
+     ],
+     [
+      0.44444,
+      0.0
+     ],
+     [
+      1.0,
+      0.0
+     ]
+    ],
+    "_fit": {
+     "side": "in",
+     "cluster": [
+      "C3_116"
+     ],
+     "frames": [
+      33.0,
+      34.0,
+      35.0,
+      36.0,
+      37.0
+     ],
+     "max_deg": 6.0,
+     "excess_cm": 2.8,
+     "valid_worst_cm": 2.3
+    }
+   },
+   {
+    "name": "TIE_34_C3_001_4134",
+    "seg": "41>34",
+    "stage": "34",
+    "parent": "ROOF",
+    "parts": [
+     "C3_001"
+    ],
+    "pivot_key": [
+     -0.033733775219576684,
+     0.16037147598585078,
+     0.10387117206879332
+    ],
+    "axis_key": [
+     -0.2735608118952482,
+     0.6308359293316044,
+     0.7260926260522209
+    ],
+    "knots": [
+     [
+      0.83333,
+      0.0
+     ],
+     [
+      0.88889,
+      3.0
+     ],
+     [
+      0.94444,
+      0.0
+     ],
+     [
+      1.0,
+      0.0
+     ]
+    ],
+    "_fit": {
+     "side": "out",
+     "cluster": [
+      "C3_035"
+     ],
+     "frames": [
+      55.0
+     ],
+     "max_deg": 3.0,
+     "excess_cm": 2.5,
+     "valid_worst_cm": 2.1
+    }
+   },
+   {
+    "name": "TIE_34_C3_045_4134",
+    "seg": "41>34",
+    "stage": "34",
+    "parent": "TORSO",
+    "parts": [
+     "C3_045"
+    ],
+    "pivot_key": [
+     0.010260493409526741,
+     -0.42969454448837874,
+     -0.06804343353625546
+    ],
+    "axis_key": [
+     0.0,
+     0.9999999910615749,
+     -2.4376810352535624e-16
+    ],
+    "knots": [
+     [
+      0.0,
+      -3.0
+     ],
+     [
+      0.27778,
+      -3.0
+     ],
+     [
+      0.30556,
+      -3.0
+     ],
+     [
+      0.33333,
+      -3.0
+     ],
+     [
+      0.36111,
+      -3.0
+     ],
+     [
+      0.41667,
+      0.0
+     ],
+     [
+      1.0,
+      0.0
+     ]
+    ],
+    "_fit": {
+     "side": "in",
+     "cluster": [
+      "C3_045"
+     ],
+     "frames": [
+      33.0,
+      34.0,
+      35.0,
+      36.0
+     ],
+     "max_deg": 3.0,
+     "excess_cm": 2.3,
+     "valid_worst_cm": 2.0
+    }
+   },
+   {
+    "name": "TIE_34_C3_063_4134",
+    "seg": "41>34",
+    "stage": "34",
+    "parent": "TORSO",
+    "parts": [
+     "C3_063"
+    ],
+    "pivot_key": [
+     0.09914842108699769,
+     0.03577558922046797,
+     0.010633519585644714
+    ],
+    "axis_key": [
+     0.0,
+     0.9999999910615749,
+     -5.246398280577952e-17
+    ],
+    "knots": [
+     [
+      0.41667,
+      0.0
+     ],
+     [
+      0.47222,
+      -3.0
+     ],
+     [
+      0.52778,
+      0.0
+     ],
+     [
+      1.0,
+      0.0
+     ]
+    ],
+    "_fit": {
+     "side": "in",
+     "cluster": [
+      "C3_063"
+     ],
+     "frames": [
+      40.0
+     ],
+     "max_deg": 3.0,
+     "excess_cm": 2.2,
+     "valid_worst_cm": 2.1
+    }
+   },
+   {
+    "name": "TIE_34_C3_023_4134",
+    "seg": "41>34",
+    "stage": "34",
+    "parent": "SHIN_R",
+    "parts": [
+     "C3_023"
+    ],
+    "pivot_key": [
+     -0.06855869792119615,
+     0.42277621319865333,
+     -0.004952398238666934
+    ],
+    "axis_key": [
+     -6.696650310449822e-08,
+     0.9999999413922334,
+     1.9512507806898907e-08
+    ],
+    "knots": [
+     [
+      0.63889,
+      0.0
+     ],
+     [
+      0.69444,
+      -3.0
+     ],
+     [
+      0.75,
+      0.0
+     ],
+     [
+      1.0,
+      0.0
+     ]
+    ],
+    "_fit": {
+     "side": "out",
+     "cluster": [
+      "C3_072"
+     ],
+     "frames": [
+      48.0
+     ],
+     "max_deg": 3.0,
+     "excess_cm": 2.1,
+     "valid_worst_cm": 2.0
+    }
+   },
+   {
+    "name": "TIE_34_C3_078_4134",
+    "seg": "41>34",
+    "stage": "34",
+    "parent": "TORSO",
+    "parts": [
+     "C3_078"
+    ],
+    "pivot_key": [
+     0.11521661690641913,
+     -0.20198884537068543,
+     0.016862833324557985
+    ],
+    "axis_key": [
+     0.8375124235393209,
+     0.5464177855072504,
+     0.0007340034755000904
+    ],
+    "knots": [
+     [
+      0.44444,
+      0.0
+     ],
+     [
+      0.5,
+      3.0
+     ],
+     [
+      0.55556,
+      0.0
+     ],
+     [
+      1.0,
+      0.0
+     ]
+    ],
+    "_fit": {
+     "side": "in",
+     "cluster": [
+      "C3_078"
+     ],
+     "frames": [
+      41.0
+     ],
+     "max_deg": 3.0,
+     "excess_cm": 2.1,
+     "valid_worst_cm": 2.0
+    }
+   },
+   {
+    "name": "TIE_34_C3_077_4134",
+    "seg": "41>34",
+    "stage": "34",
+    "parent": "ROOF",
+    "parts": [
+     "C3_077"
+    ],
+    "pivot_key": [
+     0.1430761347040578,
+     -0.18931807510894336,
+     0.0651213395883396
+    ],
+    "axis_key": [
+     0.9908026343742216,
+     0.13299040638178253,
+     -0.02497381253901307
+    ],
+    "knots": [
+     [
+      0.66667,
+      0.0
+     ],
+     [
+      0.72222,
+      3.0
+     ],
+     [
+      0.75,
+      3.0
+     ],
+     [
+      0.80556,
+      0.0
+     ],
+     [
+      1.0,
+      0.0
+     ]
+    ],
+    "_fit": {
+     "side": "in",
+     "cluster": [
+      "C3_077"
+     ],
+     "frames": [
+      49.0,
+      50.0
+     ],
+     "max_deg": 3.0,
+     "excess_cm": 2.1,
+     "valid_worst_cm": 2.0
+    }
+   },
+   {
+    "name": "TIE_34_C3_011_4134",
+    "seg": "41>34",
+    "stage": "34",
+    "parent": "TORSO",
+    "parts": [
+     "C3_011"
+    ],
+    "pivot_key": [
+     0.13869936283128184,
+     -0.09334406678303343,
+     -0.0821017180426652
+    ],
+    "axis_key": [
+     0.0,
+     0.9999999910615747,
+     -6.583430699741152e-17
+    ],
+    "knots": [
+     [
+      0.77778,
+      0.0
+     ],
+     [
+      0.83333,
+      -3.0
+     ],
+     [
+      0.88889,
+      0.0
+     ],
+     [
+      1.0,
+      0.0
+     ]
+    ],
+    "_fit": {
+     "side": "out",
+     "cluster": [
+      "C3_087"
+     ],
+     "frames": [
+      53.0
+     ],
+     "max_deg": 3.0,
+     "excess_cm": 2.1,
+     "valid_worst_cm": 0.0
+    }
+   },
+   {
+    "name": "TIE_34_C3_000_3432",
+    "seg": "34>32",
+    "stage": "34",
+    "parent": "TORSO",
+    "parts": [
+     "C3_000"
+    ],
+    "pivot_key": [
+     0.014531945463290808,
+     0.10519904667697956,
+     -0.08950666976696656
+    ],
+    "axis_key": [
+     0.0,
+     -8.487916279479762e-18,
+     1.0
+    ],
+    "knots": [
+     [
+      0.0,
+      0.0
+     ],
+     [
+      0.2,
+      0.0
+     ],
+     [
+      0.25714,
+      6.0
+     ],
+     [
+      0.31429,
+      0.0
+     ]
+    ],
+    "_fit": {
+     "side": "out",
+     "cluster": [
+      "C3_102"
+     ],
+     "frames": [
+      68.0
+     ],
+     "max_deg": 6.0,
+     "excess_cm": 2.1,
+     "valid_worst_cm": 3.2
+    }
+   },
+   {
+    "name": "TIE_34_C3_035_4134",
+    "seg": "41>34",
+    "stage": "34",
+    "parent": "ROOF",
+    "parts": [
+     "C3_035"
+    ],
+    "pivot_key": [
+     -0.06039591310783872,
+     0.047114822690501205,
+     0.1539634321022188
+    ],
+    "axis_key": [
+     -0.37292035784672645,
+     0.45738784326072884,
+     0.80729595406028
+    ],
+    "knots": [
+     [
+      0.72222,
+      0.0
+     ],
+     [
+      0.77778,
+      3.0
+     ],
+     [
+      0.80556,
+      9.0
+     ],
+     [
+      0.83333,
+      6.0
+     ],
+     [
+      0.86111,
+      9.0
+     ],
+     [
+      0.91667,
+      0.0
+     ],
+     [
+      1.0,
+      0.0
+     ]
+    ],
+    "_fit": {
+     "side": "in",
+     "cluster": [
+      "C3_035"
+     ],
+     "frames": [
+      51.0,
+      52.0,
+      53.0,
+      54.0
+     ],
+     "max_deg": 9.0,
+     "excess_cm": 3.1,
+     "valid_worst_cm": 2.4
+    }
+   },
+   {
+    "name": "TIE_34_C3_036_4134",
+    "seg": "41>34",
+    "stage": "34",
+    "parent": "THIGH_L",
+    "parts": [
+     "C3_036"
+    ],
+    "pivot_key": [
+     0.023440810694727664,
+     0.14057876802524732,
+     0.10575025562687353
+    ],
+    "axis_key": [
+     0.6482626294084841,
+     0.6541828777332347,
+     0.3896156499962873
+    ],
+    "knots": [
+     [
+      0.63889,
+      0.0
+     ],
+     [
+      0.69444,
+      3.0
+     ],
+     [
+      0.75,
+      0.0
+     ],
+     [
+      1.0,
+      0.0
+     ]
+    ],
+    "_fit": {
+     "side": "out",
+     "cluster": [
+      "C3_035"
+     ],
+     "frames": [
+      48.0
+     ],
+     "max_deg": 3.0,
+     "excess_cm": 3.4,
+     "valid_worst_cm": 0.0
+    }
+   },
+   {
+    "name": "TIE_34_C3_032_4134",
+    "seg": "41>34",
+    "stage": "34",
+    "parent": "TORSO",
+    "parts": [
+     "C3_032"
+    ],
+    "pivot_key": [
+     0.07681604276583268,
+     -0.24110152232071003,
+     0.0487431817104296
+    ],
+    "axis_key": [
+     0.1261819523658063,
+     0.14131873876043155,
+     0.9818895617023827
+    ],
+    "knots": [
+     [
+      0.47222,
+      0.0
+     ],
+     [
+      0.52778,
+      9.0
+     ],
+     [
+      0.58333,
+      0.0
+     ],
+     [
+      1.0,
+      0.0
+     ]
+    ],
+    "_fit": {
+     "side": "out",
+     "cluster": [
+      "C3_078"
+     ],
+     "frames": [
+      42.0
+     ],
+     "max_deg": 9.0,
+     "excess_cm": 2.3,
+     "valid_worst_cm": 0.0
+    }
+   },
+   {
+    "name": "TIE_34_C3_029_4134",
+    "seg": "41>34",
+    "stage": "34",
+    "parent": "FOREARM_L",
+    "parts": [
+     "C3_029"
+    ],
+    "pivot_key": [
+     0.36048742856923666,
+     -0.027566773344521435,
+     0.07269204187374426
+    ],
+    "axis_key": [
+     0.6900517718415078,
+     -0.6984653829810923,
+     0.18966990003798004
+    ],
+    "knots": [
+     [
+      0.0,
+      3.0
+     ],
+     [
+      0.33333,
+      3.0
+     ],
+     [
+      0.38889,
+      0.0
+     ],
+     [
+      1.0,
+      0.0
+     ]
+    ],
+    "_fit": {
+     "side": "out",
+     "cluster": [
+      "C3_002",
+      "C3_028",
+      "C3_114"
+     ],
+     "frames": [
+      35.0
+     ],
+     "max_deg": 3.0,
+     "excess_cm": 2.2,
+     "valid_worst_cm": 0.0
+    }
+   },
+   {
+    "name": "TIE_34_C3_048_3432",
+    "seg": "34>32",
+    "stage": "34",
+    "parent": "FOOT_R",
+    "parts": [
+     "C3_048"
+    ],
+    "pivot_key": [
+     -0.05499221387784513,
+     0.47027066111247434,
+     -0.030579662999096875
+    ],
+    "axis_key": [
+     -6.166775583461436e-09,
+     0.9999999750241242,
+     1.2313376452230792e-07
+    ],
+    "knots": [
+     [
+      0.0,
+      0.0
+     ],
+     [
+      0.22857,
+      0.0
+     ],
+     [
+      0.28571,
+      6.0
+     ],
+     [
+      0.34286,
+      0.0
+     ]
+    ],
+    "_fit": {
+     "side": "out",
+     "cluster": [
+      "C3_101"
+     ],
+     "frames": [
+      69.0
+     ],
+     "max_deg": 6.0,
+     "excess_cm": 2.1,
+     "valid_worst_cm": 2.0
+    }
+   },
+   {
+    "name": "TIE_34_C3_064_4134",
+    "seg": "41>34",
+    "stage": "34",
+    "parent": "ROOF",
+    "parts": [
+     "C3_064"
+    ],
+    "pivot_key": [
+     0.025658113017868363,
+     0.08121534567242054,
+     0.06595369665656722
+    ],
+    "axis_key": [
+     -0.6999118468408685,
+     0.6816677762869059,
+     -0.21319578663788688
+    ],
+    "knots": [
+     [
+      0.5,
+      0.0
+     ],
+     [
+      0.55556,
+      6.0
+     ],
+     [
+      0.61111,
+      0.0
+     ],
+     [
+      1.0,
+      0.0
+     ]
+    ],
+    "_fit": {
+     "side": "out",
+     "cluster": [
+      "C3_035"
+     ],
+     "frames": [
+      43.0
+     ],
+     "max_deg": 6.0,
+     "excess_cm": 2.2,
+     "valid_worst_cm": 0.0
+    }
+   },
+   {
+    "name": "TIE_34_C3_021_4134",
+    "seg": "41>34",
+    "stage": "34",
+    "parent": "ROOF",
+    "parts": [
+     "C3_021"
+    ],
+    "pivot_key": [
+     0.015162014576169485,
+     0.4220599827830389,
+     -0.023625663564990865
+    ],
+    "axis_key": [
+     -0.7883666337005811,
+     -0.22865427197054594,
+     -0.5711350718855435
+    ],
+    "knots": [
+     [
+      0.72222,
+      0.0
+     ],
+     [
+      0.77778,
+      3.0
+     ],
+     [
+      0.83333,
+      0.0
+     ],
+     [
+      1.0,
+      0.0
+     ]
+    ],
+    "_fit": {
+     "side": "out",
+     "cluster": [
+      "C3_037"
+     ],
+     "frames": [
+      51.0
+     ],
+     "max_deg": 3.0,
+     "excess_cm": 2.1,
+     "valid_worst_cm": 0.0
+    }
+   },
+   {
+    "name": "FOOTUP34_L_4134",
+    "seg": "41>34",
+    "stage": "34",
+    "parent": "FOOT_L",
+    "parts": [
+     "C3_025",
+     "C3_055",
+     "C3_056",
+     "C3_066",
+     "C3_069",
+     "C3_080",
+     "C3_101",
+     "C3_105",
+     "C3_107",
+     "C3_117",
+     "C3_119"
+    ],
+    "pivot_key": [
+     0.1293163360639015,
+     0.38768498580707417,
+     -0.007341441673045873
+    ],
+    "axis_key": [
+     0.996332652664854,
+     -0.08494837326669166,
+     -0.010247883350143976
+    ],
+    "knots": [
+     [
+      0.0,
+      0.0
+     ],
+     [
+      0.6,
+      0.0
+     ],
+     [
+      1.0,
+      30.0
+     ]
+    ],
+    "_fix7B": "mid3's FOOT_L plates fold up 30.0 deg into the rear about the ankle (s 0.6 -> key -> s 0.37)"
+   },
+   {
+    "name": "FOOTUP34_L_3432",
+    "seg": "34>32",
+    "stage": "34",
+    "parent": "FOOT_L",
+    "parts": [
+     "C3_025",
+     "C3_055",
+     "C3_056",
+     "C3_066",
+     "C3_069",
+     "C3_080",
+     "C3_101",
+     "C3_105",
+     "C3_107",
+     "C3_117",
+     "C3_119"
+    ],
+    "pivot_key": [
+     0.1293163360639015,
+     0.38768498580707417,
+     -0.007341441673045873
+    ],
+    "axis_key": [
+     0.996332652664854,
+     -0.08494837326669166,
+     -0.010247883350143976
+    ],
+    "knots": [
+     [
+      0.0,
+      30.0
+     ],
+     [
+      1.0,
+      30.0
+     ]
+    ],
+    "_fix7B": "mid3's FOOT_L plates fold up 30.0 deg into the rear about the ankle (s 0.6 -> key -> s 0.37)",
+    "_fix7B_r7f": "round-7 finisher (recheck7 major 3): held at 30 deg through 34>32 (no comb under the rear before stage 32 covers it; the unfold shows the same lab span reversed)"
+   },
+   {
+    "name": "FOOTUP34_R_4134",
+    "seg": "41>34",
+    "stage": "34",
+    "parent": "FOOT_R",
+    "parts": [
+     "C3_043",
+     "C3_048",
+     "C3_049",
+     "C3_113",
+     "C3_122"
+    ],
+    "pivot_key": [
+     -0.10564926537000004,
+     0.3546282572999999,
+     0.007046992530000035
+    ],
+    "axis_key": [
+     0.996332652664854,
+     0.08494837326669166,
+     0.010247883350143976
+    ],
+    "knots": [
+     [
+      0.0,
+      0.0
+     ],
+     [
+      0.6,
+      0.0
+     ],
+     [
+      1.0,
+      30.0
+     ]
+    ],
+    "_fix7B": "mid3's FOOT_R plates fold up 30.0 deg into the rear about the ankle (s 0.6 -> key -> s 0.37)"
+   },
+   {
+    "name": "FOOTUP34_R_3432",
+    "seg": "34>32",
+    "stage": "34",
+    "parent": "FOOT_R",
+    "parts": [
+     "C3_043",
+     "C3_048",
+     "C3_049",
+     "C3_113",
+     "C3_122"
+    ],
+    "pivot_key": [
+     -0.10564926537000004,
+     0.3546282572999999,
+     0.007046992530000035
+    ],
+    "axis_key": [
+     0.996332652664854,
+     0.08494837326669166,
+     0.010247883350143976
+    ],
+    "knots": [
+     [
+      0.0,
+      30.0
+     ],
+     [
+      1.0,
+      30.0
+     ]
+    ],
+    "_fix7B": "mid3's FOOT_R plates fold up 30.0 deg into the rear about the ankle (s 0.6 -> key -> s 0.37)",
+    "_fix7B_r7f": "round-7 finisher (recheck7 major 3): held at 30 deg through 34>32 (no comb under the rear before stage 32 covers it; the unfold shows the same lab span reversed)"
+   },
+   {
+    "name": "TIE_34_C3_081_3432",
+    "seg": "34>32",
+    "stage": "34",
+    "parent": "TORSO",
+    "parts": [
+     "C3_081"
+    ],
+    "pivot_key": [
+     0.21389475094840107,
+     0.2485267993614718,
+     -0.08248229035828696
+    ],
+    "axis_key": [
+     0.0,
+     0.9999999999999996,
+     -6.351236303491336e-17
+    ],
+    "knots": [
+     [
+      0.0,
+      0.0
+     ],
+     [
+      0.02857,
+      0.0
+     ],
+     [
+      0.08571,
+      24.0
+     ],
+     [
+      0.11429,
+      21.0
+     ],
+     [
+      0.14286,
+      18.0
+     ],
+     [
+      0.17143,
+      21.0
+     ],
+     [
+      0.22857,
+      0.0
+     ]
+    ],
+    "_fit": {
+     "side": "out",
+     "cluster": [
+      "C3_119"
+     ],
+     "frames": [
+      62.0,
+      63.0,
+      64.0,
+      65.0
+     ],
+     "max_deg": 24.0,
+     "excess_cm": 4.1,
+     "valid_worst_cm": 2.2
+    }
+   },
+   {
+    "name": "TIE_41_C1_007_4134",
+    "seg": "41>34",
+    "stage": "41",
+    "parent": "FOOT_R",
+    "parts": [
+     "C1_007"
+    ],
+    "pivot_key": [
+     -0.07863612611556349,
+     -0.3408360873644163,
+     -0.3988239293905375
+    ],
+    "axis_key": [
+     0.11457366773773131,
+     0.26023129257663047,
+     -0.9587243897920019
+    ],
+    "knots": [
+     [
+      0.0,
+      0.0
+     ],
+     [
+      0.02778,
+      0.0
+     ],
+     [
+      0.08333,
+      12.0
+     ],
+     [
+      0.11111,
+      9.0
+     ],
+     [
+      0.13889,
+      3.0
+     ],
+     [
+      0.16667,
+      3.0
+     ],
+     [
+      0.22222,
+      3.0
+     ],
+     [
+      0.25,
+      3.0
+     ],
+     [
+      0.27778,
+      3.0
+     ],
+     [
+      1.0,
+      3.0
+     ]
+    ],
+    "_fit": {
+     "side": "in",
+     "cluster": [
+      "C1_002",
+      "C1_005",
+      "C1_007",
+      "C1_016",
+      "C1_025",
+      "C1_036",
+      "C1_037",
+      "C1_038",
+      "C1_046",
+      "C1_047",
+      "C1_050",
+      "C1_055",
+      "C1_057",
+      "C1_058",
+      "C1_068"
+     ],
+     "frames": [
+      26.0,
+      27.0,
+      28.0,
+      29.0,
+      31.0,
+      32.0,
+      33.0
+     ],
+     "max_deg": 12.0,
+     "excess_cm": 3.9,
+     "valid_worst_cm": 2.3
+    }
+   },
+   {
+    "name": "TIE_34_C3_012_4134",
+    "seg": "41>34",
+    "stage": "34",
+    "parent": "THIGH_R",
+    "parts": [
+     "C3_012"
+    ],
+    "pivot_key": [
+     -0.18389466146601097,
+     0.13427836308345686,
+     0.021912771952960673
+    ],
+    "axis_key": [
+     -3.364337289244401e-08,
+     1.0000000259228403,
+     4.4022401863450055e-08
+    ],
+    "knots": [
+     [
+      0.30556,
+      0.0
+     ],
+     [
+      0.36111,
+      9.0
+     ],
+     [
+      0.44444,
+      9.0
+     ],
+     [
+      0.52778,
+      12.0
+     ],
+     [
+      0.58333,
+      0.0
+     ],
+     [
+      1.0,
+      0.0
+     ]
+    ],
+    "_fit": {
+     "side": "out",
+     "cluster": [
+      "C3_065"
+     ],
+     "frames": [
+      36.0,
+      39.0,
+      42.0
+     ],
+     "max_deg": 12.0,
+     "excess_cm": 3.3,
+     "valid_worst_cm": 2.7
+    }
+   },
+   {
+    "name": "TIE_34_C3_073_4134",
+    "seg": "41>34",
+    "stage": "34",
+    "parent": "SHIN_R",
+    "parts": [
+     "C3_073"
+    ],
+    "pivot_key": [
+     -0.20628367111407317,
+     0.3779674118597364,
+     -0.031820090169658616
+    ],
+    "axis_key": [
+     -0.25902453641492507,
+     0.3520839291513204,
+     0.8994125519992094
+    ],
+    "knots": [
+     [
+      0.0,
+      21.0
+     ],
+     [
+      0.27778,
+      21.0
+     ],
+     [
+      0.30556,
+      21.0
+     ],
+     [
+      0.33333,
+      18.0
+     ],
+     [
+      0.36111,
+      18.0
+     ],
+     [
+      0.38889,
+      18.0
+     ],
+     [
+      0.41667,
+      15.0
+     ],
+     [
+      0.47222,
+      0.0
+     ],
+     [
+      1.0,
+      0.0
+     ]
+    ],
+    "_fit": {
+     "side": "out",
+     "cluster": [
+      "C3_043",
+      "C3_049",
+      "C3_113",
+      "C3_122"
+     ],
+     "frames": [
+      33.0,
+      34.0,
+      35.0,
+      36.0,
+      37.0,
+      38.0
+     ],
+     "max_deg": 21.0,
+     "excess_cm": 2.6,
+     "valid_worst_cm": 2.7
+    }
+   },
+   {
+    "name": "TIE_34_C3_044_4134",
+    "seg": "41>34",
+    "stage": "34",
+    "parent": "HOOD",
+    "parts": [
+     "C3_044"
+    ],
+    "pivot_key": [
+     -0.08485096789525283,
+     -0.4056235890337453,
+     0.012165451669644216
+    ],
+    "axis_key": [
+     0.5973800622132661,
+     0.6136282813847341,
+     -0.5163306581854118
+    ],
+    "knots": [
+     [
+      0.41667,
+      0.0
+     ],
+     [
+      0.47222,
+      -3.0
+     ],
+     [
+      0.52778,
+      0.0
+     ],
+     [
+      1.0,
+      0.0
+     ]
+    ],
+    "_fit": {
+     "side": "in",
+     "cluster": [
+      "C3_044"
+     ],
+     "frames": [
+      40.0
+     ],
+     "max_deg": 3.0,
+     "excess_cm": 2.4,
+     "valid_worst_cm": 0.0
+    }
+   },
+   {
+    "name": "TIE_41_C1_029_4134",
+    "seg": "41>34",
+    "stage": "41",
+    "parent": "ROOF",
+    "parts": [
+     "C1_029"
+    ],
+    "pivot_key": [
+     0.08239513038531517,
+     -0.16135299696247096,
+     0.024576302793489865
+    ],
+    "axis_key": [
+     0.8809016453503193,
+     -0.45423007002965005,
+     -0.13299373932617795
+    ],
+    "knots": [
+     [
+      0.0,
+      0.0
+     ],
+     [
+      0.11111,
+      0.0
+     ],
+     [
+      0.16667,
+      6.0
+     ],
+     [
+      0.22222,
+      0.0
+     ]
+    ],
+    "_fit": {
+     "side": "out",
+     "cluster": [
+      "C1_023"
+     ],
+     "frames": [
+      29.0
+     ],
+     "max_deg": 6.0,
+     "excess_cm": 2.3,
+     "valid_worst_cm": 0.0
+    }
+   },
+   {
+    "name": "TIE_34_C3_021_3432",
+    "seg": "34>32",
+    "stage": "34",
+    "parent": "ROOF",
+    "parts": [
+     "C3_021"
+    ],
+    "pivot_key": [
+     -0.11323860445718939,
+     0.33737947970600146,
+     0.00202680976071129
+    ],
+    "axis_key": [
+     -0.053910597984510505,
+     -0.9922279829882064,
+     0.11214846053383119
+    ],
+    "knots": [
+     [
+      0.0,
+      0.0
+     ],
+     [
+      0.14286,
+      0.0
+     ],
+     [
+      0.2,
+      3.0
+     ],
+     [
+      0.22857,
+      3.0
+     ],
+     [
+      0.28571,
+      0.0
+     ]
+    ],
+    "_fit": {
+     "side": "out",
+     "cluster": [
+      "C3_066"
+     ],
+     "frames": [
+      66.0,
+      67.0
+     ],
+     "max_deg": 3.0,
+     "excess_cm": 2.3,
+     "valid_worst_cm": 2.0
+    }
+   },
+   {
+    "name": "TIE_41_C1_069_4341",
+    "seg": "43>41",
+    "stage": "41",
+    "parent": "HOOD",
+    "parts": [
+     "C1_069"
+    ],
+    "pivot_key": [
+     -0.0801525153578632,
+     -0.15490924283289093,
+     0.03995770326605888
+    ],
+    "axis_key": [
+     -0.8988327397176248,
+     0.38841177582986774,
+     0.20306658981332987
+    ],
+    "knots": [
+     [
+      0.58333,
+      0.0
+     ],
+     [
+      0.75,
+      3.0
+     ],
+     [
+      0.91667,
+      0.0
+     ],
+     [
+      1.0,
+      0.0
+     ]
+    ],
+    "_fit": {
+     "side": "in",
+     "cluster": [
+      "C1_069"
+     ],
+     "frames": [
+      20.0
+     ],
+     "max_deg": 3.0,
+     "excess_cm": 2.2,
+     "valid_worst_cm": 0.0
+    }
+   },
+   {
+    "name": "TIE_34_C3_092_4134",
+    "seg": "41>34",
+    "stage": "34",
+    "parent": "UPPERARM_L",
+    "parts": [
+     "C3_092"
+    ],
+    "pivot_key": [
+     0.23094696028534387,
+     -0.21001416509146084,
+     0.074324057958716
+    ],
+    "axis_key": [
+     0.5861375273516058,
+     0.7850147410747809,
+     -0.20048614554858982
+    ],
+    "knots": [
+     [
+      0.47222,
+      0.0
+     ],
+     [
+      0.52778,
+      3.0
+     ],
+     [
+      0.58333,
+      0.0
+     ],
+     [
+      1.0,
+      0.0
+     ]
+    ],
+    "_fit": {
+     "side": "in",
+     "cluster": [
+      "C3_092"
+     ],
+     "frames": [
+      42.0
+     ],
+     "max_deg": 3.0,
+     "excess_cm": 2.1,
+     "valid_worst_cm": 2.0
+    }
+   }
+  ],
+  "top_guard": {
+   "34>32": {
+    "A": {
+     "groups": [
+      "ROOF",
+      "TORSO"
+     ],
+     "m": 0.008,
+     "t": 0.1,
+     "pad": 0.02,
+     "other_skip_groups": [
+      "FOREARM_L",
+      "FOREARM_R",
+      "HAND_L",
+      "HAND_R"
+     ]
+    }
+   },
+   "41>34": {
+    "B": {
+     "groups": [
+      "ROOF",
+      "TORSO",
+      "HOOD"
+     ],
+     "m": 0.008,
+     "t": 0.08,
+     "pad": 0.02,
+     "ref": "p98"
+    }
+   }
+  },
+  "ramp_end": {
+   "34>32": {
+    "A": 69.0
+   }
+  },
+  "attach_guard": {
+   "43>41": {
+    "A": {
+     "lim": 0.003
+    },
+    "B": {
+     "lim": 0.003
+    }
+   },
+   "41>34": {
+    "A": {
+     "lim": 0.003
+    },
+    "B": {
+     "lim": 0.003
+    }
+   },
+   "34>32": {
+    "A": {
+     "lim": 0.003
+    }
+   }
+  },
+  "part_guard": {
+   "41>34": {
+    "B": {
+     "lim": 0.004
+    }
+   }
+  },
+  "centroid_match": {
+   "41>34": {
+    "target": 0.0266,
+    "f": 0.5,
+    "cap": 0.006,
+    "_note": "fix6B: the 41>34 visible-centroid step left after the ICP moves cut to <= 13 cm by one translation split between the two meshes (wheel groups excluded, <= 2.9 cm each)"
+   }
+  },
+  "follow": {
+   "41>34": {
+    "B": {
+     "C3_087": "auto",
+     "C3_098": "C3_003"
+    },
+    "A": {
+     "C1_053": "auto",
+     "C1_070": "auto"
+    }
+   },
+   "34>32": {
+    "A": {
+     "C3_098": "C3_003",
+     "C3_100": "auto"
+    }
+   },
+   "_note": "fix7B: these parts take the meeting move of the part they hang on (plan2.follow); their tie hinges dropped"
+  }
+ },
+ "_fix5_note": "fix5 (round 5, NOTES_fix5.md): p5 + sub-hinges NOSE41/NOSE42 (fix2.subhinge: mid1's car-face parts and mid2's nose keep their world facing through 41>42 on one hinge each, fixed on HOOD), 41>42 via re-fitted with the cluster-attachment term (fit6/fit_B.json), door_match 34>32 mode axis_top f 0.85, top_guard 34>32 (mid3's raised rear deck onto the car's top line), ramp_end 34>32 A 69 (mid3's corrections done before lab 70), attach_guard (meeting moves of a detaching chain scaled back); chain5 = chain4b + hinge_refit of UPPERARM_L/R, FOOT_L; comp_fix removed from the pipeline",
+ "_fix5cont_note": "fix5 round-5 continuation: fix2.subhinge = NOSE41/NOSE42 + 62 TIE_* hinges (pl/fit_ties.py, 4 fitting rounds on pl/comp_scan2.py; ties that pushed the 42>34 / 34>32 coverage steps over 10 % dropped): one part per detached-cluster event turns about one line fixed on its own rig group (angle 0 at the stage key) so the cluster stays linked without comp_fix; fix2.part_guard 42>34 B: a single part's meeting move is scaled back when it takes the part off its stage at the swap (C3_053); game warp: meetings on game 1,4,6,9 + --minimax (pl/run_all.sh)",
+ "_fix6B_note": "fix6B strategy B (D51 B / D56): mid2 dropped (stages 43 41 34 32); mid1's legs keyed TUCKED (chain6B poses 41 W_key, pl6/tuck.py); 41>34 meeting at lab 33.0000; ties of 43>41 / 41>42 / 42>34 / stage 42 dropped (64 -> 17 sub-hinges); doors close over s 0.460-1.000 of 34>32",
+ "_fix6B_r6_note": "round 6 finisher (strategy B): fix2.subhinge = p8B list + 15 TIE_* sub-hinges fitted by pl/fit_ties.py on the p8B plan (r6/ties/scan0.json -> sub1.json, one round; TIE_34_C3_012_3432, TIE_34_C3_098_3432 and TIE_34_C3_100_3432 dropped: the Blender gate showed a 4.7 cm SHIN_R detachment at lab 67 and C3_098 went 2.2 -> 3.2 cm; a second round made it worse and was not used). comp_scan2 fails 33 -> 19 lab frames, worst 3.9 -> 3.6 cm; swap6 steps unchanged",
+ "_fix7B_notes": [
+  {
+   "fix2.tuck.41>34.A.max_deg": 20,
+   "fix2.tuck.41>34.B.max_deg": 20,
+   "fix2.tuck.34>32.A.max_deg": 20,
+   "fix2.top_guard.41>34": {
+    "B": {
+     "groups": [
+      "ROOF",
+      "TORSO",
+      "HOOD"
+     ],
+     "m": 0.008,
+     "t": 0.1,
+     "pad": 0.02
+    }
+   }
+  },
+  {
+   "fix2.tuck.41>34.A.d90": 0.035,
+   "fix2.tuck.41>34.B.d90": 0.04
+  },
+  {
+   "fix2.top_guard.41>34.B.ref": "p98",
+   "fix2.top_guard.41>34.B.t": 0.08
+  },
+  {
+   "fix2.tuck.41>34.A.d90": 0.05
+  }
+ ]
+}

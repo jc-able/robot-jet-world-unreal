@@ -1,0 +1,18 @@
+memgate: granted 12 GB (budget was 52.2 GB, available 94.7, reserve 25.6)
+00:00.281  blend            | Read blend: "~/RobotJetWorld/SourceArt/car/export/r9D/_input/car_master_p10.blend"
+[    0.2s] armature
+[    3.3s] wheels
+[    3.3s] sockets
+[    3.5s] lamp faces
+[    3.7s] meshes
+
+FBX export starting... '~/RobotJetWorld/SourceArt/car/export/r9D/RJ_Character.fbx'
+export finished in 0.1844 sec.
+[    3.9s] fbx
+[    5.2s] tex MS_Car43
+[    6.6s] tex MS_Car34
+[    7.9s] tex MS_Car32
+CHARACTER_DONE {"path": "~/RobotJetWorld/SourceArt/car/export/r9D/RJ_Character.fbx", "result": ["FINISHED"], "seconds": 0.2, "bytes": 6172844} 351 {'43': 39148, '34': 38560, '32': 37730}
+Blender 5.2.2 LTS (hash d13f752e3b9c built 2026-09-15 01:49:19)
+
+Blender quit

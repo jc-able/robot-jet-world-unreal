@@ -1,0 +1,92 @@
+{
+ "script": "build_forest",
+ "started": "2026-11-27 04:52:02",
+ "log": [
+  "    0.0 steps ['collider', 'place', 'check']",
+  "    0.7 load_level True",
+  "    0.7 loaded actor descs 598",
+  "    0.7 removed previous forest actors 70",
+  "    1.8 forest placed {\"trees\": 311371, \"wood_leaves\": 622742, \"colliders\": 311371, \"city_colliders\": 1126, \"cells\": 69, \"missing\": [], \"seconds\": 0.8}",
+  "    4.2 saved True 2.4 s"
+ ],
+ "errors": [],
+ "checks": {
+  "collider": {
+   "elems": {
+    "box_elems": 0,
+    "sphere_elems": 0,
+    "sphyl_elems": 0,
+    "convex_elems": 1
+   },
+   "trace_flag": "<CollisionTraceFlag.CTF_USE_SIMPLE_AS_COMPLEX: 2>",
+   "bounds_origin_cm": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "bounds_extent_cm": [
+    50.0,
+    50.0,
+    50.0
+   ]
+  },
+  "forest": {
+   "trees": 311371,
+   "wood_leaves": 622742,
+   "colliders": 311371,
+   "city_colliders": 1126,
+   "cells": 69,
+   "missing": [],
+   "seconds": 0.8
+  },
+  "checks": {
+   "collider_instances": 312497,
+   "collider_components": 70,
+   "all_hidden": true,
+   "responses": {
+    "RJRobot": "<CollisionResponseType.ECR_BLOCK: 2>",
+    "RJJet": "<CollisionResponseType.ECR_IGNORE: 0>",
+    "RJCamera": "<CollisionResponseType.ECR_IGNORE: 0>",
+    "RJGround": "<CollisionResponseType.ECR_IGNORE: 0>",
+    "Visibility": "<CollisionResponseType.ECR_IGNORE: 0>",
+    "Camera": "<CollisionResponseType.ECR_IGNORE: 0>",
+    "Pawn": "<CollisionResponseType.ECR_IGNORE: 0>",
+    "profile": "RJ_Trunk",
+    "enabled": "<CollisionEnabled.QUERY_ONLY: 1>"
+   },
+   "trace_type_names": [
+    "ECC_CAMERA",
+    "ECC_RJ_CAMERA",
+    "ECC_RJ_GROUND",
+    "ECC_VISIBILITY",
+    "TRACE_TYPE_QUERY1",
+    "TRACE_TYPE_QUERY2"
+   ],
+   "traces_through_trunk": {
+    "Visibility": {
+     "blocking": false,
+     "hit_collider": false
+    },
+    "Camera": {
+     "blocking": false,
+     "hit_collider": false
+    },
+    "RJCamera": {
+     "blocking": false,
+     "hit_collider": false
+    },
+    "RJGround": {
+     "blocking": false,
+     "hit_collider": false
+    }
+   },
+   "sample_cm": [
+    -195036,
+    -399751,
+    5602
+   ]
+  }
+ },
+ "seconds": 4.2,
+ "ok": true
+}

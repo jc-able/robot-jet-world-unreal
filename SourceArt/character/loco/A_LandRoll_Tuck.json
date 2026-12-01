@@ -1,0 +1,578 @@
+{
+ "clip": "A_LandRoll_Tuck",
+ "fps": 120,
+ "duration": 2.73333,
+ "frames_film": null,
+ "keys": 329,
+ "carrier_speed": 20.5183,
+ "loop": false,
+ "push_foot": null,
+ "takeoff_time": null,
+ "switch_t": null,
+ "phases": [
+  {
+   "t0": 0.0,
+   "t1": 2.73333,
+   "kind": "ground"
+  }
+ ],
+ "boundaries": [
+  {
+   "t": 0.0,
+   "kind": "touchdown",
+   "centroid_above_root_cm": [
+    400.0,
+    489.67
+   ],
+   "note": "from A_FallPose / A_UnfoldFall (air, 400) or a chain crossfade into chain_in"
+  }
+ ],
+ "end_body": null,
+ "stages": {
+  "43": [
+   [
+    0.0,
+    2.73333
+   ]
+  ],
+  "41": [],
+  "42": [],
+  "34": [],
+  "32": []
+ },
+ "events": [
+  {
+   "t": 0.0,
+   "name": "touchdown",
+   "side": "R"
+  },
+  {
+   "t": 0.3,
+   "name": "chain_in"
+  },
+  {
+   "t": 0.36,
+   "name": "hand_plant",
+   "side": "L"
+  },
+  {
+   "t": 0.36,
+   "name": "hand_plant",
+   "side": "R"
+  },
+  {
+   "t": 0.6,
+   "name": "roll_contact",
+   "side": "B"
+  },
+  {
+   "t": 0.84,
+   "name": "roll_contact",
+   "side": "B"
+  },
+  {
+   "t": 1.05,
+   "name": "chain_out"
+  },
+  {
+   "t": 1.06833,
+   "name": "getup",
+   "side": "L"
+  },
+  {
+   "t": 1.06833,
+   "name": "plant",
+   "side": "L"
+  },
+  {
+   "t": 1.40167,
+   "name": "footstep",
+   "side": "R"
+  },
+  {
+   "t": 1.81833,
+   "name": "footstep",
+   "side": "L"
+  },
+  {
+   "t": 2.31833,
+   "name": "footstep",
+   "side": "R"
+  }
+ ],
+ "morph": {
+  "NoseBend": [
+   [
+    0.0,
+    0.0
+   ],
+   [
+    2.73333,
+    0.0
+   ]
+  ]
+ },
+ "centroid": [
+  [
+   0.0,
+   -0.03,
+   0.08,
+   489.67
+  ],
+  [
+   0.04167,
+   -0.03,
+   0.01,
+   462.79
+  ],
+  [
+   0.08333,
+   -0.04,
+   -0.08,
+   442.18
+  ],
+  [
+   0.125,
+   -0.04,
+   -0.15,
+   425.0
+  ],
+  [
+   0.16667,
+   -0.04,
+   -0.23,
+   408.43
+  ],
+  [
+   0.20833,
+   -0.05,
+   -0.3,
+   389.65
+  ],
+  [
+   0.25,
+   3.28,
+   -0.38,
+   379.52
+  ],
+  [
+   0.29167,
+   17.44,
+   -0.45,
+   349.54
+  ],
+  [
+   0.33333,
+   20.31,
+   -0.54,
+   287.49
+  ],
+  [
+   0.375,
+   20.67,
+   -0.54,
+   208.46
+  ],
+  [
+   0.41667,
+   21.64,
+   -0.55,
+   192.54
+  ],
+  [
+   0.45833,
+   23.38,
+   -0.54,
+   188.12
+  ],
+  [
+   0.5,
+   25.95,
+   -0.52,
+   230.59
+  ],
+  [
+   0.54167,
+   29.29,
+   -0.52,
+   270.65
+  ],
+  [
+   0.58333,
+   33.31,
+   -0.51,
+   299.12
+  ],
+  [
+   0.625,
+   37.81,
+   -0.49,
+   330.77
+  ],
+  [
+   0.66667,
+   42.6,
+   -0.49,
+   354.68
+  ],
+  [
+   0.70833,
+   47.43,
+   -0.48,
+   380.34
+  ],
+  [
+   0.75,
+   52.08,
+   -0.46,
+   371.62
+  ],
+  [
+   0.79167,
+   56.31,
+   -0.46,
+   338.91
+  ],
+  [
+   0.83333,
+   59.94,
+   -0.45,
+   287.55
+  ],
+  [
+   0.875,
+   62.83,
+   -0.45,
+   226.61
+  ],
+  [
+   0.91667,
+   64.9,
+   -0.46,
+   199.71
+  ],
+  [
+   0.95833,
+   66.17,
+   -0.43,
+   223.97
+  ],
+  [
+   1.0,
+   66.74,
+   -0.45,
+   218.15
+  ],
+  [
+   1.04167,
+   66.87,
+   -0.45,
+   219.11
+  ],
+  [
+   1.08333,
+   58.85,
+   0.25,
+   232.37
+  ],
+  [
+   1.125,
+   43.28,
+   -1.31,
+   247.9
+  ],
+  [
+   1.16667,
+   28.11,
+   -1.34,
+   256.45
+  ],
+  [
+   1.20833,
+   15.61,
+   -2.17,
+   267.5
+  ],
+  [
+   1.25,
+   9.65,
+   -1.43,
+   277.47
+  ],
+  [
+   1.29167,
+   6.23,
+   -1.53,
+   285.05
+  ],
+  [
+   1.33333,
+   1.59,
+   -1.89,
+   288.47
+  ],
+  [
+   1.375,
+   -7.03,
+   -1.37,
+   293.67
+  ],
+  [
+   1.41667,
+   -14.8,
+   -2.0,
+   301.66
+  ],
+  [
+   1.45833,
+   -21.3,
+   -2.33,
+   316.95
+  ],
+  [
+   1.5,
+   -24.44,
+   -3.14,
+   333.43
+  ],
+  [
+   1.54167,
+   -25.8,
+   -3.82,
+   348.78
+  ],
+  [
+   1.58333,
+   -26.37,
+   -2.88,
+   362.96
+  ],
+  [
+   1.625,
+   -24.48,
+   -2.58,
+   377.23
+  ],
+  [
+   1.66667,
+   -19.43,
+   -2.26,
+   387.47
+  ],
+  [
+   1.70833,
+   -11.94,
+   -2.58,
+   393.47
+  ],
+  [
+   1.75,
+   -2.76,
+   -2.35,
+   394.95
+  ],
+  [
+   1.79167,
+   6.89,
+   -3.46,
+   394.8
+  ],
+  [
+   1.83333,
+   14.79,
+   -1.19,
+   396.08
+  ],
+  [
+   1.875,
+   17.94,
+   -4.16,
+   400.46
+  ],
+  [
+   1.91667,
+   19.75,
+   -2.48,
+   403.52
+  ],
+  [
+   1.95833,
+   21.42,
+   -3.28,
+   409.71
+  ],
+  [
+   2.0,
+   21.41,
+   -2.87,
+   418.83
+  ],
+  [
+   2.04167,
+   20.82,
+   -3.81,
+   427.99
+  ],
+  [
+   2.08333,
+   19.85,
+   -2.91,
+   432.74
+  ],
+  [
+   2.125,
+   15.65,
+   -3.41,
+   436.71
+  ],
+  [
+   2.16667,
+   10.29,
+   -3.33,
+   436.11
+  ],
+  [
+   2.20833,
+   4.0,
+   -3.23,
+   432.67
+  ],
+  [
+   2.25,
+   -2.52,
+   -3.5,
+   426.34
+  ],
+  [
+   2.29167,
+   -8.17,
+   -2.34,
+   418.49
+  ],
+  [
+   2.33333,
+   -12.93,
+   2.16,
+   413.99
+  ],
+  [
+   2.375,
+   -17.98,
+   -6.38,
+   414.56
+  ],
+  [
+   2.41667,
+   -21.24,
+   -2.17,
+   413.52
+  ],
+  [
+   2.45833,
+   -22.52,
+   -6.23,
+   414.24
+  ],
+  [
+   2.5,
+   -22.05,
+   -10.86,
+   419.5
+  ],
+  [
+   2.54167,
+   -21.1,
+   -14.09,
+   426.9
+  ],
+  [
+   2.58333,
+   -19.1,
+   -12.04,
+   432.9
+  ],
+  [
+   2.625,
+   -15.03,
+   -8.54,
+   439.8
+  ],
+  [
+   2.66667,
+   -9.91,
+   -6.05,
+   442.65
+  ],
+  [
+   2.70833,
+   -4.2,
+   -2.56,
+   441.81
+  ]
+ ],
+ "centroid_space": "cm relative to root, UE component space (Blender x, -y, z): +Y = forward (the leader mesh has yaw -90, so actor +X)",
+ "foot_flat": {
+  "L": [
+   [
+    1.05,
+    1.29167
+   ],
+   [
+    1.81667,
+    2.03333
+   ]
+  ],
+  "R": [
+   [
+    0.0,
+    0.225
+   ],
+   [
+    1.4,
+    1.625
+   ],
+   [
+    2.31667,
+    2.54167
+   ]
+  ]
+ },
+ "foot_contact": {
+  "L": [
+   [
+    1.05,
+    1.29167
+   ],
+   [
+    1.81667,
+    2.03333
+   ]
+  ],
+  "R": [
+   [
+    0.0,
+    0.225
+   ],
+   [
+    1.4,
+    1.625
+   ],
+   [
+    2.31667,
+    2.54167
+   ]
+  ]
+ },
+ "foot_contact_note": "foot_flat = sole flat on the ground (lock the foot); foot_contact = heel strike -> toe-off (includes the heel rocker and the heel rise, where the foot pivots about its heel / toe)",
+ "ground_cm": 0.0,
+ "fixes": [],
+ "derived_from": "A_LandRoll (film 465-522): 0-0.30 s and its get-up tail from 0.69 s kept; the forward tuck roll in between is procedural",
+ "notes": "R3 forward tuck roll (P44 J8). 0-0.30 s = A_LandRoll's touchdown and dive; 0.30-1.05 s = a forward tuck roll: the TORSO pitches through a full 360 deg (about the actor's right axis) on top of the film's own path from its 0.30 s pose to its 0.69 s pose, hands plant, legs tucked (thighs -112, knees 128 deg), head tucked, the body ground-clamped on its lowest point (back, then hips) and carried at the film carrier speed 20.52 m/s; from 1.05 s = A_LandRoll's own get-up tail (from 0.69 s) shifted 0.36 s later and 7.39 m further, so it rises straight into the run like R1. Events: chain_in / chain_out, hand_plant, roll_contact (side B = back), the film's tail events shifted. root is keyed identity (in place); move the actor at carrier_speed (play rate = v / carrier_speed on ground). Only stage 43 (the robot) is visible.",
+ "roll_type": 3,
+ "chain": {
+  "chain_in": 0.3,
+  "chain_out": 1.05,
+  "note": "crossfade INTO chain_in from the previous roll's chain_out; the roll itself is 0.75 s (R1's is 0.39 s)"
+ },
+ "contact_ground_speed_mps_median": -0.05
+}

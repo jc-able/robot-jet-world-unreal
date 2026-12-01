@@ -1,0 +1,471 @@
+{
+ "normal_convention": "OpenGL (+Y green) as authored; UE expects DirectX: flip green (verify on one stage under raking light)",
+ "mask": "R roughness, G metallic, B coat weight (linear, 8-bit PNG); object-space roughness noise of ultra_shading NOT baked",
+ "constants": {
+  "specular": 0.5,
+  "metal_roughness": 0.5,
+  "canopy_roughness": 0.08,
+  "canopy_coat": 1.0,
+  "canopy_coat_roughness": 0.03,
+  "paint_coat_roughness": 0.14,
+  "noise_film": "roughness += noise(scale 3) * +-0.07 + noise(scale 60) * +-0.05 (object space)"
+ },
+ "slots": {
+  "MS_Jet32": {
+   "mesh": "SK_Jet32",
+   "jet_skin": true,
+   "paint_roughness": 0.47,
+   "paint_coat": 0.06,
+   "normal_strength": 0.2,
+   "basecolor": {
+    "file": "MS_Jet32_basecolor.jpg",
+    "size": [
+     4096,
+     4096
+    ],
+    "colorspace": "sRGB"
+   },
+   "normal": {
+    "file": "MS_Jet32_normal.png",
+    "size": [
+     2048,
+     2048
+    ],
+    "colorspace": "Non-Color"
+   },
+   "mask": {
+    "file": "MS_Jet32_mask.png",
+    "size": [
+     2048,
+     2048
+    ],
+    "colorspace": "Non-Color",
+    "mean_rgb": [
+     0.4803,
+     0.0173,
+     0.085
+    ],
+    "metal_texels_pct": 2.22,
+    "canopy_texels_pct": 2.53
+   }
+  },
+  "MS_Robot_0": {
+   "mesh": "SK_Robot43",
+   "jet_skin": false,
+   "paint_roughness": 0.4,
+   "paint_coat": 0.22,
+   "normal_strength": 0.45,
+   "basecolor": {
+    "file": "MS_Robot_0_basecolor.jpg",
+    "size": [
+     1024,
+     1024
+    ],
+    "colorspace": "sRGB"
+   },
+   "normal": {
+    "file": "MS_Robot_0_normal.jpg",
+    "size": [
+     1024,
+     1024
+    ],
+    "colorspace": "Non-Color"
+   },
+   "mask": {
+    "file": "MS_Robot_0_mask.png",
+    "size": [
+     1024,
+     1024
+    ],
+    "colorspace": "Non-Color",
+    "mean_rgb": [
+     0.3852,
+     0.0171,
+     0.2644
+    ],
+    "metal_texels_pct": 1.9,
+    "canopy_texels_pct": 6.2
+   }
+  },
+  "MS_Robot_1": {
+   "mesh": "SK_Robot43",
+   "jet_skin": false,
+   "paint_roughness": 0.4,
+   "paint_coat": 0.22,
+   "normal_strength": 0.45,
+   "basecolor": {
+    "file": "MS_Robot_1_basecolor.jpg",
+    "size": [
+     1024,
+     1024
+    ],
+    "colorspace": "sRGB"
+   },
+   "normal": {
+    "file": "MS_Robot_1_normal.jpg",
+    "size": [
+     1024,
+     1024
+    ],
+    "colorspace": "Non-Color"
+   },
+   "mask": {
+    "file": "MS_Robot_1_mask.png",
+    "size": [
+     1024,
+     1024
+    ],
+    "colorspace": "Non-Color",
+    "mean_rgb": [
+     0.4041,
+     0.0314,
+     0.2176
+    ],
+    "metal_texels_pct": 2.6,
+    "canopy_texels_pct": 0.61
+   }
+  },
+  "MS_Robot_2": {
+   "mesh": "SK_Robot43",
+   "jet_skin": false,
+   "paint_roughness": 0.4,
+   "paint_coat": 0.22,
+   "normal_strength": 0.45,
+   "basecolor": {
+    "file": "MS_Robot_2_basecolor.jpg",
+    "size": [
+     1024,
+     1024
+    ],
+    "colorspace": "sRGB"
+   },
+   "normal": {
+    "file": "MS_Robot_2_normal.jpg",
+    "size": [
+     1024,
+     1024
+    ],
+    "colorspace": "Non-Color"
+   },
+   "mask": {
+    "file": "MS_Robot_2_mask.png",
+    "size": [
+     1024,
+     1024
+    ],
+    "colorspace": "Non-Color",
+    "mean_rgb": [
+     0.4049,
+     0.0298,
+     0.2161
+    ],
+    "metal_texels_pct": 2.51,
+    "canopy_texels_pct": 0.4
+   }
+  },
+  "MS_Robot_3": {
+   "mesh": "SK_Robot43",
+   "jet_skin": false,
+   "paint_roughness": 0.4,
+   "paint_coat": 0.22,
+   "normal_strength": 0.45,
+   "basecolor": {
+    "file": "MS_Robot_3_basecolor.jpg",
+    "size": [
+     512,
+     512
+    ],
+    "colorspace": "sRGB"
+   },
+   "normal": {
+    "file": "MS_Robot_3_normal.jpg",
+    "size": [
+     512,
+     512
+    ],
+    "colorspace": "Non-Color"
+   },
+   "mask": {
+    "file": "MS_Robot_3_mask.png",
+    "size": [
+     512,
+     512
+    ],
+    "colorspace": "Non-Color",
+    "mean_rgb": [
+     0.4008,
+     0.0286,
+     0.2165
+    ],
+    "metal_texels_pct": 2.49,
+    "canopy_texels_pct": 0.35
+   }
+  },
+  "MS_Robot_4": {
+   "mesh": "SK_Robot43",
+   "jet_skin": false,
+   "paint_roughness": 0.4,
+   "paint_coat": 0.22,
+   "normal_strength": 0.45,
+   "basecolor": {
+    "file": "MS_Robot_4_basecolor.jpg",
+    "size": [
+     512,
+     512
+    ],
+    "colorspace": "sRGB"
+   },
+   "normal": {
+    "file": "MS_Robot_4_normal.jpg",
+    "size": [
+     512,
+     512
+    ],
+    "colorspace": "Non-Color"
+   },
+   "mask": {
+    "file": "MS_Robot_4_mask.png",
+    "size": [
+     512,
+     512
+    ],
+    "colorspace": "Non-Color",
+    "mean_rgb": [
+     0.3994,
+     0.0285,
+     0.2198
+    ],
+    "metal_texels_pct": 2.53,
+    "canopy_texels_pct": 0.75
+   }
+  },
+  "MS_Robot_5": {
+   "mesh": "SK_Robot43",
+   "jet_skin": false,
+   "paint_roughness": 0.4,
+   "paint_coat": 0.22,
+   "normal_strength": 0.45,
+   "basecolor": {
+    "file": "MS_Robot_5_basecolor.jpg",
+    "size": [
+     512,
+     512
+    ],
+    "colorspace": "sRGB"
+   },
+   "normal": {
+    "file": "MS_Robot_5_normal.jpg",
+    "size": [
+     512,
+     512
+    ],
+    "colorspace": "Non-Color"
+   },
+   "mask": {
+    "file": "MS_Robot_5_mask.png",
+    "size": [
+     512,
+     512
+    ],
+    "colorspace": "Non-Color",
+    "mean_rgb": [
+     0.3999,
+     0.0203,
+     0.2183
+    ],
+    "metal_texels_pct": 1.65,
+    "canopy_texels_pct": 0.35
+   }
+  },
+  "MS_Robot_6": {
+   "mesh": "SK_Robot43",
+   "jet_skin": false,
+   "paint_roughness": 0.4,
+   "paint_coat": 0.22,
+   "normal_strength": 0.45,
+   "basecolor": {
+    "file": "MS_Robot_6_basecolor.jpg",
+    "size": [
+     512,
+     512
+    ],
+    "colorspace": "sRGB"
+   },
+   "normal": {
+    "file": "MS_Robot_6_normal.jpg",
+    "size": [
+     512,
+     512
+    ],
+    "colorspace": "Non-Color"
+   },
+   "mask": {
+    "file": "MS_Robot_6_mask.png",
+    "size": [
+     512,
+     512
+    ],
+    "colorspace": "Non-Color",
+    "mean_rgb": [
+     0.396,
+     0.0018,
+     0.2271
+    ],
+    "metal_texels_pct": 0.21,
+    "canopy_texels_pct": 0.95
+   }
+  },
+  "MS_Robot_7": {
+   "mesh": "SK_Robot43",
+   "jet_skin": false,
+   "paint_roughness": 0.4,
+   "paint_coat": 0.22,
+   "normal_strength": 0.45,
+   "basecolor": {
+    "file": "MS_Robot_7_basecolor.jpg",
+    "size": [
+     512,
+     512
+    ],
+    "colorspace": "sRGB"
+   },
+   "normal": {
+    "file": "MS_Robot_7_normal.jpg",
+    "size": [
+     512,
+     512
+    ],
+    "colorspace": "Non-Color"
+   },
+   "mask": {
+    "file": "MS_Robot_7_mask.png",
+    "size": [
+     512,
+     512
+    ],
+    "colorspace": "Non-Color",
+    "mean_rgb": [
+     0.3948,
+     0.0017,
+     0.23
+    ],
+    "metal_texels_pct": 0.19,
+    "canopy_texels_pct": 1.37
+   }
+  },
+  "MS_S34": {
+   "mesh": "SK_Stage34",
+   "jet_skin": true,
+   "paint_roughness": 0.47,
+   "paint_coat": 0.06,
+   "normal_strength": 0.2,
+   "basecolor": {
+    "file": "MS_S34_basecolor.jpg",
+    "size": [
+     4096,
+     4096
+    ],
+    "colorspace": "sRGB"
+   },
+   "normal": {
+    "file": "MS_S34_normal.png",
+    "size": [
+     2048,
+     2048
+    ],
+    "colorspace": "Non-Color"
+   },
+   "mask": {
+    "file": "MS_S34_mask.png",
+    "size": [
+     2048,
+     2048
+    ],
+    "colorspace": "Non-Color",
+    "mean_rgb": [
+     0.4843,
+     0.007,
+     0.0792
+    ],
+    "metal_texels_pct": 0.78,
+    "canopy_texels_pct": 1.89
+   }
+  },
+  "MS_S41": {
+   "mesh": "SK_Stage41",
+   "jet_skin": false,
+   "paint_roughness": 0.4,
+   "paint_coat": 0.22,
+   "normal_strength": 0.45,
+   "basecolor": {
+    "file": "MS_S41_basecolor.jpg",
+    "size": [
+     4096,
+     4096
+    ],
+    "colorspace": "sRGB"
+   },
+   "normal": {
+    "file": "MS_S41_normal.png",
+    "size": [
+     2048,
+     2048
+    ],
+    "colorspace": "Non-Color"
+   },
+   "mask": {
+    "file": "MS_S41_mask.png",
+    "size": [
+     2048,
+     2048
+    ],
+    "colorspace": "Non-Color",
+    "mean_rgb": [
+     0.3793,
+     0.0084,
+     0.2461
+    ],
+    "metal_texels_pct": 0.79,
+    "canopy_texels_pct": 2.13
+   }
+  },
+  "MS_S42": {
+   "mesh": "SK_Stage42",
+   "jet_skin": false,
+   "paint_roughness": 0.4,
+   "paint_coat": 0.22,
+   "normal_strength": 0.45,
+   "basecolor": {
+    "file": "MS_S42_basecolor.jpg",
+    "size": [
+     4096,
+     4096
+    ],
+    "colorspace": "sRGB"
+   },
+   "normal": {
+    "file": "MS_S42_normal.png",
+    "size": [
+     2048,
+     2048
+    ],
+    "colorspace": "Non-Color"
+   },
+   "mask": {
+    "file": "MS_S42_mask.png",
+    "size": [
+     2048,
+     2048
+    ],
+    "colorspace": "Non-Color",
+    "mean_rgb": [
+     0.3805,
+     0.0078,
+     0.2435
+    ],
+    "metal_texels_pct": 0.73,
+    "canopy_texels_pct": 1.62
+   }
+  }
+ }
+}

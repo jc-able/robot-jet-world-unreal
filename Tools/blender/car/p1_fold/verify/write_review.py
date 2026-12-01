@@ -1,0 +1,76 @@
+import os as _rj_os  # public copy: RJ_ROOT = the repo root, found from this file's own location
+def _rj_root(d=_rj_os.path.dirname(_rj_os.path.abspath(__file__))):
+    while not _rj_os.path.isfile(_rj_os.path.join(d, "RobotJetWorld.uproject")):
+        if _rj_os.path.dirname(d) == d:
+            raise RuntimeError("Robot Jet World root (RobotJetWorld.uproject) not found above " + __file__)
+        d = _rj_os.path.dirname(d)
+    return d
+RJ_ROOT = _rj_root()
+_RJ_HOME = _rj_os.path.expanduser("~")
+import json
+V = f'{RJ_ROOT}/Tools/blender/car/p1_fold/verify'
+review = {
+ "verdict": "fail",
+ "reviewer": "p1 verifier (Opus), 2026-11-28",
+ "scope": "P1 box-proxy ground fold, commit 2dec3fa (branch lambo); spec SPEC_LAMBO.md as on disk (v2.3.1 header; builder worked from v2.2)",
+ "problems": [
+  {"severity": "blocker",
+   "problem": "The fold clip has pose pops (a leg flips 68-116 deg within one 1/120 s key, 3 per clip). No F rule catches them, and the builder did not report them. F2 is met only at key 0: key 1 already snaps the swing leg.",
+   "evidence": "Confirmed in the Blender master itself (verify/blend_pops.py on car_master_p1_measured.blend, matrix_world per frame). W_L: clip key 0->1 (frames 184->185): THIGH_R 69 deg, SHIN_R/RWHEEL_R 68 deg, RWHEEL_R moves 1.58 m. Clip 0.3417->0.350 s (free fall, before fold_start): FOOT_R 81 deg, SHIN_R 86 deg, foot moves 2.87 m. Clip 0.4667->0.475 s (shot 1.2): FOOT_R/SHIN_R 114 deg, foot moves 1.89 m, TORSO vertices step 53 cm. W_R: key 0->1: THIGH_L 68 deg. 0.3167->0.325 s: SHIN_L 105 deg, foot moves 2.82 m. 0.475->0.483 s: SHIN_R 115 deg. Neighbouring keys change 6-15 deg, and the corr channels change by only +-1 deg there, so the jumps come from the pose curve or IK, not from the tuck correction. In the game at 60 fps, each jump is a one-frame leg snap.",
+   "fix": "Align quaternion hemispheres (dot >= 0) before the Catmull-Rom, and keep the leg-IK knee side continuous. Make the A_Run -> window hand-off C1 at loop index k. Add a continuity rule to clip_rules_car.py: per-group rotation step <= ~15 deg and vertex step <= v_c/120 + 10 cm per 120 fps key, over the whole clip including keys 0->1. Re-run both feet."},
+  {"severity": "blocker",
+   "problem": "F3 fails on both feet. The support deceleration reaches 1.751 g, above A20's 1.5 g. Read literally at 1/24 s, the vz at the car key also fails (-0.358 m/s against +-0.1).",
+   "evidence": "My re-run of clip_rules_car.py on copies of the builder's samples gives JSON identical to rules_measured.json / rules_a20.json. 'support > 1.5 g' at t 0.708, 0.750, 0.792, 0.833, 0.875 s, all 1.7507 g. vz_at_car_key is -0.072 m/s on the 120 fps key but -0.358 m/s with the 1/24 s backward difference: uniform deceleration ends abruptly at the key. Free fall is exact -g from lower_start. vz at lower_start is -0.019 m/s. The a20 variant meets 1.500 g but needs a 51 deg nose-down pitch and buries the HOOD box 58 cm. Per 2.10 this is the case where 'P1 reports the needed value and the lead decides'.",
+   "fix": "Lead's call: raise A20 to ~1.8-2.0 g (2.0 g covers D 2.0 m), or a longer fold for JC. Use a jerk-limited support profile (deceleration easing to 0 at the car key) so vz is ~0 on the 1/24 s grid too, and fix the spec's vz sampling (120 fps or 1/24 s) in 2.10."},
+  {"severity": "blocker",
+   "problem": "F4 fails on both feet: the rear-tyre gap is far off the reference, one rear tyre lands above 2.0 m/s, and the front tyres slam down. The 2.0 m/s limit is met only on the last 120 fps key.",
+   "evidence": "Contacts: front 0.658 s (shot 5.80, measured 5.78); rear 0.900 s (shot 11.6, measured 6.07). Gap 5.8 against 0.29 shot frames. RWHEEL_R reaches -2.007 m/s on the 120 fps key, -3.56 m/s over 1/24 s. FWHEEL_L/R height in cm at 0.583/0.600/0.608/0.617/0.625/0.658 s: 82.4/68.5/46.2/20.5/5.7/0.0. That is 18.4 m/s over the last shot frame and 26-31 m/s between 120 fps keys. The 1.5 m/s 'approach ramp' covers only the last 5.7 cm. Rear-wheel hubs move up to 34-40 m/s relative to the root at 0.667-0.708 s (RWHEEL_L -28.5 m/s vertical). From shot 6 to 11.6 the body rides nose-down on the front tyres with the rear 0.5-0.9 m up. The reference sits on all four wheels from f143.",
+   "fix": "Plan the rear legs and RWHEEL so the calf wheels reach the rear axle near shot 6 as in fold_a, or have the lead accept 'rear at the car key' in the spec. Shape the SHOULDER/FWHEEL swing so each tyre's own vz stays <= 2 m/s over the last 2 shot frames before contact, not just on the final key. Have the rule check tyre vz on the 1/24 s grid and over the approach."},
+  {"severity": "major",
+   "problem": "Parts go through the ground. F8 passes literally because it only checks soles and tyres. The HOOD box sinks 43 cm while mid2 is shown, and TORSO sinks 17 cm while mid3 is shown. The cause is the landing fix that pitches the whole body 38-40 deg per shot frame.",
+   "evidence": "Lowest vertex per group (fold_core robot-stage part vertices, 120 fps, up to the car key): HOOD -43.2 cm at t 0.625 (shot 5.00, stage 42 visible, below -2 cm for 4 keys), TORSO -16.8 cm at shot 10.6 (stage 34), THIGH_L -2.6 cm at shot 10.8 (stage 34). TORSO pitch at shots 4/5/6: 100 -> 138 -> 98 deg. The strip and compare images show the box under the ground line at shot 5. F8 literal: sole -0.70 cm, tyre -0.38 cm (PASS).",
+   "fix": "Extend F8 in clip_rules_car.py to every vertex of the stage(s) visible at each key ('nothing underground'; on the proxy, the groups' part vertices). Remove the whole-body pitch landing fix by easing SHOULDER/FWHEEL into contact in the plan. P1b must repeat this on the real stage extents."},
+  {"severity": "major",
+   "problem": "The look, as JC would judge it: it is not a sprint turning into a rolling car in stride. The robot runs upright, tuck-jumps, snaps forward into a tumbling ball with its feet flipping over its body, lands nose-first with the hood in the ground, then rides on its front wheels. It is not a crawl and not a slide: speed holds at 14.28 m/s and the push toe drifts 0.00 cm.",
+   "evidence": "Strips W_L/W_R, the compare image and the W_L MP4 frames j32-j61 (cropped to 1600 px). The lead-in stride has no forward torso lean: TORSO pitch is 4 deg at fold_start, though 2.10 asks for fold_a's lean in the lower stride. From lower_start to fold_start (0.21 s) the soles rise to 87-161 cm while the centroid drops only 2.17 -> 1.95 m, so it reads as a tuck jump. TORSO pitch goes 4 -> 44 -> 80 deg in 2 shot frames. At shot 5.2 the soles are 2.24 m up while the centroid is at 1.27 m: the legs swing over the body, and the reference prompt says 'no flips'. In fold_a (f101-f147) the legs plant under the body, the torso dives into a horizontal car front, and the car lands flat on all four wheels at f141-f143 with the trailing feet hanging behind.",
+   "fix": "Add the forward torso dive during the push stance (lower_start -> fold_start), not after fold_start. Keep the legs trailing behind and below the body (fold up into the rear quarters) instead of tucking above it. Land on a near-level chassis. Re-judge on the real stages at P10, and put alternative (b), leg support, before the lead if the free fall keeps reading as a hop."},
+  {"severity": "medium",
+   "problem": "clip_rules_car.py does not implement 2.10 F1-F9 literally in several places. Each looser reading helps the clip pass.",
+   "evidence": "(a) F3 supported/unsupported: a 1/24 s sample counts as supported if ANY of its 3 stencil samples is supported. Classified per sample (no sole within 5 cm, no tyre within 1 cm), there are 2 more ballistic violations per foot: t 0.2083 a_z -0.49 g with sole 8.4 cm, and t 0.625 a_z -0.935 g with tyres 5.7 cm. Both are stencils straddling toe-off and front contact. (b) The ballistic test is skipped before lower_start ('EVERY frame' in the spec). (c) vz at the car key and tyre vz at contact use 120 fps differences, while 2.10 says 1/24 s samples. (d) The v2.3.1 rule 'every sole AND leg part >= 5 cm until the rear-tyre contact' is not implemented, and it fails: at 0.875 s (shot 11.0, before the rear contact at 0.900, mid3 visible) THIGH_L is at -2.3 cm, THIGH_R 0.8 cm, FOOT_L 1.3 cm. So the status note 'F3 fails only on the car pose's own foot' is not accurate: the tuck's blend to the car-pose sole height starts while mid3 is shown. (e) F4: contact is defined as the first key from which the tyre stays within 1 cm, so 'stays' is tautological and an early touch-and-lift would be hidden. The order test compares max(front) with max(rear). The +-1 shot-frame gap tolerance and F5's 5 deg tolerance are invented: spec says zero spin, and RWHEEL_R twists 1.75 deg. (f) F2 checks key 0 only, with 0.5 cm for '0.00 cm'. (g) F7 compares the key with the hold 30 keys later, which is circular. I checked it independently: the key equals poses.json '32' placed at c_car to 2e-6, tyres +-0.38 cm, PASS.",
+   "fix": "Classify support per sample and treat event-straddling stencils explicitly (spec text). Apply the ballistic and >= -g tests over the whole clip. Compute vz on the 1/24 s grid as the spec says, or change the spec. Add the leg-part >= 5 cm test until the rear contact. Detect contact as the first touch and fail on any lift-off. Order as all front before all rear. Use zero-spin tolerance from numeric noise only. Compare F7 against an independently built A_CarPose key 0."},
+  {"severity": "minor",
+   "problem": "The master timeline has seam pops between the run lead-in and each window, and they are visible in the review MP4s.",
+   "evidence": "W_L starts at RUN's 3rd-cycle loop index 0 but plays clip key 0 = loop index 6, so 7 keys are skipped. Frames 183->184: THIGH_R 129 deg, SHIN_R 98 deg, centroid z -3.8 cm in 1/120 s (-51 g / +43 g). RUN_R -> W_R (frames 505->506): arms 70 deg, SHIN_R 180 deg, legs swap. The exported clips are not affected, but JC sees the pop in p1_W_L/W_R_measured.mp4.",
+   "fix": "Start each window at master time = run start + n*cycle + k/120 so the master plays A_Run up to loop index k."},
+  {"severity": "minor",
+   "problem": "Sidecar events: rear_contact and ignite are written at the car key (0.9167 s), but the tyres measure down at 0.900 s (shot 11.6). 2.10 defines ignite as the wheels-down moment.",
+   "evidence": "master_p1_measured.json events: rear_contact 0.9167, ignite 0.9167. The rules give RWHEEL contact_t 0.900 for both feet.",
+   "fix": "Write wheel_contact/ignite from the measured contact keys, which still keeps ignite <= switch_t."},
+  {"severity": "minor",
+   "problem": "The commit cannot rebuild the proxy from a fresh clone: the chain copies' tris_43.npz and ref_masks.npz are git-ignored (Tools/**/*.npz).",
+   "evidence": "git check-ignore: .gitignore:38 Tools/**/*.npz matches chain_copy/blockout/chain/fitdata/tris_43.npz and ref_masks.npz. fold_core.Rig() loads tris_43.npz. The sha256 values are recorded in docs/status/lambo_p1.md and match both the copies and the live 07_chain files.",
+   "fix": "Force-add the two small npz copies (git add -f, own paths) or note in the status file the exact rebuild source and sha256."},
+  {"severity": "minor",
+   "problem": "The drop D = 1.585 m is below the spec's 1.7-2.0 m because of the low stand-in run. With P2's A_Run the needed support deceleration grows to 1.83-2.02 g, and the F3 margin gets worse.",
+   "evidence": "c at lower_start 2.170 m, c_car 0.585 m. The builder's own table gives 1.83 g at D 1.7 and 2.02 g at D 2.0.",
+   "fix": "Re-run P1's descent numbers with P2's A_Run before the lead fixes A20."},
+  {"severity": "nit",
+   "problem": "I agree with the tyre-contact reading (front f141, rear f143), but it is a silhouette-order reading only. The reference re-centres the subject vertically and carries the body on the legs until about f140.",
+   "evidence": "I checked side-panel frames f136-f147 (contact sheet) and the side-mask bottoms over the whole clip. Run foot strikes are at 418-428 px. The final car's tyre bottoms are at 282 px. The front tyre bottom row moves 326 -> 319 -> 316 px over f139-f142 (the subject is re-centred), so the reference has no fixed ground. At f141 the front tyre becomes the lowest point ahead of the rear wheel as the planted leg lifts. The rear tyre is level within 3 px at f141 and within 1 px from f143. The trailing feet hang below until about f157 (the builder's alternative read).",
+   "fix": "Add to contacts_fold_a.json that the reference is leg-supported until f140. That is why the free-fall choreography needs 1.75 g at that contact frame, so the lead weighs it with A20 and alternative (b)."}
+ ],
+ "confirmed_pass": {
+  "rules_rerun": "clip_rules_car.py re-run on copies (verify/pd), measured and a20, both feet: JSON identical to the builder's rules_*.json",
+  "F1": "PASS both feet: min 0.25 s window speed 14.2796 vs v_c 14.2796, root-centroid xy < 0.001 cm (by construction); no foot slide in the push stance (toe xy drift 0.00 cm)",
+  "F2": "key 0 PASS (W_L k 6, W_R k 52 = 1/120 s before the push foot's touchdown, footstep 0.0075 s); see problem 1 for key 1",
+  "F5_F6_F9": "PASS both feet (F5 under an invented 5 deg tolerance)",
+  "F7": "PASS, checked independently against poses.json '32': matrices to 2e-6, tyres at z 0 +-0.38 cm, c_car 0.585 m",
+  "F8_literal": "PASS (sole -0.70 cm, tyre -0.38 cm); spirit FAIL (problem 4)",
+  "robot_key_tuck": "lowest sole at fold_start 86.9 cm (W_L), 90.3 cm (W_R) >= 5 cm: PASS; key legs L 32/118/-20, R -60/150/20 deg, same for both feet",
+  "commit": "2dec3fa contains only Tools/blender/car/p1_fold/**, SourceArt/car/p1_proxy/** and docs/status/lambo_p1.md (builder's own paths); chain copies' sha256 match the recorded and the live 07_chain files"
+ },
+ "verifier_files": [V + "/check_extra.py", V + "/blend_pops.py", V + "/extra_measured.json", V + "/rules_measured.txt", V + "/rules_a20.txt", V + "/ref/sheet_136_147.png"],
+ "summary": "FAIL. I reproduced the builder's rule results exactly. F1, F2 at key 0, F5, F6, F7, F9 and literal F8 pass on both feet. The robot-key tuck (87/90 cm) and the car key (poses.json 32, tyres +-0.38 cm) are correct. F3 fails (1.75 g against A20's 1.5 g; the lead must decide). F4 fails (rear gap 5.8 against 0.29 shot frames; RR 2.007 m/s; the front tyres fall 77 cm in the last shot frame, so the 2 m/s limit holds only on the final 120 fps key). The verification found problems the builder did not report. First, 68-116 deg leg flips inside the clip, including key 0->1 right after the F2 junction, confirmed in the .blend. Second, the HOOD box sinks 43 cm and TORSO 17 cm below ground while mid2/mid3 are shown. Third, the v2.3.1 leg-part rule fails before the rear contact (THIGH_L -2.3 cm at shot 11). Fourth, several looser-than-literal readings in clip_rules_car.py. On the renders it reads as an upright run, a tuck jump, a forward tumble with the feet flipping over the body, and a nose-first faceplant. It does not read as fold_a's stride into a car landing flat on four wheels, though it is neither a crawl nor a slide. The tyre contacts measured from fold_a (f141/f143) check out on the frames."
+}
+json.dump(review, open(f'{_RJ_HOME}/MiamiBlueTransformer/12_game/spec/p1_review.json', 'w'), indent=1)
+print('written')

@@ -1,0 +1,906 @@
+{
+ "F1": {
+  "pass_": true,
+  "root_speed_max_dev": 1.2967404927621828e-13,
+  "air_centroid_h_dev_ms": 0.0
+ },
+ "F2": {
+  "pass_": true,
+  "pose_cm": 0.0,
+  "centroid_cm": 0.0,
+  "run_key": 34
+ },
+ "AIR": {
+  "pass_": true,
+  "az_min": -9.811,
+  "az_max": -9.81,
+  "axy_max": 0.0
+ },
+ "PUSH": {
+  "pass_": true,
+  "F_min_g": 0.337,
+  "peak_ground_g": 6.449,
+  "mean_ground_g": 4.362,
+  "peak_net_g": 5.449,
+  "stance_s": 0.1917,
+  "vz_takeoff": 4.551,
+  "design": {
+   "a": 63.48636361590361,
+   "b": 331.1088239981435,
+   "F_min": 0.0,
+   "F_peak_g": 6.468062850481684,
+   "net_peak_g": 5.468062850481683,
+   "avg_g": 3.889334951192115,
+   "T_s": 0.19166666666666665,
+   "z_td": 2.478006431439451,
+   "vz_td": -0.8849629683218652,
+   "z_to": 2.728006431439451,
+   "vz_to": 4.55136736382318
+  },
+  "visible_peak_ground_g": 6.449,
+  "visible_min_ground_g": 0.28,
+  "visible_rise_cm": 25.0,
+  "stored_rise_cm": 25.0
+ },
+ "SOLE": {
+  "pass_": true,
+  "toe_drift_cm": 0.0,
+  "toe_z_drift_cm": 0.0,
+  "sole_min_after_toeoff_cm": 72.0,
+  "ik_deficit_cm": 0.0
+ },
+ "TUCK": {
+  "pass_": true,
+  "tuck_reached_s_after_toeoff": 0.125,
+  "held_all_s": 0.108,
+  "held_per_group_s": {
+   "THIGH_L": 0.108,
+   "SHIN_L": 0.108,
+   "FOOT_L": 0.108,
+   "UPPERARM_L": 0.125,
+   "FOREARM_L": 0.117,
+   "HAND_L": 0.117,
+   "THIGH_R": 0.108,
+   "SHIN_R": 0.108,
+   "FOOT_R": 0.108,
+   "UPPERARM_R": 0.125,
+   "FOREARM_R": 0.117,
+   "HAND_R": 0.117
+  },
+  "k_tuck": 57,
+  "knee_flex_from_rest_deg": {
+   "L": 151.4,
+   "R": 157.8
+  },
+  "hip_flex_from_rest_deg": {
+   "L": 60.8,
+   "R": 60.6
+  },
+  "elbow_flex_from_rest_deg": {
+   "L": 76.9,
+   "R": 76.9
+  },
+  "feet_dy_from_hip_m": {
+   "L": 0.34,
+   "R": 0.1
+  },
+  "tug_turnback_deg_max": 0.0,
+  "move_turnback_deg": {
+   "THIGH_L": 0.0,
+   "SHIN_L": 7.57,
+   "FOOT_L": 0.0,
+   "UPPERARM_L": 0.0,
+   "FOREARM_L": 0.0,
+   "HAND_L": 0.0,
+   "THIGH_R": 0.0,
+   "SHIN_R": 0.0,
+   "FOOT_R": 0.0,
+   "UPPERARM_R": 0.0,
+   "FOREARM_R": 0.0,
+   "HAND_R": 0.0
+  },
+  "knee_turnback_deg": {
+   "L": 4.87,
+   "R": 1.46
+  },
+  "elbow_turnback_deg": {
+   "L": 0.0,
+   "R": 0.0
+  },
+  "feet_scissor_max_m": 0.81,
+  "design_only": {
+   "knee_turnback_deg": {
+    "L": 13.71,
+    "R": 16.08
+   },
+   "feet_scissor_max_m": 1.19,
+   "move_turnback_deg": {
+    "THIGH_L": 0.0,
+    "SHIN_L": 7.57,
+    "FOOT_L": 0.07,
+    "UPPERARM_L": 0.0,
+    "FOREARM_L": 0.0,
+    "HAND_L": 0.0,
+    "THIGH_R": 0.12,
+    "SHIN_R": 0.23,
+    "FOOT_R": 0.13,
+    "UPPERARM_R": 0.0,
+    "FOREARM_R": 0.0,
+    "HAND_R": 0.0
+   },
+   "note": "rotations as built, every limb joint offset = the robot's own: what the master designs; the literal numbers above also carry the chain's joint offsets (hips / knees moving inside the mid stages)"
+  },
+  "doors": {
+   "k_join": 103,
+   "keys_after_join": 17,
+   "s_after_join": 0.142,
+   "elbow_change_after_join_deg": {
+    "L": -0.0,
+    "R": 0.0
+   },
+   "forearm_turn_after_join_deg": {
+    "L": 0.0,
+    "R": 0.0
+   }
+  },
+  "k_arm_join": 103,
+  "move_turnback_torso_frame_deg": {
+   "THIGH_L": 0.0,
+   "SHIN_L": 11.2,
+   "FOOT_L": 20.4,
+   "UPPERARM_L": 0.0,
+   "FOREARM_L": 0.0,
+   "HAND_L": 24.1,
+   "THIGH_R": 0.0,
+   "SHIN_R": 13.07,
+   "FOOT_R": 14.36,
+   "UPPERARM_R": 0.0,
+   "FOREARM_R": 0.0,
+   "HAND_R": 24.1
+  },
+  "limits": {
+   "done_s": 0.2,
+   "tol_deg": 3.0,
+   "knee": 60.0,
+   "hip": 45.0,
+   "elbow": 45.0,
+   "feet_dy": 0.5,
+   "scissor": 0.4,
+   "mono_tol": 2.0
+  },
+  "design": {
+   "t_tuck_end_param": 0.13,
+   "limb_windows": {
+    "leg": {
+     "tug0": 0.26999999999999996,
+     "tug1": 0.48,
+     "move0": 0.57,
+     "move1": 0.7899999999999999
+    },
+    "arm": {
+     "tug0": 0.26999999999999996,
+     "tug1": 0.47,
+     "move0": 0.57,
+     "move1": 0.8561391614545291
+    }
+   }
+  }
+ },
+ "FEETUP": {
+  "pass_": false,
+  "worst_margin_cm": -48.7,
+  "k_worst_margin": 87,
+  "tuck_level_cm": -26.0,
+  "worst_judged_cm": -50.7,
+  "k_worst": 87,
+  "worst_any_air_cm": -50.7,
+  "k_worst_any": 87,
+  "tol_cm": 2.0,
+  "pitch_from_deg": 45.0,
+  "judged_from_k_move": 68,
+  "series_k_pitch_footminusbody_cm_judged": [
+   [
+    57,
+    16.8,
+    -26.0,
+    false
+   ],
+   [
+    63,
+    30.6,
+    -15.0,
+    false
+   ],
+   [
+    69,
+    48.1,
+    -2.9,
+    true
+   ],
+   [
+    75,
+    61.2,
+    2.8,
+    true
+   ],
+   [
+    81,
+    68.4,
+    34.5,
+    true
+   ],
+   [
+    87,
+    73.7,
+    -50.7,
+    true
+   ],
+   [
+    93,
+    77.6,
+    61.9,
+    true
+   ],
+   [
+    99,
+    77.4,
+    49.0,
+    true
+   ],
+   [
+    105,
+    74.8,
+    8.9,
+    true
+   ],
+   [
+    111,
+    74.8,
+    8.9,
+    true
+   ],
+   [
+    117,
+    74.8,
+    2.2,
+    true
+   ]
+  ],
+  "what": "feet never below the body (TORSO / HOOD / ROOF) lowest point once pitched >= 45 deg, never below their held-tuck level during the legs' move before that: legs tucked UP, never hanging (D56 / D57)"
+ },
+ "DOORS": {
+  "pass_": true,
+  "k_join": 103,
+  "keys_after_join": 17,
+  "s_after_join": 0.142,
+  "elbow_change_after_join_deg": {
+   "L": -0.0,
+   "R": 0.0
+  },
+  "forearm_turn_after_join_deg": {
+   "L": 0.0,
+   "R": 0.0
+  },
+  "what": "the doors (forearm / hand groups in the car stage) close on the chain after the arms join it, over >= 0.1 s (not in the last key); their steps are judged by F11"
+ },
+ "TUCKMOVE": {
+  "pass_": false,
+  "what": "tuck -> car: one monotone move per group, no knee / elbow turn-back > 2 deg, no fore-aft scissor > 0.4 m",
+  "move_turnback_deg": {
+   "THIGH_L": 0.0,
+   "SHIN_L": 7.57,
+   "FOOT_L": 0.0,
+   "UPPERARM_L": 0.0,
+   "FOREARM_L": 0.0,
+   "HAND_L": 0.0,
+   "THIGH_R": 0.0,
+   "SHIN_R": 0.0,
+   "FOOT_R": 0.0,
+   "UPPERARM_R": 0.0,
+   "FOREARM_R": 0.0,
+   "HAND_R": 0.0
+  },
+  "knee_turnback_deg": {
+   "L": 4.87,
+   "R": 1.46
+  },
+  "elbow_turnback_deg": {
+   "L": 0.0,
+   "R": 0.0
+  },
+  "feet_scissor_max_m": 0.81,
+  "design_only": {
+   "knee_turnback_deg": {
+    "L": 13.71,
+    "R": 16.08
+   },
+   "feet_scissor_max_m": 1.19,
+   "move_turnback_deg": {
+    "THIGH_L": 0.0,
+    "SHIN_L": 7.57,
+    "FOOT_L": 0.07,
+    "UPPERARM_L": 0.0,
+    "FOREARM_L": 0.0,
+    "HAND_L": 0.0,
+    "THIGH_R": 0.12,
+    "SHIN_R": 0.23,
+    "FOOT_R": 0.13,
+    "UPPERARM_R": 0.0,
+    "FOREARM_R": 0.0,
+    "HAND_R": 0.0
+   },
+   "note": "rotations as built, every limb joint offset = the robot's own: what the master designs; the literal numbers above also carry the chain's joint offsets (hips / knees moving inside the mid stages)"
+  },
+  "move_turnback_torso_frame_deg": {
+   "THIGH_L": 0.0,
+   "SHIN_L": 11.2,
+   "FOOT_L": 20.4,
+   "UPPERARM_L": 0.0,
+   "FOREARM_L": 0.0,
+   "HAND_L": 24.1,
+   "THIGH_R": 0.0,
+   "SHIN_R": 13.07,
+   "FOOT_R": 14.36,
+   "UPPERARM_R": 0.0,
+   "FOREARM_R": 0.0,
+   "HAND_R": 24.1
+  }
+ },
+ "DONE": {
+  "pass_": true,
+  "fold_end_after_takeoff_s": 0.65,
+  "car_fall_s": 0.6281,
+  "window_s": [
+   0.5,
+   0.65
+  ],
+  "car_fall_min_s": 0.55,
+  "stages_end": [
+   32
+  ],
+  "L_end": 94.0,
+  "carpose_vertex_cm": 0.0,
+  "carpose_group_deg": 0.0,
+  "pitch_deg": -0.0,
+  "roll_deg": 0.0,
+  "tyre_bottom_at_switch_m": 3.03,
+  "switch_t": 1.0,
+  "touchdown_t": 1.6281,
+  "margin_s": 0.6281,
+  "margin_frames_24": 15.07,
+  "margin_keys_120": 75.4,
+  "landing_vz": 7.905
+ },
+ "NUMBERS": {
+  "airtime_s": 1.2781,
+  "airtime_window_s": [
+   1.2,
+   1.3
+  ],
+  "fold_end_after_takeoff_s": 0.65,
+  "car_fall_s": 0.6281,
+  "fold_end_rel_apex_s": 0.1833,
+  "apex_m": 3.784,
+  "drop_apex_to_landing_m": 3.2,
+  "landing_vz": 7.905,
+  "takeoff_vz": 4.551,
+  "fold_s": 0.65,
+  "fold_start_after_toeoff_s": 0.0
+ },
+ "F11": {
+  "pass_": false,
+  "rot_worst": {
+   "ratio": 1.182,
+   "k": 78,
+   "group": "RWHEEL_L"
+  },
+  "vert_worst": {
+   "ratio": 0.923,
+   "k": 83,
+   "group": "FOOT_L"
+  },
+  "n_over": 11,
+  "over": [
+   [
+    77,
+    "RWHEEL_L",
+    "rot",
+    1.02
+   ],
+   [
+    77,
+    "SHIN_L",
+    "rot",
+    1.0
+   ],
+   [
+    78,
+    "FOOT_L",
+    "rot",
+    1.11
+   ],
+   [
+    78,
+    "RWHEEL_L",
+    "rot",
+    1.18
+   ],
+   [
+    78,
+    "SHIN_L",
+    "rot",
+    1.17
+   ],
+   [
+    79,
+    "FOOT_L",
+    "rot",
+    1.11
+   ],
+   [
+    79,
+    "RWHEEL_L",
+    "rot",
+    1.15
+   ],
+   [
+    79,
+    "SHIN_L",
+    "rot",
+    1.14
+   ],
+   [
+    80,
+    "FOOT_L",
+    "rot",
+    1.03
+   ],
+   [
+    80,
+    "RWHEEL_L",
+    "rot",
+    1.03
+   ],
+   [
+    80,
+    "SHIN_L",
+    "rot",
+    1.02
+   ]
+  ],
+  "over_all": [
+   [
+    77,
+    "RWHEEL_L",
+    "rot",
+    1.02
+   ],
+   [
+    77,
+    "SHIN_L",
+    "rot",
+    1.0
+   ],
+   [
+    78,
+    "FOOT_L",
+    "rot",
+    1.11
+   ],
+   [
+    78,
+    "RWHEEL_L",
+    "rot",
+    1.18
+   ],
+   [
+    78,
+    "SHIN_L",
+    "rot",
+    1.17
+   ],
+   [
+    79,
+    "FOOT_L",
+    "rot",
+    1.11
+   ],
+   [
+    79,
+    "RWHEEL_L",
+    "rot",
+    1.15
+   ],
+   [
+    79,
+    "SHIN_L",
+    "rot",
+    1.14
+   ],
+   [
+    80,
+    "FOOT_L",
+    "rot",
+    1.03
+   ],
+   [
+    80,
+    "RWHEEL_L",
+    "rot",
+    1.03
+   ],
+   [
+    80,
+    "SHIN_L",
+    "rot",
+    1.02
+   ]
+  ]
+ },
+ "SWAP": {
+  "pass_": true,
+  "overlaps_keys": [
+   5
+  ],
+  "bad_keys": []
+ },
+ "SWAPC": {
+  "pass_": false,
+  "swaps": [
+   {
+    "swap": "43>32",
+    "k_meet": 113,
+    "centroid_step_cm": 10.0,
+    "sil_p95_cm": 47.3,
+    "old_to_new_max_cm": 34.4,
+    "new_to_old_max_cm": 97.3,
+    "pass_": false
+   }
+  ],
+  "limits": {
+   "step_cm": 15.0,
+   "sil_p95_cm": 25.0,
+   "status": "proposed, lead to confirm"
+  }
+ },
+ "GROUND": {
+  "pass_": true,
+  "min_z_cm": 1.44,
+  "k": 28
+ },
+ "F3": {
+  "pass_": true,
+  "takeoff_push_peak_ground_g": 6.449,
+  "takeoff_push_min_ground_g": 0.28,
+  "lead_in_A_Run_own_az_g": [
+   -3.036,
+   5.234
+  ],
+  "impulse_cap_ground_g": 7.0,
+  "a20_g": 1.5,
+  "note": "D55: an impulsive push may peak at ~7 g and never pulls; A20 (+1.5 g) is for sustained accelerations"
+ },
+ "COMP": {
+  "pass_": false,
+  "judged": "literal (fix10)",
+  "n_fail": 157,
+  "worst": {
+   "k": 89,
+   "stage": 43,
+   "groups": [
+    "FOOT_L"
+   ],
+   "parts": [
+    "CR_009",
+    "CR_012"
+   ],
+   "gap_cm": 20.3,
+   "key_gap_cm": 0.6,
+   "excess_cm": 19.6,
+   "chain_excess_cm": 14.0,
+   "added_cm": 5.6
+  },
+  "n_clusters": 16,
+  "clusters": [
+   {
+    "stage": 43,
+    "groups": [
+     "FOOT_L"
+    ],
+    "parts": [
+     "CR_009",
+     "CR_012"
+    ],
+    "n": 8,
+    "worst_cm": 19.6,
+    "k0": 87,
+    "k1": 94,
+    "in_chain": true,
+    "worst_added_cm": 7.2
+   },
+   {
+    "stage": 43,
+    "groups": [
+     "FWHEEL_L",
+     "SHOULDER_L"
+    ],
+    "parts": [
+     "CR_002",
+     "CR_017"
+    ],
+    "n": 26,
+    "worst_cm": 7.3,
+    "k0": 81,
+    "k1": 115,
+    "in_chain": true,
+    "worst_added_cm": 7.3
+   },
+   {
+    "stage": 43,
+    "groups": [
+     "FWHEEL_R",
+     "SHOULDER_R"
+    ],
+    "parts": [
+     "CR_016",
+     "CR_025"
+    ],
+    "n": 35,
+    "worst_cm": 6.6,
+    "k0": 79,
+    "k1": 115,
+    "in_chain": true,
+    "worst_added_cm": 5.6
+   },
+   {
+    "stage": 43,
+    "groups": [
+     "RWHEEL_L",
+     "SHIN_L",
+     "THIGH_L"
+    ],
+    "parts": [
+     "CR_001",
+     "CR_010",
+     "CR_023",
+     "CR_032",
+     "CR_043",
+     "CR_045"
+    ],
+    "n": 10,
+    "worst_cm": 3.7,
+    "k0": 85,
+    "k1": 94,
+    "in_chain": true,
+    "worst_added_cm": 0.0
+   },
+   {
+    "stage": 43,
+    "groups": [
+     "SHOULDER_R"
+    ],
+    "parts": [
+     "CR_064"
+    ],
+    "n": 9,
+    "worst_cm": 3.6,
+    "k0": 76,
+    "k1": 103,
+    "in_chain": true,
+    "worst_added_cm": 0.0
+   },
+   {
+    "stage": 32,
+    "groups": [
+     "THIGH_R"
+    ],
+    "parts": [
+     "CV_081"
+    ],
+    "n": 9,
+    "worst_cm": 3.4,
+    "k0": 111,
+    "k1": 119,
+    "in_chain": true,
+    "worst_added_cm": 0.0
+   },
+   {
+    "stage": 43,
+    "groups": [
+     "HAND_L"
+    ],
+    "parts": [
+     "CR_062",
+     "CR_065"
+    ],
+    "n": 21,
+    "worst_cm": 3.2,
+    "k0": 67,
+    "k1": 96,
+    "in_chain": true,
+    "worst_added_cm": 0.0
+   },
+   {
+    "stage": 43,
+    "groups": [
+     "HEAD"
+    ],
+    "parts": [
+     "CR_035"
+    ],
+    "n": 5,
+    "worst_cm": 3.2,
+    "k0": 75,
+    "k1": 79,
+    "in_chain": true,
+    "worst_added_cm": 0.0
+   },
+   {
+    "stage": 43,
+    "groups": [
+     "THIGH_R"
+    ],
+    "parts": [
+     "CR_037"
+    ],
+    "n": 11,
+    "worst_cm": 2.8,
+    "k0": 77,
+    "k1": 89,
+    "in_chain": true,
+    "worst_added_cm": 2.8
+   },
+   {
+    "stage": 43,
+    "groups": [
+     "FOOT_R"
+    ],
+    "parts": [
+     "CR_003",
+     "CR_008"
+    ],
+    "n": 2,
+    "worst_cm": 2.6,
+    "k0": 88,
+    "k1": 89,
+    "in_chain": false,
+    "worst_added_cm": 2.6
+   },
+   {
+    "stage": 43,
+    "groups": [
+     "FOOT_L",
+     "FOOT_R"
+    ],
+    "parts": [
+     "CR_003",
+     "CR_008",
+     "CR_009",
+     "CR_012"
+    ],
+    "n": 3,
+    "worst_cm": 2.6,
+    "k0": 96,
+    "k1": 98,
+    "in_chain": true,
+    "worst_added_cm": 0.0
+   },
+   {
+    "stage": 43,
+    "groups": [
+     "HOOD"
+    ],
+    "parts": [
+     "CR_054"
+    ],
+    "n": 3,
+    "worst_cm": 2.3,
+    "k0": 100,
+    "k1": 102,
+    "in_chain": true,
+    "worst_added_cm": 0.0
+   },
+   {
+    "stage": 43,
+    "groups": [
+     "SHOULDER_L"
+    ],
+    "parts": [
+     "CR_067"
+    ],
+    "n": 1,
+    "worst_cm": 2.2,
+    "k0": 82,
+    "k1": 82,
+    "in_chain": false,
+    "worst_added_cm": 2.2
+   },
+   {
+    "stage": 43,
+    "groups": [
+     "FWHEEL_L"
+    ],
+    "parts": [
+     "CR_002"
+    ],
+    "n": 6,
+    "worst_cm": 2.1,
+    "k0": 104,
+    "k1": 109,
+    "in_chain": true,
+    "worst_added_cm": 0.0
+   },
+   {
+    "stage": 43,
+    "groups": [
+     "SHOULDER_L"
+    ],
+    "parts": [
+     "CR_017"
+    ],
+    "n": 6,
+    "worst_cm": 2.1,
+    "k0": 104,
+    "k1": 109,
+    "in_chain": true,
+    "worst_added_cm": 0.0
+   },
+   {
+    "stage": 32,
+    "groups": [
+     "FOOT_L"
+    ],
+    "parts": [
+     "CV_059",
+     "CV_079",
+     "CV_092"
+    ],
+    "n": 2,
+    "worst_cm": 2.0,
+    "k0": 111,
+    "k1": 112,
+    "in_chain": true,
+    "worst_added_cm": 0.0
+   }
+  ],
+  "n_added_over_chain": 42,
+  "worst_added": {
+   "k": 88,
+   "stage": 43,
+   "groups": [
+    "FWHEEL_L",
+    "SHOULDER_L"
+   ],
+   "parts": [
+    "CR_002",
+    "CR_017"
+   ],
+   "gap_cm": 7.3,
+   "key_gap_cm": 0.0,
+   "excess_cm": 7.3,
+   "chain_excess_cm": null,
+   "added_cm": 7.3
+  },
+  "chain_own_fails": 163,
+  "chain_own_worst_cm": 18.6,
+  "limit_cm": 2.0,
+  "keys": 79
+ },
+ "swap_steps_cm": [
+  [
+   1.05,
+   -9.54,
+   2.71
+  ]
+ ],
+ "summary": {
+  "failed": [
+   "FEETUP",
+   "TUCKMOVE",
+   "F11",
+   "SWAPC",
+   "COMP"
+  ],
+  "pass": false
+ }
+}

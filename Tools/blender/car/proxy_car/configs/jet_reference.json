@@ -1,0 +1,115 @@
+{
+ "name": "jet",
+ "description": "Robot Jet World robot <-> fighter jet: the exact constants of RobotJetWorld/Tools/blender/char (Nov 27 2026). Output goes to a scratch folder, never the game's SourceArt.",
+ "paths": {
+  "master": "~/RobotUltraBlender/master/v5_rev5/master.blend",
+  "rig_json": "~/Desktop/BlenderProjects/RobotTransformation_ColorMatch/blockout/chain/fitdata/rig.json",
+  "tracks_json": "~/RobotUltraBlender/master/v5_rev5/tracks.json",
+  "out": "~/MiamiBlueTransformer/07_chain/scratch_jet_export",
+  "run_dir": "~/MiamiBlueTransformer/07_chain/scratch_jet_export/_run"
+ },
+ "scale": 8.0,
+ "body_rest_z_cm": 400.0,
+ "rig": {"collection": "RIG", "world": "RIG_WORLD", "prefix": "RIG_", "not_groups": ["RIG_WORLD", "RIG_NOSE_BEND"]},
+ "stages": [
+  {"id": "43", "collection": "Robot_Seg", "mesh": "SK_Robot43", "slots": {"mode": "tripo_part", "prefix": "MS_Robot_"}},
+  {"id": "41", "collection": "Stage41_Seg", "mesh": "SK_Stage41", "slots": {"mode": "single", "name": "MS_S41"}},
+  {"id": "42", "collection": "Stage42_Seg", "mesh": "SK_Stage42", "slots": {"mode": "single", "name": "MS_S42"}},
+  {"id": "34", "collection": "Stage34_Seg", "mesh": "SK_Stage34", "slots": {"mode": "single", "name": "MS_S34"}},
+  {"id": "32", "collection": "Jet_Seg", "mesh": "SK_Jet32", "slots": {"mode": "single", "name": "MS_Jet32"}}
+ ],
+ "robot_stage": "43",
+ "vehicle_stage": "32",
+ "feet": {"L": "FOOT_L", "R": "FOOT_R"},
+ "nose": {"object": "R_001", "modifier": "NoseBend", "morph": "NoseBend", "full_deg": -40.0, "shape_frame": 300},
+ "materials": {
+  "skin_slots": ["MS_Jet32", "MS_S34"],
+  "skin_key": "jet_skin",
+  "accent_name": "canopy",
+  "max_mask": 2048,
+  "mask": {
+   "metal_sat": [0.04, 0.10], "metal_v_lo": [0.06, 0.20], "metal_v_hi": [0.40, 0.50], "metal_weight": 0.7,
+   "accent_hue_in": [0.015, 0.035], "accent_hue_out": [0.11, 0.14], "accent_sat": [0.45, 0.65],
+   "paint_rough": 0.40, "skin_paint_rough": 0.47, "metal_rough": 0.50, "accent_rough": 0.08,
+   "coat": 0.22, "skin_coat": 0.06, "normal_strength": 0.45, "skin_normal_strength": 0.2
+  },
+  "constants": {"specular": 0.5, "metal_roughness": 0.5, "canopy_roughness": 0.08, "canopy_coat": 1.0,
+                "canopy_coat_roughness": 0.03, "paint_coat_roughness": 0.14,
+                "noise_film": "roughness += noise(scale 3) * +-0.07 + noise(scale 60) * +-0.05 (object space)"}
+ },
+ "sockets": [
+  {"kind": "burner", "file": "burner_sockets.json", "frame": 300, "stage": "32", "sides": "LRC",
+   "root": "FX_burner_{side}_root", "disc": "FX_burner_{side}_disc", "name": "Burner_{side}"}
+ ],
+ "selftest": {"frames": [1, 3], "v": 18.5, "ground": 240.0, "expect_bones": 691},
+ "clips": {
+  "fps": 120,
+  "hold_keys": 61,
+  "run_clip": "A_Run",
+  "unfold_end_clip": "A_UnfoldFall",
+  "order": ["A_Run", "A_FoldLevel_L", "A_JetPose", "A_UnfoldFall", "A_FallPose", "A_LandRoll", "A_FoldDive_R",
+            "A_FoldLevel_R", "A_FoldDive_L"],
+  "notes": "root is keyed identity (in place); move the actor at carrier_speed (play rate = v / carrier_speed on ground). Stage intervals are [on, off) clip seconds from the film's fade edges; hidden stages stay posed (hide the components). NoseBend is NOT in the FBX (animation-only): drive the morph from 'morph'. Events after switch_t (e.g. ignite) are real film times.",
+  "fixes": {
+   "stage_hold": {"stage": "34", "windows": [[85.24, 85.74], [544.24, 544.74]],
+                  "label": "(a) stage-34 A_out held on {n} samples"},
+   "foot_snap": {"windows": {"FOOT_L": [480.0, 482.0], "FOOT_R": [481.0, 483.0]},
+                 "label": "(c) foot snap 481->482 eased: FOOT_L over 480..482, FOOT_R over 481..483 ({n} samples)"}
+  },
+  "table": {
+   "A_Run": {"chain": [1, 25], "v": 18.5, "loop": true, "ground": 240.0, "air_from": null,
+             "events": [[3, "footstep", "L"], [15, "footstep", "R"]]},
+   "A_FoldLevel_L": {"chain": [522, 545], "v": 20.5, "ground": 0.0, "air_from": 530.24, "push": "L", "ease": 530.5,
+                     "anchor": ["run", 0], "switch": 544.74, "lift": ["start", 524.0],
+                     "events": [[524, "footstep", "L"], [530.24, "pushoff", "L"], [530.24, "takeoff", null],
+                                [532.24, "fold_start", null], [542.24, "lock", null], [543.24, "ignite", null]]},
+   "A_FoldDive_R": {"chain": [61, 87], "v": 18.5, "ground": 240.0, "air_from": 69.24, "push": "R", "ease": 69.5,
+                    "anchor": ["run", 12], "switch": 85.74,
+                    "events": [[63, "footstep", "R"], [69.24, "pushoff", "R"], [69.24, "takeoff", null],
+                               [73.24, "fold_start", null], [85.24, "lock", null], [86.24, "ignite", null]]},
+   "A_FoldLevel_R": {"chain": [61, 87], "v": 18.5, "ground": 240.0, "air_from": 69.24, "push": "R", "ease": 69.5,
+                     "anchor": ["run", 12], "switch": 85.74, "pitch_from": 461.0, "pitch_ease": 530.5,
+                     "derived": "A_FoldDive_R",
+                     "events": [[63, "footstep", "R"], [69.24, "pushoff", "R"], [69.24, "takeoff", null],
+                                [73.24, "fold_start", null], [85.24, "lock", null], [86.24, "ignite", null]]},
+   "A_FoldDive_L": {"chain": [522, 546], "v": 20.5, "ground": 0.0, "air_from": 530.24, "push": "L", "ease": 530.5,
+                    "anchor": ["run", 0], "switch": 544.74, "pitch_from": -461.0, "pitch_ease": 69.5,
+                    "derived": "A_FoldLevel_L", "lift": ["start", 524.0],
+                    "events": [[524, "footstep", "L"], [530.24, "pushoff", "L"], [530.24, "takeoff", null],
+                               [532.24, "fold_start", null], [542.24, "lock", null], [543.24, "ignite", null]]},
+   "A_JetPose": {"hold": 300, "v": 0.0, "ground": null, "air_from": "all", "events": []},
+   "A_UnfoldFall": {"chain": [445, 464], "v": 20.5, "ground": null, "air_from": "all", "switch": 453.5,
+                    "anchor": ["start", 0],
+                    "events": [[445, "unfold_start", null], [458, "tuck", null], [458, "reach", null]],
+                    "notes_extra": " 'reach' = 458 per SPEC 2.4 (completion); 'tuck' = 458 per the film's events.json (film 'reach' 461)."},
+   "A_FallPose": {"hold": 464, "v": 0.0, "ground": null, "air_from": "all", "anchor": ["unfold_end", 0], "events": []},
+   "A_LandRoll": {"chain": [465, 522], "v": 20.5, "ground": 0.0, "air_from": null, "anchor": ["both", 0], "foot_fix": true,
+                  "lift": ["end", null], "touchdown_from_air": "from A_FallPose / A_UnfoldFall (air, 400) into this ground clip",
+                  "events": [[465, "touchdown", "R"], [475, "hand_plant", "R"], [477, "shoulder_hit", "R"],
+                             [478, "roll_contact", "R"], [482, "getup", "L"], [482, "plant", "L"],
+                             [490, "footstep", "R"], [500, "footstep", "L"], [512, "footstep", "R"]]}
+  }
+ },
+ "verify": {
+  "pose_captures": {"run0": ["A_Run", "start"], "run_end": ["A_Run", "end"], "land_end": ["A_LandRoll", "end"],
+                    "fold_l0": ["A_FoldLevel_L", "start"], "dive_l0": ["A_FoldDive_L", "start"]},
+  "junctions": [
+   {"label": "junction_LandRoll_end_vs_Run_start", "a": "land_end", "b": "run0", "kind": "full"},
+   {"label": "junction_Run_start_vs_FoldLevel_L_start", "a": "fold_l0", "b": "run0", "kind": "short"},
+   {"label": "junction_Run_end_vs_FoldLevel_L_start", "a": "fold_l0", "b": "run_end", "kind": "v2"},
+   {"label": "junction_Run_end_vs_FoldDive_L_start", "a": "dive_l0", "b": "run_end", "kind": "v2"},
+   {"label": "junction_LandRoll_end_vs_Run_start_v2", "a": "run0", "b": "land_end", "kind": "v2"}
+  ],
+  "cross_pairs": [["A_JetPose", "end", "A_UnfoldFall", "start"], ["A_UnfoldFall", "end", "A_FallPose", "start"],
+                  ["A_FallPose", "end", "A_LandRoll", "start"], ["A_LandRoll", "end", "A_Run", "start"],
+                  ["A_Run", "start", "A_FoldLevel_L", "start"], ["A_LandRoll", "end", "A_FoldLevel_L", "start"],
+                  ["A_Run", "end", "A_FoldLevel_L", "start"], ["A_Run", "end", "A_FoldDive_L", "start"],
+                  ["A_LandRoll", "end", "A_FoldDive_L", "start"]]
+ },
+ "rules": {
+  "fold_clips": ["A_FoldLevel_L", "A_FoldDive_R", "A_FoldLevel_R", "A_FoldDive_L"],
+  "fold_end_event": "ignite",
+  "landing": {"clip": "A_LandRoll", "film_start": 465, "film_end": 481},
+  "run_clip": "A_Run"
+ }
+}

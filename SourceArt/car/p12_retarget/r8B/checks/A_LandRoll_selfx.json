@@ -1,0 +1,448 @@
+{
+ "clip": "A_LandRoll",
+ "keys": 220,
+ "keys_measured": 220,
+ "step": 1,
+ "limit_cm": 3.0,
+ "method": "winding number, all vertices, both directions, NEW only (outside at rest), depth = distance to surface",
+ "pairs": {
+  "SHOULDER_L|UPPERARM_L": {
+   "deep_new_cm": 1.8,
+   "t": 0.6,
+   "dir": "SHOULDER_L in UPPERARM_L",
+   "n_verts": 4,
+   "keys_over_3cm": 0
+  },
+  "SHOULDER_L|FOREARM_L": {
+   "deep_new_cm": 0.0,
+   "t": null,
+   "dir": null,
+   "n_verts": 0,
+   "keys_over_3cm": 0
+  },
+  "SHOULDER_L|HEAD": {
+   "deep_new_cm": 0.0,
+   "t": null,
+   "dir": null,
+   "n_verts": 0,
+   "keys_over_3cm": 0
+  },
+  "SHOULDER_L|HOOD": {
+   "deep_new_cm": 0.0,
+   "t": 1.825,
+   "dir": "SHOULDER_L in HOOD",
+   "n_verts": 13,
+   "keys_over_3cm": 0
+  },
+  "FWHEEL_L|UPPERARM_L": {
+   "deep_new_cm": 13.48,
+   "t": 1.8167,
+   "dir": "FWHEEL_L in UPPERARM_L",
+   "n_verts": 157,
+   "keys_over_3cm": 18
+  },
+  "FWHEEL_L|FOREARM_L": {
+   "deep_new_cm": 0.0,
+   "t": null,
+   "dir": null,
+   "n_verts": 0,
+   "keys_over_3cm": 0
+  },
+  "FWHEEL_L|HAND_L": {
+   "deep_new_cm": 0.0,
+   "t": null,
+   "dir": null,
+   "n_verts": 0,
+   "keys_over_3cm": 0
+  },
+  "HOOD|UPPERARM_L": {
+   "deep_new_cm": 12.29,
+   "t": 1.7667,
+   "dir": "UPPERARM_L in HOOD",
+   "n_verts": 18,
+   "keys_over_3cm": 17
+  },
+  "HOOD|FOREARM_L": {
+   "deep_new_cm": 0.11,
+   "t": 0.2667,
+   "dir": "FOREARM_L in HOOD",
+   "n_verts": 1,
+   "keys_over_3cm": 0
+  },
+  "HOOD|HAND_L": {
+   "deep_new_cm": 0.0,
+   "t": null,
+   "dir": null,
+   "n_verts": 0,
+   "keys_over_3cm": 0
+  },
+  "TORSO|UPPERARM_L": {
+   "deep_new_cm": 0.0,
+   "t": null,
+   "dir": null,
+   "n_verts": 0,
+   "keys_over_3cm": 0
+  },
+  "TORSO|FOREARM_L": {
+   "deep_new_cm": 0.0,
+   "t": null,
+   "dir": null,
+   "n_verts": 0,
+   "keys_over_3cm": 0
+  },
+  "TORSO|HAND_L": {
+   "deep_new_cm": 0.0,
+   "t": null,
+   "dir": null,
+   "n_verts": 0,
+   "keys_over_3cm": 0
+  },
+  "ROOF|UPPERARM_L": {
+   "deep_new_cm": 3.07,
+   "t": 1.825,
+   "dir": "ROOF in UPPERARM_L",
+   "n_verts": 8,
+   "keys_over_3cm": 2
+  },
+  "ROOF|FOREARM_L": {
+   "deep_new_cm": 0.0,
+   "t": null,
+   "dir": null,
+   "n_verts": 0,
+   "keys_over_3cm": 0
+  },
+  "ROOF|HAND_L": {
+   "deep_new_cm": 0.0,
+   "t": null,
+   "dir": null,
+   "n_verts": 0,
+   "keys_over_3cm": 0
+  },
+  "FWHEEL_L|HEAD": {
+   "deep_new_cm": 0.0,
+   "t": null,
+   "dir": null,
+   "n_verts": 0,
+   "keys_over_3cm": 0
+  },
+  "FWHEEL_L|HOOD": {
+   "deep_new_cm": 3.39,
+   "t": 1.75,
+   "dir": "HOOD in FWHEEL_L",
+   "n_verts": 3,
+   "keys_over_3cm": 1
+  },
+  "SHOULDER_L|ROOF": {
+   "deep_new_cm": 0.0,
+   "t": 1.825,
+   "dir": "SHOULDER_L in ROOF",
+   "n_verts": 20,
+   "keys_over_3cm": 0
+  },
+  "FWHEEL_L|ROOF": {
+   "deep_new_cm": 0.0,
+   "t": null,
+   "dir": null,
+   "n_verts": 0,
+   "keys_over_3cm": 0
+  },
+  "SHOULDER_L|TORSO": {
+   "deep_new_cm": 0.0,
+   "t": null,
+   "dir": null,
+   "n_verts": 0,
+   "keys_over_3cm": 0
+  },
+  "FWHEEL_L|TORSO": {
+   "deep_new_cm": 0.0,
+   "t": null,
+   "dir": null,
+   "n_verts": 0,
+   "keys_over_3cm": 0
+  },
+  "SHOULDER_R|UPPERARM_R": {
+   "deep_new_cm": 1.79,
+   "t": 1.8083,
+   "dir": "SHOULDER_R in UPPERARM_R",
+   "n_verts": 1,
+   "keys_over_3cm": 0
+  },
+  "SHOULDER_R|FOREARM_R": {
+   "deep_new_cm": 0.0,
+   "t": null,
+   "dir": null,
+   "n_verts": 0,
+   "keys_over_3cm": 0
+  },
+  "SHOULDER_R|HEAD": {
+   "deep_new_cm": 0.0,
+   "t": null,
+   "dir": null,
+   "n_verts": 0,
+   "keys_over_3cm": 0
+  },
+  "SHOULDER_R|HOOD": {
+   "deep_new_cm": 0.0,
+   "t": 1.825,
+   "dir": "SHOULDER_R in HOOD",
+   "n_verts": 1,
+   "keys_over_3cm": 0
+  },
+  "FWHEEL_R|UPPERARM_R": {
+   "deep_new_cm": 11.61,
+   "t": 1.8,
+   "dir": "FWHEEL_R in UPPERARM_R",
+   "n_verts": 24,
+   "keys_over_3cm": 15
+  },
+  "FWHEEL_R|FOREARM_R": {
+   "deep_new_cm": 0.0,
+   "t": null,
+   "dir": null,
+   "n_verts": 0,
+   "keys_over_3cm": 0
+  },
+  "FWHEEL_R|HAND_R": {
+   "deep_new_cm": 0.0,
+   "t": null,
+   "dir": null,
+   "n_verts": 0,
+   "keys_over_3cm": 0
+  },
+  "HOOD|UPPERARM_R": {
+   "deep_new_cm": 11.13,
+   "t": 1.8083,
+   "dir": "UPPERARM_R in HOOD",
+   "n_verts": 38,
+   "keys_over_3cm": 14
+  },
+  "HOOD|FOREARM_R": {
+   "deep_new_cm": 0.0,
+   "t": null,
+   "dir": null,
+   "n_verts": 0,
+   "keys_over_3cm": 0
+  },
+  "HOOD|HAND_R": {
+   "deep_new_cm": 0.0,
+   "t": null,
+   "dir": null,
+   "n_verts": 0,
+   "keys_over_3cm": 0
+  },
+  "TORSO|UPPERARM_R": {
+   "deep_new_cm": 0.0,
+   "t": null,
+   "dir": null,
+   "n_verts": 0,
+   "keys_over_3cm": 0
+  },
+  "TORSO|FOREARM_R": {
+   "deep_new_cm": 0.0,
+   "t": null,
+   "dir": null,
+   "n_verts": 0,
+   "keys_over_3cm": 0
+  },
+  "TORSO|HAND_R": {
+   "deep_new_cm": 0.0,
+   "t": null,
+   "dir": null,
+   "n_verts": 0,
+   "keys_over_3cm": 0
+  },
+  "ROOF|UPPERARM_R": {
+   "deep_new_cm": 0.0,
+   "t": null,
+   "dir": null,
+   "n_verts": 0,
+   "keys_over_3cm": 0
+  },
+  "ROOF|FOREARM_R": {
+   "deep_new_cm": 0.0,
+   "t": null,
+   "dir": null,
+   "n_verts": 0,
+   "keys_over_3cm": 0
+  },
+  "ROOF|HAND_R": {
+   "deep_new_cm": 0.0,
+   "t": null,
+   "dir": null,
+   "n_verts": 0,
+   "keys_over_3cm": 0
+  },
+  "FWHEEL_R|HEAD": {
+   "deep_new_cm": 0.0,
+   "t": null,
+   "dir": null,
+   "n_verts": 0,
+   "keys_over_3cm": 0
+  },
+  "FWHEEL_R|HOOD": {
+   "deep_new_cm": 0.07,
+   "t": 1.8083,
+   "dir": "FWHEEL_R in HOOD",
+   "n_verts": 2,
+   "keys_over_3cm": 0
+  },
+  "SHOULDER_R|ROOF": {
+   "deep_new_cm": 0.54,
+   "t": 1.7917,
+   "dir": "ROOF in SHOULDER_R",
+   "n_verts": 1,
+   "keys_over_3cm": 0
+  },
+  "FWHEEL_R|ROOF": {
+   "deep_new_cm": 0.0,
+   "t": null,
+   "dir": null,
+   "n_verts": 0,
+   "keys_over_3cm": 0
+  },
+  "SHOULDER_R|TORSO": {
+   "deep_new_cm": 0.0,
+   "t": null,
+   "dir": null,
+   "n_verts": 0,
+   "keys_over_3cm": 0
+  },
+  "FWHEEL_R|TORSO": {
+   "deep_new_cm": 0.0,
+   "t": null,
+   "dir": null,
+   "n_verts": 0,
+   "keys_over_3cm": 0
+  },
+  "RWHEEL_L|RWHEEL_R": {
+   "deep_new_cm": 0.0,
+   "t": null,
+   "dir": null,
+   "n_verts": 0,
+   "keys_over_3cm": 0
+  }
+ },
+ "worst": "FWHEEL_L|UPPERARM_L",
+ "pairs_over_limit": [
+  "FWHEEL_L|HOOD",
+  "FWHEEL_L|UPPERARM_L",
+  "FWHEEL_R|UPPERARM_R",
+  "HOOD|UPPERARM_L",
+  "HOOD|UPPERARM_R",
+  "ROOF|UPPERARM_L"
+ ],
+ "seconds": 93.3,
+ "version": "r8B",
+ "tag": "",
+ "rest_eps_cm": 0.5,
+ "rest_inside_counts_gwn_vs_deeper_than_eps": {
+  "UPPERARM_L in SHOULDER_L": [
+   5,
+   0
+  ],
+  "SHOULDER_L in UPPERARM_L": [
+   5,
+   0
+  ],
+  "HOOD in SHOULDER_L": [
+   11,
+   0
+  ],
+  "SHOULDER_L in HOOD": [
+   13,
+   0
+  ],
+  "UPPERARM_L in FWHEEL_L": [
+   32,
+   0
+  ],
+  "FWHEEL_L in UPPERARM_L": [
+   13,
+   0
+  ],
+  "UPPERARM_L in HOOD": [
+   10,
+   0
+  ],
+  "HOOD in UPPERARM_L": [
+   4,
+   0
+  ],
+  "UPPERARM_L in ROOF": [
+   2,
+   0
+  ],
+  "ROOF in UPPERARM_L": [
+   3,
+   0
+  ],
+  "HOOD in FWHEEL_L": [
+   12,
+   0
+  ],
+  "FWHEEL_L in HOOD": [
+   12,
+   0
+  ],
+  "ROOF in SHOULDER_L": [
+   14,
+   0
+  ],
+  "SHOULDER_L in ROOF": [
+   20,
+   0
+  ],
+  "UPPERARM_R in SHOULDER_R": [
+   1,
+   0
+  ],
+  "HOOD in SHOULDER_R": [
+   1,
+   0
+  ],
+  "SHOULDER_R in HOOD": [
+   1,
+   0
+  ],
+  "UPPERARM_R in FWHEEL_R": [
+   10,
+   0
+  ],
+  "FWHEEL_R in UPPERARM_R": [
+   7,
+   0
+  ],
+  "UPPERARM_R in HOOD": [
+   16,
+   0
+  ],
+  "HOOD in UPPERARM_R": [
+   6,
+   0
+  ],
+  "UPPERARM_R in ROOF": [
+   1,
+   0
+  ],
+  "ROOF in UPPERARM_R": [
+   1,
+   0
+  ],
+  "HOOD in FWHEEL_R": [
+   5,
+   0
+  ],
+  "FWHEEL_R in HOOD": [
+   4,
+   0
+  ],
+  "ROOF in SHOULDER_R": [
+   6,
+   0
+  ],
+  "SHOULDER_R in ROOF": [
+   18,
+   0
+  ]
+ }
+}

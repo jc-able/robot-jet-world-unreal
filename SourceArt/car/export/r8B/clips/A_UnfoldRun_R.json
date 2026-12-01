@@ -1,0 +1,619 @@
+{
+ "clip": "A_UnfoldRun_R",
+ "char": "car",
+ "fps": 120,
+ "duration": 2.70833,
+ "keys": 326,
+ "carrier_speed": 14.2796,
+ "loop": false,
+ "push_foot": null,
+ "takeoff_time": -1,
+ "switch_t": 0.76667,
+ "phases": [
+  {
+   "t0": 0.0,
+   "t1": 2.70833,
+   "kind": "ground"
+  }
+ ],
+ "boundaries": [],
+ "hop": {
+  "liftoff_t": 0.33333,
+  "touchdown_t": 1.38333,
+  "liftoff_vz_cms": 634.52,
+  "apex_cm": 304.1,
+  "touchdown_vz_cms": -395.53,
+  "kick_pitch_deg": 17.47,
+  "note": "the root stays on the road (ground phase, MOVE_Walking as UnfoldOnGround); the centroid track carries the hop: the car kicks up off its rear tyres at liftoff_t, unfolds in a ballistic flight and the robot strikes running at touchdown_t (phase-4 seam: capsule / camera over the hop)"
+ },
+ "end_body": {
+  "pitch_deg": 0.0,
+  "roll_deg": 0.0,
+  "yaw_deg": 0.0
+ },
+ "stages": {
+  "43": [
+   [
+    0.72083,
+    2.70833
+   ]
+  ],
+  "41": [
+   [
+    0.6125,
+    0.7625
+   ]
+  ],
+  "34": [
+   [
+    0.39583,
+    0.65417
+   ]
+  ],
+  "32": [
+   [
+    0.0,
+    0.4375
+   ]
+  ]
+ },
+ "stage_fade": {
+  "ramps": {
+   "34": [
+    [
+     0.39167,
+     0.0,
+     0.41667,
+     1.0
+    ],
+    [
+     0.63333,
+     1.0,
+     0.65833,
+     0.0
+    ]
+   ],
+   "32": [
+    [
+     0.41667,
+     1.0,
+     0.44167,
+     0.0
+    ]
+   ],
+   "41": [
+    [
+     0.60833,
+     0.0,
+     0.63333,
+     1.0
+    ],
+    [
+     0.74167,
+     1.0,
+     0.76667,
+     0.0
+    ]
+   ],
+   "43": [
+    [
+     0.71667,
+     0.0,
+     0.74167,
+     1.0
+    ]
+   ]
+  },
+  "solid_keys_t": {
+   "32>34": [
+    0.41667
+   ],
+   "34>41": [
+    0.63333
+   ],
+   "41>43": [
+    0.74167
+   ]
+  },
+  "blend": "dithered opacity (UE: masked material, DitherTemporalAA on a per-stage scalar parameter)",
+  "note": "round 8 (recheck7_b, ghost frames): hand-over fade. Over each swap overlap the incoming stage fades 0 -> 1 while the outgoing one stays opaque; both are opaque on exactly one key (solid_keys_t); then the outgoing one fades 1 -> 0 under it. The two opacities add up to >= 1 at every time, so the model never goes see-through"
+ },
+ "events": [
+  {
+   "t": 0.04167,
+   "name": "unfold_start"
+  },
+  {
+   "t": 0.19167,
+   "name": "kick"
+  },
+  {
+   "t": 0.33333,
+   "name": "liftoff"
+  },
+  {
+   "t": 0.76667,
+   "name": "switch_t"
+  },
+  {
+   "t": 1.38333,
+   "name": "foot_strike",
+   "side": "R"
+  },
+  {
+   "t": 1.38333,
+   "name": "footstep",
+   "side": "R"
+  },
+  {
+   "t": 1.76667,
+   "name": "footstep",
+   "side": "L"
+  },
+  {
+   "t": 1.94167,
+   "name": "run_ok"
+  }
+ ],
+ "morph": {},
+ "centroid": [
+  [
+   0.0,
+   -0.0,
+   0.0,
+   58.38
+  ],
+  [
+   0.04167,
+   -0.0,
+   0.0,
+   58.38
+  ],
+  [
+   0.08333,
+   -0.0,
+   -0.0,
+   58.36
+  ],
+  [
+   0.125,
+   -0.0,
+   -0.0,
+   58.03
+  ],
+  [
+   0.16667,
+   -0.0,
+   -0.0,
+   56.81
+  ],
+  [
+   0.20833,
+   -0.18,
+   0.16,
+   55.1
+  ],
+  [
+   0.25,
+   -1.77,
+   1.55,
+   60.61
+  ],
+  [
+   0.29167,
+   -3.81,
+   3.32,
+   75.15
+  ],
+  [
+   0.33333,
+   -4.81,
+   4.19,
+   98.9
+  ],
+  [
+   0.375,
+   -4.81,
+   4.19,
+   124.49
+  ],
+  [
+   0.41667,
+   -4.81,
+   4.19,
+   148.37
+  ],
+  [
+   0.45833,
+   -4.81,
+   4.19,
+   170.55
+  ],
+  [
+   0.5,
+   -4.81,
+   4.19,
+   191.03
+  ],
+  [
+   0.54167,
+   -4.81,
+   4.19,
+   209.8
+  ],
+  [
+   0.58333,
+   -4.81,
+   4.19,
+   226.88
+  ],
+  [
+   0.625,
+   -4.81,
+   4.19,
+   242.24
+  ],
+  [
+   0.66667,
+   -4.81,
+   4.19,
+   255.91
+  ],
+  [
+   0.70833,
+   -4.81,
+   4.19,
+   267.87
+  ],
+  [
+   0.75,
+   -4.81,
+   4.19,
+   278.13
+  ],
+  [
+   0.79167,
+   -4.81,
+   4.19,
+   286.68
+  ],
+  [
+   0.83333,
+   -4.81,
+   4.19,
+   293.54
+  ],
+  [
+   0.875,
+   -4.81,
+   4.19,
+   298.69
+  ],
+  [
+   0.91667,
+   -4.81,
+   4.19,
+   302.13
+  ],
+  [
+   0.95833,
+   -4.81,
+   4.19,
+   303.87
+  ],
+  [
+   1.0,
+   -4.81,
+   4.19,
+   303.91
+  ],
+  [
+   1.04167,
+   -4.81,
+   4.19,
+   302.25
+  ],
+  [
+   1.08333,
+   -4.81,
+   4.19,
+   298.88
+  ],
+  [
+   1.125,
+   -4.81,
+   4.19,
+   293.81
+  ],
+  [
+   1.16667,
+   -4.81,
+   4.19,
+   287.04
+  ],
+  [
+   1.20833,
+   -4.81,
+   4.19,
+   278.57
+  ],
+  [
+   1.25,
+   -4.81,
+   4.19,
+   268.39
+  ],
+  [
+   1.29167,
+   -4.81,
+   4.19,
+   256.51
+  ],
+  [
+   1.33333,
+   -4.81,
+   4.19,
+   242.92
+  ],
+  [
+   1.375,
+   -4.81,
+   4.19,
+   227.63
+  ],
+  [
+   1.41667,
+   -7.87,
+   5.01,
+   213.45
+  ],
+  [
+   1.45833,
+   -10.81,
+   3.52,
+   205.92
+  ],
+  [
+   1.5,
+   -12.96,
+   -2.05,
+   205.49
+  ],
+  [
+   1.54167,
+   -13.84,
+   -4.39,
+   211.87
+  ],
+  [
+   1.58333,
+   -13.13,
+   -7.74,
+   220.73
+  ],
+  [
+   1.625,
+   -10.99,
+   -2.8,
+   228.02
+  ],
+  [
+   1.66667,
+   -7.32,
+   -2.26,
+   233.61
+  ],
+  [
+   1.70833,
+   -2.57,
+   -0.76,
+   237.5
+  ],
+  [
+   1.75,
+   2.06,
+   4.17,
+   239.68
+  ],
+  [
+   1.79167,
+   6.29,
+   2.75,
+   241.52
+  ],
+  [
+   1.83333,
+   7.98,
+   3.46,
+   246.95
+  ],
+  [
+   1.875,
+   10.36,
+   -0.93,
+   253.46
+  ],
+  [
+   1.91667,
+   12.61,
+   -3.55,
+   259.03
+  ],
+  [
+   1.95833,
+   13.63,
+   -7.27,
+   262.87
+  ],
+  [
+   2.0,
+   12.13,
+   -2.56,
+   263.82
+  ],
+  [
+   2.04167,
+   8.46,
+   -2.26,
+   260.34
+  ],
+  [
+   2.08333,
+   3.49,
+   -1.61,
+   255.78
+  ],
+  [
+   2.125,
+   -1.02,
+   1.33,
+   249.25
+  ],
+  [
+   2.16667,
+   -6.53,
+   1.89,
+   244.62
+  ],
+  [
+   2.20833,
+   -9.47,
+   3.19,
+   245.15
+  ],
+  [
+   2.25,
+   -12.03,
+   -1.33,
+   248.79
+  ],
+  [
+   2.29167,
+   -13.57,
+   -4.86,
+   256.33
+  ],
+  [
+   2.33333,
+   -13.63,
+   -7.25,
+   262.28
+  ],
+  [
+   2.375,
+   -11.96,
+   -3.65,
+   264.41
+  ],
+  [
+   2.41667,
+   -8.94,
+   -2.57,
+   262.02
+  ],
+  [
+   2.45833,
+   -4.72,
+   -1.61,
+   257.31
+  ],
+  [
+   2.5,
+   -0.21,
+   -1.58,
+   251.24
+  ],
+  [
+   2.54167,
+   5.35,
+   2.34,
+   244.83
+  ],
+  [
+   2.58333,
+   7.29,
+   4.25,
+   244.83
+  ],
+  [
+   2.625,
+   9.31,
+   0.74,
+   248.19
+  ],
+  [
+   2.66667,
+   11.75,
+   -3.32,
+   254.95
+  ],
+  [
+   2.70833,
+   13.47,
+   -5.32,
+   261.59
+  ]
+ ],
+ "centroid_space": "cm relative to root, UE component space (Blender x, -y, z); D46 bridged visible-surface centroid, anchored at the car end (the swap steps spread over the landing stance, so it ends on A_Run's own)",
+ "foot_flat": {
+  "R": [
+   [
+    1.38333,
+    1.55833
+   ]
+  ],
+  "L": [
+   [
+    1.76667,
+    1.94167
+   ]
+  ]
+ },
+ "ground_cm": 0.0,
+ "anchor": "run_end: the last key = A_Run key 28 (one A_Run cycle after the junction)",
+ "swap_steps_cm": [
+  [
+   0.2,
+   9.21,
+   3.03
+  ],
+  [
+   0.84,
+   -11.79,
+   6.3
+  ],
+  [
+   -0.68,
+   5.33,
+   -3.6
+  ]
+ ],
+ "rules": {
+  "failed": [],
+  "pass": true
+ },
+ "export": {
+  "tag": "r8B",
+  "tool": "Tools/blender/car/export/export_clips_car.py",
+  "rj_skeleton": "1.0",
+  "master": "~/RobotJetWorld/SourceArt/car/export/r8B/_input/car_master_p10.blend",
+  "master_sha256": "9067e18e6a13aaf8ac42a1e4a1b49b0aa49f828d3a8f217e5dba361682b687c1",
+  "frames_master": [
+   487,
+   812
+  ],
+  "keys": 326,
+  "root": "keyed identity (in place); move the actor along the carrier",
+  "carrier": "the master's RIG_WORLD (root on the road under the bridged centroid; air: centroid - 244.55 cm), identity rotation",
+  "carrier_vs_master_npz_cm": 0.000502,
+  "timeline_offset_m": [
+   0.0,
+   -57.951378,
+   0.0
+  ],
+  "rig_world_rotation_dev": 0.0,
+  "body_bone": "chain_origin",
+  "bones": 424,
+  "nonrigid": 9.5367431640625e-07
+ }
+}

@@ -1,0 +1,547 @@
+{
+ "script": "import_car_robot",
+ "started": "2026-11-30 14:06:50",
+ "log": [
+  "    0.0 steps ['fresh', 'mesh', 'mat', 'sockets', 'clips']",
+  "    6.7 mesh import; existing skeleton: False",
+  "   12.7 imported ['/Game/RobotJet/Car/Character/root_Skeleton.root_Skeleton', '/Game/RobotJet/Car/Character/SK_Car32.SK_Car32', '/Game/RobotJet/Car/Character/SK_CarRobot43.SK_CarRobot43', '/Game/RobotJet/Car/Character/SK_CarStage34.SK_CarStage34']",
+  "   12.7 skeleton candidates ['/Game/RobotJet/Car/Character/root_Skeleton.root_Skeleton']",
+  "   13.5 clip sources {'tag': 'r9D', 'loco': '~/RobotJetWorld/SourceArt/car/export/r9D/loco', 'set': 'all', 'only': [], 'n': 32}",
+  "   13.8 clip A_CarPose {'keys': 61, 'want_keys': 61, 'len': 0.5, 'dur': 0.5, 'ok': True, 'skeleton_ok': True}",
+  "   14.2 clip A_FoldDrive_L {'keys': 121, 'want_keys': 121, 'len': 1.0, 'dur': 1.0, 'ok': True, 'skeleton_ok': True}",
+  "   14.6 clip A_FoldDrive_R {'keys': 121, 'want_keys': 121, 'len': 1.0, 'dur': 1.0, 'ok': True, 'skeleton_ok': True}",
+  "   14.9 clip A_UnfoldFall {'keys': 69, 'want_keys': 69, 'len': 0.56667, 'dur': 0.56667, 'ok': True, 'skeleton_ok': True}",
+  "   15.6 clip A_UnfoldRun_L {'keys': 326, 'want_keys': 326, 'len': 2.70833, 'dur': 2.70833, 'ok': True, 'skeleton_ok': True}",
+  "   16.3 clip A_UnfoldRun_R {'keys': 326, 'want_keys': 326, 'len': 2.70833, 'dur': 2.70833, 'ok': True, 'skeleton_ok': True}",
+  "   17.2 clip A_CrashFallBack {'keys': 555, 'want_keys': 555, 'len': 4.61667, 'dur': 4.61667, 'ok': True, 'skeleton_ok': True}",
+  "   18.1 clip A_FallLoop {'keys': 555, 'want_keys': 555, 'len': 4.61667, 'dur': 4.61667, 'ok': True, 'skeleton_ok': True}",
+  "   18.4 clip A_FallPose {'keys': 47, 'want_keys': 47, 'len': 0.38333, 'dur': 0.38333, 'ok': True, 'skeleton_ok': True}",
+  "   18.8 clip A_GetUpBack {'keys': 186, 'want_keys': 186, 'len': 1.54167, 'dur': 1.54167, 'ok': True, 'skeleton_ok': True}",
+  "   19.2 clip A_HurtFlinch_F {'keys': 159, 'want_keys': 159, 'len': 1.31667, 'dur': 1.31667, 'ok': True, 'skeleton_ok': True}",
+  "   19.6 clip A_HurtFlinch_L {'keys': 151, 'want_keys': 151, 'len': 1.25, 'dur': 1.25, 'ok': True, 'skeleton_ok': True}",
+  "   20.1 clip A_HurtFlinch_R {'keys': 151, 'want_keys': 151, 'len': 1.25, 'dur': 1.25, 'ok': True, 'skeleton_ok': True}",
+  "   21.2 clip A_Idle {'keys': 739, 'want_keys': 739, 'len': 6.15, 'dur': 6.15, 'ok': True, 'skeleton_ok': True}",
+  "   21.6 clip A_KnockBack {'keys': 112, 'want_keys': 112, 'len': 0.925, 'dur': 0.925, 'ok': True, 'skeleton_ok': True}",
+  "   21.9 clip A_LandBack {'keys': 84, 'want_keys': 84, 'len': 0.69167, 'dur': 0.69167, 'ok': True, 'skeleton_ok': True}",
+  "   22.3 clip A_LandHeavy {'keys': 139, 'want_keys': 139, 'len': 1.15, 'dur': 1.15, 'ok': True, 'skeleton_ok': True}",
+  "   22.6 clip A_LandLight {'keys': 47, 'want_keys': 47, 'len': 0.38333, 'dur': 0.38333, 'ok': True, 'skeleton_ok': True}",
+  "   23.1 clip A_LandRoll {'keys': 220, 'want_keys': 220, 'len': 1.825, 'dur': 1.825, 'ok': True, 'skeleton_ok': True}",
+  "   23.5 clip A_LandRoll_Mirror {'keys': 220, 'want_keys': 220, 'len': 1.825, 'dur': 1.825, 'ok': True, 'skeleton_ok': True}",
+  "   24.1 clip A_LandRoll_Tuck {'keys': 253, 'want_keys': 253, 'len': 2.1, 'dur': 2.1, 'ok': True, 'skeleton_ok': True}",
+  "   24.4 clip A_PunchCross_R {'keys': 57, 'want_keys': 57, 'len': 0.46667, 'dur': 0.46667, 'ok': True, 'skeleton_ok': True}",
+  "   24.7 clip A_PunchHook_R {'keys': 76, 'want_keys': 76, 'len': 0.625, 'dur': 0.625, 'ok': True, 'skeleton_ok': True}",
+  "   25.0 clip A_PunchJab_L {'keys': 89, 'want_keys': 89, 'len': 0.73333, 'dur': 0.73333, 'ok': True, 'skeleton_ok': True}",
+  "   25.3 clip A_Run {'keys': 93, 'want_keys': 93, 'len': 0.76667, 'dur': 0.76667, 'ok': True, 'skeleton_ok': True}",
+  "   25.8 clip A_ShootAim_R {'keys': 186, 'want_keys': 186, 'len': 1.54167, 'dur': 1.54167, 'ok': True, 'skeleton_ok': True}",
+  "   26.0 clip A_ShootRecoil_R {'keys': 29, 'want_keys': 29, 'len': 0.23333, 'dur': 0.23333, 'ok': True, 'skeleton_ok': True}",
+  "   26.4 clip A_TurnInPlace_L180 {'keys': 159, 'want_keys': 159, 'len': 1.31667, 'dur': 1.31667, 'ok': True, 'skeleton_ok': True}",
+  "   26.8 clip A_TurnInPlace_L90 {'keys': 159, 'want_keys': 159, 'len': 1.31667, 'dur': 1.31667, 'ok': True, 'skeleton_ok': True}",
+  "   27.3 clip A_TurnInPlace_R180 {'keys': 159, 'want_keys': 159, 'len': 1.31667, 'dur': 1.31667, 'ok': True, 'skeleton_ok': True}",
+  "   27.8 clip A_TurnInPlace_R90 {'keys': 159, 'want_keys': 159, 'len': 1.31667, 'dur': 1.31667, 'ok': True, 'skeleton_ok': True}",
+  "   28.2 clip A_Walk {'keys': 218, 'want_keys': 218, 'len': 1.80833, 'dur': 1.80833, 'ok': True, 'skeleton_ok': True}"
+ ],
+ "errors": [],
+ "checks": {
+  "fresh_deleted": [
+   "/Game/RobotJet/Car/Character/Anims/A_CarPose",
+   "/Game/RobotJet/Car/Character/Anims/A_CrashFallBack",
+   "/Game/RobotJet/Car/Character/Anims/A_FallLoop",
+   "/Game/RobotJet/Car/Character/Anims/A_FallPose",
+   "/Game/RobotJet/Car/Character/Anims/A_FoldDrive_L",
+   "/Game/RobotJet/Car/Character/Anims/A_FoldDrive_R",
+   "/Game/RobotJet/Car/Character/Anims/A_GetUpBack",
+   "/Game/RobotJet/Car/Character/Anims/A_HurtFlinch_F",
+   "/Game/RobotJet/Car/Character/Anims/A_HurtFlinch_L",
+   "/Game/RobotJet/Car/Character/Anims/A_HurtFlinch_R",
+   "/Game/RobotJet/Car/Character/Anims/A_Idle",
+   "/Game/RobotJet/Car/Character/Anims/A_KnockBack",
+   "/Game/RobotJet/Car/Character/Anims/A_LandBack",
+   "/Game/RobotJet/Car/Character/Anims/A_LandHeavy",
+   "/Game/RobotJet/Car/Character/Anims/A_LandLight",
+   "/Game/RobotJet/Car/Character/Anims/A_LandRoll",
+   "/Game/RobotJet/Car/Character/Anims/A_LandRoll_Mirror",
+   "/Game/RobotJet/Car/Character/Anims/A_LandRoll_Tuck",
+   "/Game/RobotJet/Car/Character/Anims/A_PunchCross_R",
+   "/Game/RobotJet/Car/Character/Anims/A_PunchHook_R",
+   "/Game/RobotJet/Car/Character/Anims/A_PunchJab_L",
+   "/Game/RobotJet/Car/Character/Anims/A_Run",
+   "/Game/RobotJet/Car/Character/Anims/A_ShootAim_R",
+   "/Game/RobotJet/Car/Character/Anims/A_ShootRecoil_R",
+   "/Game/RobotJet/Car/Character/Anims/A_TurnInPlace_L180",
+   "/Game/RobotJet/Car/Character/Anims/A_TurnInPlace_L90",
+   "/Game/RobotJet/Car/Character/Anims/A_TurnInPlace_R180",
+   "/Game/RobotJet/Car/Character/Anims/A_TurnInPlace_R90",
+   "/Game/RobotJet/Car/Character/Anims/A_UnfoldFall",
+   "/Game/RobotJet/Car/Character/Anims/A_UnfoldRun_L",
+   "/Game/RobotJet/Car/Character/Anims/A_UnfoldRun_R",
+   "/Game/RobotJet/Car/Character/Anims/A_Walk",
+   "/Game/RobotJet/Car/Character/SK_Car32",
+   "/Game/RobotJet/Car/Character/SK_CarRobot43",
+   "/Game/RobotJet/Car/Character/SK_CarStage34",
+   "/Game/RobotJet/Car/Character/SKEL_CarRobot"
+  ],
+  "character_fbx": {
+   "path": "~/RobotJetWorld/SourceArt/car/export/r9D/patched/RJ_Character.fbx",
+   "patched": true,
+   "fbx_in_sha256": "ad7915f38d2429dc",
+   "tris": {
+    "32": 52447,
+    "43": 39148,
+    "34": 38560
+   }
+  },
+  "skeleton_bones": 351,
+  "skeleton_has_ik_feet": true,
+  "meshes": {
+   "SK_CarRobot43": {
+    "skeleton": "/Game/RobotJet/Car/Character/SKEL_CarRobot.SKEL_CarRobot",
+    "verts": 28768,
+    "lods": 1,
+    "slots": [
+     "MS_Car43",
+     "MS_CarLamp"
+    ],
+    "bounds_extent": [
+     127.7,
+     73.6,
+     244.5
+    ]
+   },
+   "SK_CarStage34": {
+    "skeleton": "/Game/RobotJet/Car/Character/SKEL_CarRobot.SKEL_CarRobot",
+    "verts": 35746,
+    "lods": 1,
+    "slots": [
+     "MS_Car34",
+     "M_Graphite_Mech_34"
+    ],
+    "bounds_extent": [
+     143.5,
+     100.2,
+     267.7
+    ]
+   },
+   "SK_Car32": {
+    "skeleton": "/Game/RobotJet/Car/Character/SKEL_CarRobot.SKEL_CarRobot",
+    "verts": 37885,
+    "lods": 1,
+    "slots": [
+     "MS_Car32",
+     "MS_CarLamp",
+     "MS_CarGlass",
+     "MS_CarTyre"
+    ],
+    "bounds_extent": [
+     167.6,
+     101.4,
+     266.5
+    ]
+   }
+  },
+  "folder_assets": [
+   "/Game/RobotJet/Car/Character/SKEL_CarRobot.SKEL_CarRobot",
+   "/Game/RobotJet/Car/Character/SK_Car32.SK_Car32",
+   "/Game/RobotJet/Car/Character/SK_CarRobot43.SK_CarRobot43",
+   "/Game/RobotJet/Car/Character/SK_CarStage34.SK_CarStage34"
+  ],
+  "material_slots": {
+   "SK_CarRobot43": [
+    [
+     "MS_Car43",
+     "MI_Car43"
+    ],
+    [
+     "MS_CarLamp",
+     "MI_CarLamp"
+    ]
+   ],
+   "SK_CarStage34": [
+    [
+     "MS_Car34",
+     "MI_Car34"
+    ],
+    [
+     "M_Graphite_Mech_34",
+     "MI_Graphite34"
+    ]
+   ],
+   "SK_Car32": [
+    [
+     "MS_Car32",
+     "MI_Car32"
+    ],
+    [
+     "MS_CarLamp",
+     "MI_CarLamp"
+    ],
+    [
+     "MS_CarGlass",
+     "MI_CarGlass"
+    ],
+    [
+     "MS_CarTyre",
+     "MI_CarTyre"
+    ]
+   ]
+  },
+  "sockets_added": {
+   "CarGun_L": true,
+   "CarGun_R": true,
+   "Muzzle_R": true,
+   "WheelHub_FWHEEL_L": true,
+   "WheelHub_FWHEEL_R": true,
+   "WheelHub_RWHEEL_L": true,
+   "WheelHub_RWHEEL_R": true
+  },
+  "socket_scales": {
+   "Muzzle_R": [
+    0.61138,
+    "<Struct 'Vector' (0x9f1683ecf78) {x: 0.611380, y: 0.611380, z: 0.611380}>"
+   ]
+  },
+  "bounds_scale_1.5": {
+   "SK_CarRobot43": [
+    true,
+    191.6,
+    110.5,
+    366.8
+   ],
+   "SK_CarStage34": [
+    true,
+    215.2,
+    150.3,
+    401.5
+   ],
+   "SK_Car32": [
+    true,
+    251.4,
+    152.1,
+    399.8
+   ]
+  },
+  "clips": {
+   "A_CarPose": {
+    "keys": 61,
+    "want_keys": 61,
+    "len": 0.5,
+    "dur": 0.5,
+    "ok": true,
+    "skeleton_ok": true
+   },
+   "A_FoldDrive_L": {
+    "keys": 121,
+    "want_keys": 121,
+    "len": 1.0,
+    "dur": 1.0,
+    "ok": true,
+    "skeleton_ok": true
+   },
+   "A_FoldDrive_R": {
+    "keys": 121,
+    "want_keys": 121,
+    "len": 1.0,
+    "dur": 1.0,
+    "ok": true,
+    "skeleton_ok": true
+   },
+   "A_UnfoldFall": {
+    "keys": 69,
+    "want_keys": 69,
+    "len": 0.56667,
+    "dur": 0.56667,
+    "ok": true,
+    "skeleton_ok": true
+   },
+   "A_UnfoldRun_L": {
+    "keys": 326,
+    "want_keys": 326,
+    "len": 2.70833,
+    "dur": 2.70833,
+    "ok": true,
+    "skeleton_ok": true
+   },
+   "A_UnfoldRun_R": {
+    "keys": 326,
+    "want_keys": 326,
+    "len": 2.70833,
+    "dur": 2.70833,
+    "ok": true,
+    "skeleton_ok": true
+   },
+   "A_CrashFallBack": {
+    "keys": 555,
+    "want_keys": 555,
+    "len": 4.61667,
+    "dur": 4.61667,
+    "ok": true,
+    "skeleton_ok": true
+   },
+   "A_FallLoop": {
+    "keys": 555,
+    "want_keys": 555,
+    "len": 4.61667,
+    "dur": 4.61667,
+    "ok": true,
+    "skeleton_ok": true
+   },
+   "A_FallPose": {
+    "keys": 47,
+    "want_keys": 47,
+    "len": 0.38333,
+    "dur": 0.38333,
+    "ok": true,
+    "skeleton_ok": true
+   },
+   "A_GetUpBack": {
+    "keys": 186,
+    "want_keys": 186,
+    "len": 1.54167,
+    "dur": 1.54167,
+    "ok": true,
+    "skeleton_ok": true
+   },
+   "A_HurtFlinch_F": {
+    "keys": 159,
+    "want_keys": 159,
+    "len": 1.31667,
+    "dur": 1.31667,
+    "ok": true,
+    "skeleton_ok": true
+   },
+   "A_HurtFlinch_L": {
+    "keys": 151,
+    "want_keys": 151,
+    "len": 1.25,
+    "dur": 1.25,
+    "ok": true,
+    "skeleton_ok": true
+   },
+   "A_HurtFlinch_R": {
+    "keys": 151,
+    "want_keys": 151,
+    "len": 1.25,
+    "dur": 1.25,
+    "ok": true,
+    "skeleton_ok": true
+   },
+   "A_Idle": {
+    "keys": 739,
+    "want_keys": 739,
+    "len": 6.15,
+    "dur": 6.15,
+    "ok": true,
+    "skeleton_ok": true
+   },
+   "A_KnockBack": {
+    "keys": 112,
+    "want_keys": 112,
+    "len": 0.925,
+    "dur": 0.925,
+    "ok": true,
+    "skeleton_ok": true
+   },
+   "A_LandBack": {
+    "keys": 84,
+    "want_keys": 84,
+    "len": 0.69167,
+    "dur": 0.69167,
+    "ok": true,
+    "skeleton_ok": true
+   },
+   "A_LandHeavy": {
+    "keys": 139,
+    "want_keys": 139,
+    "len": 1.15,
+    "dur": 1.15,
+    "ok": true,
+    "skeleton_ok": true
+   },
+   "A_LandLight": {
+    "keys": 47,
+    "want_keys": 47,
+    "len": 0.38333,
+    "dur": 0.38333,
+    "ok": true,
+    "skeleton_ok": true
+   },
+   "A_LandRoll": {
+    "keys": 220,
+    "want_keys": 220,
+    "len": 1.825,
+    "dur": 1.825,
+    "ok": true,
+    "skeleton_ok": true
+   },
+   "A_LandRoll_Mirror": {
+    "keys": 220,
+    "want_keys": 220,
+    "len": 1.825,
+    "dur": 1.825,
+    "ok": true,
+    "skeleton_ok": true
+   },
+   "A_LandRoll_Tuck": {
+    "keys": 253,
+    "want_keys": 253,
+    "len": 2.1,
+    "dur": 2.1,
+    "ok": true,
+    "skeleton_ok": true
+   },
+   "A_PunchCross_R": {
+    "keys": 57,
+    "want_keys": 57,
+    "len": 0.46667,
+    "dur": 0.46667,
+    "ok": true,
+    "skeleton_ok": true
+   },
+   "A_PunchHook_R": {
+    "keys": 76,
+    "want_keys": 76,
+    "len": 0.625,
+    "dur": 0.625,
+    "ok": true,
+    "skeleton_ok": true
+   },
+   "A_PunchJab_L": {
+    "keys": 89,
+    "want_keys": 89,
+    "len": 0.73333,
+    "dur": 0.73333,
+    "ok": true,
+    "skeleton_ok": true
+   },
+   "A_Run": {
+    "keys": 93,
+    "want_keys": 93,
+    "len": 0.76667,
+    "dur": 0.76667,
+    "ok": true,
+    "skeleton_ok": true
+   },
+   "A_ShootAim_R": {
+    "keys": 186,
+    "want_keys": 186,
+    "len": 1.54167,
+    "dur": 1.54167,
+    "ok": true,
+    "skeleton_ok": true
+   },
+   "A_ShootRecoil_R": {
+    "keys": 29,
+    "want_keys": 29,
+    "len": 0.23333,
+    "dur": 0.23333,
+    "ok": true,
+    "skeleton_ok": true
+   },
+   "A_TurnInPlace_L180": {
+    "keys": 159,
+    "want_keys": 159,
+    "len": 1.31667,
+    "dur": 1.31667,
+    "ok": true,
+    "skeleton_ok": true
+   },
+   "A_TurnInPlace_L90": {
+    "keys": 159,
+    "want_keys": 159,
+    "len": 1.31667,
+    "dur": 1.31667,
+    "ok": true,
+    "skeleton_ok": true
+   },
+   "A_TurnInPlace_R180": {
+    "keys": 159,
+    "want_keys": 159,
+    "len": 1.31667,
+    "dur": 1.31667,
+    "ok": true,
+    "skeleton_ok": true
+   },
+   "A_TurnInPlace_R90": {
+    "keys": 159,
+    "want_keys": 159,
+    "len": 1.31667,
+    "dur": 1.31667,
+    "ok": true,
+    "skeleton_ok": true
+   },
+   "A_Walk": {
+    "keys": 218,
+    "want_keys": 218,
+    "len": 1.80833,
+    "dur": 1.80833,
+    "ok": true,
+    "skeleton_ok": true
+   }
+  },
+  "content_bytes_car_character": 168747951,
+  "car_character_assets": [
+   "/Game/RobotJet/Car/Character/Anims/A_CarPose.A_CarPose",
+   "/Game/RobotJet/Car/Character/Anims/A_CrashFallBack.A_CrashFallBack",
+   "/Game/RobotJet/Car/Character/Anims/A_FallLoop.A_FallLoop",
+   "/Game/RobotJet/Car/Character/Anims/A_FallPose.A_FallPose",
+   "/Game/RobotJet/Car/Character/Anims/A_FoldDrive_L.A_FoldDrive_L",
+   "/Game/RobotJet/Car/Character/Anims/A_FoldDrive_R.A_FoldDrive_R",
+   "/Game/RobotJet/Car/Character/Anims/A_GetUpBack.A_GetUpBack",
+   "/Game/RobotJet/Car/Character/Anims/A_HurtFlinch_F.A_HurtFlinch_F",
+   "/Game/RobotJet/Car/Character/Anims/A_HurtFlinch_L.A_HurtFlinch_L",
+   "/Game/RobotJet/Car/Character/Anims/A_HurtFlinch_R.A_HurtFlinch_R",
+   "/Game/RobotJet/Car/Character/Anims/A_Idle.A_Idle",
+   "/Game/RobotJet/Car/Character/Anims/A_KnockBack.A_KnockBack",
+   "/Game/RobotJet/Car/Character/Anims/A_LandBack.A_LandBack",
+   "/Game/RobotJet/Car/Character/Anims/A_LandHeavy.A_LandHeavy",
+   "/Game/RobotJet/Car/Character/Anims/A_LandLight.A_LandLight",
+   "/Game/RobotJet/Car/Character/Anims/A_LandRoll.A_LandRoll",
+   "/Game/RobotJet/Car/Character/Anims/A_LandRoll_Mirror.A_LandRoll_Mirror",
+   "/Game/RobotJet/Car/Character/Anims/A_LandRoll_Tuck.A_LandRoll_Tuck",
+   "/Game/RobotJet/Car/Character/Anims/A_PunchCross_R.A_PunchCross_R",
+   "/Game/RobotJet/Car/Character/Anims/A_PunchHook_R.A_PunchHook_R",
+   "/Game/RobotJet/Car/Character/Anims/A_PunchJab_L.A_PunchJab_L",
+   "/Game/RobotJet/Car/Character/Anims/A_Run.A_Run",
+   "/Game/RobotJet/Car/Character/Anims/A_ShootAim_R.A_ShootAim_R",
+   "/Game/RobotJet/Car/Character/Anims/A_ShootRecoil_R.A_ShootRecoil_R",
+   "/Game/RobotJet/Car/Character/Anims/A_TurnInPlace_L180.A_TurnInPlace_L180",
+   "/Game/RobotJet/Car/Character/Anims/A_TurnInPlace_L90.A_TurnInPlace_L90",
+   "/Game/RobotJet/Car/Character/Anims/A_TurnInPlace_R180.A_TurnInPlace_R180",
+   "/Game/RobotJet/Car/Character/Anims/A_TurnInPlace_R90.A_TurnInPlace_R90",
+   "/Game/RobotJet/Car/Character/Anims/A_UnfoldFall.A_UnfoldFall",
+   "/Game/RobotJet/Car/Character/Anims/A_UnfoldRun_L.A_UnfoldRun_L",
+   "/Game/RobotJet/Car/Character/Anims/A_UnfoldRun_R.A_UnfoldRun_R",
+   "/Game/RobotJet/Car/Character/Anims/A_Walk.A_Walk",
+   "/Game/RobotJet/Car/Character/Materials/MI_Car32.MI_Car32",
+   "/Game/RobotJet/Car/Character/Materials/MI_Car34.MI_Car34",
+   "/Game/RobotJet/Car/Character/Materials/MI_Car41.MI_Car41",
+   "/Game/RobotJet/Car/Character/Materials/MI_Car43.MI_Car43",
+   "/Game/RobotJet/Car/Character/Materials/MI_CarGlass.MI_CarGlass",
+   "/Game/RobotJet/Car/Character/Materials/MI_CarLamp.MI_CarLamp",
+   "/Game/RobotJet/Car/Character/Materials/MI_CarTyre.MI_CarTyre",
+   "/Game/RobotJet/Car/Character/Materials/MI_Graphite34.MI_Graphite34",
+   "/Game/RobotJet/Car/Character/Materials/MI_Graphite41.MI_Graphite41",
+   "/Game/RobotJet/Car/Character/SKEL_CarRobot.SKEL_CarRobot",
+   "/Game/RobotJet/Car/Character/SK_Car32.SK_Car32",
+   "/Game/RobotJet/Car/Character/SK_CarRobot43.SK_CarRobot43",
+   "/Game/RobotJet/Car/Character/SK_CarStage34.SK_CarStage34",
+   "/Game/RobotJet/Car/Character/Textures/T_CarGraphite_basecolor.T_CarGraphite_basecolor",
+   "/Game/RobotJet/Car/Character/Textures/T_CarGraphite_mask.T_CarGraphite_mask",
+   "/Game/RobotJet/Car/Character/Textures/T_CarLamp_basecolor.T_CarLamp_basecolor",
+   "/Game/RobotJet/Car/Character/Textures/T_CarLamp_mask.T_CarLamp_mask",
+   "/Game/RobotJet/Car/Character/Textures/T_MS_Car32_basecolor.T_MS_Car32_basecolor",
+   "/Game/RobotJet/Car/Character/Textures/T_MS_Car32_mask.T_MS_Car32_mask",
+   "/Game/RobotJet/Car/Character/Textures/T_MS_Car32_normal.T_MS_Car32_normal",
+   "/Game/RobotJet/Car/Character/Textures/T_MS_Car34_basecolor.T_MS_Car34_basecolor",
+   "/Game/RobotJet/Car/Character/Textures/T_MS_Car34_mask.T_MS_Car34_mask",
+   "/Game/RobotJet/Car/Character/Textures/T_MS_Car34_normal.T_MS_Car34_normal",
+   "/Game/RobotJet/Car/Character/Textures/T_MS_Car41_basecolor.T_MS_Car41_basecolor",
+   "/Game/RobotJet/Car/Character/Textures/T_MS_Car41_mask.T_MS_Car41_mask",
+   "/Game/RobotJet/Car/Character/Textures/T_MS_Car41_normal.T_MS_Car41_normal",
+   "/Game/RobotJet/Car/Character/Textures/T_MS_Car43_basecolor.T_MS_Car43_basecolor",
+   "/Game/RobotJet/Car/Character/Textures/T_MS_Car43_mask.T_MS_Car43_mask",
+   "/Game/RobotJet/Car/Character/Textures/T_MS_Car43_normal.T_MS_Car43_normal"
+  ]
+ },
+ "seconds": 28.2,
+ "ok": true
+}

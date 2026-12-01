@@ -1,0 +1,42 @@
+{
+ "SK_Stage41": {
+  "loops": 57615,
+  "parts_loopcount_mismatch": 0,
+  "max_deg": 90.0,
+  "p99_deg": 0.016,
+  "loops_over_5deg": 16,
+  "loops_over_90deg": 0
+ },
+ "SK_Robot43": {
+  "loops": 65538,
+  "parts_loopcount_mismatch": 0,
+  "max_deg": 143.532,
+  "p99_deg": 0.016,
+  "loops_over_5deg": 61,
+  "loops_over_90deg": 8
+ },
+ "SK_Jet32": {
+  "loops": 56124,
+  "parts_loopcount_mismatch": 0,
+  "max_deg": 90.0,
+  "p99_deg": 0.015,
+  "loops_over_5deg": 6,
+  "loops_over_90deg": 0
+ },
+ "SK_Stage34": {
+  "loops": 56787,
+  "parts_loopcount_mismatch": 0,
+  "max_deg": 52.823,
+  "p99_deg": 0.016,
+  "loops_over_5deg": 11,
+  "loops_over_90deg": 0
+ },
+ "SK_Stage42": {
+  "loops": 57720,
+  "parts_loopcount_mismatch": 0,
+  "max_deg": 8.814,
+  "p99_deg": 0.016,
+  "loops_over_5deg": 3,
+  "loops_over_90deg": 0
+ }
+}

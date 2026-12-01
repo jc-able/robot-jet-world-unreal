@@ -1,0 +1,744 @@
+{
+ "generated_by": "p2_report.py",
+ "rows": [
+  {
+   "row": "arm segment directions vs the jet (outside the hand-plant window)",
+   "limit": "<= 3 deg",
+   "values": {
+    "A_Idle": 0.0,
+    "A_Walk": 0.0,
+    "A_Run": 0.0,
+    "A_PunchCross_R": 0.0,
+    "A_LandRoll": 0.0
+   },
+   "pass": {
+    "A_Idle": true,
+    "A_Walk": true,
+    "A_Run": true,
+    "A_PunchCross_R": true,
+    "A_LandRoll": true
+   },
+   "note": "satisfied BY CONSTRUCTION (arm world rotation = jet's @ A_g), so it cannot see the pods pushing the arms: the real test is the self-intersection row. A_LandRoll inside its hand-plant window: 10.633 deg (plant wins; spec owner to rule which row has priority)"
+  },
+  {
+   "row": "foot slide in foot_flat = jet lock windows x k' AND the 5 cm rule (ik_foot drift), max L/R",
+   "limit": "<= 2 cm",
+   "values": {
+    "A_Idle": [
+     0.01,
+     0.016
+    ],
+    "A_Walk": [
+     0.058,
+     0.058
+    ],
+    "A_Run": [
+     0.081,
+     0.059
+    ],
+    "A_PunchCross_R": [
+     0.007,
+     0.0
+    ],
+    "A_LandRoll": [
+     0.114,
+     0.095
+    ]
+   },
+   "pass": {
+    "A_Idle": true,
+    "A_Walk": true,
+    "A_Run": true,
+    "A_PunchCross_R": true,
+    "A_LandRoll": true
+   },
+   "note": ""
+  },
+  {
+   "row": "foot slide, literal 2.9 '5 cm rule' intervals only (pipe:288), max L/R",
+   "limit": "reported (look item)",
+   "values": {
+    "A_Idle": [
+     0.01,
+     0.016
+    ],
+    "A_Walk": [
+     9.078,
+     10.279
+    ],
+    "A_Run": [
+     0.081,
+     0.059
+    ],
+    "A_PunchCross_R": [
+     35.963,
+     54.122
+    ],
+    "A_LandRoll": [
+     0.883,
+     1.157
+    ]
+   },
+   "pass": {
+    "A_Idle": null,
+    "A_Walk": null,
+    "A_Run": null,
+    "A_PunchCross_R": null,
+    "A_LandRoll": null
+   },
+   "note": "on clips that step in place the 5 cm intervals also cover swinging feet that skim the ground, so they are not lock windows; the jet's shipped loco sidecars use lock windows too. The punch's feet DO skate (inherited from the jet's box_02 punch, jet x s_r L 32 / R 53 cm): G1 look item"
+  },
+  {
+   "row": "lowest sole vertex, ground phases",
+   "limit": ">= -2 cm",
+   "values": {
+    "A_Idle": -0.04,
+    "A_Walk": -0.07,
+    "A_Run": -0.07,
+    "A_PunchCross_R": -0.0,
+    "A_LandRoll": -0.1
+   },
+   "pass": {
+    "A_Idle": true,
+    "A_Walk": true,
+    "A_Run": true,
+    "A_PunchCross_R": true,
+    "A_LandRoll": true
+   },
+   "note": ""
+  },
+  {
+   "row": "lowest vertex, whole body, ground phases",
+   "limit": ">= -2 cm",
+   "values": {
+    "A_Idle": -0.02,
+    "A_Walk": -0.05,
+    "A_Run": -0.07,
+    "A_PunchCross_R": 0.07,
+    "A_LandRoll": -0.28
+   },
+   "pass": {
+    "A_Idle": true,
+    "A_Walk": true,
+    "A_Run": true,
+    "A_PunchCross_R": true,
+    "A_LandRoll": true
+   },
+   "note": ""
+  },
+  {
+   "row": "ground contact kept: car lowest vertex where the jet touches (jet lowest x s_r <= 2 cm), +-1 key",
+   "limit": "<= 2 cm",
+   "values": {
+    "A_Idle": {
+     "float_max_cm_strict": -0.0,
+     "keys_strict": 0,
+     "keys_pm1key": 0,
+     "of": 739
+    },
+    "A_Walk": {
+     "float_max_cm_strict": 0.2,
+     "keys_strict": 0,
+     "keys_pm1key": 0,
+     "of": 218
+    },
+    "A_Run": {
+     "float_max_cm_strict": 1.56,
+     "keys_strict": 0,
+     "keys_pm1key": 0,
+     "of": 42
+    },
+    "A_PunchCross_R": {
+     "float_max_cm_strict": 0.99,
+     "keys_strict": 0,
+     "keys_pm1key": 0,
+     "of": 55
+    },
+    "A_LandRoll": {
+     "float_max_cm_strict": 5.44,
+     "keys_strict": 4,
+     "keys_pm1key": 0,
+     "of": 130
+    }
+   },
+   "pass": {
+    "A_Idle": true,
+    "A_Walk": true,
+    "A_Run": true,
+    "A_PunchCross_R": true,
+    "A_LandRoll": true
+   },
+   "note": "strict per key the roll leaves 4 single hand-off keys at 2.4-5.4 cm (hand -> shoulder, wing -> foot); a tighter ease makes the body jump ~11 cm in one key instead"
+  },
+  {
+   "row": "self-intersection, deepest NEW, every key, all vertices, both ways: arms vs pod shell (SHOULDER vs UPPERARM/FOREARM)",
+   "limit": "<= 3 cm",
+   "values": {
+    "A_Idle": {
+     "cm": 2.07,
+     "pair": "SHOULDER_R|UPPERARM_R",
+     "t": 0.2333
+    },
+    "A_Walk": {
+     "cm": 5.16,
+     "pair": "SHOULDER_L|UPPERARM_L",
+     "t": 0.825
+    },
+    "A_Run": {
+     "cm": 3.39,
+     "pair": "SHOULDER_L|UPPERARM_L",
+     "t": 0.5583
+    },
+    "A_PunchCross_R": {
+     "cm": 13.02,
+     "pair": "SHOULDER_R|UPPERARM_R",
+     "t": 0.175
+    },
+    "A_LandRoll": {
+     "cm": 10.86,
+     "pair": "SHOULDER_R|UPPERARM_R",
+     "t": 0.2833
+    }
+   },
+   "pass": {
+    "A_Idle": true,
+    "A_Walk": false,
+    "A_Run": false,
+    "A_PunchCross_R": false,
+    "A_LandRoll": false
+   },
+   "note": ""
+  },
+  {
+   "row": "self-intersection, deepest NEW, every key, all vertices, both ways: arms vs pod front wheel (FWHEEL vs UPPERARM/FOREARM/HAND)",
+   "limit": "<= 3 cm",
+   "values": {
+    "A_Idle": {
+     "cm": 6.8,
+     "pair": "FWHEEL_L|UPPERARM_L",
+     "t": 2.5667
+    },
+    "A_Walk": {
+     "cm": 15.91,
+     "pair": "FWHEEL_L|UPPERARM_L",
+     "t": 0.8583
+    },
+    "A_Run": {
+     "cm": 13.97,
+     "pair": "FWHEEL_L|UPPERARM_L",
+     "t": 0.2167
+    },
+    "A_PunchCross_R": {
+     "cm": 16.19,
+     "pair": "FWHEEL_L|UPPERARM_L",
+     "t": 0.4167
+    },
+    "A_LandRoll": {
+     "cm": 15.96,
+     "pair": "FWHEEL_L|UPPERARM_L",
+     "t": 0.5083
+    }
+   },
+   "pass": {
+    "A_Idle": false,
+    "A_Walk": false,
+    "A_Run": false,
+    "A_PunchCross_R": false,
+    "A_LandRoll": false
+   },
+   "note": ""
+  },
+  {
+   "row": "self-intersection, deepest NEW, every key, all vertices, both ways: arms vs chest (HOOD vs UPPERARM/FOREARM/HAND)",
+   "limit": "<= 3 cm",
+   "values": {
+    "A_Idle": {
+     "cm": 8.48,
+     "pair": "HOOD|UPPERARM_R",
+     "t": 1.35
+    },
+    "A_Walk": {
+     "cm": 9.64,
+     "pair": "HOOD|UPPERARM_R",
+     "t": 0.175
+    },
+    "A_Run": {
+     "cm": 12.18,
+     "pair": "HOOD|UPPERARM_R",
+     "t": 0.6083
+    },
+    "A_PunchCross_R": {
+     "cm": 19.55,
+     "pair": "HOOD|UPPERARM_R",
+     "t": 0.2083
+    },
+    "A_LandRoll": {
+     "cm": 14.23,
+     "pair": "HOOD|UPPERARM_L",
+     "t": 0.15
+    }
+   },
+   "pass": {
+    "A_Idle": false,
+    "A_Walk": false,
+    "A_Run": false,
+    "A_PunchCross_R": false,
+    "A_LandRoll": false
+   },
+   "note": ""
+  },
+  {
+   "row": "self-intersection, deepest NEW, every key, all vertices, both ways: arms vs TORSO",
+   "limit": "<= 3 cm",
+   "values": {
+    "A_Idle": {
+     "cm": 0.0,
+     "pair": null,
+     "t": null
+    },
+    "A_Walk": {
+     "cm": 0.0,
+     "pair": null,
+     "t": null
+    },
+    "A_Run": {
+     "cm": 0.0,
+     "pair": null,
+     "t": null
+    },
+    "A_PunchCross_R": {
+     "cm": 12.96,
+     "pair": "TORSO|FOREARM_R",
+     "t": 0.3333
+    },
+    "A_LandRoll": {
+     "cm": 0.0,
+     "pair": null,
+     "t": null
+    }
+   },
+   "pass": {
+    "A_Idle": true,
+    "A_Walk": true,
+    "A_Run": true,
+    "A_PunchCross_R": false,
+    "A_LandRoll": true
+   },
+   "note": ""
+  },
+  {
+   "row": "self-intersection, deepest NEW, every key, all vertices, both ways: arms vs back (ROOF vs UPPERARM/FOREARM)",
+   "limit": "<= 3 cm",
+   "values": {
+    "A_Idle": {
+     "cm": 0.0,
+     "pair": null,
+     "t": null
+    },
+    "A_Walk": {
+     "cm": 2.53,
+     "pair": "ROOF|UPPERARM_R",
+     "t": 0.9833
+    },
+    "A_Run": {
+     "cm": 3.39,
+     "pair": "ROOF|UPPERARM_L",
+     "t": 0.5583
+    },
+    "A_PunchCross_R": {
+     "cm": 11.55,
+     "pair": "ROOF|UPPERARM_R",
+     "t": 0.1417
+    },
+    "A_LandRoll": {
+     "cm": 4.99,
+     "pair": "ROOF|UPPERARM_R",
+     "t": 0.0
+    }
+   },
+   "pass": {
+    "A_Idle": true,
+    "A_Walk": true,
+    "A_Run": false,
+    "A_PunchCross_R": false,
+    "A_LandRoll": false
+   },
+   "note": ""
+  },
+  {
+   "row": "self-intersection, deepest NEW, every key, all vertices, both ways: pods vs HEAD / HOOD",
+   "limit": "<= 3 cm",
+   "values": {
+    "A_Idle": {
+     "cm": 0.0,
+     "pair": null,
+     "t": null
+    },
+    "A_Walk": {
+     "cm": 0.0,
+     "pair": null,
+     "t": null
+    },
+    "A_Run": {
+     "cm": 0.0,
+     "pair": null,
+     "t": null
+    },
+    "A_PunchCross_R": {
+     "cm": 0.0,
+     "pair": null,
+     "t": null
+    },
+    "A_LandRoll": {
+     "cm": 0.0,
+     "pair": null,
+     "t": null
+    }
+   },
+   "pass": {
+    "A_Idle": true,
+    "A_Walk": true,
+    "A_Run": true,
+    "A_PunchCross_R": true,
+    "A_LandRoll": true
+   },
+   "note": ""
+  },
+  {
+   "row": "self-intersection, deepest NEW, every key, all vertices, both ways: calf wheels RWHEEL_L vs R",
+   "limit": "<= 3 cm",
+   "values": {
+    "A_Idle": {
+     "cm": 0.0,
+     "pair": null,
+     "t": null
+    },
+    "A_Walk": {
+     "cm": 0.0,
+     "pair": null,
+     "t": null
+    },
+    "A_Run": {
+     "cm": 0.0,
+     "pair": null,
+     "t": null
+    },
+    "A_PunchCross_R": {
+     "cm": 0.0,
+     "pair": null,
+     "t": null
+    },
+    "A_LandRoll": {
+     "cm": 0.0,
+     "pair": null,
+     "t": null
+    }
+   },
+   "pass": {
+    "A_Idle": true,
+    "A_Walk": true,
+    "A_Run": true,
+    "A_PunchCross_R": true,
+    "A_LandRoll": true
+   },
+   "note": ""
+  },
+  {
+   "row": "knee continuity: sharpest one-key knee kink (2nd difference, hip-relative) vs the jet's x s_r",
+   "limit": "<= 1.5 x jet",
+   "values": {
+    "A_Idle": {
+     "L": [
+      0.0,
+      0.0
+     ],
+     "R": [
+      0.0,
+      0.0
+     ]
+    },
+    "A_Walk": {
+     "L": [
+      0.96,
+      1.32
+     ],
+     "R": [
+      1.05,
+      1.4
+     ]
+    },
+    "A_Run": {
+     "L": [
+      6.53,
+      5.92
+     ],
+     "R": [
+      6.99,
+      6.05
+     ]
+    },
+    "A_PunchCross_R": {
+     "L": [
+      35.58,
+      29.7
+     ],
+     "R": [
+      5.55,
+      3.78
+     ]
+    },
+    "A_LandRoll": {
+     "L": [
+      7.79,
+      8.67
+     ],
+     "R": [
+      15.29,
+      12.29
+     ]
+    }
+   },
+   "pass": {
+    "A_Idle": true,
+    "A_Walk": true,
+    "A_Run": true,
+    "A_PunchCross_R": true,
+    "A_LandRoll": true
+   },
+   "note": "+0.5 cm floor for the still clips (Idle 0.00 vs 0.00)"
+  },
+  {
+   "row": "knee continuity: knee-plane turn rate (deg/s, offsets >= 10 cm) vs the jet's",
+   "limit": "<= 1.25 x jet",
+   "values": {
+    "A_Idle": {
+     "L": [
+      2.0,
+      2.0
+     ],
+     "R": [
+      4.0,
+      4.0
+     ]
+    },
+    "A_Walk": {
+     "L": [
+      355.0,
+      311.0
+     ],
+     "R": [
+      355.0,
+      310.0
+     ]
+    },
+    "A_Run": {
+     "L": [
+      998.0,
+      1038.0
+     ],
+     "R": [
+      1026.0,
+      1046.0
+     ]
+    },
+    "A_PunchCross_R": {
+     "L": [
+      3956.0,
+      3958.0
+     ],
+     "R": [
+      1086.0,
+      1098.0
+     ]
+    },
+    "A_LandRoll": {
+     "L": [
+      1546.0,
+      1475.0
+     ],
+     "R": [
+      2058.0,
+      2105.0
+     ]
+    }
+   },
+   "pass": {
+    "A_Idle": true,
+    "A_Walk": true,
+    "A_Run": true,
+    "A_PunchCross_R": true,
+    "A_LandRoll": true
+   },
+   "note": ""
+  },
+  {
+   "row": "knee step per key vs 2 x the jet's step x s_r (floor 2 cm): keys over, L/R",
+   "limit": "reported",
+   "values": {
+    "A_Idle": [
+     0,
+     0
+    ],
+    "A_Walk": [
+     0,
+     0
+    ],
+    "A_Run": [
+     18,
+     21
+    ],
+    "A_PunchCross_R": [
+     1,
+     0
+    ],
+    "A_LandRoll": [
+     41,
+     38
+    ]
+   },
+   "pass": {
+    "A_Idle": null,
+    "A_Walk": null,
+    "A_Run": null,
+    "A_PunchCross_R": null,
+    "A_LandRoll": null
+   },
+   "note": "the per-key literal form also flags smooth motion where the car's shorter leg (7 %) and the foot locks move the knee differently from the jet (A_Run stance, the roll's folded legs); the kink and turn-rate rows are the pop tests"
+  },
+  {
+   "row": "punch reach hit_reach_m vs jet x s_r",
+   "limit": "re-measured",
+   "values": {
+    "A_PunchCross_R": [
+     1.726,
+     1.75,
+     0.2,
+     0.1981
+    ]
+   },
+   "pass": {
+    "A_PunchCross_R": true
+   },
+   "note": ""
+  },
+  {
+   "row": "hand plant (R): hand lowest vertex",
+   "limit": "within 5 cm of z 0",
+   "values": {
+    "A_LandRoll": 0.0
+   },
+   "pass": {
+    "A_LandRoll": true
+   },
+   "note": ""
+  },
+  {
+   "row": "loop seam / junction, max vertex distance",
+   "limit": "<= 1 cm",
+   "values": {
+    "A_Idle": 0.0,
+    "A_Walk": 0.31,
+    "A_Run": 0.263,
+    "A_LandRoll->A_Run": 0.355
+   },
+   "pass": {
+    "A_Idle": true,
+    "A_Walk": true,
+    "A_Run": true,
+    "A_LandRoll->A_Run": true
+   },
+   "note": ""
+  },
+  {
+   "row": "IK clamps / ankle error",
+   "limit": "0 / < 5 mm",
+   "values": {
+    "A_Idle": [
+     0,
+     0.731
+    ],
+    "A_Walk": [
+     0,
+     0.993
+    ],
+    "A_Run": [
+     0,
+     0.975
+    ],
+    "A_PunchCross_R": [
+     0,
+     0.969
+    ],
+    "A_LandRoll": [
+     0,
+     3.447
+    ]
+   },
+   "pass": {
+    "A_Idle": true,
+    "A_Walk": true,
+    "A_Run": true,
+    "A_PunchCross_R": true,
+    "A_LandRoll": true
+   },
+   "note": ""
+  }
+ ],
+ "clips": {
+  "A_Idle": {
+   "result": "FAIL",
+   "failing_rows": [
+    "self-intersection, deepest NEW, every key, all vertices, both ways: arms vs pod front wheel (FWHEEL vs UPPERARM/FOREARM/HAND)",
+    "self-intersection, deepest NEW, every key, all vertices, both ways: arms vs chest (HOOD vs UPPERARM/FOREARM/HAND)"
+   ]
+  },
+  "A_Walk": {
+   "result": "FAIL",
+   "failing_rows": [
+    "self-intersection, deepest NEW, every key, all vertices, both ways: arms vs pod shell (SHOULDER vs UPPERARM/FOREARM)",
+    "self-intersection, deepest NEW, every key, all vertices, both ways: arms vs pod front wheel (FWHEEL vs UPPERARM/FOREARM/HAND)",
+    "self-intersection, deepest NEW, every key, all vertices, both ways: arms vs chest (HOOD vs UPPERARM/FOREARM/HAND)"
+   ]
+  },
+  "A_Run": {
+   "result": "FAIL",
+   "failing_rows": [
+    "self-intersection, deepest NEW, every key, all vertices, both ways: arms vs pod shell (SHOULDER vs UPPERARM/FOREARM)",
+    "self-intersection, deepest NEW, every key, all vertices, both ways: arms vs pod front wheel (FWHEEL vs UPPERARM/FOREARM/HAND)",
+    "self-intersection, deepest NEW, every key, all vertices, both ways: arms vs chest (HOOD vs UPPERARM/FOREARM/HAND)",
+    "self-intersection, deepest NEW, every key, all vertices, both ways: arms vs back (ROOF vs UPPERARM/FOREARM)"
+   ]
+  },
+  "A_PunchCross_R": {
+   "result": "FAIL",
+   "failing_rows": [
+    "self-intersection, deepest NEW, every key, all vertices, both ways: arms vs pod shell (SHOULDER vs UPPERARM/FOREARM)",
+    "self-intersection, deepest NEW, every key, all vertices, both ways: arms vs pod front wheel (FWHEEL vs UPPERARM/FOREARM/HAND)",
+    "self-intersection, deepest NEW, every key, all vertices, both ways: arms vs chest (HOOD vs UPPERARM/FOREARM/HAND)",
+    "self-intersection, deepest NEW, every key, all vertices, both ways: arms vs TORSO",
+    "self-intersection, deepest NEW, every key, all vertices, both ways: arms vs back (ROOF vs UPPERARM/FOREARM)"
+   ]
+  },
+  "A_LandRoll": {
+   "result": "FAIL",
+   "failing_rows": [
+    "self-intersection, deepest NEW, every key, all vertices, both ways: arms vs pod shell (SHOULDER vs UPPERARM/FOREARM)",
+    "self-intersection, deepest NEW, every key, all vertices, both ways: arms vs pod front wheel (FWHEEL vs UPPERARM/FOREARM/HAND)",
+    "self-intersection, deepest NEW, every key, all vertices, both ways: arms vs chest (HOOD vs UPPERARM/FOREARM/HAND)",
+    "self-intersection, deepest NEW, every key, all vertices, both ways: arms vs back (ROOF vs UPPERARM/FOREARM)"
+   ]
+  }
+ },
+ "failing_rows": [
+  "self-intersection, deepest NEW, every key, all vertices, both ways: arms vs TORSO",
+  "self-intersection, deepest NEW, every key, all vertices, both ways: arms vs back (ROOF vs UPPERARM/FOREARM)",
+  "self-intersection, deepest NEW, every key, all vertices, both ways: arms vs chest (HOOD vs UPPERARM/FOREARM/HAND)",
+  "self-intersection, deepest NEW, every key, all vertices, both ways: arms vs pod front wheel (FWHEEL vs UPPERARM/FOREARM/HAND)",
+  "self-intersection, deepest NEW, every key, all vertices, both ways: arms vs pod shell (SHOULDER vs UPPERARM/FOREARM)"
+ ],
+ "failing_spec_rows": [
+  "2.9 self-intersection row (pods vs arms; calf wheels)"
+ ],
+ "overall": "pass with 1 failing 2.9 row, fix pending (P12, or JC's explicit acceptance at G1)",
+ "tripo_fallback": "rejected: 0 of 120 credits. The jet's A_PunchCross_R is Tripo preset:biped:box_02 and A_Walk is Tripo preset:walk + IK already, so the fallback brings the same arm swing into the same rigid pods; no Tripo preset exists for rolls"
+}

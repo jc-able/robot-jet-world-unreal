@@ -1,0 +1,108 @@
+{
+ "config": "~/RobotJetWorld/Tools/blender/car/p12_retarget/config/r8B.json",
+ "version": "r8B",
+ "chain_dir": "~/MiamiBlueTransformer/07_chain/car/fix8B",
+ "master_dir": "~/RobotJetWorld/SourceArt/car/master/fix8B",
+ "jet_clips": {
+  "A_CrashFallBack": "loco",
+  "A_FallLoop": "loco",
+  "A_GetUpBack": "loco",
+  "A_HurtFlinch_F": "loco",
+  "A_HurtFlinch_L": "loco",
+  "A_HurtFlinch_R": "loco",
+  "A_Idle": "loco",
+  "A_KnockBack": "loco",
+  "A_LandBack": "loco",
+  "A_LandHeavy": "loco",
+  "A_LandLight": "loco",
+  "A_LandRoll_Mirror": "loco",
+  "A_LandRoll_Tuck": "loco",
+  "A_PunchCross_R": "loco",
+  "A_PunchHook_R": "loco",
+  "A_PunchJab_L": "loco",
+  "A_ShootAim_R": "loco",
+  "A_ShootRecoil_R": "loco",
+  "A_TurnInPlace_L180": "loco",
+  "A_TurnInPlace_L90": "loco",
+  "A_TurnInPlace_R180": "loco",
+  "A_TurnInPlace_R90": "loco",
+  "A_Walk": "loco",
+  "A_FallPose": "clips",
+  "A_LandRoll": "clips",
+  "A_Run": "clips"
+ },
+ "n_jet_clips": 26,
+ "vs_p2_chain_copy": {
+  "rig_json": {
+   "same_bytes": true,
+   "sha_now": "c8c68c649a15",
+   "sha_p2": "c8c68c649a15"
+  },
+  "tris_43": {
+   "same_bytes": true,
+   "sha_now": "65d6777653e2",
+   "sha_p2": "65d6777653e2"
+  },
+  "robot_groups": {
+   "same_bytes": true,
+   "sha_now": "0b295b57fa29",
+   "sha_p2": "0b295b57fa29"
+  },
+  "membership": {
+   "same_bytes": true,
+   "sha_now": "08d6df3fbf65",
+   "sha_p2": "08d6df3fbf65"
+  },
+  "plan_config": {
+   "same_bytes": false,
+   "sha_now": "421d5a60b90f",
+   "sha_p2": "8a5caa081dea"
+  },
+  "poses": {
+   "same_bytes": false,
+   "sha_now": "491ed754a880",
+   "sha_p2": "175d885ea270"
+  },
+  "robot_parts_glb": {
+   "same_bytes": true,
+   "sha_now": "7a8cae728517",
+   "sha_p2": "7a8cae728517"
+  }
+ },
+ "robot_rest": {
+  "pivot_max_diff_chain_units": 0.0,
+  "parents_same": true,
+  "plan_pivots_same_as_p2_car_json": true,
+  "groups_same": true,
+  "H_m": 4.891,
+  "H_m_p2": 4.891,
+  "membership_same": true,
+  "plan_grouping_rules_match_membership": true,
+  "poses_43_W_max_dev_from_identity": 0.0,
+  "poses_43_same_as_p2": true,
+  "poses_top_keys_now": [
+   "32",
+   "34",
+   "41",
+   "42",
+   "43",
+   "global_fit",
+   "key_43",
+   "rig"
+  ],
+  "poses_top_keys_p2": [
+   "32",
+   "34",
+   "41",
+   "42",
+   "43",
+   "global_fit",
+   "rig"
+  ]
+ },
+ "master_chain_lab": {
+  "lab": "~/MiamiBlueTransformer/07_chain/car/fix8B/plan_final/TransformerChain_car_lab_p3.blend",
+  "size": 35979513,
+  "mtime": 1795970550.348
+ }
+}

@@ -1,0 +1,431 @@
+{
+ "rule": "no dip > 2 dB at a cross-fade (SPEC_LAMBO 5.1); dip = mean level of the 100 ms RMS inside the window vs the mean of equal spans before and after (positive = quieter inside)",
+ "launch_0_97": {
+  "t_0_97_s": 40.57,
+  "shifts_t": [
+   2.58,
+   3.92,
+   5.67,
+   8.03,
+   11.3,
+   17.19
+  ],
+  "crossfades": [
+   {
+    "pair": [
+     "car_idle",
+     "car_e1291"
+    ],
+    "window_rpm": [
+     1097,
+     1142
+    ],
+    "passes": [],
+    "max_dip_db": null
+   },
+   {
+    "pair": [
+     "car_e1291",
+     "car_e1551"
+    ],
+    "window_rpm": [
+     1318,
+     1523
+    ],
+    "passes": [],
+    "max_dip_db": null
+   },
+   {
+    "pair": [
+     "car_e1551",
+     "car_e1938"
+    ],
+    "window_rpm": [
+     1647,
+     1830
+    ],
+    "passes": [],
+    "max_dip_db": null
+   },
+   {
+    "pair": [
+     "car_e1938",
+     "car_low"
+    ],
+    "window_rpm": [
+     1977,
+     2287
+    ],
+    "passes": [],
+    "max_dip_db": null
+   },
+   {
+    "pair": [
+     "car_low",
+     "car_e3095"
+    ],
+    "window_rpm": [
+     2631,
+     2745
+    ],
+    "passes": [],
+    "max_dip_db": null
+   },
+   {
+    "pair": [
+     "car_e3095",
+     "car_e3564"
+    ],
+    "window_rpm": [
+     3095,
+     3564
+    ],
+    "passes": [],
+    "max_dip_db": null
+   },
+   {
+    "pair": [
+     "car_e3564",
+     "car_mid"
+    ],
+    "window_rpm": [
+     3635,
+     4205
+    ],
+    "passes": [
+     {
+      "t": [
+       0.13,
+       1.15
+      ],
+      "inside_db": -27.11,
+      "ref_db": -27.74,
+      "dip_db": -0.63
+     }
+    ],
+    "max_dip_db": -0.63
+   },
+   {
+    "pair": [
+     "car_mid",
+     "car_e5033"
+    ],
+    "window_rpm": [
+     4278,
+     5032
+    ],
+    "passes": [
+     {
+      "t": [
+       1.18,
+       1.44
+      ],
+      "inside_db": -25.74,
+      "ref_db": -26.06,
+      "dip_db": -0.32
+     }
+    ],
+    "max_dip_db": -0.32
+   },
+   {
+    "pair": [
+     "car_e5033",
+     "car_e6168"
+    ],
+    "window_rpm": [
+     5243,
+     5938
+    ],
+    "passes": [
+     {
+      "t": [
+       1.52,
+       1.77
+      ],
+      "inside_db": -25.25,
+      "ref_db": -25.81,
+      "dip_db": -0.56
+     }
+    ],
+    "max_dip_db": -0.56
+   },
+   {
+    "pair": [
+     "car_e6168",
+     "car_e6998"
+    ],
+    "window_rpm": [
+     6168,
+     6998
+    ],
+    "passes": [],
+    "max_dip_db": null
+   },
+   {
+    "pair": [
+     "car_e6998",
+     "car_high"
+    ],
+    "window_rpm": [
+     6998,
+     7904
+    ],
+    "passes": [],
+    "max_dip_db": null
+   }
+  ],
+  "max_dip_db": -0.32
+ },
+ "ramp_900_8500": {
+  "crossfades": [
+   {
+    "pair": [
+     "car_idle",
+     "car_e1291"
+    ],
+    "window_rpm": [
+     1097,
+     1142
+    ],
+    "passes": [
+     {
+      "t": [
+       6.76,
+       8.11
+      ],
+      "inside_db": -27.6,
+      "ref_db": -27.73,
+      "dip_db": -0.13
+     }
+    ],
+    "max_dip_db": -0.13
+   },
+   {
+    "pair": [
+     "car_e1291",
+     "car_e1551"
+    ],
+    "window_rpm": [
+     1318,
+     1523
+    ],
+    "passes": [
+     {
+      "t": [
+       12.96,
+       17.85
+      ],
+      "inside_db": -26.93,
+      "ref_db": -27.33,
+      "dip_db": -0.4
+     }
+    ],
+    "max_dip_db": -0.4
+   },
+   {
+    "pair": [
+     "car_e1551",
+     "car_e1938"
+    ],
+    "window_rpm": [
+     1647,
+     1830
+    ],
+    "passes": [
+     {
+      "t": [
+       20.51,
+       24.05
+      ],
+      "inside_db": -27.01,
+      "ref_db": -26.92,
+      "dip_db": 0.08
+     }
+    ],
+    "max_dip_db": 0.08
+   },
+   {
+    "pair": [
+     "car_e1938",
+     "car_low"
+    ],
+    "window_rpm": [
+     1977,
+     2287
+    ],
+    "passes": [
+     {
+      "t": [
+       26.68,
+       31.61
+      ],
+      "inside_db": -27.26,
+      "ref_db": -27.17,
+      "dip_db": 0.09
+     }
+    ],
+    "max_dip_db": 0.09
+   },
+   {
+    "pair": [
+     "car_low",
+     "car_e3095"
+    ],
+    "window_rpm": [
+     2631,
+     2745
+    ],
+    "passes": [
+     {
+      "t": [
+       36.35,
+       37.77
+      ],
+      "inside_db": -26.28,
+      "ref_db": -25.73,
+      "dip_db": 0.55
+     }
+    ],
+    "max_dip_db": 0.55
+   },
+   {
+    "pair": [
+     "car_e3095",
+     "car_e3564"
+    ],
+    "window_rpm": [
+     3095,
+     3564
+    ],
+    "passes": [
+     {
+      "t": [
+       41.85,
+       46.62
+      ],
+      "inside_db": -26.91,
+      "ref_db": -26.12,
+      "dip_db": 0.79
+     }
+    ],
+    "max_dip_db": 0.79
+   },
+   {
+    "pair": [
+     "car_e3564",
+     "car_mid"
+    ],
+    "window_rpm": [
+     3635,
+     4205
+    ],
+    "passes": [
+     {
+      "t": [
+       47.29,
+       52.22
+      ],
+      "inside_db": -27.03,
+      "ref_db": -26.65,
+      "dip_db": 0.38
+     }
+    ],
+    "max_dip_db": 0.38
+   },
+   {
+    "pair": [
+     "car_mid",
+     "car_e5033"
+    ],
+    "window_rpm": [
+     4278,
+     5032
+    ],
+    "passes": [
+     {
+      "t": [
+       52.8,
+       58.29
+      ],
+      "inside_db": -26.25,
+      "ref_db": -26.54,
+      "dip_db": -0.28
+     }
+    ],
+    "max_dip_db": -0.28
+   },
+   {
+    "pair": [
+     "car_e5033",
+     "car_e6168"
+    ],
+    "window_rpm": [
+     5243,
+     5938
+    ],
+    "passes": [
+     {
+      "t": [
+       59.69,
+       63.9
+      ],
+      "inside_db": -26.2,
+      "ref_db": -25.92,
+      "dip_db": 0.28
+     }
+    ],
+    "max_dip_db": 0.28
+   },
+   {
+    "pair": [
+     "car_e6168",
+     "car_e6998"
+    ],
+    "window_rpm": [
+     6168,
+     6998
+    ],
+    "passes": [
+     {
+      "t": [
+       65.19,
+       69.45
+      ],
+      "inside_db": -26.29,
+      "ref_db": -26.46,
+      "dip_db": -0.17
+     }
+    ],
+    "max_dip_db": -0.17
+   },
+   {
+    "pair": [
+     "car_e6998",
+     "car_high"
+    ],
+    "window_rpm": [
+     6998,
+     7904
+    ],
+    "passes": [
+     {
+      "t": [
+       69.46,
+       73.58
+      ],
+      "inside_db": -26.73,
+      "ref_db": -26.41,
+      "dip_db": 0.33
+     }
+    ],
+    "max_dip_db": 0.33
+   }
+  ],
+  "max_dip_db": 0.79
+ },
+ "pitch_range_used": [
+  0.85,
+  1.1793
+ ],
+ "pass": true
+}

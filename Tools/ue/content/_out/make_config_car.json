@@ -1,0 +1,212 @@
+{
+ "script": "make_config_car",
+ "started": "2026-11-30 14:07:57",
+ "log": [
+  "    0.0 steps ['car']",
+  "    0.2 DA_A_CarPose updated centroid rows 13 stage mask t0 16",
+  "    0.2 DA_A_CrashFallBack updated centroid rows 112 stage mask t0 1",
+  "    0.2 DA_A_FallLoop updated centroid rows 112 stage mask t0 1",
+  "    0.2 DA_A_FallPose updated centroid rows 11 stage mask t0 1",
+  "    0.3 DA_A_FoldDrive_L updated centroid rows 25 stage mask t0 1",
+  "    0.3 DA_A_FoldDrive_R updated centroid rows 25 stage mask t0 1",
+  "    0.3 DA_A_GetUpBack updated centroid rows 38 stage mask t0 1",
+  "    0.3 DA_A_HurtFlinch_F updated centroid rows 33 stage mask t0 1",
+  "    0.3 DA_A_HurtFlinch_L updated centroid rows 31 stage mask t0 1",
+  "    0.3 DA_A_HurtFlinch_R updated centroid rows 31 stage mask t0 1",
+  "    0.5 DA_A_Idle updated centroid rows 149 stage mask t0 1",
+  "    0.5 DA_A_KnockBack updated centroid rows 24 stage mask t0 1",
+  "    0.5 DA_A_LandBack updated centroid rows 18 stage mask t0 1",
+  "    0.5 DA_A_LandHeavy updated centroid rows 29 stage mask t0 1",
+  "    0.5 DA_A_LandLight updated centroid rows 11 stage mask t0 1",
+  "    0.5 DA_A_LandRoll updated centroid rows 45 stage mask t0 1",
+  "    0.5 DA_A_LandRoll_Mirror updated centroid rows 45 stage mask t0 1",
+  "    0.6 DA_A_LandRoll_Tuck updated centroid rows 52 stage mask t0 1",
+  "    0.6 DA_A_PunchCross_R updated centroid rows 13 stage mask t0 1",
+  "    0.6 DA_A_PunchHook_R updated centroid rows 16 stage mask t0 1",
+  "    0.6 DA_A_PunchJab_L updated centroid rows 19 stage mask t0 1",
+  "    0.6 DA_A_Run updated centroid rows 20 stage mask t0 1",
+  "    0.6 DA_A_ShootAim_R updated centroid rows 38 stage mask t0 1",
+  "    0.6 DA_A_ShootRecoil_R updated centroid rows 7 stage mask t0 1",
+  "    0.6 DA_A_TurnInPlace_L180 updated centroid rows 33 stage mask t0 1",
+  "    0.6 DA_A_TurnInPlace_L90 updated centroid rows 33 stage mask t0 1",
+  "    0.6 DA_A_TurnInPlace_R180 updated centroid rows 33 stage mask t0 1",
+  "    0.6 DA_A_TurnInPlace_R90 updated centroid rows 33 stage mask t0 1",
+  "    0.6 DA_A_UnfoldFall updated centroid rows 15 stage mask t0 16",
+  "    0.6 DA_A_UnfoldRun_L updated centroid rows 66 stage mask t0 16",
+  "    0.6 DA_A_UnfoldRun_R updated centroid rows 66 stage mask t0 16",
+  "    0.6 DA_A_Walk updated centroid rows 45 stage mask t0 1",
+  "    1.2 DA_GameConfig_Car updated"
+ ],
+ "errors": [],
+ "checks": {
+  "missing_roles": {
+   "missing": [
+    "pivot_l",
+    "pivot_r",
+    "kick_front",
+    "strafe_l",
+    "strafe_r"
+   ],
+   "allowed_empty": [
+    "pivot_l",
+    "pivot_r",
+    "kick_front",
+    "strafe_l",
+    "strafe_r"
+   ],
+   "unexpected": [],
+   "unfold_fall": "A_UnfoldFall"
+  },
+  "car_config": {
+   "path": "/Game/RobotJet/Data/Car/DA_GameConfig_Car.DA_GameConfig_Car",
+   "created": false,
+   "filled": {
+    "mesh_robot43": "SK_CarRobot43",
+    "mesh_stage34": "SK_CarStage34",
+    "mesh_jet32": "SK_Car32",
+    "run": "DA_A_Run",
+    "walk": "DA_A_Walk",
+    "idle": "DA_A_Idle",
+    "fold_level_l": "DA_A_FoldDrive_L",
+    "fold_level_r": "DA_A_FoldDrive_R",
+    "fold_dive_l": "DA_A_FoldDrive_L",
+    "fold_dive_r": "DA_A_FoldDrive_R",
+    "jet_pose": "DA_A_CarPose",
+    "unfold_fall": "DA_A_UnfoldFall",
+    "fall_pose": "DA_A_FallPose",
+    "fall_loop": "DA_A_FallLoop",
+    "land_roll": "DA_A_LandRoll",
+    "land_heavy": "DA_A_LandHeavy",
+    "land_light": "DA_A_LandLight",
+    "turn_l90": "DA_A_TurnInPlace_L90",
+    "turn_r90": "DA_A_TurnInPlace_R90",
+    "turn_l180": "DA_A_TurnInPlace_L180",
+    "turn_r180": "DA_A_TurnInPlace_R180",
+    "punch_jab": "DA_A_PunchJab_L",
+    "punch_cross": "DA_A_PunchCross_R",
+    "punch_hook": "DA_A_PunchHook_R",
+    "shoot_aim": "DA_A_ShootAim_R",
+    "shoot_recoil": "DA_A_ShootRecoil_R",
+    "hurt_f": "DA_A_HurtFlinch_F",
+    "hurt_l": "DA_A_HurtFlinch_L",
+    "hurt_r": "DA_A_HurtFlinch_R",
+    "knock_back": "DA_A_KnockBack",
+    "land_roll_mirror": "DA_A_LandRoll_Mirror",
+    "land_roll_tuck": "DA_A_LandRoll_Tuck",
+    "crash_fall_back": "DA_A_CrashFallBack",
+    "land_back": "DA_A_LandBack",
+    "getup_back": "DA_A_GetUpBack",
+    "audio_cues": "DA_AudioCues_Car",
+    "master_submix": "SM_Master",
+    "master_limiter": "SFX_MasterLimiter",
+    "afterburner": "NS_Afterburner",
+    "foot_dust": "NS_FootDust",
+    "snow_puff": "NS_SnowPuff",
+    "splash": "NS_Splash",
+    "wake": "NS_Wake",
+    "land_dust": "NS_LandDust",
+    "debris": "NS_Debris",
+    "sparks": "NS_Sparks",
+    "scrape_sparks": "NS_ScrapeSparks",
+    "jet_wash": "NS_JetWash",
+    "wind_lines": "NS_WindLines",
+    "foot_grass": "NS_FootGrass",
+    "crack_decal": "M_Crack",
+    "arm_blaster": "SM_ArmBlaster",
+    "missile": "SM_Missile",
+    "blaster_bolt": "NS_BlasterBolt",
+    "blaster_muzzle": "NS_BlasterMuzzle",
+    "blaster_impact": "NS_BlasterImpact",
+    "tracer_jet": "NS_Tracer_Jet",
+    "jet_muzzle": "NS_JetMuzzle",
+    "gun_impact": "NS_GunImpact",
+    "punch_impact": "NS_PunchImpact",
+    "crash_impact": "NS_CrashImpact",
+    "explosion_big": "NS_Explosion_Big",
+    "damage_smoke": "NS_DamageSmoke",
+    "missile_trail": "NS_MissileTrail",
+    "overheat_vent": "NS_OverheatVent",
+    "vapor_cone": "NS_VaporCone",
+    "scorch_decal": "M_ScorchDecal"
+   },
+   "missing": [
+    "mesh_stage41"
+   ],
+   "audio_cues": "/Game/RobotJet/Data/Car/DA_AudioCues_Car"
+  },
+  "clip_tuning": {
+   "scalars": {
+    "RollChainLoopStart": 0.23053,
+    "RollChainLoopEnd": 0.53021,
+    "RollChainOutJitter": 0.02305,
+    "WallStaggerTime": 0.42166,
+    "CrashLandTime": 0.69167,
+    "WalkPhaseOffset": 0.08333
+   },
+   "vectors": {
+    "PunchLength": [
+     0.73333,
+     0.46667,
+     0.625
+    ],
+    "PunchHitT": [
+     0.18658,
+     0.19815,
+     0.25771
+    ],
+    "RollBlendRange": [
+     0.07684,
+     0.12295,
+     0.0
+    ]
+   },
+   "from": {
+    "PunchLength/PunchHitT": "the car punch clips' lengths and 'hit' events (jab, cross, hook)",
+    "Roll*": "the jet's 0.30 / 0.69 / (0.10, 0.16) / 0.03 s x A_LandRoll's k' 0.76842",
+    "WallStaggerTime": "0.55 s x A_LandLight's k' 0.76666",
+    "CrashLandTime": "A_LandBack's length",
+    "WalkPhaseOffset": "A_Run's left footstep / its length (the jet: 0.0833 / 1.0 = its 0.0833)"
+   }
+  },
+  "car_def": {
+   "path": "/Game/RobotJet/Data/Car/DA_Car.DA_Car",
+   "created": false,
+   "pawn_class": "<Object '/Script/RobotJetWorld.RJCarCharacter' (0x5b9b7a12800) Class 'Class'>",
+   "wheels": [
+    [
+     "FWHEEL_L",
+     36.279,
+     6
+    ],
+    [
+     "FWHEEL_R",
+     37.3084,
+     7
+    ],
+    [
+     "RWHEEL_L",
+     38.6977,
+     7
+    ],
+    [
+     "RWHEEL_R",
+     38.8151,
+     8
+    ]
+   ],
+   "wb_m": 2.72166,
+   "capsule": "<Struct 'Vector2D' (0x5b9f2a1b2f0) {x: 86.836000, y: 86.836000}>",
+   "air_centroid_z": 244.5500030517578,
+   "robot_capsule": "<Struct 'Vector2D' (0x5b9f2a1b1f0) {x: 97.820000, y: 244.550000}>",
+   "tuning_n": 111,
+   "tuning_vec_n": 8,
+   "takeoff_vz": 474.415,
+   "run_speed": 1603.0,
+   "unfold_end_phase": "<Struct 'Vector2D' (0x5b9f2a1b370) {x: 0.804344, y: 0.304347}>",
+   "unfold_l": "<Object '/Game/RobotJet/Data/Car/Clips/DA_A_UnfoldRun_L.DA_A_UnfoldRun_L' (0x5b9dca0fb40) Class 'RJClipData'>",
+   "unfold_r": "<Object '/Game/RobotJet/Data/Car/Clips/DA_A_UnfoldRun_R.DA_A_UnfoldRun_R' (0x5b9ed7603c0) Class 'RJClipData'>"
+  }
+ },
+ "seconds": 1.2,
+ "ok": true
+}

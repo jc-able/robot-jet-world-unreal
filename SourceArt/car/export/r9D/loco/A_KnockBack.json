@@ -1,0 +1,250 @@
+{
+ "clip": "A_KnockBack",
+ "char": "car",
+ "fps": 120,
+ "duration": 0.925,
+ "frames_film": null,
+ "keys": 112,
+ "carrier_speed": -1.645,
+ "loop": false,
+ "push_foot": null,
+ "takeoff_time": null,
+ "switch_t": null,
+ "phases": [
+  {
+   "t0": 0.0,
+   "t1": 0.32375,
+   "kind": "ground"
+  },
+  {
+   "t0": 0.32375,
+   "t1": 0.925,
+   "kind": "air"
+  }
+ ],
+ "boundaries": [],
+ "end_body": null,
+ "stages": {
+  "43": [
+   [
+    0.0,
+    0.925
+   ]
+  ],
+  "34": [],
+  "32": []
+ },
+ "events": [
+  {
+   "t": 0.0,
+   "name": "hit"
+  },
+  {
+   "t": 0.32375,
+   "name": "liftoff"
+  },
+  {
+   "t": 0.925,
+   "name": "back_touchdown"
+  }
+ ],
+ "morph": {},
+ "centroid": [
+  [
+   0.0,
+   -1.36,
+   0.26,
+   254.24
+  ],
+  [
+   0.04167,
+   -1.45,
+   0.76,
+   257.38
+  ],
+  [
+   0.08333,
+   -1.69,
+   -6.8,
+   264.39
+  ],
+  [
+   0.125,
+   -1.8,
+   -18.85,
+   271.25
+  ],
+  [
+   0.16667,
+   -2.03,
+   -36.07,
+   273.55
+  ],
+  [
+   0.20833,
+   -2.21,
+   -52.52,
+   271.11
+  ],
+  [
+   0.25,
+   -2.23,
+   -65.57,
+   266.88
+  ],
+  [
+   0.29167,
+   -2.24,
+   -71.76,
+   263.13
+  ],
+  [
+   0.33333,
+   -2.24,
+   -68.56,
+   261.89
+  ],
+  [
+   0.375,
+   -2.23,
+   -63.08,
+   261.1
+  ],
+  [
+   0.41667,
+   -2.19,
+   -58.09,
+   258.81
+  ],
+  [
+   0.45833,
+   -2.14,
+   -53.51,
+   253.56
+  ],
+  [
+   0.5,
+   -2.04,
+   -49.33,
+   245.27
+  ],
+  [
+   0.54167,
+   -1.78,
+   -45.39,
+   236.94
+  ],
+  [
+   0.58333,
+   -1.45,
+   -41.63,
+   227.03
+  ],
+  [
+   0.625,
+   -1.11,
+   -38.15,
+   215.54
+  ],
+  [
+   0.66667,
+   -0.81,
+   -35.04,
+   203.07
+  ],
+  [
+   0.70833,
+   -0.7,
+   -32.23,
+   189.74
+  ],
+  [
+   0.75,
+   -0.6,
+   -29.28,
+   174.75
+  ],
+  [
+   0.79167,
+   -0.52,
+   -25.87,
+   157.57
+  ],
+  [
+   0.83333,
+   -0.45,
+   -21.66,
+   137.75
+  ],
+  [
+   0.875,
+   -0.42,
+   -16.42,
+   115.0
+  ],
+  [
+   0.91667,
+   -0.42,
+   -9.71,
+   83.95
+  ],
+  [
+   0.925,
+   -0.42,
+   -8.28,
+   77.37
+  ]
+ ],
+ "centroid_space": "cm relative to root, UE component space (Blender x, -y, z): +Y = forward (read as is: DA_Car.bSidecarYIsUE = true)",
+ "foot_flat": {
+  "L": [
+   [
+    0.0,
+    0.08333
+   ]
+  ],
+  "R": [
+   [
+    0.0,
+    0.08333
+   ]
+  ]
+ },
+ "foot_contact": {
+  "L": [
+   [
+    0.0,
+    0.08993
+   ]
+  ],
+  "R": [
+   [
+    0.0,
+    0.08993
+   ]
+  ]
+ },
+ "ground_cm": 0.0,
+ "fixes": [],
+ "derived_from": "jet A_KnockBack (SourceArt/character/loco/A_KnockBack.fbx) via p12_retarget/retarget_groups.py (r8B), s_r 0.59177, k' 0.77083",
+ "supine_end": true,
+ "notes": "car robot A_KnockBack (P12 group-level retarget of the jet's A_KnockBack, lambo_p12 / lambo_moves; s_r 0.59177, time x k' 0.77083) on the r9D skeleton (export_loco_car.py). root is keyed identity (in place); move the actor at carrier_speed (play rate = v / carrier_speed on ground). Only stage 43 (the robot) is visible. Air phase(s) [(0.32375, 0.925)]: the visible centroid is held at AirCentroidZ 244.55 cm above root where the jet holds its own at 400 cm.",
+ "export": {
+  "tag": "r9D",
+  "tool": "Tools/blender/car/export/export_loco_car.py",
+  "source": "~/RobotJetWorld/SourceArt/car/p12_retarget/r8B/clips/A_KnockBack.json",
+  "source_kind": "p12",
+  "source_sha256": "938fce215996aa8c10aef51a962a35c5b4c6fc5011dddb104960157170a5236e",
+  "keys": 112,
+  "bones": 351,
+  "body_bone": "RIG_WORLD = the chain origin",
+  "nonrigid": 4.172325134277344e-07,
+  "loc_offsets": [
+   "SHOULDER_L",
+   "SHOULDER_R",
+   "UPPERARM_L",
+   "UPPERARM_R"
+  ],
+  "pods_off": null
+ }
+}

@@ -1,0 +1,22 @@
+{
+ "script": "import_fx",
+ "started": "2026-11-27 11:27:49",
+ "log": [],
+ "errors": [],
+ "checks": {
+  "asset_classes": {
+   "Material": 16,
+   "StaticMesh": 7,
+   "NiagaraSystem": 25,
+   "Texture2D": 4
+  },
+  "load_failures": [],
+  "material_errors": {},
+  "systems_missing": [],
+  "crack_decal": true,
+  "scorch_decal": true,
+  "content_bytes_fx": 32235189
+ },
+ "seconds": 20.3,
+ "ok": true
+}

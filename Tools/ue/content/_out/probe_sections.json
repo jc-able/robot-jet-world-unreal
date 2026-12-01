@@ -1,0 +1,75 @@
+{
+ "script": "probe_sections",
+ "started": "2026-11-27 01:07:19",
+ "log": [
+  "    0.0 libs ['GeometryScript_Materials']",
+  "    0.0 ML funcs ['acquire_editor_element_handle', 'call_method', 'cast', 'clear_material_i_ds', 'compact_material_i_ds', 'delete_triangles_by_material_id', 'edit_property', 'enable_material_i_ds', 'get_all_triangle_material_i_ds', 'get_class', 'get_default_object', 'get_editor_property', 'get_fname', 'get_full_name', 'get_material_i_ds_of_triangles', 'get_max_material_id', 'get_name', 'get_outer', 'get_outermost', 'get_package', 'get_path_name', 'get_triangle_material_id', 'get_triangles_by_material_id', 'get_typed_outer', 'get_world', 'is_editor_property_overridden', 'is_package_external', 'modify', 'modify_property', 'remap_and_combine_materials', 'remap_material_i_ds', 'remap_to_new_material_i_ds_by_material', 'rename', 'reset_editor_property', 'set_all_triangle_material_i_ds', 'set_editor_properties', 'set_editor_property', 'set_material_id_for_mesh_selection', 'set_material_id_on_triangles', 'set_polygroup_material_id']"
+ ],
+ "errors": [],
+ "checks": {
+  "sections": {
+   "SM_City_Ground_xp00_yp00": {
+    "slots": [
+     "STREET_asphalt",
+     "STREET_median_grass",
+     "STREET_sidewalk"
+    ],
+    "by_slot": {
+     "STREET_sidewalk": {
+      "tris": 94,
+      "up_area_m2": 24340,
+      "zmin": -450.0,
+      "zmax": 20.0,
+      "z_mean_cm": -46.6
+     },
+     "STREET_median_grass": {
+      "tris": 70,
+      "up_area_m2": 1772,
+      "zmin": 24.0,
+      "zmax": 32.0,
+      "z_mean_cm": 27.2
+     },
+     "STREET_asphalt": {
+      "tris": 128,
+      "up_area_m2": 609600,
+      "zmin": 0.0,
+      "zmax": 0.0,
+      "z_mean_cm": 0.0
+     }
+    }
+   },
+   "SM_City_Bld_xp00_yp01": {
+    "slots": [
+     "M_Facade",
+     "ROOF_membrane",
+     "STREET_sidewalk"
+    ],
+    "by_slot": {
+     "ROOF_membrane": {
+      "tris": 248,
+      "up_area_m2": 108129,
+      "zmin": 1332.6,
+      "zmax": 22535.7,
+      "z_mean_cm": 7605.4
+     },
+     "M_Facade": {
+      "tris": 968,
+      "up_area_m2": 0,
+      "zmin": 454.2,
+      "zmax": 20659.0,
+      "z_mean_cm": 4841.3
+     },
+     "STREET_sidewalk": {
+      "tris": 50,
+      "up_area_m2": 73780,
+      "zmin": 5.0,
+      "zmax": 15.0,
+      "z_mean_cm": 9.0
+     }
+    }
+   }
+  }
+ },
+ "seconds": 0.0,
+ "ok": true
+}

@@ -1,0 +1,392 @@
+{
+ "clip": "A_FoldDrive_L",
+ "char": "car",
+ "fps": 120,
+ "duration": 1.43333,
+ "keys": 173,
+ "carrier_speed": 14.2796,
+ "loop": false,
+ "push_foot": "L",
+ "takeoff_time": 0.35,
+ "switch_t": 1.43333,
+ "phases": [
+  {
+   "t0": 0.0,
+   "t1": 0.35,
+   "kind": "ground"
+  },
+  {
+   "t0": 0.35,
+   "t1": 1.43333,
+   "kind": "air"
+  }
+ ],
+ "boundaries": [
+  {
+   "t": 0.35,
+   "kind": "takeoff",
+   "centroid_above_root_cm": [
+    280.8,
+    244.55
+   ]
+  }
+ ],
+ "end_body": {
+  "pitch_deg": -0.0,
+  "roll_deg": 0.0,
+  "yaw_deg": 0.0,
+  "convention": "UE FRotator of the actor (forward +X, + pitch = nose up), from the four tyre bottoms"
+ },
+ "stages": {
+  "43": [
+   [
+    0.0,
+    0.57917
+   ]
+  ],
+  "41": [
+   [
+    0.5375,
+    0.92083
+   ]
+  ],
+  "42": [
+   [
+    0.87917,
+    1.10417
+   ]
+  ],
+  "34": [
+   [
+    1.0625,
+    1.2875
+   ]
+  ],
+  "32": [
+   [
+    1.24583,
+    1.43333
+   ]
+  ]
+ },
+ "events": [
+  {
+   "t": 0.15833,
+   "name": "footstep",
+   "side": "L"
+  },
+  {
+   "t": 0.35,
+   "name": "pushoff",
+   "side": "L"
+  },
+  {
+   "t": 0.35,
+   "name": "takeoff"
+  },
+  {
+   "t": 0.35,
+   "name": "tuck"
+  },
+  {
+   "t": 0.35,
+   "name": "fold_start"
+  },
+  {
+   "t": 0.53333,
+   "name": "tuck_done"
+  },
+  {
+   "t": 0.73333,
+   "name": "legs_unfold"
+  },
+  {
+   "t": 0.88349,
+   "name": "arms_unfold"
+  },
+  {
+   "t": 1.43333,
+   "name": "lock"
+  },
+  {
+   "t": 1.43333,
+   "name": "switch_t"
+  }
+ ],
+ "morph": {},
+ "centroid": [
+  [
+   0.0,
+   -11.96,
+   -3.65,
+   264.41
+  ],
+  [
+   0.04167,
+   -9.43,
+   -6.9,
+   263.84
+  ],
+  [
+   0.08333,
+   -6.27,
+   -15.24,
+   263.02
+  ],
+  [
+   0.125,
+   -2.76,
+   -23.96,
+   260.62
+  ],
+  [
+   0.16667,
+   2.35,
+   -22.85,
+   255.04
+  ],
+  [
+   0.20833,
+   4.69,
+   -21.22,
+   251.34
+  ],
+  [
+   0.25,
+   3.97,
+   -14.34,
+   251.12
+  ],
+  [
+   0.29167,
+   1.91,
+   -6.17,
+   258.32
+  ],
+  [
+   0.33333,
+   0.2,
+   -0.61,
+   273.5
+  ],
+  [
+   0.375,
+   -0.0,
+   -0.0,
+   244.55
+  ],
+  [
+   0.41667,
+   0.0,
+   -0.0,
+   244.55
+  ],
+  [
+   0.45833,
+   -0.0,
+   -0.0,
+   244.55
+  ],
+  [
+   0.5,
+   -0.0,
+   -0.0,
+   244.55
+  ],
+  [
+   0.54167,
+   0.0,
+   -0.0,
+   244.55
+  ],
+  [
+   0.58333,
+   -0.0,
+   -0.0,
+   244.55
+  ],
+  [
+   0.625,
+   -0.0,
+   -0.0,
+   244.55
+  ],
+  [
+   0.66667,
+   -0.0,
+   -0.0,
+   244.55
+  ],
+  [
+   0.70833,
+   -0.0,
+   -0.0,
+   244.55
+  ],
+  [
+   0.75,
+   -0.0,
+   -0.0,
+   244.55
+  ],
+  [
+   0.79167,
+   -0.0,
+   -0.0,
+   244.55
+  ],
+  [
+   0.83333,
+   0.0,
+   -0.0,
+   244.55
+  ],
+  [
+   0.875,
+   -0.0,
+   -0.0,
+   244.55
+  ],
+  [
+   0.91667,
+   -0.0,
+   -0.0,
+   244.55
+  ],
+  [
+   0.95833,
+   0.0,
+   -0.0,
+   244.55
+  ],
+  [
+   1.0,
+   -0.0,
+   -0.0,
+   244.55
+  ],
+  [
+   1.04167,
+   0.0,
+   -0.0,
+   244.55
+  ],
+  [
+   1.08333,
+   -0.0,
+   -0.0,
+   244.55
+  ],
+  [
+   1.125,
+   0.0,
+   -0.0,
+   244.55
+  ],
+  [
+   1.16667,
+   0.0,
+   -0.0,
+   244.55
+  ],
+  [
+   1.20833,
+   0.0,
+   -0.0,
+   244.55
+  ],
+  [
+   1.25,
+   -0.0,
+   -0.0,
+   244.55
+  ],
+  [
+   1.29167,
+   0.0,
+   -0.0,
+   244.55
+  ],
+  [
+   1.33333,
+   -0.0,
+   -0.0,
+   244.55
+  ],
+  [
+   1.375,
+   -0.0,
+   -0.0,
+   244.55
+  ],
+  [
+   1.41667,
+   -0.0,
+   -0.0,
+   244.55
+  ],
+  [
+   1.43333,
+   -0.0,
+   -0.0,
+   244.55
+  ]
+ ],
+ "centroid_space": "cm relative to root, UE component space (Blender x, -y, z); D46 bridged visible-surface centroid, anchored at the car end",
+ "foot_flat": {
+  "L": [
+   [
+    0.15833,
+    0.35
+   ]
+  ],
+  "R": []
+ },
+ "ground_cm": 0.0,
+ "takeoff_vz_cms": 437.56,
+ "air": {
+  "airtime_s": 1.2537,
+  "apex_above_takeoff_m": 0.976,
+  "drop_apex_to_landing_m": 3.2,
+  "landing_vz_ms": 7.924,
+  "touchdown_t": 1.60375,
+  "switch_margin_s": 0.1704,
+  "car_centroid_on_wheels_cm": 58.38,
+  "note": "after take-off the actor flies ballistic (g, horizontal speed constant); the car is complete at switch_t, falls level and lands in the Drive landing at touchdown_t (vz = landing_vz_ms)"
+ },
+ "swap_steps_cm": [
+  [
+   2.48,
+   -3.34,
+   3.53
+  ],
+  [
+   -4.8,
+   7.48,
+   -1.09
+  ],
+  [
+   -1.1,
+   29.18,
+   13.5
+  ],
+  [
+   0.53,
+   -8.04,
+   -5.36
+  ]
+ ],
+ "fixes": [],
+ "derived_from": null,
+ "notes": "JC P61 (D53): take-off at the push foot's toe-off; the game must give the car's FoldTakeoff the vertical speed takeoff_vz_cms (the jet's TakeoffVzLevel is 452); root keyed identity in the FBX; air phase root z = centroid - 244.6 cm (AIRZ_CM = 50 x H).",
+ "rules": {
+  "failed": [
+   "FEETUP",
+   "TUCKMOVE",
+   "F11",
+   "SWAPC",
+   "COMP"
+  ],
+  "pass": false
+ }
+}

@@ -1,0 +1,43 @@
+{
+ "script": "build_test_level",
+ "started": "2026-11-27 00:31:43",
+ "log": [
+  "    3.2 loaded existing map True",
+  "    3.2 removed actors 27",
+  "    3.2 saved True actors 27"
+ ],
+ "errors": [],
+ "checks": {
+  "grid_material_errors": [],
+  "water_material_errors": [],
+  "actor_count": 27,
+  "actor_classes": {
+   "StaticMeshActor": 20,
+   "DirectionalLight": 1,
+   "SkyAtmosphere": 1,
+   "SkyLight": 1,
+   "VolumetricCloud": 1,
+   "ExponentialHeightFog": 1,
+   "PostProcessVolume": 1,
+   "PlayerStart": 1
+  },
+  "game_mode": "<Object '/Script/RobotJetWorld.RJGameMode' (0x5bcc01a3c00) Class 'Class'>",
+  "collision_profiles": {
+   "RJ_World": 14,
+   "RJ_Water": 1,
+   "RJ_WadeVolume": 1,
+   "RJ_Parapet": 4
+  },
+  "player_start": [
+   [
+    -4000.0,
+    0.0,
+    24405.0,
+    0.0
+   ]
+  ],
+  "map_exists": true
+ },
+ "seconds": 3.2,
+ "ok": true
+}

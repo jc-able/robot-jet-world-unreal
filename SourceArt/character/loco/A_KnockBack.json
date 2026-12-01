@@ -1,0 +1,275 @@
+{
+ "clip": "A_KnockBack",
+ "fps": 120,
+ "duration": 1.2,
+ "frames_film": null,
+ "keys": 145,
+ "carrier_speed": -2.1427,
+ "loop": false,
+ "push_foot": null,
+ "takeoff_time": null,
+ "switch_t": null,
+ "phases": [
+  {
+   "t0": 0.0,
+   "t1": 0.42,
+   "kind": "ground"
+  },
+  {
+   "t0": 0.42,
+   "t1": 1.2,
+   "kind": "air"
+  }
+ ],
+ "boundaries": [],
+ "end_body": null,
+ "stages": {
+  "43": [
+   [
+    0.0,
+    1.2
+   ]
+  ],
+  "41": [],
+  "42": [],
+  "34": [],
+  "32": []
+ },
+ "events": [
+  {
+   "t": 0.0,
+   "name": "hit"
+  },
+  {
+   "t": 0.42,
+   "name": "liftoff"
+  },
+  {
+   "t": 1.2,
+   "name": "back_touchdown"
+  }
+ ],
+ "morph": {
+  "NoseBend": [
+   [
+    0.0,
+    0.0
+   ],
+   [
+    1.2,
+    0.0
+   ]
+  ]
+ },
+ "centroid": [
+  [
+   0.0,
+   -2.36,
+   -1.1,
+   424.88
+  ],
+  [
+   0.04167,
+   -2.37,
+   1.14,
+   427.35
+  ],
+  [
+   0.08333,
+   -2.46,
+   -5.96,
+   433.72
+  ],
+  [
+   0.125,
+   -2.66,
+   -16.83,
+   441.91
+  ],
+  [
+   0.16667,
+   -2.89,
+   -32.97,
+   448.61
+  ],
+  [
+   0.20833,
+   -3.03,
+   -53.53,
+   451.01
+  ],
+  [
+   0.25,
+   -3.04,
+   -73.64,
+   449.13
+  ],
+  [
+   0.29167,
+   -3.04,
+   -91.94,
+   445.51
+  ],
+  [
+   0.33333,
+   -3.04,
+   -105.85,
+   441.16
+  ],
+  [
+   0.375,
+   -3.04,
+   -112.78,
+   437.43
+  ],
+  [
+   0.41667,
+   -3.04,
+   -110.25,
+   435.78
+  ],
+  [
+   0.45833,
+   -3.04,
+   -102.72,
+   434.98
+  ],
+  [
+   0.5,
+   -3.02,
+   -95.72,
+   433.88
+  ],
+  [
+   0.54167,
+   -2.95,
+   -89.02,
+   430.96
+  ],
+  [
+   0.58333,
+   -2.85,
+   -82.53,
+   425.39
+  ],
+  [
+   0.625,
+   -2.7,
+   -76.21,
+   416.23
+  ],
+  [
+   0.66667,
+   -2.51,
+   -70.11,
+   407.14
+  ],
+  [
+   0.70833,
+   -2.28,
+   -64.3,
+   397.47
+  ],
+  [
+   0.75,
+   -2.02,
+   -58.88,
+   386.32
+  ],
+  [
+   0.79167,
+   -1.74,
+   -53.9,
+   373.51
+  ],
+  [
+   0.83333,
+   -1.44,
+   -49.35,
+   358.83
+  ],
+  [
+   0.875,
+   -1.15,
+   -45.16,
+   342.04
+  ],
+  [
+   0.91667,
+   -0.86,
+   -41.12,
+   322.92
+  ],
+  [
+   0.95833,
+   -0.6,
+   -36.99,
+   301.32
+  ],
+  [
+   1.0,
+   -0.38,
+   -32.51,
+   277.13
+  ],
+  [
+   1.04167,
+   -0.21,
+   -27.41,
+   250.32
+  ],
+  [
+   1.08333,
+   -0.09,
+   -21.5,
+   220.91
+  ],
+  [
+   1.125,
+   -0.03,
+   -14.66,
+   188.93
+  ],
+  [
+   1.16667,
+   -0.0,
+   -6.88,
+   154.47
+  ]
+ ],
+ "centroid_space": "cm relative to root, UE component space (Blender x, -y, z): +Y = forward (the leader mesh has yaw -90, so actor +X)",
+ "foot_flat": {
+  "L": [
+   [
+    0.0,
+    0.11667
+   ]
+  ],
+  "R": [
+   [
+    0.0,
+    0.11667
+   ]
+  ]
+ },
+ "foot_contact": {
+  "L": [
+   [
+    0.0,
+    0.11667
+   ]
+  ],
+  "R": [
+   [
+    0.0,
+    0.11667
+   ]
+  ]
+ },
+ "foot_contact_note": "foot_flat = sole flat on the ground (lock the foot); foot_contact = heel strike -> toe-off (includes the heel rocker and the heel rise, where the foot pivots about its heel / toe)",
+ "ground_cm": 0.0,
+ "fixes": [],
+ "derived_from": "procedural (stagger keys after v1.0 hit_to_head's head snap; topple about the heels)",
+ "notes": "Knock-back (P44 J5 5.4): starts on A_Idle frame 0; the hit snaps the head back (-32 deg at 0.10 s), arms fling up, the whole body topples backward about the heel line (-26 deg by 0.42 s), lifts off and falls onto its back, reaching A_LandBack frame 0 (same pose, same height) at 1.2 s = the back touchdown: switch to A_LandBack there. Carrier: the root moves in a straight line from A_Idle's root to A_LandBack's root, 2.57 m BACKWARD (carrier_speed -2.143 m/s, negative = backward along the actor forward). The 'air' phase here is not a fall mode: the game plays the clip to its end on the ground. root is keyed identity (in place); move the actor at carrier_speed (play rate = v / carrier_speed on ground). Only stage 43 (the robot) is visible.",
+ "supine_end": true
+}

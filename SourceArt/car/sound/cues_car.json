@@ -1,0 +1,484 @@
+{
+ "about": "SourceArt/car/sound/cues_car.json (lambo_sound, Tools/audio/build_audio_car.py): DA_AudioCues_Car = a FULL copy of the jet's DA_AudioCues (every event and loop key) with these changes. Layers as the jet's cues.json (wav, delay = s from the event, gain_db, pitch, variants).",
+ "built": "2026-11-30 11:16",
+ "events": {
+  "fold_ground": [
+   {
+    "wav": "car_fold_ground_01_jet_01_fold_while_running.wav",
+    "delay": -0.0386,
+    "gain_db": -5.42,
+    "pitch": 1.0,
+    "tag": "jet_01_fold_while_running",
+    "src": "jet fold_ground layer 1 (fold_ground_01_fold_while_running.wav) x1.08"
+   },
+   {
+    "wav": "car_fold_ground_02_jet_03_ka_chunk_chunk_detail.wav",
+    "delay": 0.0386,
+    "gain_db": -5.55,
+    "pitch": 1.0,
+    "tag": "jet_03_ka_chunk_chunk_detail",
+    "src": "jet fold_ground layer 3 (fold_ground_03_ka_chunk_chunk_detail.wav) x1.08"
+   },
+   {
+    "wav": "car_fold_ground_03_car_body_rattle.wav",
+    "delay": 0.12,
+    "gain_db": -26.32,
+    "pitch": 1.0,
+    "tag": "car_body_rattle",
+    "src": "Epidemic susp_car_heavy_rattle_f468ed 1.0-1.45 s, high-passed 150 Hz"
+   }
+  ],
+  "fold_air": [
+   {
+    "wav": "car_fold_air_01_jet_01_fold_in_the_air.wav",
+    "delay": -0.0432,
+    "gain_db": -2.11,
+    "pitch": 1.0,
+    "tag": "jet_01_fold_in_the_air",
+    "src": "jet fold_air layer 1 (fold_air_01_fold_in_the_air.wav) x1.08"
+   },
+   {
+    "wav": "car_fold_air_02_jet_03_ka_chunk_chunk_detail.wav",
+    "delay": 0.0386,
+    "gain_db": -5.65,
+    "pitch": 1.0,
+    "tag": "jet_03_ka_chunk_chunk_detail",
+    "src": "jet fold_air layer 3 (fold_air_03_ka_chunk_chunk_detail.wav) x1.08"
+   },
+   {
+    "wav": "car_fold_air_03_car_body_rattle.wav",
+    "delay": 0.12,
+    "gain_db": -25.92,
+    "pitch": 1.0,
+    "tag": "car_body_rattle",
+    "src": "Epidemic susp_car_heavy_rattle_f468ed 1.0-1.45 s, high-passed 150 Hz"
+   }
+  ],
+  "lock_ground": [
+   {
+    "wav": "car_lock_ground_01_jet_01_parts_lock.wav",
+    "delay": -0.0046,
+    "gain_db": -5.31,
+    "pitch": 1.0,
+    "tag": "jet_01_parts_lock",
+    "src": "jet lock_ground layer 1 (lock_ground_01_parts_lock.wav) x1.08"
+   },
+   {
+    "wav": "car_lock_ground_02_jet_02_metal_ring.wav",
+    "delay": 0.0,
+    "gain_db": -21.5,
+    "pitch": 1.0,
+    "tag": "jet_02_metal_ring",
+    "src": "jet lock_ground layer 2 (lock_ground_02_metal_ring.wav) x1.08"
+   },
+   {
+    "wav": "car_lock_ground_03_car_body_thunk.wav",
+    "delay": 0.0,
+    "gain_db": -5.5,
+    "pitch": 1.0,
+    "tag": "car_body_thunk",
+    "src": "Epidemic body_car_hatchback_close_8b33e1 at x0.80 (a car body closing, heavier)"
+   }
+  ],
+  "lock_air": [
+   {
+    "wav": "car_lock_air_01_jet_01_parts_lock.wav",
+    "delay": -0.0046,
+    "gain_db": -5.55,
+    "pitch": 1.0,
+    "tag": "jet_01_parts_lock",
+    "src": "jet lock_air layer 1 (lock_air_01_parts_lock.wav) x1.08"
+   },
+   {
+    "wav": "car_lock_air_02_jet_02_metal_ring.wav",
+    "delay": 0.0,
+    "gain_db": -20.43,
+    "pitch": 1.0,
+    "tag": "jet_02_metal_ring",
+    "src": "jet lock_air layer 2 (lock_air_02_metal_ring.wav) x1.08"
+   },
+   {
+    "wav": "car_lock_air_03_car_body_thunk.wav",
+    "delay": 0.0,
+    "gain_db": -5.2,
+    "pitch": 1.0,
+    "tag": "car_body_thunk",
+    "src": "Epidemic body_car_hatchback_close_8b33e1 at x0.80"
+   }
+  ],
+  "unfold": [
+   {
+    "wav": "car_unfold_01_jet_unfold.wav",
+    "delay": -0.0432,
+    "gain_db": -4.19,
+    "pitch": 1.0,
+    "tag": "jet_unfold",
+    "src": "jet unfold layer 1 (unfold_01_unfold.wav) x1.08"
+   },
+   {
+    "wav": "car_unfold_02_jet_whoosh_clank_body.wav",
+    "delay": -0.0432,
+    "gain_db": -10.3,
+    "pitch": 1.0,
+    "tag": "jet_whoosh_clank_body",
+    "src": "jet unfold layer 2 (unfold_02_whoosh_clank_body.wav) x1.08"
+   },
+   {
+    "wav": "car_unfold_03_jet_mechanical_plateau.wav",
+    "delay": 0.034,
+    "gain_db": -6.72,
+    "pitch": 1.0,
+    "tag": "jet_mechanical_plateau",
+    "src": "jet unfold layer 3 (unfold_03_mechanical_plateau.wav) x1.08"
+   },
+   {
+    "wav": "car_unfold_04_car_body_rattle.wav",
+    "delay": 0.1,
+    "gain_db": -27.92,
+    "pitch": 1.0,
+    "tag": "car_body_rattle",
+    "src": "Epidemic susp_car_heavy_rattle_f468ed 1.0-1.45 s"
+   }
+  ],
+  "unfold_lock": [
+   {
+    "wav": "car_unfold_lock_01_jet_01_settle_lock.wav",
+    "delay": -0.0046,
+    "gain_db": -5.45,
+    "pitch": 1.0,
+    "tag": "jet_01_settle_lock",
+    "src": "jet unfold_lock layer 1 (unfold_lock_01_settle_lock.wav) x1.08"
+   },
+   {
+    "wav": "car_unfold_lock_02_jet_02_metal_ring.wav",
+    "delay": -0.0046,
+    "gain_db": -12.8,
+    "pitch": 1.0,
+    "tag": "jet_02_metal_ring",
+    "src": "jet unfold_lock layer 2 (unfold_lock_02_metal_ring.wav) x1.08"
+   },
+   {
+    "wav": "car_unfold_lock_03_jet_03_reach_servo.wav",
+    "delay": 0.0,
+    "gain_db": -23.41,
+    "pitch": 1.0,
+    "tag": "jet_03_reach_servo",
+    "src": "jet unfold_lock layer 3 (unfold_lock_03_reach_servo.wav) x1.08"
+   },
+   {
+    "wav": "car_unfold_lock_04_car_body_thunk.wav",
+    "delay": 0.0,
+    "gain_db": -7.1,
+    "pitch": 1.0,
+    "tag": "car_body_thunk",
+    "src": "Epidemic body_car_hatchback_close_8b33e1 at x0.80"
+   }
+  ],
+  "crash_unfold": [
+   {
+    "wav": "car_crash_unfold_01_jet_01_emergency_unfold.wav",
+    "delay": -0.0432,
+    "gain_db": -6.64,
+    "pitch": 1.0,
+    "tag": "jet_01_emergency_unfold",
+    "src": "jet crash_unfold layer 1 (crash_unfold_01_emergency_unfold.wav) x1.08"
+   },
+   {
+    "wav": "car_crash_unfold_02_jet_02_servo_whir_rushed.wav",
+    "delay": 0.0,
+    "gain_db": -13.93,
+    "pitch": 1.0,
+    "tag": "jet_02_servo_whir_rushed",
+    "src": "jet crash_unfold layer 2 (crash_unfold_02_servo_whir_rushed.wav) x1.08"
+   },
+   {
+    "wav": "car_crash_unfold_03_jet_03_hurried_lock.wav",
+    "delay": 0.1713,
+    "gain_db": -6.05,
+    "pitch": 1.0,
+    "tag": "jet_03_hurried_lock",
+    "src": "jet crash_unfold layer 3 (crash_unfold_03_hurried_lock.wav) x1.08"
+   }
+  ],
+  "ignite_ground": [
+   {
+    "wav": "car_wheels_down_01_stack_glued.wav",
+    "delay": 0.0,
+    "gain_db": 0.0,
+    "pitch": 1.0,
+    "tag": "stack_glued",
+    "src": "glued stack: impact_orig (sfx_orig impact_1 (the jet film's landing), first 0.6 s) -9.0 dB at +0.000 s; suspension_thump (Epidemic body_car_hatchback_close_8b33e1 at x0.80) -3.0 dB at +0.000 s; sub (synth: 52 Hz sliding sine) -15.0 dB at +0.000 s; tyre_chirp (Epidemic tyre_squeal_brake_skid06_171a6a 0.40-0.72 s) -8.0 dB at +0.010 s; springs (Epidemic susp_car_heavy_rattle_f468ed 1.0-1.45 s) -16.0 dB at +0.030 s; v12_blip (the engine model: 1000 -> 6200 -> 2600 rpm (engine_car.py loops)) -3.0 dB at +0.050 s"
+   }
+  ],
+  "ignite_air": [],
+  "afterburner_ignite": [],
+  "car_fold_land": [
+   {
+    "wav": "car_fold_land_01_stack_glued.wav",
+    "delay": 0.0,
+    "gain_db": 0.0,
+    "pitch": 1.0,
+    "tag": "stack_glued",
+    "src": "glued stack: impact_orig (sfx_orig impact_1, first 0.6 s) -7.0 dB at +0.000 s; suspension_thump (Epidemic body_car_hatchback_close_8b33e1 at x0.80) -2.0 dB at +0.000 s; body_slam (Epidemic body_car_wreck_slam_door_0243da, the slam + 0.75 s) -9.0 dB at +0.005 s; sub (synth: 48 Hz sliding sine) -13.0 dB at +0.000 s; sparks (the jet's spark scrape + spark drag (skid_scrape_02, roll_03)) -7.0 dB at +0.010 s; tyre_chirp (Epidemic tyre_squeal_brake_skid06_171a6a 0.40-0.72 s) -6.0 dB at +0.020 s; debris (sfx_orig impact_3, high-passed 900 Hz) -14.0 dB at +0.020 s; v12_blip (the engine model blip, 0.12 s after the touchdown) -4.0 dB at +0.120 s"
+   }
+  ],
+  "car_land_light": [
+   {
+    "wav": "car_land_light_01_stack_glued.wav",
+    "delay": 0.0,
+    "gain_db": 0.0,
+    "pitch": 1.0,
+    "tag": "stack_glued",
+    "src": "glued stack: suspension_thump (Epidemic body_car_hatchback_close_8b33e1 at x0.80) +0.0 dB at +0.000 s; springs (Epidemic susp_car_heavy_rattle_f468ed 1.0-1.45 s) -12.0 dB at +0.020 s; tyre_chirp (Epidemic tyre_squeal_brake_skid06_171a6a) -12.0 dB at +0.010 s"
+   }
+  ],
+  "car_land": [
+   {
+    "wav": "car_land_01_stack_glued.wav",
+    "delay": 0.0,
+    "gain_db": 0.0,
+    "pitch": 1.0,
+    "tag": "stack_glued",
+    "src": "glued stack: impact_orig (sfx_orig impact_1, first 0.6 s) -10.0 dB at +0.000 s; suspension_thump (Epidemic body_car_hatchback_close_8b33e1 at x0.80, high-passed 90 Hz) -3.0 dB at +0.000 s; body_slam (Epidemic body_car_wreck_slam_door_0243da) -9.0 dB at +0.005 s; sub (synth) -14.0 dB at +0.000 s; tyre_chirp (Epidemic tyre_squeal_brake_skid06_171a6a) -5.0 dB at +0.010 s; springs (Epidemic susp_car_heavy_rattle_f468ed) -12.0 dB at +0.030 s"
+   }
+  ],
+  "car_land_heavy": [
+   {
+    "wav": "car_land_heavy_01_stack_glued.wav",
+    "delay": 0.0,
+    "gain_db": 0.0,
+    "pitch": 1.0,
+    "tag": "stack_glued",
+    "src": "glued stack: impact_orig (sfx_orig impact_1, first 0.6 s) -5.0 dB at +0.000 s; suspension_thump (Epidemic body_car_hatchback_close_8b33e1 at x0.80) -1.0 dB at +0.000 s; body_slam (Epidemic body_car_wreck_slam_door_0243da) -6.0 dB at +0.005 s; sub (synth) -11.0 dB at +0.000 s; sparks (the jet's spark scrape + drag) -10.0 dB at +0.010 s; tyre_chirp (Epidemic tyre_squeal_brake_skid06_171a6a) -6.0 dB at +0.010 s; debris (sfx_orig impact_3, high-passed 900 Hz) -12.0 dB at +0.020 s"
+   }
+  ],
+  "car_wall_hit": [
+   {
+    "wav": "car_wall_hit_01_stack_glued.wav",
+    "delay": 0.0,
+    "gain_db": 0.0,
+    "pitch": 1.0,
+    "tag": "stack_glued",
+    "src": "glued stack: car_crash_short (Epidemic crash_car_heavy04_9bb307, onset + 0.9 s) +0.0 dB at +0.000 s; body_thunk (Epidemic body_car_hatchback_close_8b33e1 at x0.80) -6.0 dB at +0.000 s"
+   }
+  ],
+  "crash_impact": [
+   {
+    "wav": "car_crash_impact_01_stack_glued_v1.wav",
+    "delay": -0.12,
+    "gain_db": 0.0,
+    "pitch": 1.0,
+    "tag": "stack_glued",
+    "src": "glued stack: car_crash_metal (Epidemic crash_car_heavy02_5390d6 / heavy04_9bb307) +0.0 dB at -0.120 s; sub (synth) -16.0 dB at +0.000 s",
+    "variants": [
+     "car_crash_impact_01_stack_glued_v1.wav",
+     "car_crash_impact_01_stack_glued_v2.wav"
+    ]
+   }
+  ],
+  "gear_shift": [
+   {
+    "wav": "car_gear_shift_01_shift_thunk_v1.wav",
+    "delay": 0.0,
+    "gain_db": -3.38,
+    "pitch": 1.0,
+    "tag": "shift_thunk",
+    "src": "Epidemic shift_porsche911_ext_multiple_ef55e3 (drivetrain thunk)",
+    "variants": [
+     "car_gear_shift_01_shift_thunk_v1.wav",
+     "car_gear_shift_01_shift_thunk_v2.wav",
+     "car_gear_shift_01_shift_thunk_v3.wav",
+     "car_gear_shift_01_shift_thunk_v4.wav"
+    ]
+   },
+   {
+    "wav": "car_gear_shift_02_shift_click.wav",
+    "delay": 0.0,
+    "gain_db": -9.67,
+    "pitch": 1.0,
+    "tag": "shift_click",
+    "src": "Epidemic shift_porsche911_ext_multiple_ef55e3 0.25 s click, high-passed 1 kHz"
+   },
+   {
+    "wav": "car_gear_shift_03_exhaust_bark.wav",
+    "delay": 0.03,
+    "gain_db": -10.73,
+    "pitch": 1.0,
+    "tag": "exhaust_bark",
+    "src": "the V12's 5033 rpm band, 0.14 s decaying burst"
+   }
+  ],
+  "char_switch": [
+   {
+    "wav": "car_char_switch_01_stack_glued.wav",
+    "delay": 0.0,
+    "gain_db": 0.0,
+    "pitch": 1.0,
+    "tag": "stack_glued",
+    "src": "glued stack: servo_whoosh (the jet's punch_whoosh_02 servo whoosh (sfx_orig run whine family) at x1.15) +0.0 dB at +0.000 s; air (the jet's punch_whoosh_01 swing air, +0.03 s) -4.0 dB at +0.030 s; servo_whir_up (the jet's ack_fold_02 servo whir up at x1.2) -6.0 dB at +0.000 s; shimmer (the jet's lock_ground_02 metal ring at x1.2, high-passed 2 kHz) -16.0 dB at +0.000 s"
+   }
+  ],
+  "deny": [
+   {
+    "wav": "car_deny_01_stack_glued.wav",
+    "delay": 0.0,
+    "gain_db": 0.0,
+    "pitch": 1.0,
+    "tag": "stack_glued",
+    "src": "glued stack: soft_clunk (the jet's ack_unfold_01 hydraulic tick at x0.85, 4 ms fade-in) +0.0 dB at +0.000 s; servo_down (the jet's ack_unfold_02 servo whir down at x0.85, first 0.2 s) -6.0 dB at +0.020 s; body (Epidemic body_car_hatchback_close_8b33e1 at x0.80, low-passed 1.5 kHz) -10.0 dB at +0.000 s"
+   }
+  ],
+  "tyre_chirp": [
+   {
+    "wav": "car_tyre_chirp_01_tyre_chirp.wav",
+    "delay": 0.0,
+    "gain_db": -11.09,
+    "pitch": 1.0,
+    "tag": "tyre_chirp",
+    "src": "Epidemic tyre_squeal_brake_skid06_171a6a 0.40-0.72 s"
+   }
+  ],
+  "car_blip": [
+   {
+    "wav": "car_blip_01_v12_blip.wav",
+    "delay": 0.0,
+    "gain_db": -3.92,
+    "pitch": 1.0,
+    "tag": "v12_blip",
+    "src": "the engine model blip"
+   }
+  ]
+ },
+ "silent_events": [
+  "ignite_air",
+  "afterburner_ignite"
+ ],
+ "loops": {
+  "car_idle": {
+   "wav": "loop_car_idle.wav",
+   "gain_db": -8.0,
+   "rpm": 968.1,
+   "drive": "engine band (engine_bands.json)"
+  },
+  "car_e1291": {
+   "wav": "loop_car_e1291.wav",
+   "gain_db": -8.0,
+   "rpm": 1290.8,
+   "drive": "engine band (engine_bands.json)"
+  },
+  "car_e1551": {
+   "wav": "loop_car_e1551.wav",
+   "gain_db": -8.0,
+   "rpm": 1550.6,
+   "drive": "engine band (engine_bands.json)"
+  },
+  "car_e1938": {
+   "wav": "loop_car_e1938.wav",
+   "gain_db": -8.0,
+   "rpm": 1938.2,
+   "drive": "engine band (engine_bands.json)"
+  },
+  "car_low": {
+   "wav": "loop_car_low.wav",
+   "gain_db": -8.0,
+   "rpm": 2325.9,
+   "drive": "engine band (engine_bands.json)"
+  },
+  "car_e3095": {
+   "wav": "loop_car_e3095.wav",
+   "gain_db": -8.0,
+   "rpm": 3095.1,
+   "drive": "engine band (engine_bands.json)"
+  },
+  "car_e3564": {
+   "wav": "loop_car_e3564.wav",
+   "gain_db": -8.0,
+   "rpm": 3563.8,
+   "drive": "engine band (engine_bands.json)"
+  },
+  "car_mid": {
+   "wav": "loop_car_mid.wav",
+   "gain_db": -8.0,
+   "rpm": 4276.5,
+   "drive": "engine band (engine_bands.json)"
+  },
+  "car_e5033": {
+   "wav": "loop_car_e5033.wav",
+   "gain_db": -8.0,
+   "rpm": 5032.5,
+   "drive": "engine band (engine_bands.json)"
+  },
+  "car_e6168": {
+   "wav": "loop_car_e6168.wav",
+   "gain_db": -8.0,
+   "rpm": 6168.3,
+   "drive": "engine band (engine_bands.json)"
+  },
+  "car_e6998": {
+   "wav": "loop_car_e6998.wav",
+   "gain_db": -8.0,
+   "rpm": 6997.8,
+   "drive": "engine band (engine_bands.json)"
+  },
+  "car_high": {
+   "wav": "loop_car_high.wav",
+   "gain_db": -8.0,
+   "rpm": 7903.5,
+   "drive": "engine band (engine_bands.json)"
+  },
+  "car_limiter": {
+   "wav": "loop_car_limiter.wav",
+   "gain_db": -8.0,
+   "rpm": 7903.5,
+   "drive": "rev limiter"
+  },
+  "car_offload": {
+   "wav": "loop_car_offload.wav",
+   "gain_db": -8.0,
+   "rpm": 3500.0,
+   "drive": "throttle off"
+  },
+  "tyre_roll": {
+   "wav": "loop_tyre_roll.wav",
+   "gain_db": -10.0,
+   "drive": "any wheel on the ground: volume clamp((v - 1.5) / 40, 0, 1)^1.5 (v in m/s), pitch clamp(0.85 + 0.33 v / 97, 0.85, 1.18)"
+  },
+  "tyre_squeal": {
+   "wav": "loop_tyre_squeal.wav",
+   "gain_db": -6.0,
+   "drive": "slip > 8 deg or wheelspin (rule 38 / 42): volume clamp((|slip_deg| - 8) / 20, 0, 1) x clamp(v / 10, 0, 1), wheelspin (gear 1, pedal > 0.9, v < 6 m/s): 0.6 x (1 - v / 6); fade 0.08 s; pitch clamp(0.9 + 0.006 (|slip_deg| - 8), 0.85, 1.18)"
+  }
+ },
+ "silent_loops": [
+  "jet_idle",
+  "jet_roar",
+  "jet_roar_bright",
+  "jet_afterburner",
+  "turbine_whine",
+  "whistle_idle",
+  "whistle_high",
+  "jetbed_original",
+  "engine_sub"
+ ],
+ "pitch_spread": {
+  "gear_shift": 0.04
+ },
+ "engine_bands": "SourceArt/car/sound/engine_bands.json",
+ "triggers": {
+  "fold_ground / fold_air": "clip event fold_start (CueForEvent, unchanged)",
+  "lock_ground / lock_air": "clip event lock (unchanged)",
+  "ignite_ground": "clip event ignite when the fold clip has one at wheels down (unchanged CueForEvent); r8B's fold has no ignite",
+  "ignite_air": "silent (an empty layer list)",
+  "unfold": "clip event unfold_start (unchanged)",
+  "unfold_lock": "clip event reach (the car's unfold clips have none: transforms may fire it at the first foot strike)",
+  "crash_unfold / crash_impact": "the crash path (unchanged keys)",
+  "car_fold_land": "NEW, C++: the first Drive touchdown within 2.5 s after a fold's switch_t when no ignite_ground played in that fold, INSTEAD of car_land_*; volume 1",
+  "car_land_light / car_land / car_land_heavy": "NEW, C++: every other Drive touchdown, in place of landing_light / landing / landing_heavy at RJCarCharacter.cpp:1123 (same Kind 0/1/2, same volume clamp(0.4 + Vz / 15, 0.4, 1))",
+  "car_wall_hit": "NEW, C++: Drive wall hits, in place of wall_hit at RJCarCharacter.cpp:1005 (same volume)",
+  "gear_shift": "NEW, C++: once per gear change of FRJCarModel (never twice within 0.35 s, rule 42)",
+  "tyre_chirp / car_blip": "NEW, optional",
+  "char_switch": "NEW (A5): the switch code at the press (RJGameModeSwitch.cpp, PlayCue from the CAR's asset in both directions), peak ~0.1 s = the middle of the 0.2 s dip; C++ scale today 0.8",
+  "deny": "NEW: a refused switch and the car's CanHopFold() false exit (SPEC 3.6 deny pip); C++ scale today 0.5",
+  "loops": "TickVehicleLoops: the engine model of engine_bands.json + tyre_roll / tyre_squeal laws above; the jet loop keys listed in silent_loops carry no sound (FRJLoopCue.Sound = None)"
+ }
+}

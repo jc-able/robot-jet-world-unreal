@@ -1,0 +1,121 @@
+{
+ "rj_skeleton": "1.0",
+ "bones": 18,
+ "rest_roundoff_cm": 3.814697265625e-06,
+ "timing_s": {
+  "armature": 0.0,
+  "meshes": 0.0,
+  "fbx": 0.02,
+  "sockets": 0.02,
+  "tex MS_ProxyCar_0": 0.04,
+  "tex MS_ProxyCar_1": 0.04,
+  "tex MS_ProxyCar_2": 0.04
+ },
+ "slot_from_material": {
+  "tripo_part_0": "MS_ProxyCar_0",
+  "tripo_part_1": "MS_ProxyCar_1",
+  "tripo_part_2": "MS_ProxyCar_2"
+ },
+ "meshes": {
+  "SK_ProxyCar32": {
+   "parts": 8,
+   "verts": 296,
+   "tris": 496,
+   "vertex_groups": 8,
+   "slots": [
+    "MS_ProxyCar_0",
+    "MS_ProxyCar_1",
+    "MS_ProxyCar_2"
+   ],
+   "faces_per_slot": [
+    24,
+    296,
+    24
+   ],
+   "shape_keys": [],
+   "custom_normals": false,
+   "bounds_cm": {
+    "min": [
+     -132.47,
+     -92.13,
+     35.25
+    ],
+    "max": [
+     128.63,
+     154.75,
+     527.6
+    ]
+   }
+  }
+ },
+ "fbx": {
+  "path": "~/RobotJetWorld/SourceArt/car/proxy/RJ_Character.fbx",
+  "result": [
+   "FINISHED"
+  ],
+  "seconds": 0.01,
+  "bytes": 72556
+ },
+ "wheels": {
+  "wheels_proxy.json": {
+   "FWHEEL_L": [
+    37.1325,
+    [
+     86.9277,
+     129.8473,
+     37.1324
+    ],
+    [
+     86.9277,
+     129.8473,
+     -0.0
+    ],
+    "ok"
+   ],
+   "FWHEEL_R": [
+    37.1325,
+    [
+     -86.9277,
+     129.8473,
+     37.1324
+    ],
+    [
+     -86.9277,
+     129.8473,
+     -0.0
+    ],
+    "ok"
+   ],
+   "RWHEEL_L": [
+    38.0422,
+    [
+     86.6636,
+     -142.3686,
+     38.0422
+    ],
+    [
+     86.6636,
+     -142.3686,
+     0.0
+    ],
+    "ok"
+   ],
+   "RWHEEL_R": [
+    38.0422,
+    [
+     -86.6636,
+     -142.3686,
+     38.0422
+    ],
+    [
+     -86.6636,
+     -142.3686,
+     0.0
+    ],
+    "ok"
+   ]
+  }
+ },
+ "total_s": 0.0,
+ "config": "~/RobotJetWorld/Tools/blender/car/proxy_car/configs/proxy_car.json"
+}

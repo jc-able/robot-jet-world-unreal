@@ -1,0 +1,227 @@
+{
+ "loop_jet_roar_cruise": {
+  "source": "jet_pass_overhead_9abfc3.mp3",
+  "region_s": [
+   13.65,
+   23.4
+  ],
+  "crossfade_s": 0.75,
+  "channels": 1,
+  "length_s": 9.0,
+  "gain_applied_db": 0.0,
+  "seam_sample_jump": 0.012,
+  "p99_sample_step": 0.0371,
+  "seam_100ms_rms_db": [
+   -15.2,
+   -14.8
+  ],
+  "window_rms_db_median": -14.5,
+  "window_rms_db_p5_p95": [
+   -16.6,
+   -12.8
+  ],
+  "lufs_I": "-15.2",
+  "true_peak_dbtp": "-1.5",
+  "file": "loops/loop_jet_roar_cruise.wav"
+ },
+ "loop_jet_roar_bright": {
+  "source": "jet_pass_overhead_9abfc3.mp3",
+  "region_s": [
+   6.5,
+   11.0
+  ],
+  "crossfade_s": 0.5,
+  "channels": 1,
+  "length_s": 4.0,
+  "gain_applied_db": 0.0,
+  "seam_sample_jump": 0.0714,
+  "p99_sample_step": 0.0772,
+  "seam_100ms_rms_db": [
+   -14.5,
+   -13.6
+  ],
+  "window_rms_db_median": -14.7,
+  "window_rms_db_p5_p95": [
+   -17.2,
+   -12.9
+  ],
+  "lufs_I": "-14.4",
+  "true_peak_dbtp": "-2.2",
+  "file": "loops/loop_jet_roar_bright.wav"
+ },
+ "loop_jet_turbine_whine": {
+  "source": "jet_turbine_flyover02_7a6998.mp3",
+  "region_s": [
+   2.0,
+   5.0
+  ],
+  "crossfade_s": 0.4,
+  "channels": 1,
+  "length_s": 2.6,
+  "gain_applied_db": 0.0,
+  "seam_sample_jump": 0.0064,
+  "p99_sample_step": 0.0442,
+  "seam_100ms_rms_db": [
+   -21.6,
+   -21.2
+  ],
+  "window_rms_db_median": -23.0,
+  "window_rms_db_p5_p95": [
+   -24.8,
+   -21.2
+  ],
+  "lufs_I": "-22.8",
+  "true_peak_dbtp": "-9.7",
+  "file": "loops/loop_jet_turbine_whine.wav"
+ },
+ "loop_jet_whistle_idle": {
+  "source": "jet_engine_whistle_spool_fd40b5.mp3",
+  "region_s": [
+   0.0,
+   4.5
+  ],
+  "crossfade_s": 0.5,
+  "channels": 1,
+  "length_s": 4.0,
+  "gain_applied_db": 0.0,
+  "seam_sample_jump": 0.0021,
+  "p99_sample_step": 0.0133,
+  "seam_100ms_rms_db": [
+   -24.4,
+   -24.7
+  ],
+  "window_rms_db_median": -24.3,
+  "window_rms_db_p5_p95": [
+   -25.6,
+   -23.6
+  ],
+  "lufs_I": "-26.0",
+  "true_peak_dbtp": "-12.8",
+  "file": "loops/loop_jet_whistle_idle.wav"
+ },
+ "loop_jet_whistle_high": {
+  "source": "jet_engine_whistle_spool_fd40b5.mp3",
+  "region_s": [
+   6.0,
+   11.5
+  ],
+  "crossfade_s": 0.5,
+  "channels": 1,
+  "length_s": 5.0,
+  "gain_applied_db": 0.0,
+  "seam_sample_jump": 0.008,
+  "p99_sample_step": 0.0243,
+  "seam_100ms_rms_db": [
+   -21.6,
+   -21.8
+  ],
+  "window_rms_db_median": -20.6,
+  "window_rms_db_p5_p95": [
+   -21.7,
+   -19.5
+  ],
+  "lufs_I": "-22.0",
+  "true_peak_dbtp": "-8.4",
+  "file": "loops/loop_jet_whistle_high.wav"
+ },
+ "loop_jetbed_original": {
+  "source": "jetbed_2_r2a_s2f-4k_0.20.wav",
+  "region_s": [
+   0.0,
+   2.8
+  ],
+  "crossfade_s": 0.4,
+  "channels": 1,
+  "length_s": 2.4,
+  "gain_applied_db": 0.0,
+  "seam_sample_jump": 0.0,
+  "p99_sample_step": 0.0076,
+  "seam_100ms_rms_db": [
+   -29.3,
+   -26.5
+  ],
+  "window_rms_db_median": -26.5,
+  "window_rms_db_p5_p95": [
+   -27.5,
+   -25.7
+  ],
+  "lufs_I": "-27.9",
+  "true_peak_dbtp": "-15.4",
+  "file": "loops/loop_jetbed_original.wav"
+ },
+ "loop_wind_fall": {
+  "source": "wind_freefall_soft_to_heavy_f158c5.mp3",
+  "region_s": [
+   47.0,
+   60.0
+  ],
+  "crossfade_s": 1.0,
+  "channels": 2,
+  "length_s": 12.0,
+  "gain_applied_db": 0.0,
+  "seam_sample_jump": 0.0011,
+  "p99_sample_step": 0.0032,
+  "seam_100ms_rms_db": [
+   -28.2,
+   -28.9
+  ],
+  "window_rms_db_median": -28.3,
+  "window_rms_db_p5_p95": [
+   -31.9,
+   -26.7
+  ],
+  "lufs_I": "-26.4",
+  "true_peak_dbtp": "-14.2",
+  "file": "loops/loop_wind_fall.wav"
+ },
+ "loop_wind_gusts_high": {
+  "source": "wind_mountain_gusts_1fdfcb.mp3",
+  "region_s": [
+   21.45,
+   31.0
+  ],
+  "crossfade_s": 1.0,
+  "channels": 2,
+  "length_s": 8.55,
+  "gain_applied_db": 0.0,
+  "seam_sample_jump": 0.0017,
+  "p99_sample_step": 0.0037,
+  "seam_100ms_rms_db": [
+   -33.9,
+   -34.3
+  ],
+  "window_rms_db_median": -35.3,
+  "window_rms_db_p5_p95": [
+   -37.6,
+   -33.1
+  ],
+  "lufs_I": "-37.3",
+  "true_peak_dbtp": "-22.0",
+  "file": "loops/loop_wind_gusts_high.wav"
+ },
+ "loop_city_street": {
+  "source": "city_street_traffic_horns_7151db.mp3",
+  "region_s": [
+   14.0,
+   162.0
+  ],
+  "crossfade_s": 2.0,
+  "channels": 2,
+  "length_s": 146.0,
+  "gain_applied_db": 0.0,
+  "seam_sample_jump": 0.0031,
+  "p99_sample_step": 0.0238,
+  "seam_100ms_rms_db": [
+   -29.6,
+   -29.5
+  ],
+  "window_rms_db_median": -29.9,
+  "window_rms_db_p5_p95": [
+   -34.2,
+   -24.3
+  ],
+  "lufs_I": "-26.3",
+  "true_peak_dbtp": "-6.2",
+  "file": "loops/loop_city_street.wav"
+ }
+}

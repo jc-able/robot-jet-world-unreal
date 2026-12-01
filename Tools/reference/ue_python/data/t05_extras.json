@@ -1,0 +1,74 @@
+{
+ "new_level_from_openworld_template": {
+  "ok": true,
+  "sec": 10.685,
+  "result": {
+   "ok": true,
+   "actors_by_class": {
+    "WorldDataLayers": 1,
+    "WorldPartitionMiniMap": 1,
+    "DirectionalLight": 1,
+    "StaticMeshActor": 1,
+    "SkyAtmosphere": 1,
+    "SkyLight": 1,
+    "PlayerStart": 1,
+    "ExponentialHeightFog": 1,
+    "VolumetricCloud": 1,
+    "Landscape": 1,
+    "LandscapeStreamingProxy": 64
+   },
+   "landscapes": 1,
+   "template_landscape_res": "<Struct 'IntPoint' (0xa64f8a17dd8) {x: 2017, y: 2017}>",
+   "template_landscape_bounds": "<Struct 'Box' (0xa65775dcb80) {min: {x: -100800.000000, y: -100800.000000, z: -100.000000}, max: {x: 100800.000000, y: 100800.000000, z: 14989.843750}, is_valid: True}>"
+  }
+ },
+ "wp_component_limit": {
+  "ok": true,
+  "sec": 0.032,
+  "result": {
+   "raised": "RuntimeError('LandscapeEditorSubsystem: component count 17x17 exceeds 16 per axis, the largest World Partition landscape that can be created without landscape regions.')"
+  }
+ },
+ "landscape_8km_4065": {
+  "ok": true,
+  "sec": 10.097,
+  "result": {
+   "sec_create": 6.7,
+   "sec_import": 0.4,
+   "sec_merge_read": 1.0,
+   "sec_save": 1.9,
+   "resolution": [
+    4065,
+    4065
+   ],
+   "size_km": 8.13,
+   "proxies": 16,
+   "files": 19,
+   "disk_mb": 65.4,
+   "expected_m": {
+    "0,0": 64.56,
+    "504,504": 38.54,
+    "100,900": 30.79,
+    "1008,1008": 37.64,
+    "300,200": 28.11
+   },
+   "merged_m": {
+    "0,0": 64.56,
+    "504,504": 38.54,
+    "100,900": 30.79,
+    "1008,1008": 37.63,
+    "300,200": 28.11
+   },
+   "bounds": "<Struct 'Box' (0xa6574e2b540) {min: {x: -406400.000000, y: -406400.000000, z: -2000.000000}, max: {x: 406400.000000, y: 406400.000000, z: 20000.000000}, is_valid: True}>"
+  }
+ },
+ "skeletal_mesh_actor_with_anim": {
+  "ok": true,
+  "sec": 0.09,
+  "result": {
+   "actor": "SkeletalMeshActor",
+   "mesh": "SK_ProbeBot",
+   "mode": "<AnimationMode.ANIMATION_SINGLE_NODE: 1>"
+  }
+ }
+}

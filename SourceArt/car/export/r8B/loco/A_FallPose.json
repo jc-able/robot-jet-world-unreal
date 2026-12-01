@@ -1,0 +1,134 @@
+{
+ "clip": "A_FallPose",
+ "char": "car",
+ "fps": 120,
+ "duration": 0.38333,
+ "frames_film": null,
+ "keys": 47,
+ "carrier_speed": 0.0,
+ "loop": false,
+ "push_foot": null,
+ "takeoff_time": null,
+ "switch_t": null,
+ "phases": [
+  {
+   "t0": 0.0,
+   "t1": 0.38333,
+   "kind": "air"
+  }
+ ],
+ "boundaries": [],
+ "end_body": null,
+ "stages": {
+  "43": [
+   [
+    0.0,
+    0.38333
+   ]
+  ],
+  "41": [],
+  "34": [],
+  "32": []
+ },
+ "events": [],
+ "morph": {},
+ "centroid": [
+  [
+   0.0,
+   0.91,
+   -4.93,
+   244.55
+  ],
+  [
+   0.04167,
+   0.91,
+   -4.93,
+   244.55
+  ],
+  [
+   0.08333,
+   0.91,
+   -4.93,
+   244.55
+  ],
+  [
+   0.125,
+   0.91,
+   -4.93,
+   244.55
+  ],
+  [
+   0.16667,
+   0.91,
+   -4.93,
+   244.55
+  ],
+  [
+   0.20833,
+   0.91,
+   -4.93,
+   244.55
+  ],
+  [
+   0.25,
+   0.91,
+   -4.93,
+   244.55
+  ],
+  [
+   0.29167,
+   0.91,
+   -4.93,
+   244.55
+  ],
+  [
+   0.33333,
+   0.91,
+   -4.93,
+   244.55
+  ],
+  [
+   0.375,
+   0.91,
+   -4.93,
+   244.55
+  ],
+  [
+   0.38333,
+   0.91,
+   -4.93,
+   244.55
+  ]
+ ],
+ "centroid_space": "cm relative to root, UE component space (Blender x, -y, z): +Y = forward (read as is: DA_Car.bSidecarYIsUE = true)",
+ "foot_flat": {
+  "L": [],
+  "R": []
+ },
+ "foot_contact": {
+  "L": [],
+  "R": []
+ },
+ "ground_cm": 0.0,
+ "fixes": [],
+ "derived_from": "jet A_FallPose (SourceArt/character/clips/A_FallPose.fbx) via p12_retarget/retarget_groups.py (r8B), s_r 0.59177, k' 0.76667",
+ "notes": "car robot A_FallPose (P12 group-level retarget of the jet's A_FallPose, lambo_p12 / lambo_moves; s_r 0.59177, time x k' 0.76667) on the r8B skeleton (export_loco_car.py). root is keyed identity (in place); move the actor at carrier_speed (play rate = v / carrier_speed on ground). Only stage 43 (the robot) is visible. Air phase(s) [(0.0, 0.38333)]: the visible centroid is held at AirCentroidZ 244.55 cm above root where the jet holds its own at 400 cm.",
+ "export": {
+  "tag": "r8B",
+  "tool": "Tools/blender/car/export/export_loco_car.py",
+  "source": "~/RobotJetWorld/SourceArt/car/p12_retarget/r8B/clips/A_FallPose.json",
+  "source_kind": "p12",
+  "source_sha256": "f2dc9a3fa2e8b285f6da120df5a398f1059220e91ee7f5a764e454ca7c5306ae",
+  "keys": 47,
+  "bones": 424,
+  "body_bone": "RIG_WORLD = the chain origin",
+  "nonrigid": 2.384185791015625e-07,
+  "loc_offsets": [
+   "SHOULDER_L",
+   "SHOULDER_R",
+   "UPPERARM_L",
+   "UPPERARM_R"
+  ],
+  "pods_off": null
+ }
+}

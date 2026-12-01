@@ -1,0 +1,24 @@
+{
+  "task_id": "c4f95307-e794-49a9-8a09-58c5b68a6bcd",
+  "type": "animate_retarget",
+  "status": "success",
+  "input": {
+    "animations": [
+      "preset:shoot",
+      "preset:hurt",
+      "preset:dive",
+      "preset:turn"
+    ],
+    "out_format": "glb",
+    "original_model_id": "91578ad7-b974-4303-a211-b6509d26a8cf"
+  },
+  "output_fields": [
+    "model_url"
+  ],
+  "credits_consumed": 40,
+  "created_at": "2026-11-27T15:46:30.683712Z",
+  "completed_at": "2026-11-27T15:46:57.465529Z",
+  "files": [
+    "model.glb"
+  ]
+}

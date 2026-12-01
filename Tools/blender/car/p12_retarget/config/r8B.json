@@ -1,0 +1,325 @@
+{
+ "version": "r8B",
+ "note": "P12 v0: the 26 non-transform jet clips retargeted onto the car robot of chain round 8 strategy B (07_chain/car/fix8B, 4 stages 43/41/34/32). A later fold round: copy this file (e.g. r9X.json), change the chain / master paths and the version, re-run run_all.sh <config>. Nothing here depends on the stage count: only the ROBOT rest (stage 43) is read.",
+ "chain_dir": "~/MiamiBlueTransformer/07_chain/car/fix8B",
+ "master_dir": "{repo}/SourceArt/car/master/fix8B",
+ "inputs": {
+  "rig_json": "{chain_dir}/fit/proj/blockout/chain/fitdata/rig.json",
+  "tris_43": "{chain_dir}/fit/proj/blockout/chain/fitdata/tris_43.npz",
+  "robot_groups": "{chain_dir}/fit/proj/blockout/chain/fitdata/robot_groups.npz",
+  "membership": "~/MiamiBlueTransformer/07_chain/car/blockout/robot_part_membership.json",
+  "plan_config": "{chain_dir}/car_plan_p11B.json",
+  "poses": "{chain_dir}/chain7B/poses.json",
+  "robot_parts_glb": "~/MiamiBlueTransformer/06_parts/robot/parts.glb",
+  "master_clips": [
+   "{master_dir}/clips/A_FoldDrive_L.json",
+   "{master_dir}/clips/A_FoldDrive_L.npz",
+   "{master_dir}/clips/A_FoldDrive_R.json",
+   "{master_dir}/clips/A_FoldDrive_R.npz",
+   "{master_dir}/clips/A_UnfoldRun_L.json",
+   "{master_dir}/clips/A_UnfoldRun_L.npz",
+   "{master_dir}/clips/A_UnfoldRun_R.json",
+   "{master_dir}/clips/A_UnfoldRun_R.npz",
+   "{master_dir}/work/chain_src.json"
+  ]
+ },
+ "p2_chain_copy": "{repo}/SourceArt/car/p2_retarget/chain_copy",
+ "robot_stage": "43",
+ "jet": {
+  "rig_json": "~/Desktop/BlenderProjects/RobotTransformation_ColorMatch/blockout/chain/fitdata/rig.json",
+  "tris_43": "~/Desktop/BlenderProjects/RobotTransformation_ColorMatch/blockout/chain/fitdata/tris_43.npz",
+  "clip_root": "{repo}/SourceArt/character",
+  "sockets": "{repo}/SourceArt/props/sockets.json",
+  "exclude": [
+   "A_FoldDive_L",
+   "A_FoldDive_R",
+   "A_FoldLevel_L",
+   "A_FoldLevel_R",
+   "A_JetPose",
+   "A_UnfoldFall"
+  ]
+ },
+ "out": "{repo}/SourceArt/car/p12_retarget/r8B",
+ "junctions": {
+  "A_LandRoll": "A_Run",
+  "A_LandRoll_Tuck": "A_Run",
+  "A_GetUpBack": "A_Idle",
+  "A_KnockBack": "A_LandBack",
+  "A_LandHeavy": "A_Idle",
+  "A_LandLight": "A_Idle",
+  "A_ShootRecoil_R": "A_ShootAim_R",
+  "A_LandRoll_Mirror": "A_Run@0.5"
+ },
+ "junctions_start": {
+  "A_KnockBack": "A_Idle",
+  "A_ShootRecoil_R": "A_ShootAim_R"
+ },
+ "junctions_note": "from checks/jet_junctions.json: the pairs the JET joins within 2 cm (LandHeavy / LandLight -> Idle after the actor's ground move). Run order (waves) in run_all.sh: targets first. moves: 'A_Run@0.5' = the key at that phase (A_LandRoll_Mirror enters the run on the other foot, its jet sidecar end_run_phase).",
+ "arm_fix_off": {
+  "A_ShootAim_R": "R",
+  "A_ShootRecoil_R": "R"
+ },
+ "proof_clips": [
+  "A_PunchCross_R",
+  "A_Walk",
+  "A_Run"
+ ],
+ "pods": {
+  "mode": "hinge",
+  "hinge_edge": "rear_top",
+  "axis_mix_deg": 45,
+  "max_deg": 70,
+  "step_deg": 2,
+  "clear_cm": 1.5,
+  "n_samp": 100000,
+  "slide_max_cm": 25.0,
+  "slide_step_cm": 2.5,
+  "slide_cost": 1.5,
+  "arm_cost": 20.0,
+  "rot_grid_abd": [
+   0,
+   3,
+   6,
+   10,
+   15,
+   20,
+   25,
+   30
+  ],
+  "rot_grid_flex": [
+   -20,
+   -15,
+   -10,
+   -5,
+   0,
+   5,
+   10,
+   15,
+   20
+  ],
+  "note": "pods.py: the pod (SHOULDER + its FWHEEL) hinges up about its rear-top edge; the shoulder joint slides outward where the chest (HOOD) is in the arm's way (arm directions kept); a small whole-arm rotation only where both are not enough. Effort = hinge deg + slide_cost x cm + arm_cost x deg. moves (11-30): hinge up to 70 deg and a whole-arm correction up to 30 deg abduction / +-20 deg flexion for the keys hinge + slide cannot clear (falls, get-up, guard arms); the slide is allowed on hand-ground keys (the arm IK re-plants the hand)."
+ },
+ "air_centroid_cm": 244.55,
+ "air_centroid_note": "moves: = DA_Car.AirCentroidZ = export config body_rest_z_cm (50 x H). In the air phases where the jet holds its centroid at its AirZ (A_FallPose, A_FallLoop: 400 cm), the car's visible centroid is held here.",
+ "pods_off": {
+  "A_Run": "the r8B fold (A_FoldDrive_L/_R lead-in, a CUT in at A_Run key 80 / 34) and unfold (A_UnfoldRun_L/_R tail, ends on A_Run key 74 / 28, 0.1 s blend) were built on P2's A_Run with the pods at rest: a hinged run would pop the pods 44-70 cm at every fold. A later fold round that builds its lead-in from a P12 run with the pod rule removes this entry together with its master."
+ },
+ "seam_end_ramp": {
+  "A_Run": "keeps P2's smoothing over all n keys (the r8B fold cuts in at A_Run key 80 / 34 and the unfold ends on key 74 / 28: periodic smoothing moved key 80 by 0.84 cm) and closes the 0.26 cm loop seam over the last 8 keys (spec 2.12: A_Run seam < 0.01 cm)"
+ },
+ "pods_clip": {
+  "A_FallLoop": {
+   "rot_grid_abd": [
+    0,
+    5,
+    10,
+    15,
+    20,
+    25,
+    30,
+    40,
+    50
+   ],
+   "rot_grid_flex": [
+    -30,
+    -20,
+    -10,
+    -5,
+    0,
+    5,
+    10,
+    20,
+    30
+   ],
+   "arm_cost": 10.0,
+   "c_max": 10,
+   "note": "a flail: the exact arm direction matters less than the arm going through the shoulder wheel"
+  },
+  "A_CrashFallBack": {
+   "rot_grid_abd": [
+    0,
+    5,
+    10,
+    15,
+    20,
+    25,
+    30,
+    40,
+    50
+   ],
+   "rot_grid_flex": [
+    -30,
+    -20,
+    -10,
+    -5,
+    0,
+    5,
+    10,
+    20,
+    30
+   ],
+   "arm_cost": 10.0,
+   "c_max": 10,
+   "note": "a flail: the exact arm direction matters less than the arm going through the shoulder wheel"
+  },
+  "A_PunchJab_L": {
+   "rot_grid_abd": [
+    0,
+    3,
+    6,
+    10,
+    15,
+    20,
+    25,
+    30,
+    40
+   ],
+   "rot_grid_flex": [
+    -30,
+    -20,
+    -15,
+    -10,
+    -5,
+    0,
+    5,
+    10,
+    15,
+    20,
+    30
+   ],
+   "c_max": 8,
+   "note": "guard / tuck arms close to the chest and the shoulder wheel: up to 40 deg out, +-30 deg"
+  },
+  "A_PunchHook_R": {
+   "rot_grid_abd": [
+    0,
+    3,
+    6,
+    10,
+    15,
+    20,
+    25,
+    30,
+    40
+   ],
+   "rot_grid_flex": [
+    -30,
+    -20,
+    -15,
+    -10,
+    -5,
+    0,
+    5,
+    10,
+    15,
+    20,
+    30
+   ],
+   "c_max": 8,
+   "note": "guard / tuck arms close to the chest and the shoulder wheel: up to 40 deg out, +-30 deg"
+  },
+  "A_PunchCross_R": {
+   "rot_grid_abd": [
+    0,
+    3,
+    6,
+    10,
+    15,
+    20,
+    25,
+    30,
+    40
+   ],
+   "rot_grid_flex": [
+    -30,
+    -20,
+    -15,
+    -10,
+    -5,
+    0,
+    5,
+    10,
+    15,
+    20,
+    30
+   ],
+   "c_max": 8,
+   "note": "guard / tuck arms close to the chest and the shoulder wheel: up to 40 deg out, +-30 deg"
+  },
+  "A_LandRoll_Tuck": {
+   "rot_grid_abd": [
+    0,
+    3,
+    6,
+    10,
+    15,
+    20,
+    25,
+    30,
+    40
+   ],
+   "rot_grid_flex": [
+    -30,
+    -20,
+    -15,
+    -10,
+    -5,
+    0,
+    5,
+    10,
+    15,
+    20,
+    30
+   ],
+   "c_max": 8,
+   "note": "guard / tuck arms close to the chest and the shoulder wheel: up to 40 deg out, +-30 deg"
+  },
+  "A_KnockBack": {
+   "rot_grid_abd": [
+    0,
+    3,
+    6,
+    10,
+    15,
+    20,
+    25,
+    30,
+    40
+   ],
+   "rot_grid_flex": [
+    -30,
+    -20,
+    -15,
+    -10,
+    -5,
+    0,
+    5,
+    10,
+    15,
+    20,
+    30
+   ],
+   "c_max": 8,
+   "note": "guard / tuck arms close to the chest and the shoulder wheel: up to 40 deg out, +-30 deg"
+  }
+ },
+ "pods_clip_note": "moves: per-clip pod-solver ranges (merged into pods for that clip only)",
+ "foot_roll": {
+  "A_PunchJab_L": {
+   "ramp_keys": 14,
+   "sigma_keys": 0.0,
+   "uniform": true
+  },
+  "A_PunchCross_R": {
+   "ramp_keys": 14,
+   "sigma_keys": 0.0,
+   "uniform": true
+  },
+  "A_PunchHook_R": {
+   "ramp_keys": 14,
+   "sigma_keys": 0.0,
+   "uniform": true
+  },
+  "note": "clips (lambo_clips, rule 23): retarget_groups.foot_roll_track. The jet's 5-key toe -> flat roll at a foot_flat window moved the car's ankle (longer foot, higher ankle over the sole) 35-39 cm in 4 keys: A_PunchCross_R foot_l 24 cm in one 60 fps frame in the game (car_enemies t 2.83); A_PunchJab_L's lift after its window sits on the jab -> cross combo switch (jab key 70). The roll into / out of each window is re-timed over ramp_keys (14 keys = 117 ms): the foot rotation slerps from the rotation 14 keys before to the window's flat one (and back), its parameter re-timed by the ankle's own 3D path (uniform), and the planted point's xy moves with the same smoothstep; the windows stay flat and locked, the sole height is the jet's x s_r. sigma_keys (a gaussian over the whole track) stays 0: 1.0 raised A_PunchCross_R's right knee kink 5.55 -> 6.88 cm (limit 5.67). Tried (60 fps spike proxy L, 2-key ankle max, jab knee kink L; limit 47.3): plain slerp ramp 10 = 2.0 / 25.0 / 41.0, 3D-path ramp 10 = 0.0 / 19.3 / 49.2 (knee fails), 12 = 0.0 / 19.3 / 46.7, 14 = 0.8 / 19.9 / 45.7 (switch keys 68 -> 70: 11.0 cm)"
+ }
+}

@@ -1,0 +1,10 @@
+memgate: granted 6 GB (budget was 60.0 GB, available 92.2, reserve 25.6)
+[2] build clips
+[3] rules
+  A_FoldDrive_L PASS []
+  A_FoldDrive_R PASS []
+  A_CarPose PASS []
+  A_UnfoldRun_R FAIL ['F11']
+  A_UnfoldRun_L FAIL ['SOLE', 'F11', 'GROUND']
+[4] blends
+DONE 368.9 s FAIL (see clips/*_rules.json)

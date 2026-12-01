@@ -1,0 +1,509 @@
+{
+ "clip": "A_TurnInPlace_R90",
+ "fps": 120,
+ "duration": 1.71667,
+ "frames_film": null,
+ "keys": 207,
+ "carrier_speed": 0.0,
+ "loop": false,
+ "push_foot": null,
+ "takeoff_time": null,
+ "switch_t": null,
+ "phases": [
+  {
+   "t0": 0.0,
+   "t1": 1.71667,
+   "kind": "ground"
+  }
+ ],
+ "boundaries": [],
+ "end_body": {
+  "pitch_deg": 0.0,
+  "roll_deg": 0.0,
+  "yaw_deg": 90.0,
+  "convention": "UE FRotator yaw of the body at the clip end relative to its start (UE yaw + = clockwise from above = a RIGHT turn); add it to the actor yaw when the clip ends"
+ },
+ "stages": {
+  "43": [
+   [
+    0.0,
+    1.71667
+   ]
+  ],
+  "41": [],
+  "42": [],
+  "34": [],
+  "32": []
+ },
+ "events": [
+  {
+   "t": 1.2833,
+   "name": "footstep",
+   "side": "R"
+  },
+  {
+   "t": 1.375,
+   "name": "footstep",
+   "side": "L"
+  }
+ ],
+ "morph": {
+  "NoseBend": [
+   [
+    0.0,
+    0.0
+   ],
+   [
+    1.71667,
+    0.0
+   ]
+  ]
+ },
+ "centroid": [
+  [
+   0.0,
+   -7.54,
+   -108.44,
+   430.9
+  ],
+  [
+   0.04167,
+   -7.91,
+   -107.67,
+   431.07
+  ],
+  [
+   0.08333,
+   -8.18,
+   -107.02,
+   431.18
+  ],
+  [
+   0.125,
+   -8.24,
+   -106.51,
+   431.0
+  ],
+  [
+   0.16667,
+   -8.06,
+   -106.52,
+   431.35
+  ],
+  [
+   0.20833,
+   -7.65,
+   -106.93,
+   431.78
+  ],
+  [
+   0.25,
+   -6.91,
+   -104.28,
+   435.26
+  ],
+  [
+   0.29167,
+   -5.65,
+   -101.8,
+   442.46
+  ],
+  [
+   0.33333,
+   -4.25,
+   -101.23,
+   449.69
+  ],
+  [
+   0.375,
+   -3.75,
+   -101.6,
+   454.07
+  ],
+  [
+   0.41667,
+   -3.68,
+   -101.74,
+   458.07
+  ],
+  [
+   0.45833,
+   -4.53,
+   -100.81,
+   462.34
+  ],
+  [
+   0.5,
+   -6.22,
+   -98.41,
+   467.58
+  ],
+  [
+   0.54167,
+   -8.56,
+   -94.84,
+   469.06
+  ],
+  [
+   0.58333,
+   -11.2,
+   -90.77,
+   470.78
+  ],
+  [
+   0.625,
+   -13.95,
+   -86.12,
+   472.06
+  ],
+  [
+   0.66667,
+   -16.56,
+   -80.82,
+   473.61
+  ],
+  [
+   0.70833,
+   -18.7,
+   -74.39,
+   474.83
+  ],
+  [
+   0.75,
+   -19.21,
+   -66.34,
+   474.84
+  ],
+  [
+   0.79167,
+   -18.39,
+   -55.84,
+   473.91
+  ],
+  [
+   0.83333,
+   -16.52,
+   -42.24,
+   472.41
+  ],
+  [
+   0.875,
+   -13.88,
+   -25.78,
+   470.69
+  ],
+  [
+   0.91667,
+   -11.39,
+   -9.39,
+   467.89
+  ],
+  [
+   0.95833,
+   -12.01,
+   3.2,
+   465.06
+  ],
+  [
+   1.0,
+   -10.95,
+   17.85,
+   463.2
+  ],
+  [
+   1.04167,
+   -10.54,
+   32.97,
+   460.9
+  ],
+  [
+   1.08333,
+   -10.38,
+   49.18,
+   456.9
+  ],
+  [
+   1.125,
+   -5.79,
+   71.64,
+   451.38
+  ],
+  [
+   1.16667,
+   3.13,
+   91.53,
+   445.81
+  ],
+  [
+   1.20833,
+   8.9,
+   105.86,
+   440.9
+  ],
+  [
+   1.25,
+   13.13,
+   114.7,
+   435.23
+  ],
+  [
+   1.29167,
+   18.62,
+   124.4,
+   428.77
+  ],
+  [
+   1.33333,
+   19.94,
+   129.83,
+   427.88
+  ],
+  [
+   1.375,
+   22.2,
+   131.54,
+   423.64
+  ],
+  [
+   1.41667,
+   23.29,
+   134.5,
+   424.6
+  ],
+  [
+   1.45833,
+   24.12,
+   136.44,
+   425.93
+  ],
+  [
+   1.5,
+   24.49,
+   137.52,
+   427.49
+  ],
+  [
+   1.54167,
+   24.48,
+   137.82,
+   429.22
+  ],
+  [
+   1.58333,
+   24.52,
+   137.29,
+   430.58
+  ],
+  [
+   1.625,
+   24.67,
+   136.32,
+   431.59
+  ],
+  [
+   1.66667,
+   24.86,
+   134.97,
+   432.36
+  ],
+  [
+   1.70833,
+   25.04,
+   133.28,
+   432.99
+  ]
+ ],
+ "centroid_space": "cm relative to root, UE component space (Blender x, -y, z): +Y = forward (the leader mesh has yaw -90, so actor +X)",
+ "foot_flat": {
+  "L": [
+   [
+    0.0,
+    0.26667
+   ],
+   [
+    1.375,
+    1.71667
+   ]
+  ],
+  "R": [
+   [
+    0.0,
+    0.21667
+   ],
+   [
+    1.28333,
+    1.71667
+   ]
+  ]
+ },
+ "foot_contact": {
+  "L": [
+   [
+    0.0,
+    0.26667
+   ],
+   [
+    1.375,
+    1.71667
+   ]
+  ],
+  "R": [
+   [
+    0.0,
+    0.21667
+   ],
+   [
+    1.28333,
+    1.71667
+   ]
+  ]
+ },
+ "foot_contact_note": "foot_flat = sole flat on the ground (lock the foot); foot_contact = heel strike -> toe-off (includes the heel rocker and the heel rise, where the foot pivots about its heel / toe)",
+ "ground_cm": 0.0,
+ "fixes": [],
+ "derived_from": "Tripo preset:turn (v2.5 rig 91578ad7, task c4f95307) native 1.0-2.3 s, x1.32 slower, body yaw scaled x0.462",
+ "notes": "A_TurnInPlace_R90 (P44 J1): turn in place 90 deg to the right by stepping, from Tripo preset:turn (a 185 deg right turn; native 1.0-2.3 s, x1.32 slower, every frame's body yaw scaled so the turn ends at exactly 90 deg). The body turns INSIDE the clip (root keyed identity, actor not rotated); at the end add end_body.yaw_deg to the actor yaw and continue with A_Idle. Feet planted flat by the film leg IK between steps (foot_flat); yaw_track_deg = the body yaw over time, UE sign (for a game that prefers to rotate the actor instead). root is keyed identity (in place); move the actor at carrier_speed (play rate = v / carrier_speed on ground). Only stage 43 (the robot) is visible.",
+ "yaw_track_deg": [
+  [
+   0.0,
+   -0.0
+  ],
+  [
+   0.05,
+   0.06
+  ],
+  [
+   0.1,
+   0.26
+  ],
+  [
+   0.15,
+   0.72
+  ],
+  [
+   0.2,
+   1.53
+  ],
+  [
+   0.25,
+   2.78
+  ],
+  [
+   0.3,
+   4.47
+  ],
+  [
+   0.35,
+   6.64
+  ],
+  [
+   0.4,
+   9.36
+  ],
+  [
+   0.45,
+   12.62
+  ],
+  [
+   0.5,
+   16.55
+  ],
+  [
+   0.55,
+   21.2
+  ],
+  [
+   0.6,
+   26.57
+  ],
+  [
+   0.65,
+   32.42
+  ],
+  [
+   0.7,
+   38.18
+  ],
+  [
+   0.75,
+   43.78
+  ],
+  [
+   0.8,
+   49.28
+  ],
+  [
+   0.85,
+   54.61
+  ],
+  [
+   0.9,
+   59.55
+  ],
+  [
+   0.95,
+   64.11
+  ],
+  [
+   1.0,
+   68.39
+  ],
+  [
+   1.05,
+   72.31
+  ],
+  [
+   1.1,
+   75.92
+  ],
+  [
+   1.15,
+   79.72
+  ],
+  [
+   1.2,
+   83.3
+  ],
+  [
+   1.25,
+   85.99
+  ],
+  [
+   1.3,
+   87.59
+  ],
+  [
+   1.35,
+   88.42
+  ],
+  [
+   1.4,
+   89.06
+  ],
+  [
+   1.45,
+   89.57
+  ],
+  [
+   1.5,
+   89.87
+  ],
+  [
+   1.55,
+   89.96
+  ],
+  [
+   1.6,
+   89.97
+  ],
+  [
+   1.65,
+   89.98
+  ],
+  [
+   1.7,
+   90.0
+  ]
+ ],
+ "layer": "full"
+}

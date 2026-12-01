@@ -1,0 +1,164 @@
+{
+ "F1": {
+  "pass_": true,
+  "root_speed_max_dev": 5.559996907322784e-13,
+  "air_centroid_h_dev_ms": 0.0
+ },
+ "F2": {
+  "pass_": true,
+  "pose_cm": 0.0,
+  "centroid_cm": 0.0,
+  "run_key": 80
+ },
+ "AIR": {
+  "pass_": true,
+  "az_min": -9.81,
+  "az_max": -9.81,
+  "axy_max": 0.0
+ },
+ "PUSH": {
+  "pass_": true,
+  "F_min_g": 0.144,
+  "peak_ground_g": 6.525,
+  "mean_ground_g": 4.188,
+  "peak_net_g": 5.525,
+  "stance_s": 0.1917,
+  "vz_takeoff": 4.275,
+  "design": {
+   "a": 13.434047692864127,
+   "b": 412.95620521624323,
+   "F_min": 0.0,
+   "F_peak_g": 6.5418809501354644,
+   "net_peak_g": 5.541880950135464,
+   "avg_g": 3.7343220221854443,
+   "T_s": 0.19166666666666665,
+   "z_td": 2.4521508739253495,
+   "vz_td": -0.8692996453285673,
+   "z_to": 2.6521508739253497,
+   "vz_to": 4.275421822619587
+  }
+ },
+ "SOLE": {
+  "pass_": true,
+  "toe_drift_cm": 0.01,
+  "toe_z_drift_cm": 0.0,
+  "sole_min_after_toeoff_cm": 25.8,
+  "ik_deficit_cm": 0.0
+ },
+ "TUCK": {
+  "pass_": true,
+  "tuck_done_s_after_toeoff": 0.2,
+  "knee_flex_deg_at_0p2s": {
+   "L": 54.6,
+   "R": 90.3
+  },
+  "legs_follow": "chain + knee tuck"
+ },
+ "DONE": {
+  "pass_": true,
+  "stages_end": [
+   32
+  ],
+  "L_end": 94.0,
+  "carpose_vertex_cm": 0.0,
+  "carpose_group_deg": 0.0,
+  "pitch_deg": -0.0,
+  "roll_deg": 0.0,
+  "tyre_bottom_at_switch_m": 0.782,
+  "switch_t": 1.4583,
+  "touchdown_t": 1.5691,
+  "margin_s": 0.1107,
+  "margin_frames_24": 2.66,
+  "margin_keys_120": 13.3,
+  "landing_vz": 7.602
+ },
+ "NUMBERS": {
+  "airtime_s": 1.2191,
+  "apex_m": 3.584,
+  "drop_apex_to_landing_m": 3.0,
+  "landing_vz": 7.602,
+  "takeoff_vz": 4.275,
+  "fold_s": 1.1083,
+  "fold_start_after_toeoff_s": 0.0
+ },
+ "F11": {
+  "pass_": true,
+  "rot_worst": {
+   "ratio": 0.994,
+   "k": 71,
+   "group": "TORSO"
+  },
+  "vert_worst": {
+   "ratio": 0.992,
+   "k": 134,
+   "group": "THIGH_R"
+  },
+  "n_over": 0,
+  "over": []
+ },
+ "SWAP": {
+  "pass_": true,
+  "overlaps_keys": [
+   5,
+   5,
+   5,
+   5
+  ],
+  "bad_keys": []
+ },
+ "GROUND": {
+  "pass_": true,
+  "min_z_cm": 1.47,
+  "k": 23
+ },
+ "COMP": {
+  "pass_": true,
+  "n_fail": 0,
+  "worst_added": {
+   "k": 57,
+   "stage": 43,
+   "groups": [
+    "TORSO"
+   ],
+   "parts": [
+    "CR_058"
+   ],
+   "gap_cm": 2.0,
+   "key_gap_cm": 0.0,
+   "excess_cm": 2.0,
+   "chain_excess_cm": null,
+   "added_cm": 2.0
+  },
+  "fails": [],
+  "chain_own_fails": 38,
+  "chain_own_worst_cm": 20.3,
+  "limit_cm": 2.0,
+  "keys": 35
+ },
+ "swap_steps_cm": [
+  [
+   1.2,
+   0.76,
+   4.77
+  ],
+  [
+   -9.26,
+   1.16,
+   4.35
+  ],
+  [
+   11.44,
+   36.94,
+   7.76
+  ],
+  [
+   -0.47,
+   -9.05,
+   -5.14
+  ]
+ ],
+ "summary": {
+  "failed": [],
+  "pass": true
+ }
+}

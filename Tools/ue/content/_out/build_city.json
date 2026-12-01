@@ -1,0 +1,96 @@
+{
+ "script": "build_city",
+ "started": "2026-11-27 06:11:56",
+ "log": [
+  "    0.0 steps ['look']",
+  "    4.2 load_level True",
+  "    4.2 loaded actor descs 598",
+  "    6.1 saved dirty packages True"
+ ],
+ "errors": [],
+ "checks": {
+  "leaf_mpc": {
+   "created": false,
+   "vectors": [
+    "RJCam",
+    "RJLeafCone",
+    "RJTarget"
+   ]
+  },
+  "leaves_errors": [],
+  "leaf_look": {
+   "base": [
+    0.085,
+    0.14,
+    0.035
+   ],
+   "subsurface": [
+    0.16,
+    0.24,
+    0.04
+   ],
+   "rough": 0.6,
+   "near_fade_cm": 250.0,
+   "fade_range_cm": 450.0,
+   "forest_cull_m": 6000.0,
+   "city_tree_cull_m": 4000.0,
+   "cone": [
+    150.0,
+    480.0,
+    160.0,
+    120.0
+   ]
+  },
+  "leaf_nanite_shape": {
+   "tree_0_leaves": {
+    "before": "<NaniteShapePreservation.PRESERVE_AREA: 1>",
+    "now": "<NaniteShapePreservation.PRESERVE_AREA: 1>",
+    "nanite": true,
+    "keep": [
+     0.4000000059604645,
+     1.0
+    ]
+   },
+   "tree_1_leaves": {
+    "before": "<NaniteShapePreservation.PRESERVE_AREA: 1>",
+    "now": "<NaniteShapePreservation.PRESERVE_AREA: 1>",
+    "nanite": true,
+    "keep": [
+     0.4000000059604645,
+     1.0
+    ]
+   },
+   "tree_2_leaves": {
+    "before": "<NaniteShapePreservation.PRESERVE_AREA: 1>",
+    "now": "<NaniteShapePreservation.PRESERVE_AREA: 1>",
+    "nanite": true,
+    "keep": [
+     0.4000000059604645,
+     1.0
+    ]
+   },
+   "tree_3_leaves": {
+    "before": "<NaniteShapePreservation.PRESERVE_AREA: 1>",
+    "now": "<NaniteShapePreservation.PRESERVE_AREA: 1>",
+    "nanite": true,
+    "keep": [
+     0.4000000059604645,
+     1.0
+    ]
+   }
+  },
+  "leaf_meshes_two_sided_df": [
+   "tree_0_leaves",
+   "tree_1_leaves",
+   "tree_2_leaves",
+   "tree_3_leaves"
+  ],
+  "tree_cull_components": {
+   "forest": 522,
+   "city_trees": 96,
+   "leaf_pp_dist": 309
+  }
+ },
+ "seconds": 6.1,
+ "ok": true
+}

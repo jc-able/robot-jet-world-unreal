@@ -1,0 +1,1450 @@
+{
+ "name": "car",
+ "note": "Miami Blue robot (43) <-> Lamborghini (32) chain, setup v1 (07_chain/car, NOTES_setup.md). Slot ids keep the jet's (SPEC_LAMBO 2.1): 43 robot, 41 mid1, 42 mid2, 34 mid3, 32 car. Chain frame = the robot stage turned -90 deg about Z (Tripo built every stage facing +X; robot and car face -Y now), robot 1.0 tall, centred on its bbox (feet at z -0.5), robot left = +X. Values marked PLACEHOLDER in _todo are for the fit/plan roles to set.",
+ "fps": 24,
+ "font": "/System/Library/Fonts/Supplemental/Arial Bold.ttf",
+ "stages": {
+  "order": [
+   "43",
+   "41",
+   "42",
+   "34",
+   "32"
+  ],
+  "source_id": {
+   "43": "robot",
+   "41": "mid1",
+   "42": "mid2",
+   "34": "mid3",
+   "32": "vehicle"
+  },
+  "prefix": {
+   "43": "CR",
+   "41": "C1",
+   "42": "C2",
+   "34": "C3",
+   "32": "CV"
+  },
+  "seg_collection": {
+   "43": "CarRobot_Seg",
+   "41": "CarMid1_Seg",
+   "42": "CarMid2_Seg",
+   "34": "CarMid3_Seg",
+   "32": "Car_Seg"
+  },
+  "silhouette_collection": "Stage #{s}",
+  "seg_glb": "../../06_parts/{id}/parts.glb (car: imported by scripts/import_raw.py, not by tools/import_stages.py)",
+  "vehicle_seg_glb": "../../06_parts/vehicle/parts.glb",
+  "palette_fbx": "../../05_textures/final/{id}.glb (unsegmented matched model -> ORIG_<s>)",
+  "membership_stage": "43",
+  "import_rotation_z_deg": -90
+ },
+ "groups": {
+  "order": [
+   "TORSO",
+   "HEAD",
+   "HOOD",
+   "ROOF",
+   "SHOULDER_L",
+   "FWHEEL_L",
+   "UPPERARM_L",
+   "FOREARM_L",
+   "HAND_L",
+   "SHOULDER_R",
+   "FWHEEL_R",
+   "UPPERARM_R",
+   "FOREARM_R",
+   "HAND_R",
+   "THIGH_L",
+   "SHIN_L",
+   "RWHEEL_L",
+   "FOOT_L",
+   "THIGH_R",
+   "SHIN_R",
+   "RWHEEL_R",
+   "FOOT_R"
+  ],
+  "parent": {
+   "TORSO": null,
+   "HEAD": "TORSO",
+   "HOOD": "TORSO",
+   "ROOF": "TORSO",
+   "SHOULDER_L": "TORSO",
+   "FWHEEL_L": "SHOULDER_L",
+   "UPPERARM_L": "TORSO",
+   "FOREARM_L": "UPPERARM_L",
+   "HAND_L": "FOREARM_L",
+   "SHOULDER_R": "TORSO",
+   "FWHEEL_R": "SHOULDER_R",
+   "UPPERARM_R": "TORSO",
+   "FOREARM_R": "UPPERARM_R",
+   "HAND_R": "FOREARM_R",
+   "THIGH_L": "TORSO",
+   "SHIN_L": "THIGH_L",
+   "RWHEEL_L": "SHIN_L",
+   "FOOT_L": "SHIN_L",
+   "THIGH_R": "TORSO",
+   "SHIN_R": "THIGH_R",
+   "RWHEEL_R": "SHIN_R",
+   "FOOT_R": "SHIN_R"
+  },
+  "blockout_parent_override": {},
+  "colors_rgb255": {
+   "TORSO": [
+    95,
+    95,
+    95
+   ],
+   "HEAD": [
+    255,
+    0,
+    255
+   ],
+   "HOOD": [
+    255,
+    150,
+    0
+   ],
+   "ROOF": [
+    0,
+    170,
+    255
+   ],
+   "SHOULDER_L": [
+    255,
+    230,
+    0
+   ],
+   "FWHEEL_L": [
+    15,
+    15,
+    15
+   ],
+   "UPPERARM_L": [
+    255,
+    40,
+    40
+   ],
+   "FOREARM_L": [
+    255,
+    150,
+    200
+   ],
+   "HAND_L": [
+    110,
+    0,
+    0
+   ],
+   "SHOULDER_R": [
+    175,
+    160,
+    0
+   ],
+   "FWHEEL_R": [
+    90,
+    30,
+    150
+   ],
+   "UPPERARM_R": [
+    255,
+    110,
+    50
+   ],
+   "FOREARM_R": [
+    190,
+    120,
+    255
+   ],
+   "HAND_R": [
+    90,
+    45,
+    0
+   ],
+   "THIGH_L": [
+    40,
+    200,
+    40
+   ],
+   "SHIN_L": [
+    0,
+    140,
+    100
+   ],
+   "RWHEEL_L": [
+    0,
+    235,
+    235
+   ],
+   "FOOT_L": [
+    0,
+    70,
+    0
+   ],
+   "THIGH_R": [
+    175,
+    240,
+    80
+   ],
+   "SHIN_R": [
+    110,
+    170,
+    50
+   ],
+   "RWHEEL_R": [
+    30,
+    90,
+    170
+   ],
+   "FOOT_R": [
+    60,
+    100,
+    20
+   ]
+  },
+  "colors_linear": {
+   "TORSO": [
+    0.1144,
+    0.1144,
+    0.1144
+   ],
+   "HEAD": [
+    1.0,
+    0.0,
+    1.0
+   ],
+   "HOOD": [
+    1.0,
+    0.305,
+    0.0
+   ],
+   "ROOF": [
+    0.0,
+    0.402,
+    1.0
+   ],
+   "SHOULDER_L": [
+    1.0,
+    0.7913,
+    0.0
+   ],
+   "FWHEEL_L": [
+    0.0048,
+    0.0048,
+    0.0048
+   ],
+   "UPPERARM_L": [
+    1.0,
+    0.0212,
+    0.0212
+   ],
+   "FOREARM_L": [
+    1.0,
+    0.305,
+    0.5776
+   ],
+   "HAND_L": [
+    0.1559,
+    0.0,
+    0.0
+   ],
+   "SHOULDER_R": [
+    0.4287,
+    0.3515,
+    0.0
+   ],
+   "FWHEEL_R": [
+    0.1022,
+    0.013,
+    0.305
+   ],
+   "UPPERARM_R": [
+    1.0,
+    0.1559,
+    0.0319
+   ],
+   "FOREARM_R": [
+    0.5149,
+    0.1878,
+    1.0
+   ],
+   "HAND_R": [
+    0.1022,
+    0.0262,
+    0.0
+   ],
+   "THIGH_L": [
+    0.0212,
+    0.5776,
+    0.0212
+   ],
+   "SHIN_L": [
+    0.0,
+    0.2623,
+    0.1274
+   ],
+   "RWHEEL_L": [
+    0.0,
+    0.8308,
+    0.8308
+   ],
+   "FOOT_L": [
+    0.0,
+    0.0612,
+    0.0
+   ],
+   "THIGH_R": [
+    0.4287,
+    0.8714,
+    0.0802
+   ],
+   "SHIN_R": [
+    0.1559,
+    0.402,
+    0.0319
+   ],
+   "RWHEEL_R": [
+    0.013,
+    0.1022,
+    0.402
+   ],
+   "FOOT_R": [
+    0.0452,
+    0.1274,
+    0.007
+   ]
+  }
+ },
+ "grouping": {
+  "membership_file": "blockout/robot_part_membership.json",
+  "rules": [
+   {
+    "group": "TORSO",
+    "names": [
+     "CR_018",
+     "CR_022",
+     "CR_027",
+     "CR_039",
+     "CR_040",
+     "CR_042",
+     "CR_044",
+     "CR_047",
+     "CR_048",
+     "CR_050",
+     "CR_053",
+     "CR_058",
+     "CR_060"
+    ]
+   },
+   {
+    "group": "HEAD",
+    "names": [
+     "CR_026",
+     "CR_035"
+    ]
+   },
+   {
+    "group": "HOOD",
+    "names": [
+     "CR_011",
+     "CR_013",
+     "CR_031",
+     "CR_033",
+     "CR_054",
+     "CR_056"
+    ]
+   },
+   {
+    "group": "ROOF",
+    "names": [
+     "CR_004",
+     "CR_006",
+     "CR_061"
+    ]
+   },
+   {
+    "group": "SHOULDER_L",
+    "names": [
+     "CR_017",
+     "CR_067"
+    ]
+   },
+   {
+    "group": "FWHEEL_L",
+    "names": [
+     "CR_002"
+    ]
+   },
+   {
+    "group": "UPPERARM_L",
+    "names": [
+     "CR_005"
+    ]
+   },
+   {
+    "group": "FOREARM_L",
+    "names": [
+     "CR_028",
+     "CR_034"
+    ]
+   },
+   {
+    "group": "HAND_L",
+    "names": [
+     "CR_021",
+     "CR_049",
+     "CR_059",
+     "CR_062",
+     "CR_065"
+    ]
+   },
+   {
+    "group": "SHOULDER_R",
+    "names": [
+     "CR_016",
+     "CR_064"
+    ]
+   },
+   {
+    "group": "FWHEEL_R",
+    "names": [
+     "CR_025"
+    ]
+   },
+   {
+    "group": "UPPERARM_R",
+    "names": [
+     "CR_015"
+    ]
+   },
+   {
+    "group": "FOREARM_R",
+    "names": [
+     "CR_019",
+     "CR_036"
+    ]
+   },
+   {
+    "group": "HAND_R",
+    "names": [
+     "CR_038",
+     "CR_041",
+     "CR_046"
+    ]
+   },
+   {
+    "group": "THIGH_L",
+    "names": [
+     "CR_023",
+     "CR_024",
+     "CR_029",
+     "CR_043",
+     "CR_051",
+     "CR_055"
+    ]
+   },
+   {
+    "group": "SHIN_L",
+    "names": [
+     "CR_010",
+     "CR_032",
+     "CR_045",
+     "CR_066"
+    ]
+   },
+   {
+    "group": "RWHEEL_L",
+    "names": [
+     "CR_001"
+    ]
+   },
+   {
+    "group": "FOOT_L",
+    "names": [
+     "CR_009",
+     "CR_012"
+    ]
+   },
+   {
+    "group": "THIGH_R",
+    "names": [
+     "CR_014",
+     "CR_020",
+     "CR_037",
+     "CR_052"
+    ]
+   },
+   {
+    "group": "SHIN_R",
+    "names": [
+     "CR_007",
+     "CR_030",
+     "CR_057",
+     "CR_063"
+    ]
+   },
+   {
+    "group": "RWHEEL_R",
+    "names": [
+     "CR_000"
+    ]
+   },
+   {
+    "group": "FOOT_R",
+    "names": [
+     "CR_003",
+     "CR_008"
+    ]
+   }
+  ],
+  "_note": "explicit lists from scripts/group_robot.py (position + size + PCA disc test, checked on screenshots/robot_groups_*.png)"
+ },
+ "pivots": {
+  "TORSO": [
+   0.0,
+   -0.0498,
+   0.0614
+  ],
+  "HEAD": [
+   0.0,
+   0.0516,
+   0.3825
+  ],
+  "HOOD": [
+   0.0,
+   0.0433,
+   0.3726
+  ],
+  "ROOF": [
+   0.0,
+   0.0652,
+   0.4049
+  ],
+  "SHOULDER": [
+   0.1332,
+   0.0102,
+   0.3456
+  ],
+  "FWHEEL": [
+   0.2073,
+   0.0147,
+   0.3044
+  ],
+  "UPPERARM": [
+   0.1383,
+   0.0217,
+   0.2993
+  ],
+  "FOREARM": [
+   0.2083,
+   0.0332,
+   0.169
+  ],
+  "HAND": [
+   0.2221,
+   -0.0162,
+   0.0285
+  ],
+  "THIGH": [
+   0.0709,
+   -0.0498,
+   0.0614
+  ],
+  "SHIN": [
+   0.0991,
+   0.0061,
+   -0.14
+  ],
+  "RWHEEL": [
+   0.1691,
+   0.0318,
+   -0.2675
+  ],
+  "FOOT": [
+   0.1395,
+   0.035,
+   -0.3611
+  ]
+ },
+ "fitdata": {
+  "stage_export_order": [
+   "41",
+   "42",
+   "34",
+   "32",
+   "43"
+  ],
+  "group_pts_per_area": 9000,
+  "group_pts_clip": [
+   120,
+   900
+  ],
+  "group_grid_h": 0.008,
+  "group_grid_margin": 0.05,
+  "stage_pts": 5000,
+  "stage_sdf_h": 0.01,
+  "stage_grid_margin": 0.1,
+  "part_pts_per_area": 4000,
+  "part_pts_clip": [
+   12,
+   120
+  ],
+  "nohead": {
+   "stage": "43",
+   "hide_group": "HEAD",
+   "box_min": [
+    -0.22,
+    -0.2,
+    -0.05
+   ],
+   "box_max": [
+    0.22,
+    0.2,
+    0.5
+   ],
+   "h": 0.006,
+   "file": "sdf_43_nohead.npz"
+  }
+ },
+ "fit": {
+  "spec": [
+   [
+    "TORSO",
+    "pt"
+   ],
+   [
+    "HEAD",
+    "ps"
+   ],
+   [
+    "HOOD",
+    "ps"
+   ],
+   [
+    "ROOF",
+    "ps"
+   ],
+   [
+    "SHOULDER",
+    "rs"
+   ],
+   [
+    "FWHEEL",
+    "r"
+   ],
+   [
+    "UPPERARM",
+    "rs"
+   ],
+   [
+    "FOREARM",
+    "rs"
+   ],
+   [
+    "HAND",
+    "r"
+   ],
+   [
+    "THIGH",
+    "rs"
+   ],
+   [
+    "SHIN",
+    "rs"
+   ],
+   [
+    "RWHEEL",
+    "r"
+   ],
+   [
+    "FOOT",
+    "rs"
+   ]
+  ],
+  "hidden": {
+   "41": [
+    "HEAD"
+   ],
+   "42": [
+    "HEAD"
+   ],
+   "34": [
+    "HEAD"
+   ],
+   "32": [
+    "HEAD"
+   ]
+  },
+  "tol_fine": [
+   0.006,
+   0.02
+  ],
+  "tol_coarse": [
+   0.015,
+   0.05
+  ],
+  "w_rot": 0.004,
+  "w_slide": 0.06,
+  "w_hid": 3.0,
+  "hidden_inside": 0.012,
+  "body": [
+   "TORSO",
+   "HEAD",
+   "HOOD",
+   "ROOF"
+  ],
+  "multistart": [
+   {
+    "name": "torso",
+    "free": [
+     "TORSO",
+     "HEAD",
+     "HOOD",
+     "ROOF"
+    ],
+    "keep_current": true,
+    "top": 4,
+    "iters": 15,
+    "axes": [
+     [
+      "TORSO",
+      0,
+      [
+       0,
+       30,
+       60,
+       90,
+       120
+      ]
+     ]
+    ]
+   },
+   {
+    "name": "legs",
+    "free": [
+     "THIGH",
+     "SHIN",
+     "FOOT"
+    ],
+    "keep_current": true,
+    "top": 6,
+    "iters": 15,
+    "axes": [
+     [
+      "THIGH",
+      0,
+      [
+       -80,
+       -40,
+       0,
+       40,
+       80
+      ]
+     ],
+     [
+      "SHIN",
+      0,
+      [
+       0,
+       60,
+       120
+      ]
+     ],
+     [
+      "FOOT",
+      0,
+      [
+       0,
+       60
+      ]
+     ]
+    ]
+   },
+   {
+    "name": "arms",
+    "free": [
+     "UPPERARM",
+     "FOREARM",
+     "HAND"
+    ],
+    "keep_current": true,
+    "top": 6,
+    "iters": 15,
+    "axes": [
+     [
+      "UPPERARM",
+      0,
+      [
+       -90,
+       -45,
+       0,
+       45
+      ]
+     ],
+     [
+      "FOREARM",
+      0,
+      [
+       -100,
+       -50,
+       0
+      ]
+     ],
+     [
+      "UPPERARM",
+      1,
+      [
+       0,
+       30
+      ]
+     ]
+    ]
+   },
+   {
+    "name": "shoulders",
+    "free": [
+     "SHOULDER",
+     "FWHEEL"
+    ],
+    "keep_current": true,
+    "top": 4,
+    "iters": 15,
+    "axes": [
+     [
+      "SHOULDER",
+      0,
+      [
+       0,
+       45,
+       90
+      ]
+     ],
+     [
+      "SHOULDER",
+      1,
+      [
+       -20,
+       0,
+       20
+      ]
+     ]
+    ]
+   }
+  ],
+  "init_first_deg": {
+   "TORSO": [
+    30
+   ],
+   "HEAD": [
+    -60
+   ],
+   "HOOD": [
+    20
+   ],
+   "UPPERARM": [
+    -30
+   ],
+   "FOREARM": [
+    -40
+   ],
+   "THIGH": [
+    -40
+   ],
+   "SHIN": [
+    60
+   ]
+  }
+ },
+ "chain_fit": {
+  "min_own_points": 60,
+  "multistart": [
+   {
+    "name": "legs",
+    "free": [
+     "THIGH",
+     "SHIN",
+     "FOOT"
+    ],
+    "keep_current": false,
+    "top": 6,
+    "iters": 15,
+    "axes": [
+     [
+      "THIGH",
+      0,
+      [
+       -50,
+       -25,
+       0,
+       25,
+       50,
+       75
+      ]
+     ],
+     [
+      "SHIN",
+      0,
+      [
+       -50,
+       0,
+       50
+      ]
+     ],
+     [
+      "FOOT",
+      0,
+      [
+       -40,
+       0,
+       40
+      ]
+     ]
+    ]
+   },
+   {
+    "name": "arms",
+    "free": [
+     "UPPERARM",
+     "FOREARM",
+     "HAND"
+    ],
+    "keep_current": false,
+    "top": 6,
+    "iters": 15,
+    "axes": [
+     [
+      "UPPERARM",
+      0,
+      [
+       -60,
+       -30,
+       0,
+       30,
+       60
+      ]
+     ],
+     [
+      "FOREARM",
+      0,
+      [
+       -60,
+       0,
+       60
+      ]
+     ],
+     [
+      "UPPERARM",
+      1,
+      [
+       -30,
+       0,
+       30
+      ]
+     ]
+    ]
+   },
+   {
+    "name": "shoulders",
+    "free": [
+     "SHOULDER",
+     "FWHEEL"
+    ],
+    "keep_current": false,
+    "top": 4,
+    "iters": 15,
+    "axes": [
+     [
+      "SHOULDER",
+      0,
+      [
+       -45,
+       0,
+       45,
+       90
+      ]
+     ],
+     [
+      "SHOULDER",
+      2,
+      [
+       -20,
+       0,
+       20
+      ]
+     ]
+    ]
+   }
+  ]
+ },
+ "refit": {
+  "stage": "41",
+  "rules": {
+   "head_tuck": {
+    "enabled": true,
+    "group": "HEAD",
+    "inside_margin": 0.008,
+    "prior_deg": -60,
+    "w_prior": [
+     0.01,
+     0.03,
+     0.03
+    ],
+    "pitch_deg": [
+     -30,
+     -60,
+     -90,
+     -120
+    ],
+    "slide_y": [
+     -0.02,
+     0.02,
+     0.06
+    ],
+    "slide_z": [
+     -0.04,
+     -0.08,
+     -0.12,
+     -0.16
+    ]
+   },
+   "hand_rule": {
+    "enabled": false,
+    "groups": {
+     "L": "HAND_L",
+     "R": "HAND_R"
+    },
+    "y_below": -0.14,
+    "z_below": -0.03,
+    "abs_x_above": 0.035,
+    "not_labelled": [
+     "HOOD"
+    ],
+    "_note": "jet box; off until the fit role measures the car's mid1 hands (they end at the side intakes / doors)"
+   },
+   "part_match": {
+    "enabled": false,
+    "w_match": 1.2,
+    "c": 0.02,
+    "cap": 600,
+    "pairs": [
+     {
+      "name": "hood",
+      "groups": [
+       "HOOD"
+      ],
+      "labels": [
+       "HOOD"
+      ]
+     },
+     {
+      "name": "roof",
+      "groups": [
+       "ROOF"
+      ],
+      "labels": [
+       "ROOF"
+      ]
+     },
+     {
+      "name": "fwheel_L",
+      "groups": [
+       "FWHEEL_L"
+      ],
+      "labels": [
+       "FWHEEL_L"
+      ]
+     },
+     {
+      "name": "fwheel_R",
+      "groups": [
+       "FWHEEL_R"
+      ],
+      "labels": [
+       "FWHEEL_R"
+      ]
+     },
+     {
+      "name": "rwheel_L",
+      "groups": [
+       "RWHEEL_L"
+      ],
+      "labels": [
+       "RWHEEL_L"
+      ]
+     },
+     {
+      "name": "rwheel_R",
+      "groups": [
+       "RWHEEL_R"
+      ],
+      "labels": [
+       "RWHEEL_R"
+      ]
+     }
+    ],
+    "_note": "SPEC 2.5 pairs; off until the fit role checks mid1's first labels"
+   },
+   "arm_multistart": {
+    "enabled": true,
+    "free": [
+     "UPPERARM",
+     "FOREARM",
+     "HAND"
+    ],
+    "zero_prior": [
+     "UPPERARM",
+     "FOREARM",
+     "HAND"
+    ],
+    "top": 5,
+    "iters": 20,
+    "keep_current": false,
+    "fixed_deg": {
+     "UPPERARM": [
+      null,
+      0,
+      null,
+      0,
+      0,
+      0
+     ],
+     "FOREARM": [
+      null,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "HAND": [
+      0,
+      0,
+      0
+     ]
+    },
+    "axes": [
+     [
+      "UPPERARM",
+      0,
+      [
+       -45,
+       -25,
+       -5
+      ]
+     ],
+     [
+      "UPPERARM",
+      2,
+      [
+       -12,
+       0,
+       12
+      ]
+     ],
+     [
+      "FOREARM",
+      0,
+      [
+       -110,
+       -80,
+       -50
+      ]
+     ]
+    ]
+   }
+  },
+  "tol_mid": [
+   0.012,
+   0.04
+  ],
+  "report_bases": [
+   "SHOULDER",
+   "UPPERARM",
+   "FOREARM",
+   "HAND",
+   "THIGH",
+   "SHIN",
+   "HOOD",
+   "ROOF"
+  ]
+ },
+ "timing": {
+  "TK": {
+   "43": 11,
+   "41": 23,
+   "42": 43,
+   "34": 59,
+   "32": 94
+  },
+  "MEET_LAB": {
+   "43>41": 17.92,
+   "41>42": 31.75,
+   "42>34": 52.5,
+   "34>32": 94.0
+  },
+  "meet_env": {
+   "34>32": "MEET_3432"
+  },
+  "seg_samples": 8,
+  "_note": "lab frame L = 13 + (t - 4.25 s) x 24 (lab 1:1 with fold_a_ground). In-between and car times from the silhouette fit; the robot's own fit is the STANDING pose (0.292 s), so the robot key stays on the stride at 4.25 s until the plan role picks a push-off frame. MEET_LAB = midpoints, last swap on the car's own key. PLACEHOLDERS for the plan role.",
+  "_fit_role": {
+   "robot_key": "1-based f101 (0-based 100), 4.1667 s = lab 11: last push-off frame (the trailing foot is still the lowest point of the side mask; it lifts at f102, the front foot lands at f102). Run pose of the robot rig fitted to it: IoU front 0.747 side 0.725 (fit/run_pose_f101.json, screenshots/fit/run_pose_f101.png)",
+   "lab_to_shot": "k = (TK32 - TK43) / 12 = (94 - 11) / 12 = 6.9167",
+   "meetings": "midpoints of the TKs, then moved to the nearest whole shot frame: shot frames {\"43>41\": 1, \"41>42\": 3, \"42>34\": 6, \"34>32\": 12} -> MEET_LAB = 11 + n k (lab frames may be fractional)",
+   "status": "derived by the fit role; the plan role confirms or changes them and removes meet_env"
+  }
+ },
+ "sched": {
+  "43>41": [
+   {
+    "groups": [
+     "HEAD"
+    ],
+    "fn": "smooth",
+    "x": 0.55
+   },
+   {
+    "groups": [
+     "HOOD"
+    ],
+    "fn": "ease_out",
+    "p": 2.2
+   },
+   {
+    "prefix": [
+     "THIGH",
+     "SHIN",
+     "FOOT"
+    ],
+    "fn": "ease_out",
+    "p": 2.4
+   },
+   {
+    "fn": "ease_out",
+    "p": 1.7
+   }
+  ]
+ },
+ "meet": {
+  "rigid_stages": {
+   "32": "rigid"
+  },
+  "full_groups": [
+   "HAND_L",
+   "HAND_R",
+   "FOREARM_L",
+   "FOREARM_R"
+  ],
+  "reach": [],
+  "icp_min_d0": 0.0035,
+  "small_diag": 0.06,
+  "small_move": [
+   1.0,
+   35,
+   0.035
+  ],
+  "full_move": [
+   1.0,
+   40,
+   0.05
+  ],
+  "half_move": [
+   0.5,
+   22,
+   0.018
+  ],
+  "near": 0.013,
+  "inside": 0.004,
+  "fold": {
+   "max_diag": 0.1,
+   "exclude_prefix": [
+    "FWHEEL",
+    "RWHEEL"
+   ],
+   "cov_below": 0.6,
+   "angles_deg": [
+    30,
+    60,
+    90,
+    -30,
+    -60,
+    -90
+   ],
+   "retract_below_cov": 0.7,
+   "retract_max_diag": 0.06,
+   "retract_scales": [
+    0.6,
+    0.4,
+    0.25
+   ],
+   "accept_gain": 0.2,
+   "accept_min": 0.7
+  },
+  "swing": {
+   "prefix": [
+    "NONE"
+   ],
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "angles_deg": [],
+   "accept_gain": 0.1
+  }
+ },
+ "meet_v1": {
+  "umeet": {
+   "43>41": 0.5,
+   "41>42": 0.5,
+   "42>34": 0.5,
+   "34>32": 0.5
+  }
+ },
+ "build": {
+  "lab": {
+   "T0": 13,
+   "FADE": 1.0,
+   "T_END": 108
+  },
+  "shot": {
+   "T_LEAP": 44,
+   "T0": 46,
+   "FADE": 0.5,
+   "T_IGNITE": 74,
+   "T_LEVEL": 104,
+   "T_END": 150,
+   "lab_frames_per_shot_frame": 6.9167,
+   "skip_robot_keys_below_u": 0.34,
+   "scale_m_per_unit": 4.891,
+   "roof": 150.0,
+   "afterburners": false,
+   "afterburner_prefix": "FOOT"
+  },
+  "nose_bend": {
+   "enabled": false,
+   "join": [],
+   "into": "",
+   "parts": [],
+   "group": "HOOD",
+   "angle_deg": 0,
+   "lab_from": 13,
+   "lab_to": 33,
+   "deform_axis": "Z",
+   "origin_rot_y_deg": 90
+  },
+  "lab_camera": {
+   "ortho_factor": 1.12,
+   "distance": 6.0,
+   "clip_end": 100,
+   "backdrop_linear": [
+    0.6038,
+    0.5333,
+    0.5149
+   ]
+  },
+  "label_camera": {
+   "ortho_scale": 1.3,
+   "res": 700,
+   "front": [
+    0,
+    -6,
+    0.0
+   ],
+   "side": [
+    6,
+    0.0,
+    0.0
+   ]
+  }
+ },
+ "silhouettes": {
+  "res": 800,
+  "ortho": 1.6
+ },
+ "reference": {
+  "width": 854,
+  "height": 480,
+  "split": 427,
+  "split_mode": "per_frame_gap",
+  "split_note": "the car's side view crosses x 427: masks are cut per frame at the widest background gap (scripts/make_ref_masks_car.py, splits in blockout/chain/ref_bboxes.json) and stored full width in absolute px",
+  "fps": 24,
+  "frames": 193,
+  "bg_rgb": [
+   204,
+   193,
+   190
+  ],
+  "thresh": 18,
+  "lab_t0_ref_frame": 102,
+  "frames_glob": "video/fold_frames/r_*.png",
+  "video": "../../02_reference/stride/drafts/fold_a_ground.mp4",
+  "unfold_video": "../../02_reference/stride/drafts/unfold_a_ground.mp4"
+ },
+ "review": {
+  "robot_fold_strip": [
+   13,
+   94,
+   6
+  ]
+ },
+ "car": {
+  "L_car_m": 4.8,
+  "L32_units": 0.9814,
+  "H_m": 4.891,
+  "S_m_per_unit": 4.891,
+  "AIRZ_CM": 244.6,
+  "s_len": 0.6114,
+  "froude_f": 0.7819,
+  "stage_times_fit_s": {
+   "43": 0.2917,
+   "41": 4.6667,
+   "42": 5.5,
+   "34": 6.1667,
+   "32": 7.625
+  },
+  "stage_scale_chain": {
+   "43": 1.0,
+   "41": 0.89942,
+   "42": 1.0449,
+   "34": 1.0487,
+   "32": 0.98136
+  },
+  "iou_front_side": {
+   "43": [
+    0.9122,
+    0.9075
+   ],
+   "41": [
+    0.8353,
+    0.8684
+   ],
+   "42": [
+    0.8522,
+    0.8801
+   ],
+   "34": [
+    0.8856,
+    0.8598
+   ],
+   "32": [
+    0.9248,
+    0.9283
+   ]
+  },
+  "_note": "from scripts/silhouette_fit_car.py + scripts/chain_frame.py (blockout/chain/stage_align.json, import_report.json)",
+  "robot_key_run_pose": {
+   "frame_1based": 101,
+   "t_s": 4.1667,
+   "lab": 11,
+   "iou_front": 0.7465,
+   "iou_side": 0.7249
+  }
+ },
+ "_todo": {
+  "timing": "TK/MEET_LAB set from the fit (robot key 4.25 s is still the stages.json placeholder); plan role decides meetings",
+  "sched/meet/refit/multistart/init_first_deg": "PLACEHOLDER starts for the fit and plan roles",
+  "build.shot": "the jet's cinematic shot set is still code; scale_m_per_unit = H after the fit",
+  "fit_role": "fit role (NOTES_fit.md): TORSO multistart 0-120 + fit_multistart.fit_stage_ms; special rules in fit/rules.json run by scripts/fit_car.py"
+ },
+ "pivots_note": "measured by scripts/group_robot.py: joints = contact centre with the parent (L/R symmetrised, x of a sided base is +L and mirrored -R); wheels = tyre ring centre (hub); TORSO = midpoint of the hips; HOOD = top-back edge of the chest shell; ROOF = top of the back plates"
+}

@@ -1,0 +1,231 @@
+{
+ "clip": "A_Run",
+ "fps": 120,
+ "duration": 1.0,
+ "frames_film": [
+  1,
+  25
+ ],
+ "keys": 121,
+ "carrier_speed": 18.5,
+ "loop": true,
+ "push_foot": null,
+ "takeoff_time": null,
+ "switch_t": null,
+ "phases": [
+  {
+   "t0": 0.0,
+   "t1": 1.0,
+   "kind": "ground"
+  }
+ ],
+ "boundaries": [],
+ "end_body": null,
+ "stages": {
+  "43": [
+   [
+    0.0,
+    1.0
+   ]
+  ],
+  "41": [],
+  "42": [],
+  "34": [],
+  "32": []
+ },
+ "events": [
+  {
+   "t": 0.08333,
+   "name": "footstep",
+   "side": "L"
+  },
+  {
+   "t": 0.58333,
+   "name": "footstep",
+   "side": "R"
+  }
+ ],
+ "morph": {
+  "NoseBend": [
+   [
+    0.0,
+    0.0
+   ],
+   [
+    1.0,
+    0.0
+   ]
+  ]
+ },
+ "centroid": [
+  [
+   0.0,
+   0.0,
+   -0.0,
+   438.97
+  ],
+  [
+   0.04167,
+   6.37,
+   2.73,
+   431.94
+  ],
+  [
+   0.08333,
+   11.88,
+   4.55,
+   423.27
+  ],
+  [
+   0.125,
+   16.28,
+   3.96,
+   422.88
+  ],
+  [
+   0.16667,
+   18.77,
+   0.59,
+   422.55
+  ],
+  [
+   0.20833,
+   20.51,
+   -5.66,
+   423.66
+  ],
+  [
+   0.25,
+   21.54,
+   -10.67,
+   428.53
+  ],
+  [
+   0.29167,
+   21.87,
+   -11.0,
+   435.58
+  ],
+  [
+   0.33333,
+   20.65,
+   -9.54,
+   440.92
+  ],
+  [
+   0.375,
+   17.39,
+   -6.78,
+   445.21
+  ],
+  [
+   0.41667,
+   12.39,
+   -4.79,
+   446.37
+  ],
+  [
+   0.45833,
+   6.37,
+   -2.82,
+   444.41
+  ],
+  [
+   0.5,
+   -0.11,
+   -0.23,
+   439.68
+  ],
+  [
+   0.54167,
+   -6.45,
+   1.98,
+   432.87
+  ],
+  [
+   0.58333,
+   -12.26,
+   3.57,
+   424.29
+  ],
+  [
+   0.625,
+   -17.6,
+   2.86,
+   423.73
+  ],
+  [
+   0.66667,
+   -21.38,
+   -0.54,
+   423.62
+  ],
+  [
+   0.70833,
+   -23.1,
+   -7.55,
+   423.88
+  ],
+  [
+   0.75,
+   -23.43,
+   -12.59,
+   428.45
+  ],
+  [
+   0.79167,
+   -22.58,
+   -12.66,
+   435.38
+  ],
+  [
+   0.83333,
+   -20.2,
+   -10.74,
+   440.71
+  ],
+  [
+   0.875,
+   -16.57,
+   -7.7,
+   445.0
+  ],
+  [
+   0.91667,
+   -11.94,
+   -5.73,
+   446.21
+  ],
+  [
+   0.95833,
+   -6.37,
+   -3.25,
+   443.96
+  ],
+  [
+   1.0,
+   0.0,
+   -0.0,
+   438.97
+  ]
+ ],
+ "centroid_space": "cm relative to root, UE component space (Blender x, -y, z): +Y = forward (the leader mesh has yaw -90, so actor +X)",
+ "foot_flat": {
+  "L": [
+   [
+    0.075,
+    0.30833
+   ]
+  ],
+  "R": [
+   [
+    0.575,
+    0.80833
+   ]
+  ]
+ },
+ "ground_cm": 24000.0,
+ "fixes": [],
+ "derived_from": null,
+ "notes": "root is keyed identity (in place); move the actor at carrier_speed (play rate = v / carrier_speed on ground). Stage intervals are [on, off) clip seconds from the film's fade edges; hidden stages stay posed (hide the components). NoseBend is NOT in the FBX (animation-only): drive the morph from 'morph'. Events after switch_t (e.g. ignite) are real film times."
+}

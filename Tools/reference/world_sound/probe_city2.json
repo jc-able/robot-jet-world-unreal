@@ -1,0 +1,4671 @@
+{
+ "street_ranges": {
+  "STREET_ground": {
+   "n": 1,
+   "x": [
+    0.0,
+    0.0
+   ],
+   "y": [
+    0.0,
+    0.0
+   ],
+   "z": [
+    0.0,
+    0.0
+   ],
+   "abs_x_values": [
+    0.0
+   ]
+  },
+  "STREET_tower": {
+   "n": 1,
+   "x": [
+    0.0,
+    0.0
+   ],
+   "y": [
+    0.0,
+    0.0
+   ],
+   "z": [
+    0.0,
+    0.0
+   ],
+   "abs_x_values": [
+    0.0
+   ]
+  },
+  "STREET_paint": {
+   "n": 1,
+   "x": [
+    0.0,
+    0.0
+   ],
+   "y": [
+    0.0,
+    0.0
+   ],
+   "z": [
+    0.0,
+    0.0
+   ],
+   "abs_x_values": [
+    0.0
+   ]
+  },
+  "STREET_manholes": {
+   "n": 1,
+   "x": [
+    0.0,
+    0.0
+   ],
+   "y": [
+    0.0,
+    0.0
+   ],
+   "z": [
+    0.0,
+    0.0
+   ],
+   "abs_x_values": [
+    0.0
+   ]
+  },
+  "STREET_median": {
+   "n": 1,
+   "x": [
+    0.0,
+    0.0
+   ],
+   "y": [
+    0.0,
+    0.0
+   ],
+   "z": [
+    0.0,
+    0.0
+   ],
+   "abs_x_values": [
+    0.0
+   ]
+  },
+  "tree_s1": {
+   "n": 201,
+   "x": [
+    20.6,
+    20.6
+   ],
+   "y": [
+    -3202.8,
+    -22.5
+   ],
+   "z": [
+    0.15,
+    0.15
+   ],
+   "abs_x_values": [
+    20.6
+   ]
+  },
+  "tree_s-1": {
+   "n": 201,
+   "x": [
+    -20.6,
+    -20.6
+   ],
+   "y": [
+    -3202.6,
+    -23.7
+   ],
+   "z": [
+    0.15,
+    0.15
+   ],
+   "abs_x_values": [
+    20.6
+   ]
+  },
+  "tree_m": {
+   "n": 160,
+   "x": [
+    -0.4,
+    0.4
+   ],
+   "y": [
+    -3202.9,
+    -23.0
+   ],
+   "z": [
+    0.32,
+    0.32
+   ],
+   "abs_x_values": [
+    0.0,
+    0.1,
+    0.2,
+    0.3,
+    0.4
+   ]
+  },
+  "lamp_s1": {
+   "n": 80,
+   "x": [
+    18.6,
+    18.6
+   ],
+   "y": [
+    -3208.4,
+    -40.0
+   ],
+   "z": [
+    0.15,
+    0.15
+   ],
+   "abs_x_values": [
+    18.6
+   ]
+  },
+  "lamp_s-1": {
+   "n": 80,
+   "x": [
+    -18.6,
+    -18.6
+   ],
+   "y": [
+    -3208.4,
+    -40.0
+   ],
+   "z": [
+    0.15,
+    0.15
+   ],
+   "abs_x_values": [
+    18.6
+   ]
+  },
+  "tl": {
+   "n": 80,
+   "x": [
+    -19.2,
+    19.2
+   ],
+   "y": [
+    -3231.5,
+    -90.5
+   ],
+   "z": [
+    0.15,
+    0.15
+   ],
+   "abs_x_values": [
+    19.2
+   ]
+  },
+  "tlp": {
+   "n": 80,
+   "x": [
+    -19.2,
+    19.2
+   ],
+   "y": [
+    -3231.5,
+    -90.5
+   ],
+   "z": [
+    0.15,
+    0.15
+   ],
+   "abs_x_values": [
+    19.2
+   ]
+  },
+  "STREET_signage": {
+   "n": 1,
+   "x": [
+    0.0,
+    0.0
+   ],
+   "y": [
+    0.0,
+    0.0
+   ],
+   "z": [
+    0.0,
+    0.0
+   ],
+   "abs_x_values": [
+    0.0
+   ]
+  },
+  "BILLBOARD_frame": {
+   "n": 10,
+   "x": [
+    0.0,
+    0.0
+   ],
+   "y": [
+    0.0,
+    0.0
+   ],
+   "z": [
+    0.0,
+    0.0
+   ],
+   "abs_x_values": [
+    0.0
+   ]
+  },
+  "BILLBOARD_0": {
+   "n": 1,
+   "x": [
+    0.0,
+    0.0
+   ],
+   "y": [
+    0.0,
+    0.0
+   ],
+   "z": [
+    0.0,
+    0.0
+   ],
+   "abs_x_values": [
+    0.0
+   ]
+  },
+  "BILLBOARD_1": {
+   "n": 1,
+   "x": [
+    0.0,
+    0.0
+   ],
+   "y": [
+    0.0,
+    0.0
+   ],
+   "z": [
+    0.0,
+    0.0
+   ],
+   "abs_x_values": [
+    0.0
+   ]
+  },
+  "BILLBOARD_2": {
+   "n": 1,
+   "x": [
+    0.0,
+    0.0
+   ],
+   "y": [
+    0.0,
+    0.0
+   ],
+   "z": [
+    0.0,
+    0.0
+   ],
+   "abs_x_values": [
+    0.0
+   ]
+  },
+  "BILLBOARD_3": {
+   "n": 1,
+   "x": [
+    0.0,
+    0.0
+   ],
+   "y": [
+    0.0,
+    0.0
+   ],
+   "z": [
+    0.0,
+    0.0
+   ],
+   "abs_x_values": [
+    0.0
+   ]
+  },
+  "BILLBOARD_4": {
+   "n": 1,
+   "x": [
+    0.0,
+    0.0
+   ],
+   "y": [
+    0.0,
+    0.0
+   ],
+   "z": [
+    0.0,
+    0.0
+   ],
+   "abs_x_values": [
+    0.0
+   ]
+  },
+  "BILLBOARD_5": {
+   "n": 1,
+   "x": [
+    0.0,
+    0.0
+   ],
+   "y": [
+    0.0,
+    0.0
+   ],
+   "z": [
+    0.0,
+    0.0
+   ],
+   "abs_x_values": [
+    0.0
+   ]
+  },
+  "BILLBOARD_6": {
+   "n": 1,
+   "x": [
+    0.0,
+    0.0
+   ],
+   "y": [
+    0.0,
+    0.0
+   ],
+   "z": [
+    0.0,
+    0.0
+   ],
+   "abs_x_values": [
+    0.0
+   ]
+  },
+  "BILLBOARD_7": {
+   "n": 1,
+   "x": [
+    0.0,
+    0.0
+   ],
+   "y": [
+    0.0,
+    0.0
+   ],
+   "z": [
+    0.0,
+    0.0
+   ],
+   "abs_x_values": [
+    0.0
+   ]
+  },
+  "BILLBOARD_8": {
+   "n": 1,
+   "x": [
+    0.0,
+    0.0
+   ],
+   "y": [
+    0.0,
+    0.0
+   ],
+   "z": [
+    0.0,
+    0.0
+   ],
+   "abs_x_values": [
+    0.0
+   ]
+  },
+  "BILLBOARD_9": {
+   "n": 1,
+   "x": [
+    0.0,
+    0.0
+   ],
+   "y": [
+    0.0,
+    0.0
+   ],
+   "z": [
+    0.0,
+    0.0
+   ],
+   "abs_x_values": [
+    0.0
+   ]
+  },
+  "STREET_furniture": {
+   "n": 1,
+   "x": [
+    0.0,
+    0.0
+   ],
+   "y": [
+    0.0,
+    0.0
+   ],
+   "z": [
+    0.0,
+    0.0
+   ],
+   "abs_x_values": [
+    0.0
+   ]
+  }
+ },
+ "traffic_ranges": {
+  "car": {
+   "n": 283,
+   "x": [
+    -11.2,
+    11.2
+   ],
+   "y": [
+    -3241.0,
+    -59.2
+   ],
+   "z": [
+    0.0,
+    0.0
+   ],
+   "abs_x_values": [
+    4.2,
+    7.8,
+    11.2
+   ]
+  },
+  "parked": {
+   "n": 213,
+   "x": [
+    -16.8,
+    16.8
+   ],
+   "y": [
+    -3246.0,
+    -30.0
+   ],
+   "z": [
+    0.0,
+    0.0
+   ],
+   "abs_x_values": [
+    16.8
+   ]
+  }
+ },
+ "traffic_anim_sample": [
+  [
+   "car_sedan_0",
+   [
+    1.0,
+    720.0
+   ],
+   1.28,
+   [
+    -4.25,
+    -59.18,
+    0.0
+   ]
+  ],
+  [
+   "car_suv_1",
+   [
+    1.0,
+    720.0
+   ],
+   1.04,
+   [
+    -4.25,
+    -92.16,
+    0.0
+   ]
+  ],
+  [
+   "car_sedan_2",
+   [
+    1.0,
+    720.0
+   ],
+   1.02,
+   [
+    -4.25,
+    -149.53,
+    0.0
+   ]
+  ],
+  [
+   "car_suv_3",
+   [
+    1.0,
+    720.0
+   ],
+   0.79,
+   [
+    -4.25,
+    -304.21,
+    0.0
+   ]
+  ],
+  [
+   "car_van_4",
+   [
+    1.0,
+    720.0
+   ],
+   0.84,
+   [
+    -4.25,
+    -1316.22,
+    0.0
+   ]
+  ],
+  [
+   "car_suv_5",
+   [
+    1.0,
+    720.0
+   ],
+   0.93,
+   [
+    -4.25,
+    -1377.65,
+    0.0
+   ]
+  ],
+  [
+   "car_sedan_6",
+   [
+    1.0,
+    720.0
+   ],
+   0.8,
+   [
+    -4.25,
+    -1419.42,
+    0.0
+   ]
+  ],
+  [
+   "car_sedan_7",
+   [
+    1.0,
+    720.0
+   ],
+   0.81,
+   [
+    -4.25,
+    -1462.92,
+    0.0
+   ]
+  ],
+  [
+   "car_taxi_8",
+   [
+    1.0,
+    720.0
+   ],
+   0.84,
+   [
+    -4.25,
+    -1516.53,
+    0.0
+   ]
+  ],
+  [
+   "car_suv_9",
+   [
+    1.0,
+    720.0
+   ],
+   0.98,
+   [
+    -4.25,
+    -1577.7,
+    0.0
+   ]
+  ],
+  [
+   "car_suv_10",
+   [
+    1.0,
+    720.0
+   ],
+   0.96,
+   [
+    -4.25,
+    -1636.66,
+    0.0
+   ]
+  ],
+  [
+   "car_suv_11",
+   [
+    1.0,
+    720.0
+   ],
+   1.08,
+   [
+    -4.25,
+    -1685.08,
+    0.0
+   ]
+  ]
+ ],
+ "traffic_speeds_mps": [
+  0.79,
+  0.8,
+  0.81,
+  0.82,
+  0.83,
+  0.84,
+  0.85,
+  0.86,
+  0.87,
+  0.88,
+  0.89,
+  0.9,
+  0.91,
+  0.92,
+  0.93,
+  0.94,
+  0.95,
+  0.96,
+  0.97,
+  0.98,
+  0.99,
+  1.0,
+  1.01,
+  1.02,
+  1.03,
+  1.04,
+  1.05,
+  1.06,
+  1.07,
+  1.08,
+  1.09,
+  1.1,
+  1.11,
+  1.12,
+  1.13,
+  1.14,
+  1.15,
+  1.16,
+  1.17,
+  1.18
+ ],
+ "mesh_attrs": [
+  {
+   "name": "BLD_E0_-812",
+   "uv_layers": [],
+   "attributes": [
+    [
+     "position",
+     "POINT",
+     "FLOAT_VECTOR"
+    ],
+    [
+     "sharp_face",
+     "FACE",
+     "BOOLEAN"
+    ],
+    [
+     "material_index",
+     "FACE",
+     "INT"
+    ],
+    [
+     "sharp_face.001",
+     "FACE",
+     "BOOLEAN"
+    ],
+    [
+     "brand",
+     "FACE",
+     "FLOAT"
+    ]
+   ],
+   "color_attrs": [],
+   "mats": 14
+  },
+  {
+   "name": "FAR_1400_-7500",
+   "uv_layers": [],
+   "attributes": [
+    [
+     "position",
+     "POINT",
+     "FLOAT_VECTOR"
+    ],
+    [
+     "sharp_face",
+     "FACE",
+     "BOOLEAN"
+    ],
+    [
+     "material_index",
+     "FACE",
+     "INT"
+    ],
+    [
+     "sharp_face.001",
+     "FACE",
+     "BOOLEAN"
+    ],
+    [
+     "brand",
+     "FACE",
+     "FLOAT"
+    ]
+   ],
+   "color_attrs": [],
+   "mats": 14
+  },
+  {
+   "name": "FAR_landmarks",
+   "uv_layers": [],
+   "attributes": [
+    [
+     "position",
+     "POINT",
+     "FLOAT_VECTOR"
+    ],
+    [
+     "sharp_face",
+     "FACE",
+     "BOOLEAN"
+    ],
+    [
+     "material_index",
+     "FACE",
+     "INT"
+    ],
+    [
+     "sharp_face.001",
+     "FACE",
+     "BOOLEAN"
+    ],
+    [
+     "brand",
+     "FACE",
+     "FLOAT"
+    ]
+   ],
+   "color_attrs": [],
+   "mats": 14
+  },
+  {
+   "name": "STREET_ground",
+   "uv_layers": [],
+   "attributes": [
+    [
+     "position",
+     "POINT",
+     "FLOAT_VECTOR"
+    ],
+    [
+     "sharp_face",
+     "FACE",
+     "BOOLEAN"
+    ],
+    [
+     "material_index",
+     "FACE",
+     "INT"
+    ],
+    [
+     "sharp_face.001",
+     "FACE",
+     "BOOLEAN"
+    ],
+    [
+     "brand",
+     "FACE",
+     "FLOAT"
+    ]
+   ]
+  },
+  {
+   "name": "STREET_paint",
+   "uv_layers": [],
+   "attributes": [
+    [
+     "position",
+     "POINT",
+     "FLOAT_VECTOR"
+    ],
+    [
+     "sharp_face",
+     "FACE",
+     "BOOLEAN"
+    ],
+    [
+     "material_index",
+     "FACE",
+     "INT"
+    ],
+    [
+     "sharp_face.001",
+     "FACE",
+     "BOOLEAN"
+    ],
+    [
+     "brand",
+     "FACE",
+     "FLOAT"
+    ]
+   ]
+  },
+  {
+   "name": "STREET_median",
+   "uv_layers": [],
+   "attributes": [
+    [
+     "position",
+     "POINT",
+     "FLOAT_VECTOR"
+    ],
+    [
+     "sharp_face",
+     "FACE",
+     "BOOLEAN"
+    ],
+    [
+     "material_index",
+     "FACE",
+     "INT"
+    ],
+    [
+     "sharp_face.001",
+     "FACE",
+     "BOOLEAN"
+    ],
+    [
+     "brand",
+     "FACE",
+     "FLOAT"
+    ]
+   ]
+  },
+  {
+   "name": "car_sedan",
+   "uv_layers": [],
+   "attributes": [
+    [
+     "position",
+     "POINT",
+     "FLOAT_VECTOR"
+    ],
+    [
+     "sharp_face",
+     "FACE",
+     "BOOLEAN"
+    ],
+    [
+     "material_index",
+     "FACE",
+     "INT"
+    ]
+   ]
+  },
+  {
+   "name": "rp_03_water_tower",
+   "uv_layers": [],
+   "attributes": [
+    [
+     "position",
+     "POINT",
+     "FLOAT_VECTOR"
+    ],
+    [
+     "sharp_face",
+     "FACE",
+     "BOOLEAN"
+    ],
+    [
+     "material_index",
+     "FACE",
+     "INT"
+    ],
+    [
+     "sharp_face.001",
+     "FACE",
+     "BOOLEAN"
+    ],
+    [
+     "brand",
+     "FACE",
+     "FLOAT"
+    ]
+   ]
+  },
+  {
+   "name": "TOWER_core",
+   "uv_layers": [],
+   "attributes": [
+    [
+     "position",
+     "POINT",
+     "FLOAT_VECTOR"
+    ],
+    [
+     "sharp_face",
+     "FACE",
+     "BOOLEAN"
+    ],
+    [
+     "material_index",
+     "FACE",
+     "INT"
+    ],
+    [
+     "sharp_face.001",
+     "FACE",
+     "BOOLEAN"
+    ],
+    [
+     "brand",
+     "FACE",
+     "FLOAT"
+    ]
+   ]
+  },
+  {
+   "name": "tree_0_leaves",
+   "uv_layers": [],
+   "attributes": [
+    [
+     "position",
+     "POINT",
+     "FLOAT_VECTOR"
+    ],
+    [
+     "sharp_face",
+     "FACE",
+     "BOOLEAN"
+    ],
+    [
+     "leafrand",
+     "FACE",
+     "FLOAT"
+    ]
+   ]
+  }
+ ],
+ "roofprop_points": [
+  {
+   "name": "ROOF_props",
+   "verts": 17633,
+   "attrs": [
+    [
+     "position",
+     "POINT",
+     "FLOAT_VECTOR"
+    ],
+    [
+     "sharp_face",
+     "FACE",
+     "BOOLEAN"
+    ],
+    [
+     "pid",
+     "POINT",
+     "INT"
+    ],
+    [
+     "rotz",
+     "POINT",
+     "FLOAT"
+    ],
+    [
+     "scl",
+     "POINT",
+     "FLOAT"
+    ]
+   ]
+  },
+  {
+   "name": "TOWER_roof_props",
+   "verts": 16,
+   "attrs": [
+    [
+     "position",
+     "POINT",
+     "FLOAT_VECTOR"
+    ],
+    [
+     "sharp_face",
+     "FACE",
+     "BOOLEAN"
+    ],
+    [
+     "pid",
+     "POINT",
+     "INT"
+    ],
+    [
+     "rotz",
+     "POINT",
+     "FLOAT"
+    ],
+    [
+     "scl",
+     "POINT",
+     "FLOAT"
+    ]
+   ]
+  }
+ ],
+ "furniture_points": [
+  {
+   "name": "STREET_furniture",
+   "verts": 132,
+   "attrs": [
+    [
+     "position",
+     "POINT",
+     "FLOAT_VECTOR"
+    ],
+    [
+     "sharp_face",
+     "FACE",
+     "BOOLEAN"
+    ],
+    [
+     "pid",
+     "POINT",
+     "INT"
+    ],
+    [
+     "rotz",
+     "POINT",
+     "FLOAT"
+    ],
+    [
+     "scl",
+     "POINT",
+     "FLOAT"
+    ]
+   ]
+  }
+ ],
+ "fx": [
+  {
+   "name": "FX_burner_C_disc",
+   "type": "MESH",
+   "dims": [
+    0.28,
+    0.28,
+    0.0
+   ],
+   "verts": 24,
+   "mats": [
+    "FX_burner_C_disc_mat"
+   ],
+   "mods": []
+  },
+  {
+   "name": "FX_burner_C_light",
+   "type": "LIGHT",
+   "dims": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "name": "FX_burner_C_plume",
+   "type": "MESH",
+   "dims": [
+    0.51,
+    0.51,
+    0.09
+   ],
+   "verts": 216,
+   "mats": [
+    "FX_burner_C_plume_mat"
+   ],
+   "mods": []
+  },
+  {
+   "name": "FX_burner_C_root",
+   "type": "EMPTY",
+   "dims": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "name": "FX_burner_L_disc",
+   "type": "MESH",
+   "dims": [
+    0.43,
+    0.43,
+    0.0
+   ],
+   "verts": 24,
+   "mats": [
+    "FX_burner_L_disc_mat"
+   ],
+   "mods": []
+  },
+  {
+   "name": "FX_burner_L_light",
+   "type": "LIGHT",
+   "dims": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "name": "FX_burner_L_plume",
+   "type": "MESH",
+   "dims": [
+    0.77,
+    0.77,
+    0.14
+   ],
+   "verts": 216,
+   "mats": [
+    "FX_burner_L_plume_mat"
+   ],
+   "mods": []
+  },
+  {
+   "name": "FX_burner_L_root",
+   "type": "EMPTY",
+   "dims": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "name": "FX_burner_R_disc",
+   "type": "MESH",
+   "dims": [
+    0.42,
+    0.42,
+    0.0
+   ],
+   "verts": 24,
+   "mats": [
+    "FX_burner_R_disc_mat"
+   ],
+   "mods": []
+  },
+  {
+   "name": "FX_burner_R_light",
+   "type": "LIGHT",
+   "dims": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "name": "FX_burner_R_plume",
+   "type": "MESH",
+   "dims": [
+    0.75,
+    0.75,
+    0.14
+   ],
+   "verts": 216,
+   "mats": [
+    "FX_burner_R_plume_mat"
+   ],
+   "mods": []
+  },
+  {
+   "name": "FX_burner_R_root",
+   "type": "EMPTY",
+   "dims": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "name": "FX_getup_011_ring",
+   "type": "MESH",
+   "dims": [
+    2.0,
+    2.0,
+    1.1
+   ],
+   "verts": 64,
+   "mats": [
+    "FX_getup_011_ring_mat"
+   ],
+   "mods": []
+  },
+  {
+   "name": "FX_haze_L",
+   "type": "MESH",
+   "dims": [
+    0.28,
+    0.28,
+    0.75
+   ],
+   "verts": 264,
+   "mats": [
+    "FX_haze_L_mat"
+   ],
+   "mods": []
+  },
+  {
+   "name": "FX_haze_R",
+   "type": "MESH",
+   "dims": [
+    0.27,
+    0.27,
+    0.73
+   ],
+   "verts": 264,
+   "mats": [
+    "FX_haze_R_mat"
+   ],
+   "mods": []
+  },
+  {
+   "name": "FX_land_chips_asph",
+   "type": "MESH",
+   "dims": [
+    15.24,
+    16.56,
+    3.49
+   ],
+   "verts": 1890,
+   "mats": [],
+   "mods": [
+    "NODES"
+   ]
+  },
+  {
+   "name": "FX_land_chips_conc",
+   "type": "MESH",
+   "dims": [
+    14.33,
+    12.12,
+    2.43
+   ],
+   "verts": 1240,
+   "mats": [],
+   "mods": [
+    "NODES"
+   ]
+  },
+  {
+   "name": "FX_land_crack_crush",
+   "type": "MESH",
+   "dims": [
+    2.0,
+    2.0,
+    0.0
+   ],
+   "verts": 4,
+   "mats": [
+    "FX_land_crack_crush_mat"
+   ],
+   "mods": []
+  },
+  {
+   "name": "FX_land_crack_fissures",
+   "type": "MESH",
+   "dims": [
+    7.15,
+    7.56,
+    0.0
+   ],
+   "verts": 376,
+   "mats": [
+    "FX_land_crack_fiss_mat"
+   ],
+   "mods": []
+  },
+  {
+   "name": "FX_land_crack_slab0",
+   "type": "MESH",
+   "dims": [
+    0.59,
+    0.46,
+    0.13
+   ],
+   "verts": 11,
+   "mats": [
+    "FX_land_crack_slab_mat"
+   ],
+   "mods": []
+  },
+  {
+   "name": "FX_land_crack_slab1",
+   "type": "MESH",
+   "dims": [
+    0.67,
+    0.4,
+    0.13
+   ],
+   "verts": 10,
+   "mats": [
+    "FX_land_crack_slab_mat"
+   ],
+   "mods": []
+  },
+  {
+   "name": "FX_land_crack_slab10",
+   "type": "MESH",
+   "dims": [
+    0.73,
+    0.46,
+    0.16
+   ],
+   "verts": 9,
+   "mats": [
+    "FX_land_crack_slab_mat"
+   ],
+   "mods": []
+  },
+  {
+   "name": "FX_land_crack_slab11",
+   "type": "MESH",
+   "dims": [
+    1.03,
+    0.67,
+    0.24
+   ],
+   "verts": 10,
+   "mats": [
+    "FX_land_crack_slab_mat"
+   ],
+   "mods": []
+  },
+  {
+   "name": "FX_land_crack_slab12",
+   "type": "MESH",
+   "dims": [
+    0.59,
+    0.4,
+    0.14
+   ],
+   "verts": 11,
+   "mats": [
+    "FX_land_crack_slab_mat"
+   ],
+   "mods": []
+  },
+  {
+   "name": "FX_land_crack_slab13",
+   "type": "MESH",
+   "dims": [
+    1.07,
+    0.31,
+    0.27
+   ],
+   "verts": 8,
+   "mats": [
+    "FX_land_crack_slab_mat"
+   ],
+   "mods": []
+  },
+  {
+   "name": "FX_land_crack_slab2",
+   "type": "MESH",
+   "dims": [
+    1.3,
+    1.16,
+    0.22
+   ],
+   "verts": 11,
+   "mats": [
+    "FX_land_crack_slab_mat"
+   ],
+   "mods": []
+  },
+  {
+   "name": "FX_land_crack_slab3",
+   "type": "MESH",
+   "dims": [
+    1.27,
+    0.87,
+    0.26
+   ],
+   "verts": 11,
+   "mats": [
+    "FX_land_crack_slab_mat"
+   ],
+   "mods": []
+  },
+  {
+   "name": "FX_land_crack_slab4",
+   "type": "MESH",
+   "dims": [
+    0.81,
+    0.58,
+    0.2
+   ],
+   "verts": 12,
+   "mats": [
+    "FX_land_crack_slab_mat"
+   ],
+   "mods": []
+  },
+  {
+   "name": "FX_land_crack_slab5",
+   "type": "MESH",
+   "dims": [
+    0.85,
+    0.75,
+    0.19
+   ],
+   "verts": 8,
+   "mats": [
+    "FX_land_crack_slab_mat"
+   ],
+   "mods": []
+  },
+  {
+   "name": "FX_land_crack_slab6",
+   "type": "MESH",
+   "dims": [
+    1.03,
+    0.74,
+    0.18
+   ],
+   "verts": 13,
+   "mats": [
+    "FX_land_crack_slab_mat"
+   ],
+   "mods": []
+  },
+  {
+   "name": "FX_land_crack_slab7",
+   "type": "MESH",
+   "dims": [
+    0.59,
+    0.42,
+    0.17
+   ],
+   "verts": 11,
+   "mats": [
+    "FX_land_crack_slab_mat"
+   ],
+   "mods": []
+  },
+  {
+   "name": "FX_land_crack_slab8",
+   "type": "MESH",
+   "dims": [
+    1.05,
+    0.73,
+    0.26
+   ],
+   "verts": 13,
+   "mats": [
+    "FX_land_crack_slab_mat"
+   ],
+   "mods": []
+  },
+  {
+   "name": "FX_land_crack_slab9",
+   "type": "MESH",
+   "dims": [
+    0.85,
+    0.79,
+    0.21
+   ],
+   "verts": 12,
+   "mats": [
+    "FX_land_crack_slab_mat"
+   ],
+   "mods": []
+  },
+  {
+   "name": "FX_land_debris_0",
+   "type": "MESH",
+   "dims": [
+    0.14,
+    0.08,
+    0.09
+   ],
+   "verts": 13,
+   "mats": [
+    "FX_land_debris_asph"
+   ],
+   "mods": []
+  },
+  {
+   "name": "FX_land_debris_1",
+   "type": "MESH",
+   "dims": [
+    0.17,
+    0.06,
+    0.05
+   ],
+   "verts": 12,
+   "mats": [
+    "FX_land_debris_asph"
+   ],
+   "mods": []
+  },
+  {
+   "name": "FX_land_debris_10",
+   "type": "MESH",
+   "dims": [
+    0.69,
+    0.51,
+    0.37
+   ],
+   "verts": 11,
+   "mats": [
+    "FX_land_debris_conc"
+   ],
+   "mods": []
+  },
+  {
+   "name": "FX_land_debris_11",
+   "type": "MESH",
+   "dims": [
+    0.14,
+    0.12,
+    0.05
+   ],
+   "verts": 9,
+   "mats": [
+    "FX_land_debris_asph"
+   ],
+   "mods": []
+  },
+  {
+   "name": "FX_land_debris_12",
+   "type": "MESH",
+   "dims": [
+    0.46,
+    0.33,
+    0.22
+   ],
+   "verts": 10,
+   "mats": [
+    "FX_land_debris_asph"
+   ],
+   "mods": []
+  },
+  {
+   "name": "FX_land_debris_13",
+   "type": "MESH",
+   "dims": [
+    0.11,
+    0.08,
+    0.08
+   ],
+   "verts": 12,
+   "mats": [
+    "FX_land_debris_asph"
+   ],
+   "mods": []
+  },
+  {
+   "name": "FX_land_debris_14",
+   "type": "MESH",
+   "dims": [
+    0.11,
+    0.11,
+    0.1
+   ],
+   "verts": 12,
+   "mats": [
+    "FX_land_debris_asph"
+   ],
+   "mods": []
+  },
+  {
+   "name": "FX_land_debris_15",
+   "type": "MESH",
+   "dims": [
+    0.27,
+    0.22,
+    0.21
+   ],
+   "verts": 7,
+   "mats": [
+    "FX_land_debris_asph"
+   ],
+   "mods": []
+  },
+  {
+   "name": "FX_land_debris_16",
+   "type": "MESH",
+   "dims": [
+    0.34,
+    0.29,
+    0.09
+   ],
+   "verts": 13,
+   "mats": [
+    "FX_land_debris_asph"
+   ],
+   "mods": []
+  },
+  {
+   "name": "FX_land_debris_17",
+   "type": "MESH",
+   "dims": [
+    0.18,
+    0.15,
+    0.13
+   ],
+   "verts": 12,
+   "mats": [
+    "FX_land_debris_conc"
+   ],
+   "mods": []
+  },
+  {
+   "name": "FX_land_debris_18",
+   "type": "MESH",
+   "dims": [
+    0.25,
+    0.18,
+    0.04
+   ],
+   "verts": 11,
+   "mats": [
+    "FX_land_debris_asph"
+   ],
+   "mods": []
+  },
+  {
+   "name": "FX_land_debris_19",
+   "type": "MESH",
+   "dims": [
+    0.38,
+    0.24,
+    0.09
+   ],
+   "verts": 9,
+   "mats": [
+    "FX_land_debris_asph"
+   ],
+   "mods": []
+  },
+  {
+   "name": "FX_land_debris_2",
+   "type": "MESH",
+   "dims": [
+    0.14,
+    0.1,
+    0.07
+   ],
+   "verts": 10,
+   "mats": [
+    "FX_land_debris_conc"
+   ],
+   "mods": []
+  },
+  {
+   "name": "FX_land_debris_20",
+   "type": "MESH",
+   "dims": [
+    0.34,
+    0.19,
+    0.07
+   ],
+   "verts": 13,
+   "mats": [
+    "FX_land_debris_conc"
+   ],
+   "mods": []
+  },
+  {
+   "name": "FX_land_debris_21",
+   "type": "MESH",
+   "dims": [
+    0.42,
+    0.12,
+    0.11
+   ],
+   "verts": 10,
+   "mats": [
+    "FX_land_debris_conc"
+   ],
+   "mods": []
+  },
+  {
+   "name": "FX_land_debris_22",
+   "type": "MESH",
+   "dims": [
+    0.14,
+    0.09,
+    0.08
+   ],
+   "verts": 8,
+   "mats": [
+    "FX_land_debris_asph"
+   ],
+   "mods": []
+  },
+  {
+   "name": "FX_land_debris_23",
+   "type": "MESH",
+   "dims": [
+    0.37,
+    0.25,
+    0.29
+   ],
+   "verts": 11,
+   "mats": [
+    "FX_land_debris_asph"
+   ],
+   "mods": []
+  },
+  {
+   "name": "FX_land_debris_24",
+   "type": "MESH",
+   "dims": [
+    0.27,
+    0.06,
+    0.07
+   ],
+   "verts": 9,
+   "mats": [
+    "FX_land_debris_conc"
+   ],
+   "mods": []
+  },
+  {
+   "name": "FX_land_debris_25",
+   "type": "MESH",
+   "dims": [
+    0.49,
+    0.31,
+    0.19
+   ],
+   "verts": 10,
+   "mats": [
+    "FX_land_debris_asph"
+   ],
+   "mods": []
+  },
+  {
+   "name": "FX_land_debris_26",
+   "type": "MESH",
+   "dims": [
+    0.12,
+    0.07,
+    0.03
+   ],
+   "verts": 9,
+   "mats": [
+    "FX_land_debris_asph"
+   ],
+   "mods": []
+  },
+  {
+   "name": "FX_land_debris_27",
+   "type": "MESH",
+   "dims": [
+    0.54,
+    0.36,
+    0.26
+   ],
+   "verts": 11,
+   "mats": [
+    "FX_land_debris_conc"
+   ],
+   "mods": []
+  },
+  {
+   "name": "FX_land_debris_28",
+   "type": "MESH",
+   "dims": [
+    0.21,
+    0.11,
+    0.04
+   ],
+   "verts": 9,
+   "mats": [
+    "FX_land_debris_asph"
+   ],
+   "mods": []
+  },
+  {
+   "name": "FX_land_debris_29",
+   "type": "MESH",
+   "dims": [
+    0.12,
+    0.09,
+    0.07
+   ],
+   "verts": 11,
+   "mats": [
+    "FX_land_debris_conc"
+   ],
+   "mods": []
+  },
+  {
+   "name": "FX_land_debris_3",
+   "type": "MESH",
+   "dims": [
+    0.27,
+    0.11,
+    0.06
+   ],
+   "verts": 8,
+   "mats": [
+    "FX_land_debris_asph"
+   ],
+   "mods": []
+  },
+  {
+   "name": "FX_land_debris_30",
+   "type": "MESH",
+   "dims": [
+    0.55,
+    0.13,
+    0.08
+   ],
+   "verts": 13,
+   "mats": [
+    "FX_land_debris_conc"
+   ],
+   "mods": []
+  },
+  {
+   "name": "FX_land_debris_31",
+   "type": "MESH",
+   "dims": [
+    0.37,
+    0.35,
+    0.08
+   ],
+   "verts": 12,
+   "mats": [
+    "FX_land_debris_asph"
+   ],
+   "mods": []
+  },
+  {
+   "name": "FX_land_debris_32",
+   "type": "MESH",
+   "dims": [
+    0.18,
+    0.1,
+    0.03
+   ],
+   "verts": 11,
+   "mats": [
+    "FX_land_debris_asph"
+   ],
+   "mods": []
+  },
+  {
+   "name": "FX_land_debris_33",
+   "type": "MESH",
+   "dims": [
+    0.18,
+    0.14,
+    0.05
+   ],
+   "verts": 8,
+   "mats": [
+    "FX_land_debris_asph"
+   ],
+   "mods": []
+  },
+  {
+   "name": "FX_land_debris_34",
+   "type": "MESH",
+   "dims": [
+    0.14,
+    0.12,
+    0.03
+   ],
+   "verts": 9,
+   "mats": [
+    "FX_land_debris_asph"
+   ],
+   "mods": []
+  },
+  {
+   "name": "FX_land_debris_35",
+   "type": "MESH",
+   "dims": [
+    0.25,
+    0.21,
+    0.17
+   ],
+   "verts": 10,
+   "mats": [
+    "FX_land_debris_asph"
+   ],
+   "mods": []
+  },
+  {
+   "name": "FX_land_debris_36",
+   "type": "MESH",
+   "dims": [
+    0.21,
+    0.09,
+    0.05
+   ],
+   "verts": 8,
+   "mats": [
+    "FX_land_debris_asph"
+   ],
+   "mods": []
+  },
+  {
+   "name": "FX_land_debris_37",
+   "type": "MESH",
+   "dims": [
+    0.31,
+    0.12,
+    0.15
+   ],
+   "verts": 9,
+   "mats": [
+    "FX_land_debris_asph"
+   ],
+   "mods": []
+  },
+  {
+   "name": "FX_land_debris_38",
+   "type": "MESH",
+   "dims": [
+    0.23,
+    0.14,
+    0.17
+   ],
+   "verts": 9,
+   "mats": [
+    "FX_land_debris_asph"
+   ],
+   "mods": []
+  },
+  {
+   "name": "FX_land_debris_39",
+   "type": "MESH",
+   "dims": [
+    0.13,
+    0.06,
+    0.03
+   ],
+   "verts": 12,
+   "mats": [
+    "FX_land_debris_conc"
+   ],
+   "mods": []
+  },
+  {
+   "name": "FX_land_debris_4",
+   "type": "MESH",
+   "dims": [
+    0.12,
+    0.1,
+    0.03
+   ],
+   "verts": 11,
+   "mats": [
+    "FX_land_debris_asph"
+   ],
+   "mods": []
+  },
+  {
+   "name": "FX_land_debris_5",
+   "type": "MESH",
+   "dims": [
+    0.22,
+    0.24,
+    0.15
+   ],
+   "verts": 9,
+   "mats": [
+    "FX_land_debris_asph"
+   ],
+   "mods": []
+  },
+  {
+   "name": "FX_land_debris_6",
+   "type": "MESH",
+   "dims": [
+    0.56,
+    0.31,
+    0.25
+   ],
+   "verts": 11,
+   "mats": [
+    "FX_land_debris_asph"
+   ],
+   "mods": []
+  },
+  {
+   "name": "FX_land_debris_7",
+   "type": "MESH",
+   "dims": [
+    0.15,
+    0.03,
+    0.05
+   ],
+   "verts": 10,
+   "mats": [
+    "FX_land_debris_asph"
+   ],
+   "mods": []
+  },
+  {
+   "name": "FX_land_debris_8",
+   "type": "MESH",
+   "dims": [
+    0.34,
+    0.17,
+    0.28
+   ],
+   "verts": 12,
+   "mats": [
+    "FX_land_debris_asph"
+   ],
+   "mods": []
+  },
+  {
+   "name": "FX_land_debris_9",
+   "type": "MESH",
+   "dims": [
+    0.16,
+    0.11,
+    0.03
+   ],
+   "verts": 12,
+   "mats": [
+    "FX_land_debris_asph"
+   ],
+   "mods": []
+  },
+  {
+   "name": "FX_land_dust_plume",
+   "type": "MESH",
+   "dims": [
+    2.0,
+    2.0,
+    1.1
+   ],
+   "verts": 64,
+   "mats": [
+    "FX_land_dust_plume_mat"
+   ],
+   "mods": []
+  },
+  {
+   "name": "FX_land_dust_ring",
+   "type": "MESH",
+   "dims": [
+    2.0,
+    2.0,
+    1.1
+   ],
+   "verts": 64,
+   "mats": [
+    "FX_land_dust_ring_mat"
+   ],
+   "mods": []
+  },
+  {
+   "name": "FX_land_flash",
+   "type": "LIGHT",
+   "dims": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "name": "FX_land_sparks_R",
+   "type": "MESH",
+   "dims": [
+    12.35,
+    13.57,
+    10.9
+   ],
+   "verts": 2001,
+   "mats": [],
+   "mods": [
+    "NODES"
+   ]
+  },
+  {
+   "name": "FX_push_005_chips_asph",
+   "type": "MESH",
+   "dims": [
+    2.55,
+    7.3,
+    1.43
+   ],
+   "verts": 427,
+   "mats": [],
+   "mods": [
+    "NODES"
+   ]
+  },
+  {
+   "name": "FX_push_005_chips_conc",
+   "type": "MESH",
+   "dims": [
+    3.35,
+    3.5,
+    0.94
+   ],
+   "verts": 915,
+   "mats": [],
+   "mods": [
+    "NODES"
+   ]
+  },
+  {
+   "name": "FX_push_005_kick_plume",
+   "type": "MESH",
+   "dims": [
+    2.0,
+    2.0,
+    1.1
+   ],
+   "verts": 64,
+   "mats": [
+    "FX_push_005_kick_plume_mat"
+   ],
+   "mods": []
+  },
+  {
+   "name": "FX_push_005_kick_ring",
+   "type": "MESH",
+   "dims": [
+    2.0,
+    2.0,
+    1.1
+   ],
+   "verts": 64,
+   "mats": [
+    "FX_push_005_kick_ring_mat"
+   ],
+   "mods": []
+  },
+  {
+   "name": "FX_push_005_ring_ring",
+   "type": "MESH",
+   "dims": [
+    2.0,
+    2.0,
+    1.1
+   ],
+   "verts": 64,
+   "mats": [
+    "FX_push_005_ring_ring_mat"
+   ],
+   "mods": []
+  },
+  {
+   "name": "FX_push_012_chips_asph",
+   "type": "MESH",
+   "dims": [
+    3.56,
+    6.34,
+    1.29
+   ],
+   "verts": 1281,
+   "mats": [],
+   "mods": [
+    "NODES"
+   ]
+  },
+  {
+   "name": "FX_push_012_chips_conc",
+   "type": "MESH",
+   "dims": [
+    1.92,
+    2.51,
+    0.55
+   ],
+   "verts": 660,
+   "mats": [],
+   "mods": [
+    "NODES"
+   ]
+  },
+  {
+   "name": "FX_push_012_crack_crush",
+   "type": "MESH",
+   "dims": [
+    2.0,
+    2.0,
+    0.0
+   ],
+   "verts": 4,
+   "mats": [
+    "FX_push_012_crack_crush_mat"
+   ],
+   "mods": []
+  },
+  {
+   "name": "FX_push_012_crack_fissures",
+   "type": "MESH",
+   "dims": [
+    1.52,
+    1.63,
+    0.0
+   ],
+   "verts": 152,
+   "mats": [
+    "FX_push_012_crack_fiss_mat"
+   ],
+   "mods": []
+  },
+  {
+   "name": "FX_push_012_kick_plume",
+   "type": "MESH",
+   "dims": [
+    2.0,
+    2.0,
+    1.1
+   ],
+   "verts": 64,
+   "mats": [
+    "FX_push_012_kick_plume_mat"
+   ],
+   "mods": []
+  },
+  {
+   "name": "FX_push_012_kick_ring",
+   "type": "MESH",
+   "dims": [
+    2.0,
+    2.0,
+    1.1
+   ],
+   "verts": 64,
+   "mats": [
+    "FX_push_012_kick_ring_mat"
+   ],
+   "mods": []
+  },
+  {
+   "name": "FX_push_012_ring_ring",
+   "type": "MESH",
+   "dims": [
+    2.0,
+    2.0,
+    1.1
+   ],
+   "verts": 64,
+   "mats": [
+    "FX_push_012_ring_ring_mat"
+   ],
+   "mods": []
+  },
+  {
+   "name": "FX_roll_marks",
+   "type": "MESH",
+   "dims": [
+    1.95,
+    3.18,
+    0.0
+   ],
+   "verts": 10,
+   "mats": [
+    "FX_roll_marks_mat"
+   ],
+   "mods": []
+  },
+  {
+   "name": "FX_roll_puff0_ring",
+   "type": "MESH",
+   "dims": [
+    2.0,
+    2.0,
+    1.1
+   ],
+   "verts": 64,
+   "mats": [
+    "FX_roll_puff0_ring_mat"
+   ],
+   "mods": []
+  },
+  {
+   "name": "FX_roll_puff1_ring",
+   "type": "MESH",
+   "dims": [
+    2.0,
+    2.0,
+    1.1
+   ],
+   "verts": 64,
+   "mats": [
+    "FX_roll_puff1_ring_mat"
+   ],
+   "mods": []
+  },
+  {
+   "name": "FX_roll_sparks",
+   "type": "MESH",
+   "dims": [
+    7.42,
+    7.93,
+    1.82
+   ],
+   "verts": 1210,
+   "mats": [],
+   "mods": [
+    "NODES"
+   ]
+  },
+  {
+   "name": "FX_step_010_chips_asph",
+   "type": "MESH",
+   "dims": [
+    2.53,
+    2.19,
+    0.99
+   ],
+   "verts": 231,
+   "mats": [],
+   "mods": [
+    "NODES"
+   ]
+  },
+  {
+   "name": "FX_step_010_chips_conc",
+   "type": "MESH",
+   "dims": [
+    2.07,
+    2.42,
+    0.86
+   ],
+   "verts": 135,
+   "mats": [],
+   "mods": [
+    "NODES"
+   ]
+  },
+  {
+   "name": "FX_step_010_dust_plume",
+   "type": "MESH",
+   "dims": [
+    2.0,
+    2.0,
+    1.1
+   ],
+   "verts": 64,
+   "mats": [
+    "FX_step_010_dust_plume_mat"
+   ],
+   "mods": []
+  },
+  {
+   "name": "FX_step_010_dust_ring",
+   "type": "MESH",
+   "dims": [
+    2.0,
+    2.0,
+    1.1
+   ],
+   "verts": 64,
+   "mats": [
+    "FX_step_010_dust_ring_mat"
+   ],
+   "mods": []
+  },
+  {
+   "name": "FX_wash0_leaf",
+   "type": "MESH",
+   "dims": [
+    13.67,
+    37.94,
+    6.55
+   ],
+   "verts": 2448,
+   "mats": [],
+   "mods": [
+    "NODES"
+   ]
+  },
+  {
+   "name": "FX_wash0_paper",
+   "type": "MESH",
+   "dims": [
+    11.91,
+    35.11,
+    5.37
+   ],
+   "verts": 2772,
+   "mats": [],
+   "mods": [
+    "NODES"
+   ]
+  },
+  {
+   "name": "FX_wash0_v415",
+   "type": "MESH",
+   "dims": [
+    2.0,
+    2.0,
+    2.0
+   ],
+   "verts": 8,
+   "mats": [
+    "FX_wash0_v415_mat"
+   ],
+   "mods": []
+  },
+  {
+   "name": "FX_wash0_v418",
+   "type": "MESH",
+   "dims": [
+    2.0,
+    2.0,
+    2.0
+   ],
+   "verts": 8,
+   "mats": [
+    "FX_wash0_v418_mat"
+   ],
+   "mods": []
+  },
+  {
+   "name": "FX_wash0_v421",
+   "type": "MESH",
+   "dims": [
+    2.0,
+    2.0,
+    2.0
+   ],
+   "verts": 8,
+   "mats": [
+    "FX_wash0_v421_mat"
+   ],
+   "mods": []
+  },
+  {
+   "name": "FX_wash0_v424",
+   "type": "MESH",
+   "dims": [
+    2.0,
+    2.0,
+    2.0
+   ],
+   "verts": 8,
+   "mats": [
+    "FX_wash0_v424_mat"
+   ],
+   "mods": []
+  },
+  {
+   "name": "FX_wash0_v427",
+   "type": "MESH",
+   "dims": [
+    2.0,
+    2.0,
+    2.0
+   ],
+   "verts": 8,
+   "mats": [
+    "FX_wash0_v427_mat"
+   ],
+   "mods": []
+  },
+  {
+   "name": "FX_wash0_v430",
+   "type": "MESH",
+   "dims": [
+    2.0,
+    2.0,
+    2.0
+   ],
+   "verts": 8,
+   "mats": [
+    "FX_wash0_v430_mat"
+   ],
+   "mods": []
+  },
+  {
+   "name": "FX_wash0_v433",
+   "type": "MESH",
+   "dims": [
+    2.0,
+    2.0,
+    2.0
+   ],
+   "verts": 8,
+   "mats": [
+    "FX_wash0_v433_mat"
+   ],
+   "mods": []
+  },
+  {
+   "name": "FX_wash0_v436",
+   "type": "MESH",
+   "dims": [
+    2.0,
+    2.0,
+    2.0
+   ],
+   "verts": 8,
+   "mats": [
+    "FX_wash0_v436_mat"
+   ],
+   "mods": []
+  },
+  {
+   "name": "FX_wash0_v439",
+   "type": "MESH",
+   "dims": [
+    2.0,
+    2.0,
+    2.0
+   ],
+   "verts": 8,
+   "mats": [
+    "FX_wash0_v439_mat"
+   ],
+   "mods": []
+  },
+  {
+   "name": "FX_wash0_v442",
+   "type": "MESH",
+   "dims": [
+    2.0,
+    2.0,
+    2.0
+   ],
+   "verts": 8,
+   "mats": [
+    "FX_wash0_v442_mat"
+   ],
+   "mods": []
+  },
+  {
+   "name": "FX_wash0_v445",
+   "type": "MESH",
+   "dims": [
+    2.0,
+    2.0,
+    2.0
+   ],
+   "verts": 8,
+   "mats": [
+    "FX_wash0_v445_mat"
+   ],
+   "mods": []
+  },
+  {
+   "name": "FX_wash0_v448",
+   "type": "MESH",
+   "dims": [
+    2.0,
+    2.0,
+    2.0
+   ],
+   "verts": 8,
+   "mats": [
+    "FX_wash0_v448_mat"
+   ],
+   "mods": []
+  },
+  {
+   "name": "FX_wash0_v451",
+   "type": "MESH",
+   "dims": [
+    2.0,
+    2.0,
+    2.0
+   ],
+   "verts": 8,
+   "mats": [
+    "FX_wash0_v451_mat"
+   ],
+   "mods": []
+  },
+  {
+   "name": "FX_wash1_leaf",
+   "type": "MESH",
+   "dims": [
+    17.62,
+    47.39,
+    8.01
+   ],
+   "verts": 4216,
+   "mats": [],
+   "mods": [
+    "NODES"
+   ]
+  },
+  {
+   "name": "FX_wash1_paper",
+   "type": "MESH",
+   "dims": [
+    17.79,
+    46.68,
+    8.03
+   ],
+   "verts": 3780,
+   "mats": [],
+   "mods": [
+    "NODES"
+   ]
+  },
+  {
+   "name": "FX_wash1_v543",
+   "type": "MESH",
+   "dims": [
+    2.0,
+    2.0,
+    2.0
+   ],
+   "verts": 8,
+   "mats": [
+    "FX_wash1_v543_mat"
+   ],
+   "mods": []
+  },
+  {
+   "name": "FX_wash1_v547",
+   "type": "MESH",
+   "dims": [
+    2.0,
+    2.0,
+    2.0
+   ],
+   "verts": 8,
+   "mats": [
+    "FX_wash1_v547_mat"
+   ],
+   "mods": []
+  },
+  {
+   "name": "FX_wash1_v551",
+   "type": "MESH",
+   "dims": [
+    2.0,
+    2.0,
+    2.0
+   ],
+   "verts": 8,
+   "mats": [
+    "FX_wash1_v551_mat"
+   ],
+   "mods": []
+  },
+  {
+   "name": "FX_wash1_v555",
+   "type": "MESH",
+   "dims": [
+    2.0,
+    2.0,
+    2.0
+   ],
+   "verts": 8,
+   "mats": [
+    "FX_wash1_v555_mat"
+   ],
+   "mods": []
+  },
+  {
+   "name": "FX_wash1_v559",
+   "type": "MESH",
+   "dims": [
+    2.0,
+    2.0,
+    2.0
+   ],
+   "verts": 8,
+   "mats": [
+    "FX_wash1_v559_mat"
+   ],
+   "mods": []
+  },
+  {
+   "name": "FX_wash1_v563",
+   "type": "MESH",
+   "dims": [
+    2.0,
+    2.0,
+    2.0
+   ],
+   "verts": 8,
+   "mats": [
+    "FX_wash1_v563_mat"
+   ],
+   "mods": []
+  },
+  {
+   "name": "FX_wash1_v567",
+   "type": "MESH",
+   "dims": [
+    2.0,
+    2.0,
+    2.0
+   ],
+   "verts": 8,
+   "mats": [
+    "FX_wash1_v567_mat"
+   ],
+   "mods": []
+  },
+  {
+   "name": "FX_wash1_v571",
+   "type": "MESH",
+   "dims": [
+    2.0,
+    2.0,
+    2.0
+   ],
+   "verts": 8,
+   "mats": [
+    "FX_wash1_v571_mat"
+   ],
+   "mods": []
+  }
+ ],
+ "fx_materials": {
+  "FX_burner_C_disc_mat": {
+   "types": {
+    "MATH": 8,
+    "OUTPUT_MATERIAL": 1,
+    "EMISSION": 1,
+    "TEX_COORD": 1,
+    "VECT_MATH": 1,
+    "MIX": 1,
+    "VALUE": 1
+   },
+   "EMISSION:Emission": {}
+  },
+  "FX_burner_C_plume_mat": {
+   "types": {
+    "MATH": 59,
+    "VECT_MATH": 3,
+    "VALUE": 2,
+    "OUTPUT_MATERIAL": 1,
+    "TEX_COORD": 1,
+    "SEPXYZ": 1,
+    "TEX_NOISE": 1,
+    "COMBXYZ": 1,
+    "NEW_GEOMETRY": 1,
+    "VECT_TRANSFORM": 1
+   },
+   "PRINCIPLED_VOLUME:Principled Volume": {
+    "Color": [
+     0.5,
+     0.5,
+     0.5,
+     1.0
+    ],
+    "Density": 0.0,
+    "Temperature": 1000.0,
+    "Blackbody Intensity": 0.0,
+    "Anisotropy": 0.0,
+    "Absorption Color": [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   }
+  },
+  "FX_burner_L_disc_mat": {
+   "types": {
+    "MATH": 8,
+    "OUTPUT_MATERIAL": 1,
+    "EMISSION": 1,
+    "TEX_COORD": 1,
+    "VECT_MATH": 1,
+    "MIX": 1,
+    "VALUE": 1
+   },
+   "EMISSION:Emission": {}
+  },
+  "FX_burner_L_plume_mat": {
+   "types": {
+    "MATH": 59,
+    "VECT_MATH": 3,
+    "VALUE": 2,
+    "OUTPUT_MATERIAL": 1,
+    "TEX_COORD": 1,
+    "SEPXYZ": 1,
+    "TEX_NOISE": 1,
+    "COMBXYZ": 1,
+    "NEW_GEOMETRY": 1,
+    "VECT_TRANSFORM": 1
+   },
+   "PRINCIPLED_VOLUME:Principled Volume": {
+    "Color": [
+     0.5,
+     0.5,
+     0.5,
+     1.0
+    ],
+    "Density": 0.0,
+    "Temperature": 1000.0,
+    "Blackbody Intensity": 0.0,
+    "Anisotropy": 0.0,
+    "Absorption Color": [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   }
+  },
+  "FX_burner_R_disc_mat": {
+   "types": {
+    "MATH": 8,
+    "OUTPUT_MATERIAL": 1,
+    "EMISSION": 1,
+    "TEX_COORD": 1,
+    "VECT_MATH": 1,
+    "MIX": 1,
+    "VALUE": 1
+   },
+   "EMISSION:Emission": {}
+  },
+  "FX_burner_R_plume_mat": {
+   "types": {
+    "MATH": 59,
+    "VECT_MATH": 3,
+    "VALUE": 2,
+    "OUTPUT_MATERIAL": 1,
+    "TEX_COORD": 1,
+    "SEPXYZ": 1,
+    "TEX_NOISE": 1,
+    "COMBXYZ": 1,
+    "NEW_GEOMETRY": 1,
+    "VECT_TRANSFORM": 1
+   },
+   "PRINCIPLED_VOLUME:Principled Volume": {
+    "Color": [
+     0.5,
+     0.5,
+     0.5,
+     1.0
+    ],
+    "Density": 0.0,
+    "Temperature": 1000.0,
+    "Blackbody Intensity": 0.0,
+    "Anisotropy": 0.0,
+    "Absorption Color": [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   }
+  },
+  "FX_getup_011_ring_mat": {
+   "types": {
+    "MATH": 65,
+    "VALUE": 9,
+    "TEX_NOISE": 3,
+    "VECT_MATH": 2,
+    "OUTPUT_MATERIAL": 1,
+    "TEX_COORD": 1,
+    "SEPXYZ": 1,
+    "COMBXYZ": 1,
+    "PRINCIPLED_VOLUME": 1
+   },
+   "PRINCIPLED_VOLUME:Principled Volume": {
+    "Color": [
+     0.42,
+     0.385,
+     0.335,
+     1.0
+    ],
+    "Emission Color": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "Emission Strength": 0.0,
+    "Temperature": 1000.0,
+    "Blackbody Intensity": 0.0,
+    "Anisotropy": 0.25,
+    "Absorption Color": [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   }
+  },
+  "FX_haze_L_mat": {
+   "types": {
+    "OUTPUT_MATERIAL": 2,
+    "TEX_COORD": 1,
+    "TEX_NOISE": 1,
+    "BUMP": 1,
+    "BSDF_REFRACTION": 1,
+    "BSDF_TRANSPARENT": 1
+   }
+  },
+  "FX_haze_R_mat": {
+   "types": {
+    "OUTPUT_MATERIAL": 2,
+    "TEX_COORD": 1,
+    "TEX_NOISE": 1,
+    "BUMP": 1,
+    "BSDF_REFRACTION": 1,
+    "BSDF_TRANSPARENT": 1
+   }
+  },
+  "FX_land_chips_asph_mat": {
+   "types": {
+    "MATH": 4,
+    "OUTPUT_MATERIAL": 1,
+    "BSDF_PRINCIPLED": 1,
+    "TEX_COORD": 1,
+    "TEX_NOISE": 1,
+    "TEX_VORONOI": 1,
+    "VALTORGB": 1,
+    "MIX": 1,
+    "BUMP": 1
+   },
+   "BSDF_PRINCIPLED:Principled BSDF": {
+    "Emission Color": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "Emission Strength": 0.0,
+    "Alpha": 1.0,
+    "Roughness": 0.9
+   }
+  },
+  "FX_land_chips_conc_mat": {
+   "types": {
+    "MATH": 4,
+    "OUTPUT_MATERIAL": 1,
+    "BSDF_PRINCIPLED": 1,
+    "TEX_COORD": 1,
+    "TEX_NOISE": 1,
+    "TEX_VORONOI": 1,
+    "VALTORGB": 1,
+    "MIX": 1,
+    "BUMP": 1
+   },
+   "BSDF_PRINCIPLED:Principled BSDF": {
+    "Emission Color": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "Emission Strength": 0.0,
+    "Alpha": 1.0,
+    "Roughness": 0.9
+   }
+  },
+  "FX_land_crack_crush_mat": {
+   "types": {
+    "MATH": 15,
+    "VECT_MATH": 4,
+    "TEX_NOISE": 2,
+    "OUTPUT_MATERIAL": 1,
+    "TEX_COORD": 1,
+    "VALUE": 1,
+    "VALTORGB": 1,
+    "MIX": 1,
+    "BSDF_PRINCIPLED": 1,
+    "BUMP": 1
+   },
+   "BSDF_PRINCIPLED:Principled BSDF": {
+    "Emission Color": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "Emission Strength": 0.0,
+    "Alpha": 1.0,
+    "Roughness": 0.97
+   }
+  },
+  "FX_land_crack_fiss_mat": {
+   "types": {
+    "MATH": 9,
+    "ATTRIBUTE": 2,
+    "OUTPUT_MATERIAL": 1,
+    "VALUE": 1,
+    "MIX": 1,
+    "BSDF_PRINCIPLED": 1,
+    "BSDF_TRANSPARENT": 1,
+    "MIX_SHADER": 1
+   },
+   "BSDF_PRINCIPLED:Principled BSDF": {
+    "Emission Color": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "Emission Strength": 0.0,
+    "Alpha": 1.0,
+    "Roughness": 0.95
+   }
+  },
+  "FX_land_crack_slab_mat": {
+   "types": {
+    "MATH": 4,
+    "OUTPUT_MATERIAL": 1,
+    "BSDF_PRINCIPLED": 1,
+    "TEX_COORD": 1,
+    "TEX_NOISE": 1,
+    "TEX_VORONOI": 1,
+    "VALTORGB": 1,
+    "MIX": 1,
+    "BUMP": 1
+   },
+   "BSDF_PRINCIPLED:Principled BSDF": {
+    "Emission Color": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "Emission Strength": 0.0,
+    "Alpha": 1.0,
+    "Roughness": 0.9
+   }
+  },
+  "FX_land_debris_asph": {
+   "types": {
+    "MATH": 4,
+    "OUTPUT_MATERIAL": 1,
+    "BSDF_PRINCIPLED": 1,
+    "TEX_COORD": 1,
+    "TEX_NOISE": 1,
+    "TEX_VORONOI": 1,
+    "VALTORGB": 1,
+    "MIX": 1,
+    "BUMP": 1
+   },
+   "BSDF_PRINCIPLED:Principled BSDF": {
+    "Emission Color": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "Emission Strength": 0.0,
+    "Alpha": 1.0,
+    "Roughness": 0.9
+   }
+  },
+  "FX_land_debris_conc": {
+   "types": {
+    "MATH": 4,
+    "OUTPUT_MATERIAL": 1,
+    "BSDF_PRINCIPLED": 1,
+    "TEX_COORD": 1,
+    "TEX_NOISE": 1,
+    "TEX_VORONOI": 1,
+    "VALTORGB": 1,
+    "MIX": 1,
+    "BUMP": 1
+   },
+   "BSDF_PRINCIPLED:Principled BSDF": {
+    "Emission Color": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "Emission Strength": 0.0,
+    "Alpha": 1.0,
+    "Roughness": 0.95
+   }
+  },
+  "FX_land_dust_plume_mat": {
+   "types": {
+    "MATH": 52,
+    "VALUE": 5,
+    "TEX_NOISE": 3,
+    "VECT_MATH": 2,
+    "OUTPUT_MATERIAL": 1,
+    "TEX_COORD": 1,
+    "SEPXYZ": 1,
+    "COMBXYZ": 1,
+    "PRINCIPLED_VOLUME": 1
+   },
+   "PRINCIPLED_VOLUME:Principled Volume": {
+    "Color": [
+     0.42,
+     0.385,
+     0.335,
+     1.0
+    ],
+    "Emission Color": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "Emission Strength": 0.0,
+    "Temperature": 1000.0,
+    "Blackbody Intensity": 0.0,
+    "Anisotropy": 0.25,
+    "Absorption Color": [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   }
+  },
+  "FX_land_dust_ring_mat": {
+   "types": {
+    "MATH": 65,
+    "VALUE": 9,
+    "TEX_NOISE": 3,
+    "VECT_MATH": 2,
+    "OUTPUT_MATERIAL": 1,
+    "TEX_COORD": 1,
+    "SEPXYZ": 1,
+    "COMBXYZ": 1,
+    "PRINCIPLED_VOLUME": 1
+   },
+   "PRINCIPLED_VOLUME:Principled Volume": {
+    "Color": [
+     0.42,
+     0.385,
+     0.335,
+     1.0
+    ],
+    "Emission Color": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "Emission Strength": 0.0,
+    "Temperature": 1000.0,
+    "Blackbody Intensity": 0.0,
+    "Anisotropy": 0.25,
+    "Absorption Color": [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   }
+  },
+  "FX_land_sparks_R_mat": {
+   "types": {
+    "MATH": 10,
+    "OUTPUT_MATERIAL": 1,
+    "ATTRIBUTE": 1,
+    "BLACKBODY": 1,
+    "EMISSION": 1,
+    "BSDF_TRANSPARENT": 1,
+    "MIX_SHADER": 1
+   },
+   "BLACKBODY:Blackbody": {},
+   "EMISSION:Emission": {}
+  },
+  "FX_push_005_chips_asph_mat": {
+   "types": {
+    "MATH": 4,
+    "OUTPUT_MATERIAL": 1,
+    "BSDF_PRINCIPLED": 1,
+    "TEX_COORD": 1,
+    "TEX_NOISE": 1,
+    "TEX_VORONOI": 1,
+    "VALTORGB": 1,
+    "MIX": 1,
+    "BUMP": 1
+   },
+   "BSDF_PRINCIPLED:Principled BSDF": {
+    "Emission Color": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "Emission Strength": 0.0,
+    "Alpha": 1.0,
+    "Roughness": 0.9
+   }
+  },
+  "FX_push_005_chips_conc_mat": {
+   "types": {
+    "MATH": 4,
+    "OUTPUT_MATERIAL": 1,
+    "BSDF_PRINCIPLED": 1,
+    "TEX_COORD": 1,
+    "TEX_NOISE": 1,
+    "TEX_VORONOI": 1,
+    "VALTORGB": 1,
+    "MIX": 1,
+    "BUMP": 1
+   },
+   "BSDF_PRINCIPLED:Principled BSDF": {
+    "Emission Color": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "Emission Strength": 0.0,
+    "Alpha": 1.0,
+    "Roughness": 0.9
+   }
+  },
+  "FX_push_005_kick_plume_mat": {
+   "types": {
+    "MATH": 52,
+    "VALUE": 5,
+    "TEX_NOISE": 3,
+    "VECT_MATH": 2,
+    "OUTPUT_MATERIAL": 1,
+    "TEX_COORD": 1,
+    "SEPXYZ": 1,
+    "COMBXYZ": 1,
+    "PRINCIPLED_VOLUME": 1
+   },
+   "PRINCIPLED_VOLUME:Principled Volume": {
+    "Color": [
+     0.42,
+     0.4,
+     0.37,
+     1.0
+    ],
+    "Emission Color": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "Emission Strength": 0.0,
+    "Temperature": 1000.0,
+    "Blackbody Intensity": 0.0,
+    "Anisotropy": 0.25,
+    "Absorption Color": [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   }
+  },
+  "FX_push_005_kick_ring_mat": {
+   "types": {
+    "MATH": 65,
+    "VALUE": 9,
+    "TEX_NOISE": 3,
+    "VECT_MATH": 2,
+    "OUTPUT_MATERIAL": 1,
+    "TEX_COORD": 1,
+    "SEPXYZ": 1,
+    "COMBXYZ": 1,
+    "PRINCIPLED_VOLUME": 1
+   },
+   "PRINCIPLED_VOLUME:Principled Volume": {
+    "Color": [
+     0.42,
+     0.4,
+     0.37,
+     1.0
+    ],
+    "Emission Color": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "Emission Strength": 0.0,
+    "Temperature": 1000.0,
+    "Blackbody Intensity": 0.0,
+    "Anisotropy": 0.25,
+    "Absorption Color": [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   }
+  },
+  "FX_push_005_ring_ring_mat": {
+   "types": {
+    "MATH": 65,
+    "VALUE": 9,
+    "TEX_NOISE": 3,
+    "VECT_MATH": 2,
+    "OUTPUT_MATERIAL": 1,
+    "TEX_COORD": 1,
+    "SEPXYZ": 1,
+    "COMBXYZ": 1,
+    "PRINCIPLED_VOLUME": 1
+   },
+   "PRINCIPLED_VOLUME:Principled Volume": {
+    "Color": [
+     0.42,
+     0.4,
+     0.37,
+     1.0
+    ],
+    "Emission Color": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "Emission Strength": 0.0,
+    "Temperature": 1000.0,
+    "Blackbody Intensity": 0.0,
+    "Anisotropy": 0.25,
+    "Absorption Color": [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   }
+  },
+  "FX_push_012_chips_asph_mat": {
+   "types": {
+    "MATH": 4,
+    "OUTPUT_MATERIAL": 1,
+    "BSDF_PRINCIPLED": 1,
+    "TEX_COORD": 1,
+    "TEX_NOISE": 1,
+    "TEX_VORONOI": 1,
+    "VALTORGB": 1,
+    "MIX": 1,
+    "BUMP": 1
+   },
+   "BSDF_PRINCIPLED:Principled BSDF": {
+    "Emission Color": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "Emission Strength": 0.0,
+    "Alpha": 1.0,
+    "Roughness": 0.9
+   }
+  },
+  "FX_push_012_chips_conc_mat": {
+   "types": {
+    "MATH": 4,
+    "OUTPUT_MATERIAL": 1,
+    "BSDF_PRINCIPLED": 1,
+    "TEX_COORD": 1,
+    "TEX_NOISE": 1,
+    "TEX_VORONOI": 1,
+    "VALTORGB": 1,
+    "MIX": 1,
+    "BUMP": 1
+   },
+   "BSDF_PRINCIPLED:Principled BSDF": {
+    "Emission Color": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "Emission Strength": 0.0,
+    "Alpha": 1.0,
+    "Roughness": 0.9
+   }
+  },
+  "FX_push_012_crack_crush_mat": {
+   "types": {
+    "MATH": 15,
+    "VECT_MATH": 4,
+    "TEX_NOISE": 2,
+    "OUTPUT_MATERIAL": 1,
+    "TEX_COORD": 1,
+    "VALUE": 1,
+    "VALTORGB": 1,
+    "MIX": 1,
+    "BSDF_PRINCIPLED": 1,
+    "BUMP": 1
+   },
+   "BSDF_PRINCIPLED:Principled BSDF": {
+    "Emission Color": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "Emission Strength": 0.0,
+    "Alpha": 1.0,
+    "Roughness": 0.97
+   }
+  },
+  "FX_push_012_crack_fiss_mat": {
+   "types": {
+    "MATH": 9,
+    "ATTRIBUTE": 2,
+    "OUTPUT_MATERIAL": 1,
+    "VALUE": 1,
+    "MIX": 1,
+    "BSDF_PRINCIPLED": 1,
+    "BSDF_TRANSPARENT": 1,
+    "MIX_SHADER": 1
+   },
+   "BSDF_PRINCIPLED:Principled BSDF": {
+    "Emission Color": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "Emission Strength": 0.0,
+    "Alpha": 1.0,
+    "Roughness": 0.95
+   }
+  },
+  "FX_push_012_kick_plume_mat": {
+   "types": {
+    "MATH": 52,
+    "VALUE": 5,
+    "TEX_NOISE": 3,
+    "VECT_MATH": 2,
+    "OUTPUT_MATERIAL": 1,
+    "TEX_COORD": 1,
+    "SEPXYZ": 1,
+    "COMBXYZ": 1,
+    "PRINCIPLED_VOLUME": 1
+   },
+   "PRINCIPLED_VOLUME:Principled Volume": {
+    "Color": [
+     0.42,
+     0.385,
+     0.335,
+     1.0
+    ],
+    "Emission Color": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "Emission Strength": 0.0,
+    "Temperature": 1000.0,
+    "Blackbody Intensity": 0.0,
+    "Anisotropy": 0.25,
+    "Absorption Color": [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   }
+  },
+  "FX_push_012_kick_ring_mat": {
+   "types": {
+    "MATH": 65,
+    "VALUE": 9,
+    "TEX_NOISE": 3,
+    "VECT_MATH": 2,
+    "OUTPUT_MATERIAL": 1,
+    "TEX_COORD": 1,
+    "SEPXYZ": 1,
+    "COMBXYZ": 1,
+    "PRINCIPLED_VOLUME": 1
+   },
+   "PRINCIPLED_VOLUME:Principled Volume": {
+    "Color": [
+     0.42,
+     0.385,
+     0.335,
+     1.0
+    ],
+    "Emission Color": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "Emission Strength": 0.0,
+    "Temperature": 1000.0,
+    "Blackbody Intensity": 0.0,
+    "Anisotropy": 0.25,
+    "Absorption Color": [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   }
+  },
+  "FX_push_012_ring_ring_mat": {
+   "types": {
+    "MATH": 65,
+    "VALUE": 9,
+    "TEX_NOISE": 3,
+    "VECT_MATH": 2,
+    "OUTPUT_MATERIAL": 1,
+    "TEX_COORD": 1,
+    "SEPXYZ": 1,
+    "COMBXYZ": 1,
+    "PRINCIPLED_VOLUME": 1
+   },
+   "PRINCIPLED_VOLUME:Principled Volume": {
+    "Color": [
+     0.42,
+     0.385,
+     0.335,
+     1.0
+    ],
+    "Emission Color": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "Emission Strength": 0.0,
+    "Temperature": 1000.0,
+    "Blackbody Intensity": 0.0,
+    "Anisotropy": 0.25,
+    "Absorption Color": [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   }
+  },
+  "FX_roll_marks_mat": {
+   "types": {
+    "MATH": 13,
+    "ATTRIBUTE": 2,
+    "OUTPUT_MATERIAL": 1,
+    "VALUE": 1,
+    "TEX_COORD": 1,
+    "TEX_NOISE": 1,
+    "TEX_WAVE": 1,
+    "COMBXYZ": 1,
+    "MIX": 1,
+    "BSDF_PRINCIPLED": 1
+   },
+   "BSDF_PRINCIPLED:Principled BSDF": {
+    "Emission Color": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "Emission Strength": 0.0,
+    "Alpha": 1.0,
+    "Roughness": 0.7
+   }
+  },
+  "FX_roll_puff0_ring_mat": {
+   "types": {
+    "MATH": 65,
+    "VALUE": 9,
+    "TEX_NOISE": 3,
+    "VECT_MATH": 2,
+    "OUTPUT_MATERIAL": 1,
+    "TEX_COORD": 1,
+    "SEPXYZ": 1,
+    "COMBXYZ": 1,
+    "PRINCIPLED_VOLUME": 1
+   },
+   "PRINCIPLED_VOLUME:Principled Volume": {
+    "Color": [
+     0.42,
+     0.385,
+     0.335,
+     1.0
+    ],
+    "Emission Color": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "Emission Strength": 0.0,
+    "Temperature": 1000.0,
+    "Blackbody Intensity": 0.0,
+    "Anisotropy": 0.25,
+    "Absorption Color": [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   }
+  },
+  "FX_roll_puff1_ring_mat": {
+   "types": {
+    "MATH": 65,
+    "VALUE": 9,
+    "TEX_NOISE": 3,
+    "VECT_MATH": 2,
+    "OUTPUT_MATERIAL": 1,
+    "TEX_COORD": 1,
+    "SEPXYZ": 1,
+    "COMBXYZ": 1,
+    "PRINCIPLED_VOLUME": 1
+   },
+   "PRINCIPLED_VOLUME:Principled Volume": {
+    "Color": [
+     0.42,
+     0.385,
+     0.335,
+     1.0
+    ],
+    "Emission Color": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "Emission Strength": 0.0,
+    "Temperature": 1000.0,
+    "Blackbody Intensity": 0.0,
+    "Anisotropy": 0.25,
+    "Absorption Color": [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   }
+  },
+  "FX_roll_sparks_mat": {
+   "types": {
+    "MATH": 10,
+    "OUTPUT_MATERIAL": 1,
+    "ATTRIBUTE": 1,
+    "BLACKBODY": 1,
+    "EMISSION": 1,
+    "BSDF_TRANSPARENT": 1,
+    "MIX_SHADER": 1
+   },
+   "BLACKBODY:Blackbody": {},
+   "EMISSION:Emission": {}
+  },
+  "FX_step_010_chips_asph_mat": {
+   "types": {
+    "MATH": 4,
+    "OUTPUT_MATERIAL": 1,
+    "BSDF_PRINCIPLED": 1,
+    "TEX_COORD": 1,
+    "TEX_NOISE": 1,
+    "TEX_VORONOI": 1,
+    "VALTORGB": 1,
+    "MIX": 1,
+    "BUMP": 1
+   },
+   "BSDF_PRINCIPLED:Principled BSDF": {
+    "Emission Color": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "Emission Strength": 0.0,
+    "Alpha": 1.0,
+    "Roughness": 0.9
+   }
+  },
+  "FX_step_010_chips_conc_mat": {
+   "types": {
+    "MATH": 4,
+    "OUTPUT_MATERIAL": 1,
+    "BSDF_PRINCIPLED": 1,
+    "TEX_COORD": 1,
+    "TEX_NOISE": 1,
+    "TEX_VORONOI": 1,
+    "VALTORGB": 1,
+    "MIX": 1,
+    "BUMP": 1
+   },
+   "BSDF_PRINCIPLED:Principled BSDF": {
+    "Emission Color": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "Emission Strength": 0.0,
+    "Alpha": 1.0,
+    "Roughness": 0.9
+   }
+  },
+  "FX_step_010_dust_plume_mat": {
+   "types": {
+    "MATH": 52,
+    "VALUE": 5,
+    "TEX_NOISE": 3,
+    "VECT_MATH": 2,
+    "OUTPUT_MATERIAL": 1,
+    "TEX_COORD": 1,
+    "SEPXYZ": 1,
+    "COMBXYZ": 1,
+    "PRINCIPLED_VOLUME": 1
+   },
+   "PRINCIPLED_VOLUME:Principled Volume": {
+    "Color": [
+     0.42,
+     0.385,
+     0.335,
+     1.0
+    ],
+    "Emission Color": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "Emission Strength": 0.0,
+    "Temperature": 1000.0,
+    "Blackbody Intensity": 0.0,
+    "Anisotropy": 0.25,
+    "Absorption Color": [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   }
+  },
+  "FX_step_010_dust_ring_mat": {
+   "types": {
+    "MATH": 65,
+    "VALUE": 9,
+    "TEX_NOISE": 3,
+    "VECT_MATH": 2,
+    "OUTPUT_MATERIAL": 1,
+    "TEX_COORD": 1,
+    "SEPXYZ": 1,
+    "COMBXYZ": 1,
+    "PRINCIPLED_VOLUME": 1
+   },
+   "PRINCIPLED_VOLUME:Principled Volume": {
+    "Color": [
+     0.42,
+     0.385,
+     0.335,
+     1.0
+    ],
+    "Emission Color": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "Emission Strength": 0.0,
+    "Temperature": 1000.0,
+    "Blackbody Intensity": 0.0,
+    "Anisotropy": 0.25,
+    "Absorption Color": [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   }
+  },
+  "FX_wash0_leaf_mat": {
+   "types": {
+    "OUTPUT_MATERIAL": 1,
+    "BSDF_PRINCIPLED": 1,
+    "TEX_COORD": 1,
+    "TEX_NOISE": 1,
+    "VALTORGB": 1
+   },
+   "BSDF_PRINCIPLED:Principled BSDF": {
+    "Emission Color": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "Emission Strength": 0.0,
+    "Alpha": 1.0,
+    "Roughness": 0.75
+   }
+  },
+  "FX_wash0_paper_mat": {
+   "types": {
+    "OUTPUT_MATERIAL": 1,
+    "BSDF_PRINCIPLED": 1,
+    "TEX_COORD": 1,
+    "TEX_NOISE": 1,
+    "VALTORGB": 1
+   },
+   "BSDF_PRINCIPLED:Principled BSDF": {
+    "Emission Color": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "Emission Strength": 0.0,
+    "Alpha": 1.0,
+    "Roughness": 0.75
+   }
+  },
+  "FX_wash0_v415_mat": {
+   "types": {
+    "MATH": 60,
+    "VALUE": 3,
+    "VECT_MATH": 2,
+    "TEX_NOISE": 2,
+    "OUTPUT_MATERIAL": 1,
+    "TEX_COORD": 1,
+    "SEPXYZ": 1,
+    "COMBXYZ": 1,
+    "PRINCIPLED_VOLUME": 1
+   },
+   "PRINCIPLED_VOLUME:Principled Volume": {
+    "Color": [
+     0.42,
+     0.4,
+     0.37,
+     1.0
+    ],
+    "Emission Color": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "Emission Strength": 0.0,
+    "Temperature": 1000.0,
+    "Blackbody Intensity": 0.0,
+    "Anisotropy": 0.15,
+    "Absorption Color": [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   }
+  },
+  "FX_wash0_v418_mat": {
+   "types": {
+    "MATH": 60,
+    "VALUE": 3,
+    "VECT_MATH": 2,
+    "TEX_NOISE": 2,
+    "OUTPUT_MATERIAL": 1,
+    "TEX_COORD": 1,
+    "SEPXYZ": 1,
+    "COMBXYZ": 1,
+    "PRINCIPLED_VOLUME": 1
+   },
+   "PRINCIPLED_VOLUME:Principled Volume": {
+    "Color": [
+     0.42,
+     0.4,
+     0.37,
+     1.0
+    ],
+    "Emission Color": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "Emission Strength": 0.0,
+    "Temperature": 1000.0,
+    "Blackbody Intensity": 0.0,
+    "Anisotropy": 0.15,
+    "Absorption Color": [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   }
+  },
+  "FX_wash0_v421_mat": {
+   "types": {
+    "MATH": 60,
+    "VALUE": 3,
+    "VECT_MATH": 2,
+    "TEX_NOISE": 2,
+    "OUTPUT_MATERIAL": 1,
+    "TEX_COORD": 1,
+    "SEPXYZ": 1,
+    "COMBXYZ": 1,
+    "PRINCIPLED_VOLUME": 1
+   },
+   "PRINCIPLED_VOLUME:Principled Volume": {
+    "Color": [
+     0.42,
+     0.4,
+     0.37,
+     1.0
+    ],
+    "Emission Color": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "Emission Strength": 0.0,
+    "Temperature": 1000.0,
+    "Blackbody Intensity": 0.0,
+    "Anisotropy": 0.15,
+    "Absorption Color": [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   }
+  },
+  "FX_wash0_v424_mat": {
+   "types": {
+    "MATH": 60,
+    "VALUE": 3,
+    "VECT_MATH": 2,
+    "TEX_NOISE": 2,
+    "OUTPUT_MATERIAL": 1,
+    "TEX_COORD": 1,
+    "SEPXYZ": 1,
+    "COMBXYZ": 1,
+    "PRINCIPLED_VOLUME": 1
+   },
+   "PRINCIPLED_VOLUME:Principled Volume": {
+    "Color": [
+     0.42,
+     0.4,
+     0.37,
+     1.0
+    ],
+    "Emission Color": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "Emission Strength": 0.0,
+    "Temperature": 1000.0,
+    "Blackbody Intensity": 0.0,
+    "Anisotropy": 0.15,
+    "Absorption Color": [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   }
+  },
+  "FX_wash0_v427_mat": {
+   "types": {
+    "MATH": 60,
+    "VALUE": 3,
+    "VECT_MATH": 2,
+    "TEX_NOISE": 2,
+    "OUTPUT_MATERIAL": 1,
+    "TEX_COORD": 1,
+    "SEPXYZ": 1,
+    "COMBXYZ": 1,
+    "PRINCIPLED_VOLUME": 1
+   },
+   "PRINCIPLED_VOLUME:Principled Volume": {
+    "Color": [
+     0.42,
+     0.4,
+     0.37,
+     1.0
+    ],
+    "Emission Color": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "Emission Strength": 0.0,
+    "Temperature": 1000.0,
+    "Blackbody Intensity": 0.0,
+    "Anisotropy": 0.15,
+    "Absorption Color": [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   }
+  },
+  "FX_wash0_v430_mat": {
+   "types": {
+    "MATH": 60,
+    "VALUE": 3,
+    "VECT_MATH": 2,
+    "TEX_NOISE": 2,
+    "OUTPUT_MATERIAL": 1,
+    "TEX_COORD": 1,
+    "SEPXYZ": 1,
+    "COMBXYZ": 1,
+    "PRINCIPLED_VOLUME": 1
+   },
+   "PRINCIPLED_VOLUME:Principled Volume": {
+    "Color": [
+     0.42,
+     0.4,
+     0.37,
+     1.0
+    ],
+    "Emission Color": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "Emission Strength": 0.0,
+    "Temperature": 1000.0,
+    "Blackbody Intensity": 0.0,
+    "Anisotropy": 0.15,
+    "Absorption Color": [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   }
+  },
+  "FX_wash0_v433_mat": {
+   "types": {
+    "MATH": 60,
+    "VALUE": 3,
+    "VECT_MATH": 2,
+    "TEX_NOISE": 2,
+    "OUTPUT_MATERIAL": 1,
+    "TEX_COORD": 1,
+    "SEPXYZ": 1,
+    "COMBXYZ": 1,
+    "PRINCIPLED_VOLUME": 1
+   },
+   "PRINCIPLED_VOLUME:Principled Volume": {
+    "Color": [
+     0.42,
+     0.4,
+     0.37,
+     1.0
+    ],
+    "Emission Color": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "Emission Strength": 0.0,
+    "Temperature": 1000.0,
+    "Blackbody Intensity": 0.0,
+    "Anisotropy": 0.15,
+    "Absorption Color": [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   }
+  },
+  "FX_wash0_v436_mat": {
+   "types": {
+    "MATH": 60,
+    "VALUE": 3,
+    "VECT_MATH": 2,
+    "TEX_NOISE": 2,
+    "OUTPUT_MATERIAL": 1,
+    "TEX_COORD": 1,
+    "SEPXYZ": 1,
+    "COMBXYZ": 1,
+    "PRINCIPLED_VOLUME": 1
+   },
+   "PRINCIPLED_VOLUME:Principled Volume": {
+    "Color": [
+     0.42,
+     0.4,
+     0.37,
+     1.0
+    ],
+    "Emission Color": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "Emission Strength": 0.0,
+    "Temperature": 1000.0,
+    "Blackbody Intensity": 0.0,
+    "Anisotropy": 0.15,
+    "Absorption Color": [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   }
+  },
+  "FX_wash0_v439_mat": {
+   "types": {
+    "MATH": 60,
+    "VALUE": 3,
+    "VECT_MATH": 2,
+    "TEX_NOISE": 2,
+    "OUTPUT_MATERIAL": 1,
+    "TEX_COORD": 1,
+    "SEPXYZ": 1,
+    "COMBXYZ": 1,
+    "PRINCIPLED_VOLUME": 1
+   },
+   "PRINCIPLED_VOLUME:Principled Volume": {
+    "Color": [
+     0.42,
+     0.4,
+     0.37,
+     1.0
+    ],
+    "Emission Color": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "Emission Strength": 0.0,
+    "Temperature": 1000.0,
+    "Blackbody Intensity": 0.0,
+    "Anisotropy": 0.15,
+    "Absorption Color": [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   }
+  },
+  "FX_wash0_v442_mat": {
+   "types": {
+    "MATH": 60,
+    "VALUE": 3,
+    "VECT_MATH": 2,
+    "TEX_NOISE": 2,
+    "OUTPUT_MATERIAL": 1,
+    "TEX_COORD": 1,
+    "SEPXYZ": 1,
+    "COMBXYZ": 1,
+    "PRINCIPLED_VOLUME": 1
+   },
+   "PRINCIPLED_VOLUME:Principled Volume": {
+    "Color": [
+     0.42,
+     0.4,
+     0.37,
+     1.0
+    ],
+    "Emission Color": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "Emission Strength": 0.0,
+    "Temperature": 1000.0,
+    "Blackbody Intensity": 0.0,
+    "Anisotropy": 0.15,
+    "Absorption Color": [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   }
+  },
+  "FX_wash0_v445_mat": {
+   "types": {
+    "MATH": 60,
+    "VALUE": 3,
+    "VECT_MATH": 2,
+    "TEX_NOISE": 2,
+    "OUTPUT_MATERIAL": 1,
+    "TEX_COORD": 1,
+    "SEPXYZ": 1,
+    "COMBXYZ": 1,
+    "PRINCIPLED_VOLUME": 1
+   },
+   "PRINCIPLED_VOLUME:Principled Volume": {
+    "Color": [
+     0.42,
+     0.4,
+     0.37,
+     1.0
+    ],
+    "Emission Color": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "Emission Strength": 0.0,
+    "Temperature": 1000.0,
+    "Blackbody Intensity": 0.0,
+    "Anisotropy": 0.15,
+    "Absorption Color": [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   }
+  },
+  "FX_wash0_v448_mat": {
+   "types": {
+    "MATH": 60,
+    "VALUE": 3,
+    "VECT_MATH": 2,
+    "TEX_NOISE": 2,
+    "OUTPUT_MATERIAL": 1,
+    "TEX_COORD": 1,
+    "SEPXYZ": 1,
+    "COMBXYZ": 1,
+    "PRINCIPLED_VOLUME": 1
+   },
+   "PRINCIPLED_VOLUME:Principled Volume": {
+    "Color": [
+     0.42,
+     0.4,
+     0.37,
+     1.0
+    ],
+    "Emission Color": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "Emission Strength": 0.0,
+    "Temperature": 1000.0,
+    "Blackbody Intensity": 0.0,
+    "Anisotropy": 0.15,
+    "Absorption Color": [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   }
+  },
+  "FX_wash0_v451_mat": {
+   "types": {
+    "MATH": 60,
+    "VALUE": 3,
+    "VECT_MATH": 2,
+    "TEX_NOISE": 2,
+    "OUTPUT_MATERIAL": 1,
+    "TEX_COORD": 1,
+    "SEPXYZ": 1,
+    "COMBXYZ": 1,
+    "PRINCIPLED_VOLUME": 1
+   },
+   "PRINCIPLED_VOLUME:Principled Volume": {
+    "Color": [
+     0.42,
+     0.4,
+     0.37,
+     1.0
+    ],
+    "Emission Color": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "Emission Strength": 0.0,
+    "Temperature": 1000.0,
+    "Blackbody Intensity": 0.0,
+    "Anisotropy": 0.15,
+    "Absorption Color": [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   }
+  },
+  "FX_wash1_leaf_mat": {
+   "types": {
+    "OUTPUT_MATERIAL": 1,
+    "BSDF_PRINCIPLED": 1,
+    "TEX_COORD": 1,
+    "TEX_NOISE": 1,
+    "VALTORGB": 1
+   },
+   "BSDF_PRINCIPLED:Principled BSDF": {
+    "Emission Color": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "Emission Strength": 0.0,
+    "Alpha": 1.0,
+    "Roughness": 0.75
+   }
+  },
+  "FX_wash1_paper_mat": {
+   "types": {
+    "OUTPUT_MATERIAL": 1,
+    "BSDF_PRINCIPLED": 1,
+    "TEX_COORD": 1,
+    "TEX_NOISE": 1,
+    "VALTORGB": 1
+   },
+   "BSDF_PRINCIPLED:Principled BSDF": {
+    "Emission Color": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "Emission Strength": 0.0,
+    "Alpha": 1.0,
+    "Roughness": 0.75
+   }
+  },
+  "FX_wash1_v543_mat": {
+   "types": {
+    "MATH": 60,
+    "VALUE": 3,
+    "VECT_MATH": 2,
+    "TEX_NOISE": 2,
+    "OUTPUT_MATERIAL": 1,
+    "TEX_COORD": 1,
+    "SEPXYZ": 1,
+    "COMBXYZ": 1,
+    "PRINCIPLED_VOLUME": 1
+   },
+   "PRINCIPLED_VOLUME:Principled Volume": {
+    "Color": [
+     0.42,
+     0.4,
+     0.37,
+     1.0
+    ],
+    "Emission Color": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "Emission Strength": 0.0,
+    "Temperature": 1000.0,
+    "Blackbody Intensity": 0.0,
+    "Anisotropy": 0.15,
+    "Absorption Color": [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   }
+  },
+  "FX_wash1_v547_mat": {
+   "types": {
+    "MATH": 60,
+    "VALUE": 3,
+    "VECT_MATH": 2,
+    "TEX_NOISE": 2,
+    "OUTPUT_MATERIAL": 1,
+    "TEX_COORD": 1,
+    "SEPXYZ": 1,
+    "COMBXYZ": 1,
+    "PRINCIPLED_VOLUME": 1
+   },
+   "PRINCIPLED_VOLUME:Principled Volume": {
+    "Color": [
+     0.42,
+     0.4,
+     0.37,
+     1.0
+    ],
+    "Emission Color": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "Emission Strength": 0.0,
+    "Temperature": 1000.0,
+    "Blackbody Intensity": 0.0,
+    "Anisotropy": 0.15,
+    "Absorption Color": [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   }
+  },
+  "FX_wash1_v551_mat": {
+   "types": {
+    "MATH": 60,
+    "VALUE": 3,
+    "VECT_MATH": 2,
+    "TEX_NOISE": 2,
+    "OUTPUT_MATERIAL": 1,
+    "TEX_COORD": 1,
+    "SEPXYZ": 1,
+    "COMBXYZ": 1,
+    "PRINCIPLED_VOLUME": 1
+   },
+   "PRINCIPLED_VOLUME:Principled Volume": {
+    "Color": [
+     0.42,
+     0.4,
+     0.37,
+     1.0
+    ],
+    "Emission Color": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "Emission Strength": 0.0,
+    "Temperature": 1000.0,
+    "Blackbody Intensity": 0.0,
+    "Anisotropy": 0.15,
+    "Absorption Color": [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   }
+  },
+  "FX_wash1_v555_mat": {
+   "types": {
+    "MATH": 60,
+    "VALUE": 3,
+    "VECT_MATH": 2,
+    "TEX_NOISE": 2,
+    "OUTPUT_MATERIAL": 1,
+    "TEX_COORD": 1,
+    "SEPXYZ": 1,
+    "COMBXYZ": 1,
+    "PRINCIPLED_VOLUME": 1
+   },
+   "PRINCIPLED_VOLUME:Principled Volume": {
+    "Color": [
+     0.42,
+     0.4,
+     0.37,
+     1.0
+    ],
+    "Emission Color": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "Emission Strength": 0.0,
+    "Temperature": 1000.0,
+    "Blackbody Intensity": 0.0,
+    "Anisotropy": 0.15,
+    "Absorption Color": [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   }
+  },
+  "FX_wash1_v559_mat": {
+   "types": {
+    "MATH": 60,
+    "VALUE": 3,
+    "VECT_MATH": 2,
+    "TEX_NOISE": 2,
+    "OUTPUT_MATERIAL": 1,
+    "TEX_COORD": 1,
+    "SEPXYZ": 1,
+    "COMBXYZ": 1,
+    "PRINCIPLED_VOLUME": 1
+   },
+   "PRINCIPLED_VOLUME:Principled Volume": {
+    "Color": [
+     0.42,
+     0.4,
+     0.37,
+     1.0
+    ],
+    "Emission Color": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "Emission Strength": 0.0,
+    "Temperature": 1000.0,
+    "Blackbody Intensity": 0.0,
+    "Anisotropy": 0.15,
+    "Absorption Color": [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   }
+  },
+  "FX_wash1_v563_mat": {
+   "types": {
+    "MATH": 60,
+    "VALUE": 3,
+    "VECT_MATH": 2,
+    "TEX_NOISE": 2,
+    "OUTPUT_MATERIAL": 1,
+    "TEX_COORD": 1,
+    "SEPXYZ": 1,
+    "COMBXYZ": 1,
+    "PRINCIPLED_VOLUME": 1
+   },
+   "PRINCIPLED_VOLUME:Principled Volume": {
+    "Color": [
+     0.42,
+     0.4,
+     0.37,
+     1.0
+    ],
+    "Emission Color": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "Emission Strength": 0.0,
+    "Temperature": 1000.0,
+    "Blackbody Intensity": 0.0,
+    "Anisotropy": 0.15,
+    "Absorption Color": [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   }
+  },
+  "FX_wash1_v567_mat": {
+   "types": {
+    "MATH": 60,
+    "VALUE": 3,
+    "VECT_MATH": 2,
+    "TEX_NOISE": 2,
+    "OUTPUT_MATERIAL": 1,
+    "TEX_COORD": 1,
+    "SEPXYZ": 1,
+    "COMBXYZ": 1,
+    "PRINCIPLED_VOLUME": 1
+   },
+   "PRINCIPLED_VOLUME:Principled Volume": {
+    "Color": [
+     0.42,
+     0.4,
+     0.37,
+     1.0
+    ],
+    "Emission Color": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "Emission Strength": 0.0,
+    "Temperature": 1000.0,
+    "Blackbody Intensity": 0.0,
+    "Anisotropy": 0.15,
+    "Absorption Color": [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   }
+  },
+  "FX_wash1_v571_mat": {
+   "types": {
+    "MATH": 60,
+    "VALUE": 3,
+    "VECT_MATH": 2,
+    "TEX_NOISE": 2,
+    "OUTPUT_MATERIAL": 1,
+    "TEX_COORD": 1,
+    "SEPXYZ": 1,
+    "COMBXYZ": 1,
+    "PRINCIPLED_VOLUME": 1
+   },
+   "PRINCIPLED_VOLUME:Principled Volume": {
+    "Color": [
+     0.42,
+     0.4,
+     0.37,
+     1.0
+    ],
+    "Emission Color": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "Emission Strength": 0.0,
+    "Temperature": 1000.0,
+    "Blackbody Intensity": 0.0,
+    "Anisotropy": 0.15,
+    "Absorption Color": [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   }
+  }
+ }
+}

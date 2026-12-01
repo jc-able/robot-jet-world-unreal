@@ -1,0 +1,247 @@
+{
+ "clip": "A_UnfoldFall",
+ "char": "car",
+ "fps": 120,
+ "duration": 0.56667,
+ "keys": 69,
+ "carrier_speed": 14.2796,
+ "loop": false,
+ "push_foot": null,
+ "takeoff_time": null,
+ "switch_t": 0.26667,
+ "phases": [
+  {
+   "t0": 0.0,
+   "t1": 0.56667,
+   "kind": "air"
+  }
+ ],
+ "boundaries": [
+  {
+   "t": 0.0,
+   "kind": "takeoff",
+   "centroid_above_root_cm": [
+    58.38,
+    244.55
+   ]
+  }
+ ],
+ "end_body": {
+  "pitch_deg": 0.0,
+  "roll_deg": 0.0,
+  "yaw_deg": 0.0,
+  "convention": "UE FRotator of the actor (forward +X, + pitch = nose up): the root never rotates; the body rights itself through the chain"
+ },
+ "stages": {
+  "43": [
+   [
+    0.22083,
+    0.56667
+   ]
+  ],
+  "34": [
+   [
+    0.0625,
+    0.2625
+   ]
+  ],
+  "32": [
+   [
+    0.0,
+    0.10417
+   ]
+  ]
+ },
+ "stage_fade": {
+  "ramps": {
+   "34": [
+    [
+     0.05833,
+     0.0,
+     0.08333,
+     1.0
+    ],
+    [
+     0.24167,
+     1.0,
+     0.26667,
+     0.0
+    ]
+   ],
+   "32": [
+    [
+     0.08333,
+     1.0,
+     0.10833,
+     0.0
+    ]
+   ],
+   "43": [
+    [
+     0.21667,
+     0.0,
+     0.24167,
+     1.0
+    ]
+   ]
+  },
+  "solid_keys_t": {
+   "32>34": [
+    0.08333
+   ],
+   "34>43": [
+    0.24167
+   ]
+  },
+  "blend": "dithered opacity (UE: masked material, DitherTemporalAA on a per-stage scalar parameter)",
+  "note": "round 8 (recheck7_b, ghost frames): hand-over fade. Over each swap overlap the incoming stage fades 0 -> 1 while the outgoing one stays opaque; both are opaque on exactly one key (solid_keys_t); then the outgoing one fades 1 -> 0 under it. The two opacities add up to >= 1 at every time, so the model never goes see-through"
+ },
+ "events": [
+  {
+   "t": 0.0,
+   "name": "unfold_start"
+  },
+  {
+   "t": 0.26667,
+   "name": "switch_t"
+  },
+  {
+   "t": 0.55,
+   "name": "tuck"
+  },
+  {
+   "t": 0.55,
+   "name": "reach"
+  }
+ ],
+ "morph": {},
+ "centroid": [
+  [
+   0.0,
+   -0.0,
+   0.0,
+   244.55
+  ],
+  [
+   0.04167,
+   0.0,
+   -0.0,
+   244.55
+  ],
+  [
+   0.08333,
+   0.0,
+   -0.0,
+   244.55
+  ],
+  [
+   0.125,
+   0.0,
+   -0.0,
+   244.55
+  ],
+  [
+   0.16667,
+   -0.0,
+   -0.0,
+   244.55
+  ],
+  [
+   0.20833,
+   0.0,
+   -0.0,
+   244.55
+  ],
+  [
+   0.25,
+   0.0,
+   -0.0,
+   244.55
+  ],
+  [
+   0.29167,
+   0.0,
+   -0.0,
+   244.55
+  ],
+  [
+   0.33333,
+   -0.0,
+   -0.0,
+   244.55
+  ],
+  [
+   0.375,
+   0.0,
+   -0.0,
+   244.55
+  ],
+  [
+   0.41667,
+   0.0,
+   -0.0,
+   244.55
+  ],
+  [
+   0.45833,
+   0.0,
+   -0.0,
+   244.55
+  ],
+  [
+   0.5,
+   0.0,
+   -0.0,
+   244.55
+  ],
+  [
+   0.54167,
+   0.0,
+   -0.0,
+   244.55
+  ],
+  [
+   0.56667,
+   0.0,
+   -0.0,
+   244.55
+  ]
+ ],
+ "centroid_space": "cm relative to root, UE component space (Blender x, -y, z); the stored D46 track: bridged at the swaps (car-end anchor), the robot-end offset spread over the blend into the fall pose, so it is the robot's visible-surface centroid at the end; held at (0, 0, AIRZ_CM) on every key",
+ "foot_flat": {
+  "L": [],
+  "R": []
+ },
+ "ground_cm": null,
+ "end_pose": {
+  "clip": "A_FallPose",
+  "key": 0,
+  "source": "~/RobotJetWorld/SourceArt/car/p12_retarget/r8B/clips/A_FallPose.json",
+  "sha256": "f2dc9a3fa2e8b285f6da120df5a398f1059220e91ee7f5a764e454ca7c5306ae",
+  "version": "r8B",
+  "match_cm": 0.0,
+  "note": "the last key IS this pose (group locals); rebuild A_UnfoldFall (car_master --fall) whenever the P12 retarget changes A_FallPose"
+ },
+ "swap_steps_cm": [
+  [
+   0.2,
+   8.11,
+   5.31
+  ],
+  [
+   2.54,
+   -7.63,
+   1.23
+  ]
+ ],
+ "robot_offset_cm": [
+  2.73,
+  0.48,
+  6.53
+ ],
+ "notes": "fold9: the car in the air (off a ramp or a roof) unfolds and the clip ends on A_FallPose key 0; one air phase, root z = centroid - 244.55 cm (AIRZ_CM = 50 x H), the relative centroid held exactly; the boundary at t 0 hands over from A_CarPose (a ground clip, centroid c_car over the root). Events: tuck = reach = the fall pose reached (the jet's A_UnfoldFall has both at 0.5417 s)",
+ "rules": {
+  "failed": [],
+  "pass": true
+ }
+}

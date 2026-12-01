@@ -1,0 +1,553 @@
+{
+ "rj_skeleton": "1.0",
+ "clips": {
+  "A_FoldLevel_L": {
+   "keys": 116,
+   "duration": 0.9583333333333334,
+   "export": {
+    "result": [
+     "FINISHED"
+    ],
+    "seconds": 1.31,
+    "bytes": 9453340
+   },
+   "fixes": [
+    "(a) stage-34 A_out held on 2 samples",
+    "(b) take-off pitch step at 530.5 eased over 3 frames about the visible centroid (max change 2.14 deg)",
+    "(d) street->roof lift 12.05 cm, start (smoothstep over film 522-524)"
+   ],
+   "pitch": {
+    "max_pitch_change_deg": 2.137,
+    "centroid_shift_after_repivot_cm": 0.0,
+    "pitch_src_deg": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     7.921,
+     7.6,
+     7.071,
+     6.379,
+     5.568,
+     4.68,
+     3.76,
+     2.851,
+     1.998,
+     1.243,
+     0.631,
+     0.204,
+     0.008,
+     0.051,
+     0.183
+    ],
+    "pitch_new_deg": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     2.137,
+     5.868,
+     7.6,
+     7.071,
+     6.379,
+     5.568,
+     4.68,
+     3.76,
+     2.851,
+     1.998,
+     1.243,
+     0.631,
+     0.204,
+     0.008,
+     0.051,
+     0.183
+    ]
+   },
+   "nonrigid": 1.0728836059570312e-06,
+   "foot_min_height_cm_ground": {
+    "L": -13.31,
+    "R": 122.82
+   },
+   "rel_centroid_start_cm": [
+    0.0,
+    0.0,
+    438.97
+   ],
+   "rel_centroid_end_cm": [
+    1.29,
+    -4.49,
+    400.0
+   ],
+   "lift": {
+    "dz_cm": 12.047,
+    "mode": "start",
+    "ease": "smoothstep",
+    "film_window": [
+     522.0,
+     524.0
+    ],
+    "clip_window_s": [
+     0.0,
+     0.08333
+    ],
+    "foot_min_cm_in_window_before": {
+     "L": 4.09,
+     "R": 126.94
+    },
+    "foot_min_cm_in_window_after": {
+     "L": 4.43,
+     "R": 138.09
+    },
+    "foot_at_window_edges_cm": {
+     "L": [
+      51.67,
+      1.42
+     ],
+     "R": [
+      124.81,
+      138.12
+     ]
+    }
+   },
+   "junctions_vs_run": {
+    "start_vs_Run_end": {
+     "d_rel_centroid_cm": [
+      -0.0,
+      0.0,
+      0.0
+     ],
+     "body_angle_deg": 0.0
+    },
+    "start_vs_Run_start": {
+     "d_rel_centroid_cm": [
+      0.0,
+      -0.0,
+      0.0
+     ],
+     "body_angle_deg": 0.0
+    },
+    "end_vs_Run_start": {
+     "d_rel_centroid_cm": [
+      1.291,
+      4.487,
+      -38.971
+     ],
+     "body_angle_deg": 0.177
+    }
+   },
+   "seconds": 2.6
+  },
+  "A_LandRoll": {
+   "keys": 286,
+   "duration": 2.375,
+   "export": {
+    "result": [
+     "FINISHED"
+    ],
+    "seconds": 2.69,
+    "bytes": 15867756
+   },
+   "fixes": [
+    "(c) foot snap 481->482 eased: FOOT_L over 480..482, FOOT_R over 481..483 (18 samples)",
+    "(d) street->roof lift 12.05 cm, end (smoothstep over film 517-522)"
+   ],
+   "pitch": null,
+   "nonrigid": 9.5367431640625e-07,
+   "foot_min_height_cm_ground": {
+    "L": -9.14,
+    "R": -9.33
+   },
+   "rel_centroid_start_cm": [
+    -0.04,
+    -0.07,
+    489.54
+   ],
+   "rel_centroid_end_cm": [
+    0.0,
+    0.0,
+    438.97
+   ],
+   "lift": {
+    "dz_cm": 12.047,
+    "mode": "end",
+    "ease": "smoothstep",
+    "film_window": [
+     517.0,
+     522.0
+    ],
+    "clip_window_s": [
+     2.16667,
+     2.375
+    ],
+    "foot_min_cm_in_window_before": {
+     "L": 56.28,
+     "R": 4.41
+    },
+    "foot_min_cm_in_window_after": {
+     "L": 68.27,
+     "R": 4.47
+    },
+    "foot_at_window_edges_cm": {
+     "L": [
+      145.17,
+      51.67
+     ],
+     "R": [
+      -0.31,
+      124.81
+     ]
+    }
+   },
+   "junctions_vs_run": {
+    "start_vs_Run_end": {
+     "d_rel_centroid_cm": [
+      -0.038,
+      0.068,
+      50.568
+     ],
+     "body_angle_deg": 0.0
+    },
+    "start_vs_Run_start": {
+     "d_rel_centroid_cm": [
+      -0.038,
+      0.068,
+      50.568
+     ],
+     "body_angle_deg": 0.0
+    },
+    "end_vs_Run_start": {
+     "d_rel_centroid_cm": [
+      0.0,
+      -0.0,
+      0.0
+     ],
+     "body_angle_deg": 0.0
+    }
+   },
+   "seconds": 5.3
+  },
+  "A_FoldDive_L": {
+   "keys": 121,
+   "duration": 1.0,
+   "export": {
+    "result": [
+     "FINISHED"
+    ],
+    "seconds": 1.23,
+    "bytes": 9642188
+   },
+   "fixes": [
+    "(a) stage-34 A_out held on 2 samples",
+    "derived: RIG_WORLD pitch replaced by film 61-85 profile (eased at 69.5), re-pivoted about the visible centroid",
+    "(d) street->roof lift 12.05 cm, start (smoothstep over film 522-524)"
+   ],
+   "pitch": {
+    "max_pitch_change_deg": 66.33,
+    "centroid_shift_after_repivot_cm": 0.0,
+    "pitch_src_deg": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     7.921,
+     7.6,
+     7.071,
+     6.379,
+     5.568,
+     4.68,
+     3.76,
+     2.851,
+     1.998,
+     1.243,
+     0.631,
+     0.204,
+     0.008,
+     0.051,
+     0.183,
+     0.218
+    ],
+    "pitch_new_deg": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     5.028,
+     14.954,
+     20.982,
+     22.345,
+     24.22,
+     26.554,
+     29.29,
+     32.372,
+     35.746,
+     39.355,
+     43.144,
+     47.058,
+     51.04,
+     55.036,
+     58.99,
+     62.845,
+     66.548
+    ]
+   },
+   "nonrigid": 1.0728836059570312e-06,
+   "foot_min_height_cm_ground": {
+    "L": -10.19,
+    "R": 122.82
+   },
+   "rel_centroid_start_cm": [
+    0.0,
+    0.0,
+    438.97
+   ],
+   "rel_centroid_end_cm": [
+    1.29,
+    -6.39,
+    400.0
+   ],
+   "lift": {
+    "dz_cm": 12.047,
+    "mode": "start",
+    "ease": "smoothstep",
+    "film_window": [
+     522.0,
+     524.0
+    ],
+    "clip_window_s": [
+     0.0,
+     0.08333
+    ],
+    "foot_min_cm_in_window_before": {
+     "L": 4.09,
+     "R": 126.94
+    },
+    "foot_min_cm_in_window_after": {
+     "L": 4.43,
+     "R": 138.09
+    },
+    "foot_at_window_edges_cm": {
+     "L": [
+      51.67,
+      1.42
+     ],
+     "R": [
+      124.81,
+      138.12
+     ]
+    }
+   },
+   "junctions_vs_run": {
+    "start_vs_Run_end": {
+     "d_rel_centroid_cm": [
+      -0.0,
+      0.0,
+      0.0
+     ],
+     "body_angle_deg": 0.0
+    },
+    "start_vs_Run_start": {
+     "d_rel_centroid_cm": [
+      0.0,
+      -0.0,
+      0.0
+     ],
+     "body_angle_deg": 0.0
+    },
+    "end_vs_Run_start": {
+     "d_rel_centroid_cm": [
+      1.291,
+      6.392,
+      -38.971
+     ],
+     "body_angle_deg": 66.548
+    }
+   },
+   "seconds": 3.0
+  }
+ },
+ "fade_edges": {
+  "43": [
+   [
+    1.0,
+    1
+   ],
+   [
+    77.74,
+    0
+   ],
+   [
+    452.5,
+    1
+   ],
+   [
+    536.74,
+    0
+   ]
+  ],
+  "41": [
+   [
+    1.0,
+    0
+   ],
+   [
+    76.74,
+    1
+   ],
+   [
+    79.74,
+    0
+   ],
+   [
+    450.5,
+    1
+   ],
+   [
+    453.5,
+    0
+   ],
+   [
+    535.74,
+    1
+   ],
+   [
+    538.74,
+    0
+   ]
+  ],
+  "42": [
+   [
+    1.0,
+    0
+   ],
+   [
+    78.74,
+    1
+   ],
+   [
+    81.74,
+    0
+   ],
+   [
+    448.5,
+    1
+   ],
+   [
+    451.5,
+    0
+   ],
+   [
+    537.74,
+    1
+   ],
+   [
+    540.74,
+    0
+   ]
+  ],
+  "34": [
+   [
+    1.0,
+    0
+   ],
+   [
+    80.74,
+    1
+   ],
+   [
+    85.74,
+    0
+   ],
+   [
+    444.5,
+    1
+   ],
+   [
+    449.5,
+    0
+   ],
+   [
+    539.74,
+    1
+   ],
+   [
+    544.74,
+    0
+   ]
+  ],
+  "32": [
+   [
+    1.0,
+    0
+   ],
+   [
+    84.74,
+    1
+   ],
+   [
+    445.5,
+    0
+   ],
+   [
+    543.74,
+    1
+   ]
+  ]
+ },
+ "foot_penetration": {
+  "A_FoldLevel_L_L": {
+   "min_cm": -13.31,
+   "at_t": 0.3167,
+   "film_min_cm": -16.34,
+   "film_at_t": 0.3167
+  },
+  "A_FoldLevel_L_R": {
+   "min_cm": 122.82,
+   "at_t": 0.1583,
+   "film_min_cm": 122.82,
+   "film_at_t": 0.1583
+  },
+  "A_LandRoll_L": {
+   "min_cm": -9.14,
+   "at_t": 0.725,
+   "film_min_cm": -9.14,
+   "film_at_t": 0.725
+  },
+  "A_LandRoll_R": {
+   "min_cm": -9.33,
+   "at_t": 0.025,
+   "film_min_cm": -9.33,
+   "film_at_t": 0.025
+  },
+  "A_FoldDive_L_L": {
+   "min_cm": -10.19,
+   "at_t": 0.3083,
+   "film_min_cm": -16.34,
+   "film_at_t": 0.3167
+  },
+  "A_FoldDive_L_R": {
+   "min_cm": 122.82,
+   "at_t": 0.1583,
+   "film_min_cm": 122.82,
+   "film_at_t": 0.1583
+  }
+ },
+ "total_s": 11.4
+}

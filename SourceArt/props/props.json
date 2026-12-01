@@ -1,0 +1,47 @@
+{
+ "SM_ArmBlaster": {
+  "fbx": "SourceArt/props/SM_ArmBlaster.fbx",
+  "verts": 392,
+  "faces": 214,
+  "bounds_cm": {
+   "min": [
+    -216.0,
+    -26.0,
+    -26.0
+   ],
+   "max": [
+    0.0,
+    26.0,
+    33.0
+   ]
+  },
+  "material_slots": [
+   "MS_Robot",
+   "M_BlasterGlow"
+  ]
+ },
+ "SM_Missile": {
+  "fbx": "SourceArt/props/SM_Missile.fbx",
+  "verts": 208,
+  "faces": 124,
+  "bounds_cm": {
+   "min": [
+    -132.0,
+    -27.0,
+    -27.0
+   ],
+   "max": [
+    125.0,
+    27.0,
+    27.0
+   ]
+  },
+  "material_slots": [
+   "M_Missile",
+   "M_MissileGlow"
+  ]
+ },
+ "axes": "Blender +X = UE +X = firing / nose direction; UE = Blender with Y negated; cm in UE at import scale 1",
+ "SM_ArmBlaster_origin": "muzzle tip (socket Muzzle_R, no offset)",
+ "SM_Missile_origin": "centre of the body (socket Missile_L / Missile_R)"
+}

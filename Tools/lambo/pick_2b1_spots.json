@@ -1,0 +1,43 @@
+{
+ "source": "~/RobotJetWorld/SourceArt/world/city/city_instances.json",
+ "start": [
+  7.8,
+  -913.0
+ ],
+ "sedan": {
+  "x": -143.0,
+  "y": -856.6625,
+  "z": 0.0,
+  "yaw": -179.2918035745484,
+  "group": "dress_parked_cars"
+ },
+ "bus": {
+  "x": 241.0,
+  "y": -841.1965,
+  "z": 0.0,
+  "lane_x": 241.01504801901694,
+  "lane_y": -844.7964685494632,
+  "yaw": 0.23949735846627054,
+  "side_sign": -1,
+  "group": "dress_parked_cars"
+ },
+ "lamps": {
+  "x": -70.0,
+  "y": -858.6,
+  "z": 0.15,
+  "yaw": -180.0,
+  "n": 5,
+  "u_last": 160.0,
+  "sidewalk_w_sign": 1.0,
+  "arm_yaw": 90.0
+ },
+ "kerb": {
+  "x": -90.0,
+  "y": -858.0,
+  "z": 0.15,
+  "yaw": -180.0,
+  "road_w_sign": -1.0,
+  "lamp_x": -70.0,
+  "lamp_y": -858.6
+ }
+}

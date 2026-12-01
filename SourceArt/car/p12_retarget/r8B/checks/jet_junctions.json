@@ -1,0 +1,181 @@
+{
+ "join_cm": 2.0,
+ "joins": [
+  {
+   "end": "A_CrashFallBack",
+   "start": "A_CrashFallBack",
+   "jet_cm": 0.0
+  },
+  {
+   "end": "A_FallLoop",
+   "start": "A_FallLoop",
+   "jet_cm": 0.0
+  },
+  {
+   "end": "A_Idle",
+   "start": "A_Idle",
+   "jet_cm": 0.0
+  },
+  {
+   "end": "A_ShootAim_R",
+   "start": "A_ShootAim_R",
+   "jet_cm": 0.0
+  },
+  {
+   "end": "A_Walk",
+   "start": "A_Walk",
+   "jet_cm": 0.0
+  },
+  {
+   "end": "A_GetUpBack",
+   "start": "A_KnockBack",
+   "jet_cm": 0.0
+  },
+  {
+   "end": "A_Run",
+   "start": "A_Run",
+   "jet_cm": 0.0
+  },
+  {
+   "end": "A_KnockBack",
+   "start": "A_LandBack",
+   "jet_cm": 0.001
+  },
+  {
+   "end": "A_Idle",
+   "start": "A_KnockBack",
+   "jet_cm": 0.005
+  },
+  {
+   "end": "A_GetUpBack",
+   "start": "A_Idle",
+   "jet_cm": 0.005
+  },
+  {
+   "end": "A_LandRoll",
+   "start": "A_Run",
+   "jet_cm": 0.549
+  },
+  {
+   "end": "A_LandRoll_Tuck",
+   "start": "A_Run",
+   "jet_cm": 1.725
+  },
+  {
+   "end": "A_ShootAim_R",
+   "start": "A_ShootRecoil_R",
+   "jet_cm": 1.945
+  },
+  {
+   "end": "A_ShootRecoil_R",
+   "start": "A_ShootAim_R",
+   "jet_cm": 1.945
+  }
+ ],
+ "best_next": {
+  "A_CrashFallBack": {
+   "start": "A_CrashFallBack",
+   "jet_cm": 0.0
+  },
+  "A_FallLoop": {
+   "start": "A_FallLoop",
+   "jet_cm": 0.0
+  },
+  "A_GetUpBack": {
+   "start": "A_KnockBack",
+   "jet_cm": 0.0
+  },
+  "A_HurtFlinch_F": {
+   "start": "A_Idle",
+   "jet_cm": 125.701
+  },
+  "A_HurtFlinch_L": {
+   "start": "A_HurtFlinch_R",
+   "jet_cm": 4.894
+  },
+  "A_HurtFlinch_R": {
+   "start": "A_HurtFlinch_L",
+   "jet_cm": 5.187
+  },
+  "A_Idle": {
+   "start": "A_Idle",
+   "jet_cm": 0.0
+  },
+  "A_KnockBack": {
+   "start": "A_LandBack",
+   "jet_cm": 0.001
+  },
+  "A_LandBack": {
+   "start": "A_GetUpBack",
+   "jet_cm": 20.913
+  },
+  "A_LandHeavy": {
+   "start": "A_HurtFlinch_R",
+   "jet_cm": 16.091
+  },
+  "A_LandLight": {
+   "start": "A_HurtFlinch_L",
+   "jet_cm": 3.2
+  },
+  "A_LandRoll_Mirror": {
+   "start": "A_FallPose",
+   "jet_cm": 294.118
+  },
+  "A_LandRoll_Tuck": {
+   "start": "A_Run",
+   "jet_cm": 1.725
+  },
+  "A_PunchCross_R": {
+   "start": "A_LandHeavy",
+   "jet_cm": 259.214
+  },
+  "A_PunchHook_R": {
+   "start": "A_PunchCross_R",
+   "jet_cm": 78.999
+  },
+  "A_PunchJab_L": {
+   "start": "A_PunchCross_R",
+   "jet_cm": 247.323
+  },
+  "A_ShootAim_R": {
+   "start": "A_ShootAim_R",
+   "jet_cm": 0.0
+  },
+  "A_ShootRecoil_R": {
+   "start": "A_ShootAim_R",
+   "jet_cm": 1.945
+  },
+  "A_TurnInPlace_L180": {
+   "start": "A_LandLight",
+   "jet_cm": 291.475
+  },
+  "A_TurnInPlace_L90": {
+   "start": "A_PunchCross_R",
+   "jet_cm": 566.669
+  },
+  "A_TurnInPlace_R180": {
+   "start": "A_LandHeavy",
+   "jet_cm": 279.088
+  },
+  "A_TurnInPlace_R90": {
+   "start": "A_TurnInPlace_L180",
+   "jet_cm": 576.861
+  },
+  "A_Walk": {
+   "start": "A_Walk",
+   "jet_cm": 0.0
+  },
+  "A_FallPose": {
+   "start": "A_LandRoll",
+   "jet_cm": 94.297
+  },
+  "A_LandRoll": {
+   "start": "A_Run",
+   "jet_cm": 0.549
+  },
+  "A_Run": {
+   "start": "A_Run",
+   "jet_cm": 0.0
+  }
+ }
+}

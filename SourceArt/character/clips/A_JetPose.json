@@ -1,0 +1,138 @@
+{
+ "clip": "A_JetPose",
+ "fps": 120,
+ "duration": 0.5,
+ "frames_film": [
+  300,
+  300
+ ],
+ "keys": 61,
+ "carrier_speed": 0.0,
+ "loop": false,
+ "push_foot": null,
+ "takeoff_time": null,
+ "switch_t": null,
+ "phases": [
+  {
+   "t0": 0.0,
+   "t1": 0.5,
+   "kind": "air"
+  }
+ ],
+ "boundaries": [],
+ "end_body": null,
+ "stages": {
+  "43": [],
+  "41": [],
+  "42": [],
+  "34": [],
+  "32": [
+   [
+    0.0,
+    0.5
+   ]
+  ]
+ },
+ "events": [],
+ "morph": {
+  "NoseBend": [
+   [
+    0.0,
+    1.0
+   ],
+   [
+    0.5,
+    1.0
+   ]
+  ]
+ },
+ "centroid": [
+  [
+   0.0,
+   0.0,
+   -0.0,
+   400.0
+  ],
+  [
+   0.04167,
+   0.0,
+   -0.0,
+   400.0
+  ],
+  [
+   0.08333,
+   0.0,
+   -0.0,
+   400.0
+  ],
+  [
+   0.125,
+   0.0,
+   -0.0,
+   400.0
+  ],
+  [
+   0.16667,
+   0.0,
+   -0.0,
+   400.0
+  ],
+  [
+   0.20833,
+   0.0,
+   -0.0,
+   400.0
+  ],
+  [
+   0.25,
+   0.0,
+   -0.0,
+   400.0
+  ],
+  [
+   0.29167,
+   0.0,
+   -0.0,
+   400.0
+  ],
+  [
+   0.33333,
+   0.0,
+   -0.0,
+   400.0
+  ],
+  [
+   0.375,
+   0.0,
+   -0.0,
+   400.0
+  ],
+  [
+   0.41667,
+   0.0,
+   -0.0,
+   400.0
+  ],
+  [
+   0.45833,
+   0.0,
+   -0.0,
+   400.0
+  ],
+  [
+   0.5,
+   0.0,
+   -0.0,
+   400.0
+  ]
+ ],
+ "centroid_space": "cm relative to root, UE component space (Blender x, -y, z): +Y = forward (the leader mesh has yaw -90, so actor +X)",
+ "foot_flat": {
+  "L": [],
+  "R": []
+ },
+ "ground_cm": null,
+ "fixes": [],
+ "derived_from": null,
+ "notes": "root is keyed identity (in place); move the actor at carrier_speed (play rate = v / carrier_speed on ground). Stage intervals are [on, off) clip seconds from the film's fade edges; hidden stages stay posed (hide the components). NoseBend is NOT in the FBX (animation-only): drive the morph from 'morph'. Events after switch_t (e.g. ignite) are real film times."
+}

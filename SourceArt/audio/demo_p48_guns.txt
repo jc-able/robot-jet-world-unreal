@@ -1,0 +1,20 @@
+demo_p48_guns.m4a / .wav: P48 gun sounds, old (P44) against new. No voice; 0.5 s of silence between sections.
+Mono cues in the middle of the stereo field, the game's levels (cues.json gains), the main demo's master gain and
+-1 dBTP limiter. 56.5 s, integrated -16.7 LUFS, true peak -1.2 dBTP.
+
+0:00.50 - 0:01.10  A1 OLD arm gun: plasma shot, single  (momentary max -17.7 LUFS)
+0:01.60 - 0:03.00  A2 NEW arm gun: high-caliber shot, single (with its outdoor echo)  (momentary max -17.0 LUFS)
+0:03.50 - 0:06.00  A3 OLD arm gun held: 6 shots/s for 2 s  (momentary max -12.8 LUFS)
+0:06.50 - 0:09.50  A4 NEW arm gun held: 6 shots/s for 2 s (variants rotate, pitch +-3 %)  (momentary max -12.6 LUFS)
+0:10.00 - 0:13.00  A5 NEW enemy arm gun: 3 shots/s for 2 s, at -3 dB  (momentary max -17.4 LUFS)
+0:13.50 - 0:17.10  B1 OLD jet guns: 2 s burst + tail  (momentary max -15.3 LUFS)
+0:17.60 - 0:21.80  B2 NEW jet guns: 2 s burst (20 rounds/s) + tail  (momentary max -15.4 LUFS)
+0:22.30 - 0:26.30  C1 NEW bullet on metal, single hits: plain, ricochet, plain, ricochet  (momentary max -19.3 LUFS)
+0:26.80 - 0:29.60  C2 NEW bullet on metal at 6 hits/s (arm gun), 2 s  (momentary max -14.8 LUFS)
+0:30.10 - 0:32.90  C3 NEW bullet on metal at 20 hits/s (jet guns, at 0.6), 2 s  (momentary max -14.9 LUFS)
+0:33.40 - 0:35.80  D1 OLD arm-gun impact on a wall: plasma bolt, 3 singles  (momentary max -19.0 LUFS)
+0:36.30 - 0:39.50  D2 NEW arm-gun impact on concrete / ground: 4 singles  (momentary max -19.0 LUFS)
+0:40.00 - 0:43.20  D3 OLD jet-gun impacts on the world (at the game's 0.5): 4 singles  (momentary max -27.7 LUFS)
+0:43.70 - 0:46.90  D4 NEW jet-gun impacts on the world, two 30 mm rounds each (at the game's 0.5): 4 singles  (momentary max -26.8 LUFS)
+0:47.40 - 0:50.60  E1 NEW in context: arm gun 6/s for 2 s, hitting a robot 40 m away (metal hits there, 3D loss + air)  (momentary max -12.2 LUFS)
+0:51.10 - 0:55.50  E2 NEW in context: jet guns 2 s on an enemy jet 150 m away (a metal hit every round at 0.6) + tail  (momentary max -15.3 LUFS)

@@ -1,0 +1,252 @@
+{
+ "groups": {
+  "TORSO": [
+   "CR_018",
+   "CR_022",
+   "CR_027",
+   "CR_039",
+   "CR_040",
+   "CR_042",
+   "CR_044",
+   "CR_047",
+   "CR_048",
+   "CR_050",
+   "CR_053",
+   "CR_058",
+   "CR_060"
+  ],
+  "HEAD": [
+   "CR_026",
+   "CR_035"
+  ],
+  "HOOD": [
+   "CR_011",
+   "CR_013",
+   "CR_031",
+   "CR_033",
+   "CR_054",
+   "CR_056"
+  ],
+  "ROOF": [
+   "CR_004",
+   "CR_006",
+   "CR_061"
+  ],
+  "SHOULDER_L": [
+   "CR_017",
+   "CR_067"
+  ],
+  "FWHEEL_L": [
+   "CR_002"
+  ],
+  "UPPERARM_L": [
+   "CR_005"
+  ],
+  "FOREARM_L": [
+   "CR_028",
+   "CR_034"
+  ],
+  "HAND_L": [
+   "CR_021",
+   "CR_049",
+   "CR_059",
+   "CR_062",
+   "CR_065"
+  ],
+  "SHOULDER_R": [
+   "CR_016",
+   "CR_064"
+  ],
+  "FWHEEL_R": [
+   "CR_025"
+  ],
+  "UPPERARM_R": [
+   "CR_015"
+  ],
+  "FOREARM_R": [
+   "CR_019",
+   "CR_036"
+  ],
+  "HAND_R": [
+   "CR_038",
+   "CR_041",
+   "CR_046"
+  ],
+  "THIGH_L": [
+   "CR_023",
+   "CR_024",
+   "CR_029",
+   "CR_043",
+   "CR_051",
+   "CR_055"
+  ],
+  "SHIN_L": [
+   "CR_010",
+   "CR_032",
+   "CR_045",
+   "CR_066"
+  ],
+  "RWHEEL_L": [
+   "CR_001"
+  ],
+  "FOOT_L": [
+   "CR_009",
+   "CR_012"
+  ],
+  "THIGH_R": [
+   "CR_014",
+   "CR_020",
+   "CR_037",
+   "CR_052"
+  ],
+  "SHIN_R": [
+   "CR_007",
+   "CR_030",
+   "CR_057",
+   "CR_063"
+  ],
+  "RWHEEL_R": [
+   "CR_000"
+  ],
+  "FOOT_R": [
+   "CR_003",
+   "CR_008"
+  ]
+ },
+ "pivots": {
+  "TORSO": [
+   0.0,
+   -0.0498,
+   0.0614
+  ],
+  "HEAD": [
+   0.0,
+   0.0516,
+   0.3825
+  ],
+  "HOOD": [
+   0.0,
+   0.0433,
+   0.3726
+  ],
+  "ROOF": [
+   0.0,
+   0.0652,
+   0.4049
+  ],
+  "SHOULDER_L": [
+   0.1332,
+   0.0102,
+   0.3456
+  ],
+  "FWHEEL_L": [
+   0.2073,
+   0.0147,
+   0.3044
+  ],
+  "UPPERARM_L": [
+   0.1383,
+   0.0217,
+   0.2993
+  ],
+  "FOREARM_L": [
+   0.2083,
+   0.0332,
+   0.169
+  ],
+  "HAND_L": [
+   0.2221,
+   -0.0162,
+   0.0285
+  ],
+  "THIGH_L": [
+   0.0709,
+   -0.0498,
+   0.0614
+  ],
+  "SHIN_L": [
+   0.0991,
+   0.0061,
+   -0.14
+  ],
+  "RWHEEL_L": [
+   0.1691,
+   0.0318,
+   -0.2675
+  ],
+  "FOOT_L": [
+   0.1395,
+   0.035,
+   -0.3611
+  ],
+  "SHOULDER_R": [
+   -0.1332,
+   0.0102,
+   0.3456
+  ],
+  "FWHEEL_R": [
+   -0.2073,
+   0.0147,
+   0.3044
+  ],
+  "UPPERARM_R": [
+   -0.1383,
+   0.0217,
+   0.2993
+  ],
+  "FOREARM_R": [
+   -0.2083,
+   0.0332,
+   0.169
+  ],
+  "HAND_R": [
+   -0.2221,
+   -0.0162,
+   0.0285
+  ],
+  "THIGH_R": [
+   -0.0709,
+   -0.0498,
+   0.0614
+  ],
+  "SHIN_R": [
+   -0.0991,
+   0.0061,
+   -0.14
+  ],
+  "RWHEEL_R": [
+   -0.1691,
+   0.0318,
+   -0.2675
+  ],
+  "FOOT_R": [
+   -0.1395,
+   0.035,
+   -0.3611
+  ]
+ },
+ "parent": {
+  "TORSO": null,
+  "HEAD": "TORSO",
+  "HOOD": "TORSO",
+  "ROOF": "TORSO",
+  "SHOULDER_L": "TORSO",
+  "FWHEEL_L": "SHOULDER_L",
+  "UPPERARM_L": "TORSO",
+  "FOREARM_L": "UPPERARM_L",
+  "HAND_L": "FOREARM_L",
+  "SHOULDER_R": "TORSO",
+  "FWHEEL_R": "SHOULDER_R",
+  "UPPERARM_R": "TORSO",
+  "FOREARM_R": "UPPERARM_R",
+  "HAND_R": "FOREARM_R",
+  "THIGH_L": "TORSO",
+  "SHIN_L": "THIGH_L",
+  "RWHEEL_L": "SHIN_L",
+  "FOOT_L": "SHIN_L",
+  "THIGH_R": "TORSO",
+  "SHIN_R": "THIGH_R",
+  "RWHEEL_R": "SHIN_R",
+  "FOOT_R": "SHIN_R"
+ }
+}

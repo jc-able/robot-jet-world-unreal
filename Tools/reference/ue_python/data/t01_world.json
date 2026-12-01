@@ -1,0 +1,211 @@
+{
+ "new_wp_level": {
+  "ok": true,
+  "sec": 0.053,
+  "result": {
+   "new_level_returned": true,
+   "world": "/Game/Probe/Maps/L_OpenWorld.L_OpenWorld",
+   "editor_world_bounds": "<Struct 'Box' (0x574f74f73c0) {min: {x: 0.000000, y: 0.000000, z: 0.000000}, max: {x: 0.000000, y: 0.000000, z: 0.000000}, is_valid: True}>",
+   "ws.world_partition": "<Object '/Game/Probe/Maps/L_OpenWorld.L_OpenWorld:PersistentLevel.WorldSettings.WorldPartition_0' (0x574aa7f3200) Class 'WorldPartition'>",
+   "ws.enable_world_partition_err": "Exception(\"WorldSettings: Failed to find property 'enable_world_partition' for attribute 'enable_world_partition' on 'WorldSettings'\")"
+  }
+ },
+ "wp_runtime_hash": {
+  "ok": true,
+  "sec": 0.001,
+  "result": {
+   "wp_class": "WorldPartition",
+   "runtime_hash_py_err": "Exception(\"WorldPartition: Failed to find property 'runtime_hash' for attribute 'runtime_hash' on 'WorldPartition'\")",
+   "wp_prop_names": [
+    "serverStreamingMode",
+    "serverStreamingOutMode",
+    "dataLayersLogicOperator",
+    "bAllowShowingHLODsInEditor",
+    "bHasStandaloneHLOD",
+    "bExternalizeHLODAssets",
+    "bDisableContentBundles",
+    "runtimeCellsTransformerStack[]",
+    "runtimeCellsTransformerStack.class",
+    "runtimeCellsTransformerStack.instance",
+    "defaultHLODLayer"
+   ],
+   "wp_runtime_hash_json_err": "RuntimeError(\"ToolsetLibrary: GetObjectProperties on '/Game/Probe/Maps/L_OpenWorld.L_OpenWorld:PersistentLevel.WorldSettings.WorldPartition_0' (WorldPartition): the following properties could not be read: RuntimeHash, bEnableStreaming\")"
+  }
+ },
+ "sky_and_lights": {
+  "ok": true,
+  "sec": 0.03,
+  "result": {
+   "sun_rot": "<Struct 'Rotator' (0x3ff721238) {pitch: -35.000000, yaw: 40.000000, roll: -0.000000}>",
+   "spatial_prop": [
+    "is_spatially_loaded",
+    "is_spatially_loaded",
+    "is_spatially_loaded",
+    "is_spatially_loaded",
+    "is_spatially_loaded",
+    "is_spatially_loaded"
+   ],
+   "ppv_unbound": true,
+   "ppv_bias": 0.5,
+   "sun_atmos": true
+  }
+ },
+ "landscape_material_layers": {
+  "ok": true,
+  "sec": 18.908,
+  "result": {
+   "connect": [
+    true,
+    true
+   ],
+   "layers_from_material": [
+    "Grass",
+    "Rock"
+   ],
+   "num_expressions": 4
+  }
+ },
+ "landscape_material_auto": {
+  "ok": true,
+  "sec": 0.895,
+  "result": {
+   "connects": [
+    true,
+    true,
+    true
+   ],
+   "num_expressions": 8
+  }
+ },
+ "create_landscape": {
+  "ok": true,
+  "sec": 9.434,
+  "result": {
+   "sec_create": 9.43,
+   "label": "Landscape",
+   "loc": "<Struct 'Vector' (0x3ff721238) {x: -50400.000000, y: -50400.000000, z: 0.000000}>",
+   "resolution": "<Struct 'IntPoint' (0x5746621cec8) {x: 1009, y: 1009}>",
+   "components": "<Struct 'IntPoint' (0x5746621ced8) {x: 16, y: 16}>",
+   "edit_layers": [
+    "Layer"
+   ],
+   "target_layers": [
+    "Grass",
+    "Rock"
+   ],
+   "bounds": "<Struct 'Box' (0x574df9a4d00) {min: {x: -50400.000000, y: -50400.000000, z: -100.000000}, max: {x: 50400.000000, y: 50400.000000, z: 100.000000}, is_valid: True}>"
+  }
+ },
+ "streaming_proxies": {
+  "ok": true,
+  "sec": 0.0,
+  "result": {
+   "landscape_actors": 1,
+   "streaming_proxies": 64,
+   "first_proxy": "LandscapeStreamingProxy_0_0_0"
+  }
+ },
+ "import_heightmap_png": {
+  "ok": true,
+  "sec": 0.04,
+  "result": {
+   "sec": 0.04
+  }
+ },
+ "read_edit_layer_heights": {
+  "ok": true,
+  "sec": 0.008,
+  "result": {
+   "sec": 0.01,
+   "count": 1018081,
+   "expected_m": {
+    "0,0": 64.5722188632848,
+    "504,504": 20.0,
+    "100,900": 30.525068598695995,
+    "1008,1008": 71.45150624419315,
+    "300,200": 93.45748888430806
+   },
+   "got_m": {
+    "0,0": 64.57,
+    "504,504": 20.0,
+    "100,900": 30.523,
+    "1008,1008": 71.453,
+    "300,200": 93.461
+   }
+  }
+ },
+ "merged_read_nullrhi": {
+  "ok": true,
+  "sec": 0.212,
+  "result": {
+   "merged_count": 1018081
+  }
+ },
+ "set_heightmap_data_python_list": {
+  "ok": true,
+  "sec": 0.123,
+  "result": {
+   "sec_set": 0.06,
+   "n": 1018081
+  }
+ },
+ "target_layer_infos_and_weights": {
+  "ok": true,
+  "sec": 0.773,
+  "result": {
+   "targets_before": [
+    "Grass",
+    "Rock"
+   ],
+   "default_folder": "/Game/Probe/Maps/L_OpenWorld_sharedassets",
+   "infos": {
+    "Grass": "/Game/Probe/Landscape/Grass_LayerInfo.Grass_LayerInfo",
+    "Rock": "/Game/Probe/Landscape/Rock_LayerInfo.Rock_LayerInfo"
+   },
+   "sec_build_lists": 0.47,
+   "sec_set_weights": 0.12,
+   "rock_fraction": 0.6949,
+   "rock_readback_fraction": 0.6949
+  }
+ },
+ "hism_10k": {
+  "ok": true,
+  "sec": 0.232,
+  "result": {
+   "fail_reason": "",
+   "comp": "HierarchicalInstancedStaticMesh",
+   "root": "<Object '/Game/Probe/Maps/L_OpenWorld.L_OpenWorld:PersistentLevel.Actor_UAID_FCB214CD04EFB11803_1264916335.DefaultSceneRoot' (0x574be4f9000) Class 'SceneComponent'>",
+   "sec_build_transforms": 0.032,
+   "sec_add_instances": 0.032,
+   "count": 10000,
+   "collision": "<CollisionEnabled.QUERY_AND_PHYSICS: 3>",
+   "profile": "BlockAll",
+   "sec_add_instance_x1000_singly": 0.167,
+   "count_after": 11000
+  }
+ },
+ "static_mesh_actors_500": {
+  "ok": true,
+  "sec": 0.086,
+  "result": {
+   "spawn_actor_from_object": null,
+   "sec_spawn_500_from_class": 0.086,
+   "mesh": "Cube"
+  }
+ },
+ "save_level_and_assets": {
+  "ok": true,
+  "sec": 1.168,
+  "result": {
+   "save_current_level": true,
+   "sec_save_level": 1.15,
+   "save_directory": true,
+   "sec_save_dir": 0.02,
+   "external_actor_files": 574,
+   "external_object_files": 0,
+   "umap": [
+    "L_OpenWorld.umap"
+   ]
+  }
+ }
+}

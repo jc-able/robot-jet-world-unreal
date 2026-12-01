@@ -1,0 +1,5 @@
+# regenerable by prep_world.py
+_gen/
+# run artefacts
+_out/*.png
+_out/*.pid

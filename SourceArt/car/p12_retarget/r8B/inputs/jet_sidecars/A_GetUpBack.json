@@ -1,0 +1,419 @@
+{
+ "clip": "A_GetUpBack",
+ "fps": 120,
+ "duration": 2.0,
+ "frames_film": null,
+ "keys": 241,
+ "carrier_speed": 1.2856,
+ "loop": false,
+ "push_foot": null,
+ "takeoff_time": null,
+ "switch_t": null,
+ "phases": [
+  {
+   "t0": 0.0,
+   "t1": 2.0,
+   "kind": "ground"
+  }
+ ],
+ "boundaries": [],
+ "end_body": null,
+ "stages": {
+  "43": [
+   [
+    0.0,
+    2.0
+   ]
+  ],
+  "41": [],
+  "42": [],
+  "34": [],
+  "32": []
+ },
+ "events": [
+  {
+   "t": 0.0,
+   "name": "getup_start"
+  },
+  {
+   "t": 0.4,
+   "name": "plant",
+   "side": "L"
+  },
+  {
+   "t": 0.4,
+   "name": "plant",
+   "side": "R"
+  },
+  {
+   "t": 0.5,
+   "name": "hand_plant",
+   "side": "R"
+  },
+  {
+   "t": 0.8,
+   "name": "hand_lift",
+   "side": "R"
+  },
+  {
+   "t": 0.85,
+   "name": "getup"
+  },
+  {
+   "t": 1.6,
+   "name": "run_ok"
+  },
+  {
+   "t": 1.6,
+   "name": "can_move"
+  },
+  {
+   "t": 2.0,
+   "name": "stand"
+  }
+ ],
+ "morph": {
+  "NoseBend": [
+   [
+    0.0,
+    0.0
+   ],
+   [
+    2.0,
+    0.0
+   ]
+  ]
+ },
+ "centroid": [
+  [
+   0.0,
+   0.15,
+   -0.35,
+   117.35
+  ],
+  [
+   0.04167,
+   -0.05,
+   -6.97,
+   118.76
+  ],
+  [
+   0.08333,
+   -1.37,
+   -13.4,
+   122.39
+  ],
+  [
+   0.125,
+   -2.23,
+   -20.04,
+   129.46
+  ],
+  [
+   0.16667,
+   -2.44,
+   -28.35,
+   138.76
+  ],
+  [
+   0.20833,
+   -2.73,
+   -38.29,
+   147.42
+  ],
+  [
+   0.25,
+   -3.09,
+   -47.5,
+   152.75
+  ],
+  [
+   0.29167,
+   -3.59,
+   -53.51,
+   155.48
+  ],
+  [
+   0.33333,
+   -4.31,
+   -55.39,
+   158.54
+  ],
+  [
+   0.375,
+   -5.23,
+   -53.93,
+   163.04
+  ],
+  [
+   0.41667,
+   -5.93,
+   -50.91,
+   168.99
+  ],
+  [
+   0.45833,
+   -6.51,
+   -48.21,
+   173.49
+  ],
+  [
+   0.5,
+   -8.21,
+   -42.4,
+   178.43
+  ],
+  [
+   0.54167,
+   -10.4,
+   -33.96,
+   182.72
+  ],
+  [
+   0.58333,
+   -12.1,
+   -24.1,
+   185.81
+  ],
+  [
+   0.625,
+   -12.84,
+   -12.18,
+   187.27
+  ],
+  [
+   0.66667,
+   -14.9,
+   1.99,
+   194.11
+  ],
+  [
+   0.70833,
+   -19.15,
+   15.31,
+   191.75
+  ],
+  [
+   0.75,
+   -24.8,
+   27.93,
+   187.69
+  ],
+  [
+   0.79167,
+   -29.85,
+   40.44,
+   187.18
+  ],
+  [
+   0.83333,
+   -33.84,
+   52.49,
+   185.28
+  ],
+  [
+   0.875,
+   -37.82,
+   64.0,
+   183.37
+  ],
+  [
+   0.91667,
+   -41.38,
+   74.16,
+   182.63
+  ],
+  [
+   0.95833,
+   -43.95,
+   82.39,
+   184.13
+  ],
+  [
+   1.0,
+   -45.21,
+   88.9,
+   188.01
+  ],
+  [
+   1.04167,
+   -45.07,
+   93.76,
+   193.71
+  ],
+  [
+   1.08333,
+   -43.69,
+   96.76,
+   200.78
+  ],
+  [
+   1.125,
+   -41.46,
+   98.15,
+   209.05
+  ],
+  [
+   1.16667,
+   -38.37,
+   98.59,
+   218.2
+  ],
+  [
+   1.20833,
+   -34.63,
+   98.46,
+   227.91
+  ],
+  [
+   1.25,
+   -30.49,
+   98.09,
+   237.82
+  ],
+  [
+   1.29167,
+   -26.15,
+   96.94,
+   248.28
+  ],
+  [
+   1.33333,
+   -21.79,
+   94.48,
+   259.47
+  ],
+  [
+   1.375,
+   -17.53,
+   91.0,
+   270.87
+  ],
+  [
+   1.41667,
+   -13.53,
+   86.84,
+   282.11
+  ],
+  [
+   1.45833,
+   -9.94,
+   82.5,
+   293.07
+  ],
+  [
+   1.5,
+   -6.8,
+   78.85,
+   305.34
+  ],
+  [
+   1.54167,
+   -4.19,
+   75.3,
+   320.89
+  ],
+  [
+   1.58333,
+   -2.31,
+   70.57,
+   339.64
+  ],
+  [
+   1.625,
+   -1.27,
+   64.46,
+   359.9
+  ],
+  [
+   1.66667,
+   -0.93,
+   57.12,
+   379.45
+  ],
+  [
+   1.70833,
+   -1.04,
+   48.9,
+   396.28
+  ],
+  [
+   1.75,
+   -1.38,
+   40.25,
+   409.09
+  ],
+  [
+   1.79167,
+   -1.76,
+   31.67,
+   417.62
+  ],
+  [
+   1.83333,
+   -2.07,
+   23.63,
+   422.36
+  ],
+  [
+   1.875,
+   -2.25,
+   16.43,
+   424.38
+  ],
+  [
+   1.91667,
+   -2.33,
+   10.06,
+   424.9
+  ],
+  [
+   1.95833,
+   -2.36,
+   4.32,
+   424.9
+  ],
+  [
+   2.0,
+   -2.36,
+   -1.1,
+   424.88
+  ]
+ ],
+ "centroid_space": "cm relative to root, UE component space (Blender x, -y, z): +Y = forward (the leader mesh has yaw -90, so actor +X)",
+ "foot_flat": {
+  "L": [
+   [
+    0.4,
+    2.0
+   ]
+  ],
+  "R": [
+   [
+    0.4,
+    2.0
+   ]
+  ]
+ },
+ "foot_contact": {
+  "L": [
+   [
+    0.4,
+    2.0
+   ]
+  ],
+  "R": [
+   [
+    0.4,
+    2.0
+   ]
+  ]
+ },
+ "foot_contact_note": "foot_flat = sole flat on the ground (lock the foot); foot_contact = heel strike -> toe-off (includes the heel rocker and the heel rise, where the foot pivots about its heel / toe)",
+ "ground_cm": 0.0,
+ "fixes": [],
+ "derived_from": "procedural (no Tripo preset contains a get-up; film leg IK, arm IK hand plants)",
+ "notes": "Get-up from the back (P44 J9): from A_LandBack's last frame (lying flat, head toward +Y): curls up with the knees drawn in (heels slide, feet flat at the A_Idle soles from 0.40 s, held there to the end), sits up on the left hand behind, rolls toward the right onto the right hand (plant 0.50-0.80 s), drives the hips forward over the feet (deep squat) and stands; everything blends into A_Idle frame 0 from 1.45 s and the last frame IS A_Idle's first. Event getup at 0.85 s (the feet take the weight, the hips leave the ground); run_ok / can_move at 1.6 s (blend into walk / run if the stick is held). Carrier: the root moves in a straight line from A_LandBack's root (under the lying centroid) to A_Idle's root, 2.57 m forward over 2.0 s (carrier_speed 1.286 m/s along the actor forward). root is keyed identity (in place); move the actor at carrier_speed (play rate = v / carrier_speed on ground). Only stage 43 (the robot) is visible.",
+ "supine": true,
+ "can_move_t": 1.6
+}

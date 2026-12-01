@@ -1,0 +1,297 @@
+{
+ "script": "verify_maps",
+ "started": "2026-11-27 01:28:36",
+ "log": [],
+ "errors": [],
+ "checks": {
+  "maps": {
+   "L_Test": {
+    "load_level": true,
+    "world": "/Game/RobotJet/Maps/L_Test.L_Test",
+    "actors": 27,
+    "actor_classes": {
+     "StaticMeshActor": 20,
+     "DirectionalLight": 1,
+     "SkyAtmosphere": 1,
+     "SkyLight": 1,
+     "VolumetricCloud": 1,
+     "ExponentialHeightFog": 1,
+     "PostProcessVolume": 1,
+     "PlayerStart": 1
+    },
+    "game_mode": "<Object '/Script/RobotJetWorld.RJGameMode' (0x4101b8d2800) Class 'Class'>",
+    "player_starts": [
+     [
+      "PlayerStart_Roof",
+      -40.0,
+      0.0,
+      244.05,
+      0.0
+     ]
+    ],
+    "instances_in_rj_instance_actors": 0,
+    "world_partition_actor_descs": "none (TypeError)",
+    "spawn_support": [
+     [
+      240.0,
+      "Tower",
+      "RJ_World"
+     ],
+     [
+      0.0,
+      "Ground_W",
+      "RJ_World"
+     ]
+    ],
+    "spawn_trace_hit_z_m": null
+   },
+   "L_World": {
+    "load_level": true,
+    "world": "/Game/RobotJet/Maps/L_World.L_World",
+    "actors": 476,
+    "actor_classes": {
+     "StaticMeshActor": 378,
+     "RJInstanceActor": 72,
+     "LandscapeStreamingProxy": 16,
+     "WorldDataLayers": 1,
+     "VolumetricCloud": 1,
+     "SkyAtmosphere": 1,
+     "ExponentialHeightFog": 1,
+     "SkyLight": 1,
+     "PlayerStart": 1,
+     "PostProcessVolume": 1,
+     "DirectionalLight": 1,
+     "Landscape": 1,
+     "WorldPartitionMiniMap": 1
+    },
+    "game_mode": "<Object '/Script/RobotJetWorld.RJGameMode' (0x4101b8d2800) Class 'Class'>",
+    "player_starts": [
+     [
+      "PlayerStart_Roof",
+      0.0,
+      -1000.0,
+      244.05,
+      90.0
+     ]
+    ],
+    "instances_in_rj_instance_actors": 248523,
+    "world_partition_actor_descs": 476,
+    "spawn_support": [
+     [
+      241.18,
+      "SM_City_TowerParapet",
+      "RJ_Parapet"
+     ],
+     [
+      0.32,
+      "SM_City_Ground_xp00_ym02",
+      "RJ_World"
+     ],
+     [
+      0.15,
+      "SM_City_Ground_xm01_ym02",
+      "RJ_World"
+     ]
+    ],
+    "spawn_trace_hit_z_m": -0.05
+   }
+  },
+  "config_slots": {
+   "mesh_robot43": "SkeletalMesh SK_Robot43",
+   "mesh_stage41": "SkeletalMesh SK_Stage41",
+   "mesh_stage42": "SkeletalMesh SK_Stage42",
+   "mesh_stage34": "SkeletalMesh SK_Stage34",
+   "mesh_jet32": "SkeletalMesh SK_Jet32",
+   "run": "RJClipData DA_A_Run",
+   "walk": "RJClipData DA_A_Walk",
+   "idle": "RJClipData DA_A_Idle",
+   "fold_level_l": "RJClipData DA_A_FoldLevel_L",
+   "fold_level_r": "RJClipData DA_A_FoldLevel_R",
+   "fold_dive_l": "RJClipData DA_A_FoldDive_L",
+   "fold_dive_r": "RJClipData DA_A_FoldDive_R",
+   "jet_pose": "RJClipData DA_A_JetPose",
+   "unfold_fall": "RJClipData DA_A_UnfoldFall",
+   "fall_pose": "RJClipData DA_A_FallPose",
+   "fall_loop": "RJClipData DA_A_FallLoop",
+   "land_roll": "RJClipData DA_A_LandRoll",
+   "land_heavy": "RJClipData DA_A_LandHeavy",
+   "land_light": "RJClipData DA_A_LandLight",
+   "audio_cues": "RJAudioCues DA_AudioCues",
+   "master_submix": "SoundSubmix SM_Master",
+   "master_limiter": "SubmixEffectDynamicsProcessorPreset SFX_MasterLimiter",
+   "afterburner": "NiagaraSystem NS_Afterburner",
+   "foot_dust": "NiagaraSystem NS_FootDust",
+   "snow_puff": "NiagaraSystem NS_SnowPuff",
+   "splash": "NiagaraSystem NS_Splash",
+   "wake": "NiagaraSystem NS_Wake",
+   "land_dust": "NiagaraSystem NS_LandDust",
+   "debris": "NiagaraSystem NS_Debris",
+   "sparks": "NiagaraSystem NS_Sparks",
+   "scrape_sparks": "NiagaraSystem NS_ScrapeSparks",
+   "jet_wash": "NiagaraSystem NS_JetWash",
+   "wind_lines": "NiagaraSystem NS_WindLines",
+   "crack_decal": "Material M_Crack"
+  },
+  "config_empty": [],
+  "surface_by_phys_mat": {
+   "PM_Hard": "<RJSurface.HARD: 0>",
+   "PM_Soft": "<RJSurface.SOFT: 1>",
+   "PM_Snow": "<RJSurface.SNOW: 2>",
+   "PM_Water": "<RJSurface.WATER: 3>"
+  },
+  "config_clips": {
+   "run": {
+    "anim": "A_Run",
+    "keys": 121,
+    "want": 121,
+    "dur": 1.0,
+    "loop": true,
+    "events": 2,
+    "skel_ok": true
+   },
+   "walk": {
+    "anim": "A_Walk",
+    "keys": 283,
+    "want": 283,
+    "dur": 2.35,
+    "loop": true,
+    "events": 2,
+    "skel_ok": true
+   },
+   "idle": {
+    "anim": "A_Idle",
+    "keys": 961,
+    "want": 961,
+    "dur": 8.0,
+    "loop": true,
+    "events": 0,
+    "skel_ok": true
+   },
+   "fold_level_l": {
+    "anim": "A_FoldLevel_L",
+    "keys": 116,
+    "want": 116,
+    "dur": 0.9583,
+    "loop": false,
+    "events": 6,
+    "skel_ok": true
+   },
+   "fold_level_r": {
+    "anim": "A_FoldLevel_R",
+    "keys": 131,
+    "want": 131,
+    "dur": 1.0833,
+    "loop": false,
+    "events": 6,
+    "skel_ok": true
+   },
+   "fold_dive_l": {
+    "anim": "A_FoldDive_L",
+    "keys": 121,
+    "want": 121,
+    "dur": 1.0,
+    "loop": false,
+    "events": 6,
+    "skel_ok": true
+   },
+   "fold_dive_r": {
+    "anim": "A_FoldDive_R",
+    "keys": 131,
+    "want": 131,
+    "dur": 1.0833,
+    "loop": false,
+    "events": 6,
+    "skel_ok": true
+   },
+   "jet_pose": {
+    "anim": "A_JetPose",
+    "keys": 61,
+    "want": 61,
+    "dur": 0.5,
+    "loop": false,
+    "events": 0,
+    "skel_ok": true
+   },
+   "unfold_fall": {
+    "anim": "A_UnfoldFall",
+    "keys": 96,
+    "want": 96,
+    "dur": 0.7917,
+    "loop": false,
+    "events": 3,
+    "skel_ok": true
+   },
+   "fall_pose": {
+    "anim": "A_FallPose",
+    "keys": 61,
+    "want": 61,
+    "dur": 0.5,
+    "loop": false,
+    "events": 0,
+    "skel_ok": true
+   },
+   "fall_loop": {
+    "anim": "A_FallLoop",
+    "keys": 289,
+    "want": 289,
+    "dur": 2.4,
+    "loop": true,
+    "events": 0,
+    "skel_ok": true
+   },
+   "land_roll": {
+    "anim": "A_LandRoll",
+    "keys": 286,
+    "want": 286,
+    "dur": 2.375,
+    "loop": false,
+    "events": 9,
+    "skel_ok": true
+   },
+   "land_heavy": {
+    "anim": "A_LandHeavy",
+    "keys": 181,
+    "want": 181,
+    "dur": 1.5,
+    "loop": false,
+    "events": 3,
+    "skel_ok": true
+   },
+   "land_light": {
+    "anim": "A_LandLight",
+    "keys": 61,
+    "want": 61,
+    "dur": 0.5,
+    "loop": false,
+    "events": 1,
+    "skel_ok": true
+   }
+  },
+  "config_clips_bad": [],
+  "cues": {
+   "events": 29,
+   "layers": 93,
+   "loops": 13,
+   "null_sounds": [],
+   "null_loops": [],
+   "attenuation": "ATT_RJ"
+  },
+  "fx_emitter_handles": {
+   "afterburner": 4,
+   "foot_dust": 3,
+   "snow_puff": 3,
+   "splash": 4,
+   "wake": 3,
+   "land_dust": 5,
+   "debris": 2,
+   "sparks": 2,
+   "scrape_sparks": 3,
+   "jet_wash": 4,
+   "wind_lines": 2
+  },
+  "asset_count": 782,
+  "content_bytes": 380162999
+ },
+ "seconds": 1.6,
+ "ok": true
+}

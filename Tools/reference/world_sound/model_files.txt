@@ -1,0 +1,3 @@
+Public copy: this file listed the 8529 3D model files found on the author's own Mac (full paths), the raw input of the
+research in docs/reference/world_sound.md. The list is left out for privacy: it named the author's folders, other projects
+and personal files, and holds nothing this game uses.

@@ -1,0 +1,7 @@
+Traceback (most recent call last):
+  File "~/RobotJetWorld/Tools/blender/car/master/fix10/check_unfold.py", line 11, in <module>
+    clip = fj.search_unfold(E, side, **kw)
+  File "~/RobotJetWorld/Tools/blender/car/master/fold_jump.py", line 1110, in search_unfold
+    best[1]['info']['search'] = tried
+    ~~~~^^^
+TypeError: 'NoneType' object is not subscriptable

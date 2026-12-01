@@ -1,0 +1,803 @@
+{
+ "clips": {
+  "A_CarPose": {
+   "fbx": {
+    "version": 7400,
+    "TimeMode": 1,
+    "CustomFrameRate": 120.0,
+    "UnitScaleFactor": 1.0,
+    "UpAxis": 2,
+    "FrontAxisSign": -1,
+    "stack_s": [
+     0.0,
+     0.5
+    ]
+   },
+   "bones": 18,
+   "action_frame_range": [
+    0.0,
+    60.0
+   ],
+   "keys_expected": 61,
+   "frames_ok": true,
+   "stack_frames": [
+    0.0,
+    60.0
+   ],
+   "rest_max_dev": 327.1975555419922,
+   "scene_fps_after_import": 120,
+   "frames": [
+    {
+     "key": 0,
+     "t": 0.0,
+     "film_frame": 0.0,
+     "visible_master": [
+      "32"
+     ],
+     "visible_sidecar": [
+      "32"
+     ],
+     "vis_match": true,
+     "max_vertex_err_cm_vs_intended": 0.0001,
+     "max_vertex_dev_cm_vs_film": 0.0,
+     "centroid_rel_cm_fbx": [
+      -0.0,
+      -0.0,
+      55.66
+     ],
+     "centroid_rel_cm_sidecar": [
+      0.0,
+      -0.0,
+      55.66
+     ]
+    },
+    {
+     "key": 12,
+     "t": 0.1,
+     "film_frame": 0.0,
+     "visible_master": [
+      "32"
+     ],
+     "visible_sidecar": [
+      "32"
+     ],
+     "vis_match": true,
+     "max_vertex_err_cm_vs_intended": 0.0001,
+     "max_vertex_dev_cm_vs_film": 0.0,
+     "centroid_rel_cm_fbx": [
+      -0.0,
+      -0.0,
+      55.66
+     ],
+     "centroid_rel_cm_sidecar": [
+      0.0,
+      -0.0,
+      55.66
+     ]
+    },
+    {
+     "key": 24,
+     "t": 0.2,
+     "film_frame": 0.0,
+     "visible_master": [
+      "32"
+     ],
+     "visible_sidecar": [
+      "32"
+     ],
+     "vis_match": true,
+     "max_vertex_err_cm_vs_intended": 0.0001,
+     "max_vertex_dev_cm_vs_film": 0.0,
+     "centroid_rel_cm_fbx": [
+      -0.0,
+      -0.0,
+      55.66
+     ],
+     "centroid_rel_cm_sidecar": [
+      0.0,
+      -0.0,
+      55.66
+     ]
+    },
+    {
+     "key": 36,
+     "t": 0.3,
+     "film_frame": 0.0,
+     "visible_master": [
+      "32"
+     ],
+     "visible_sidecar": [
+      "32"
+     ],
+     "vis_match": true,
+     "max_vertex_err_cm_vs_intended": 0.0001,
+     "max_vertex_dev_cm_vs_film": 0.0,
+     "centroid_rel_cm_fbx": [
+      -0.0,
+      -0.0,
+      55.66
+     ],
+     "centroid_rel_cm_sidecar": [
+      0.0,
+      -0.0,
+      55.66
+     ]
+    },
+    {
+     "key": 48,
+     "t": 0.4,
+     "film_frame": 0.0,
+     "visible_master": [
+      "32"
+     ],
+     "visible_sidecar": [
+      "32"
+     ],
+     "vis_match": true,
+     "max_vertex_err_cm_vs_intended": 0.0001,
+     "max_vertex_dev_cm_vs_film": 0.0,
+     "centroid_rel_cm_fbx": [
+      -0.0,
+      -0.0,
+      55.66
+     ],
+     "centroid_rel_cm_sidecar": [
+      0.0,
+      -0.0,
+      55.66
+     ]
+    },
+    {
+     "key": 60,
+     "t": 0.5,
+     "film_frame": 0.0,
+     "visible_master": [
+      "32"
+     ],
+     "visible_sidecar": [
+      "32"
+     ],
+     "vis_match": true,
+     "max_vertex_err_cm_vs_intended": 0.0001,
+     "max_vertex_dev_cm_vs_film": 0.0,
+     "centroid_rel_cm_fbx": [
+      -0.0,
+      -0.0,
+      55.66
+     ],
+     "centroid_rel_cm_sidecar": [
+      0.0,
+      -0.0,
+      55.66
+     ]
+    }
+   ],
+   "max_vertex_err_cm": 0.0001,
+   "vis_all_match": true,
+   "min_stages_visible_on_grid": 1,
+   "max_stages_visible_on_grid": 1,
+   "swap_overlaps_s": [],
+   "boundary_continuity": [],
+   "sheet": {
+    "file": "A_CarPose_sheet.png",
+    "size": [
+     1368,
+     780
+    ],
+    "layout": "columns = keys [0, 12, 24, 36, 48, 60]; rows top->bottom: master film (source, untouched) | re-imported FBX | overlay red=master only, cyan=FBX only, white=both"
+   },
+   "seconds": 0.2
+  },
+  "A_WheelSpinTest": {
+   "fbx": {
+    "version": 7400,
+    "TimeMode": 1,
+    "CustomFrameRate": 120.0,
+    "UnitScaleFactor": 1.0,
+    "UpAxis": 2,
+    "FrontAxisSign": -1,
+    "stack_s": [
+     0.0,
+     1.0
+    ]
+   },
+   "bones": 18,
+   "action_frame_range": [
+    0.0,
+    120.0
+   ],
+   "keys_expected": 121,
+   "frames_ok": true,
+   "stack_frames": [
+    0.0,
+    120.0
+   ],
+   "rest_max_dev": 327.1975555419922,
+   "scene_fps_after_import": 120,
+   "frames": [
+    {
+     "key": 0,
+     "t": 0.0,
+     "film_frame": 0.0,
+     "visible_master": [
+      "32"
+     ],
+     "visible_sidecar": [
+      "32"
+     ],
+     "vis_match": true,
+     "max_vertex_err_cm_vs_intended": 0.0001,
+     "max_vertex_dev_cm_vs_film": 0.0,
+     "centroid_rel_cm_fbx": [
+      -0.0,
+      -0.0,
+      55.66
+     ],
+     "centroid_rel_cm_sidecar": [
+      0.0,
+      -0.0,
+      55.66
+     ]
+    },
+    {
+     "key": 24,
+     "t": 0.2,
+     "film_frame": 4.8,
+     "visible_master": [
+      "32"
+     ],
+     "visible_sidecar": [
+      "32"
+     ],
+     "vis_match": true,
+     "max_vertex_err_cm_vs_intended": 0.0001,
+     "max_vertex_dev_cm_vs_film": 0.0,
+     "centroid_rel_cm_fbx": [
+      0.0,
+      -0.46,
+      56.0
+     ],
+     "centroid_rel_cm_sidecar": [
+      -0.0,
+      -0.46,
+      56.0
+     ]
+    },
+    {
+     "key": 48,
+     "t": 0.4,
+     "film_frame": 9.6,
+     "visible_master": [
+      "32"
+     ],
+     "visible_sidecar": [
+      "32"
+     ],
+     "vis_match": true,
+     "max_vertex_err_cm_vs_intended": 0.0001,
+     "max_vertex_dev_cm_vs_film": 0.0,
+     "centroid_rel_cm_fbx": [
+      0.0,
+      -0.29,
+      56.54
+     ],
+     "centroid_rel_cm_sidecar": [
+      0.0,
+      -0.29,
+      56.54
+     ]
+    },
+    {
+     "key": 72,
+     "t": 0.6,
+     "film_frame": 14.4,
+     "visible_master": [
+      "32"
+     ],
+     "visible_sidecar": [
+      "32"
+     ],
+     "vis_match": true,
+     "max_vertex_err_cm_vs_intended": 0.0002,
+     "max_vertex_dev_cm_vs_film": 0.0,
+     "centroid_rel_cm_fbx": [
+      -0.0,
+      0.29,
+      56.54
+     ],
+     "centroid_rel_cm_sidecar": [
+      -0.0,
+      0.29,
+      56.54
+     ]
+    },
+    {
+     "key": 96,
+     "t": 0.8,
+     "film_frame": 19.2,
+     "visible_master": [
+      "32"
+     ],
+     "visible_sidecar": [
+      "32"
+     ],
+     "vis_match": true,
+     "max_vertex_err_cm_vs_intended": 0.0001,
+     "max_vertex_dev_cm_vs_film": 0.0,
+     "centroid_rel_cm_fbx": [
+      -0.0,
+      0.46,
+      56.0
+     ],
+     "centroid_rel_cm_sidecar": [
+      -0.0,
+      0.46,
+      56.0
+     ]
+    },
+    {
+     "key": 120,
+     "t": 1.0,
+     "film_frame": 24.0,
+     "visible_master": [
+      "32"
+     ],
+     "visible_sidecar": [
+      "32"
+     ],
+     "vis_match": true,
+     "max_vertex_err_cm_vs_intended": 0.0001,
+     "max_vertex_dev_cm_vs_film": 0.0,
+     "centroid_rel_cm_fbx": [
+      0.0,
+      -0.0,
+      55.66
+     ],
+     "centroid_rel_cm_sidecar": [
+      -0.0,
+      -0.0,
+      55.66
+     ]
+    }
+   ],
+   "max_vertex_err_cm": 0.0002,
+   "vis_all_match": true,
+   "min_stages_visible_on_grid": 1,
+   "max_stages_visible_on_grid": 1,
+   "swap_overlaps_s": [],
+   "boundary_continuity": [],
+   "sheet": {
+    "file": "A_WheelSpinTest_sheet.png",
+    "size": [
+     1368,
+     780
+    ],
+    "layout": "columns = keys [0, 24, 48, 72, 96, 120]; rows top->bottom: master film (source, untouched) | re-imported FBX | overlay red=master only, cyan=FBX only, white=both"
+   },
+   "seconds": 0.2
+  },
+  "A_WheelSteerTest": {
+   "fbx": {
+    "version": 7400,
+    "TimeMode": 1,
+    "CustomFrameRate": 120.0,
+    "UnitScaleFactor": 1.0,
+    "UpAxis": 2,
+    "FrontAxisSign": -1,
+    "stack_s": [
+     0.0,
+     2.0
+    ]
+   },
+   "bones": 18,
+   "action_frame_range": [
+    0.0,
+    240.0
+   ],
+   "keys_expected": 241,
+   "frames_ok": true,
+   "stack_frames": [
+    0.0,
+    240.0
+   ],
+   "rest_max_dev": 327.1975555419922,
+   "scene_fps_after_import": 120,
+   "frames": [
+    {
+     "key": 0,
+     "t": 0.0,
+     "film_frame": 30.0,
+     "visible_master": [
+      "32"
+     ],
+     "visible_sidecar": [
+      "32"
+     ],
+     "vis_match": true,
+     "max_vertex_err_cm_vs_intended": 0.0001,
+     "max_vertex_dev_cm_vs_film": 0.0,
+     "centroid_rel_cm_fbx": [
+      0.0,
+      0.0,
+      55.66
+     ],
+     "centroid_rel_cm_sidecar": [
+      0.0,
+      -0.0,
+      55.66
+     ]
+    },
+    {
+     "key": 48,
+     "t": 0.4,
+     "film_frame": 39.6,
+     "visible_master": [
+      "32"
+     ],
+     "visible_sidecar": [
+      "32"
+     ],
+     "vis_match": true,
+     "max_vertex_err_cm_vs_intended": 0.0001,
+     "max_vertex_dev_cm_vs_film": 0.0,
+     "centroid_rel_cm_fbx": [
+      -0.0,
+      0.0,
+      55.66
+     ],
+     "centroid_rel_cm_sidecar": [
+      -0.0,
+      0.0,
+      55.66
+     ]
+    },
+    {
+     "key": 96,
+     "t": 0.8,
+     "film_frame": 49.2,
+     "visible_master": [
+      "32"
+     ],
+     "visible_sidecar": [
+      "32"
+     ],
+     "vis_match": true,
+     "max_vertex_err_cm_vs_intended": 0.0001,
+     "max_vertex_dev_cm_vs_film": 0.0,
+     "centroid_rel_cm_fbx": [
+      -0.0,
+      -0.0,
+      55.66
+     ],
+     "centroid_rel_cm_sidecar": [
+      -0.0,
+      0.0,
+      55.66
+     ]
+    },
+    {
+     "key": 144,
+     "t": 1.2,
+     "film_frame": 58.8,
+     "visible_master": [
+      "32"
+     ],
+     "visible_sidecar": [
+      "32"
+     ],
+     "vis_match": true,
+     "max_vertex_err_cm_vs_intended": 0.0001,
+     "max_vertex_dev_cm_vs_film": 0.0,
+     "centroid_rel_cm_fbx": [
+      -0.0,
+      0.0,
+      55.66
+     ],
+     "centroid_rel_cm_sidecar": [
+      0.0,
+      0.0,
+      55.66
+     ]
+    },
+    {
+     "key": 192,
+     "t": 1.6,
+     "film_frame": 68.4,
+     "visible_master": [
+      "32"
+     ],
+     "visible_sidecar": [
+      "32"
+     ],
+     "vis_match": true,
+     "max_vertex_err_cm_vs_intended": 0.0001,
+     "max_vertex_dev_cm_vs_film": 0.0,
+     "centroid_rel_cm_fbx": [
+      -0.0,
+      0.0,
+      55.66
+     ],
+     "centroid_rel_cm_sidecar": [
+      0.0,
+      -0.0,
+      55.66
+     ]
+    },
+    {
+     "key": 240,
+     "t": 2.0,
+     "film_frame": 78.0,
+     "visible_master": [
+      "32"
+     ],
+     "visible_sidecar": [
+      "32"
+     ],
+     "vis_match": true,
+     "max_vertex_err_cm_vs_intended": 0.0001,
+     "max_vertex_dev_cm_vs_film": 0.0,
+     "centroid_rel_cm_fbx": [
+      0.0,
+      0.0,
+      55.66
+     ],
+     "centroid_rel_cm_sidecar": [
+      0.0,
+      -0.0,
+      55.66
+     ]
+    }
+   ],
+   "max_vertex_err_cm": 0.0001,
+   "vis_all_match": true,
+   "min_stages_visible_on_grid": 1,
+   "max_stages_visible_on_grid": 1,
+   "swap_overlaps_s": [],
+   "boundary_continuity": [],
+   "sheet": {
+    "file": "A_WheelSteerTest_sheet.png",
+    "size": [
+     1368,
+     780
+    ],
+    "layout": "columns = keys [0, 48, 96, 144, 192, 240]; rows top->bottom: master film (source, untouched) | re-imported FBX | overlay red=master only, cyan=FBX only, white=both"
+   },
+   "seconds": 0.2
+  },
+  "A_CarPoseOffsetY": {
+   "fbx": {
+    "version": 7400,
+    "TimeMode": 1,
+    "CustomFrameRate": 120.0,
+    "UnitScaleFactor": 1.0,
+    "UpAxis": 2,
+    "FrontAxisSign": -1,
+    "stack_s": [
+     0.0,
+     0.5
+    ]
+   },
+   "bones": 18,
+   "action_frame_range": [
+    0.0,
+    60.0
+   ],
+   "keys_expected": 61,
+   "frames_ok": true,
+   "stack_frames": [
+    0.0,
+    60.0
+   ],
+   "rest_max_dev": 327.1975784301758,
+   "scene_fps_after_import": 120,
+   "frames": [
+    {
+     "key": 0,
+     "t": 0.0,
+     "film_frame": 0.0,
+     "visible_master": [
+      "32"
+     ],
+     "visible_sidecar": [
+      "32"
+     ],
+     "vis_match": true,
+     "max_vertex_err_cm_vs_intended": 0.0001,
+     "max_vertex_dev_cm_vs_film": 0.0,
+     "centroid_rel_cm_fbx": [
+      0.0,
+      60.0,
+      55.66
+     ],
+     "centroid_rel_cm_sidecar": [
+      0.0,
+      60.0,
+      55.66
+     ]
+    },
+    {
+     "key": 12,
+     "t": 0.1,
+     "film_frame": 0.0,
+     "visible_master": [
+      "32"
+     ],
+     "visible_sidecar": [
+      "32"
+     ],
+     "vis_match": true,
+     "max_vertex_err_cm_vs_intended": 0.0001,
+     "max_vertex_dev_cm_vs_film": 0.0,
+     "centroid_rel_cm_fbx": [
+      0.0,
+      60.0,
+      55.66
+     ],
+     "centroid_rel_cm_sidecar": [
+      0.0,
+      60.0,
+      55.66
+     ]
+    },
+    {
+     "key": 24,
+     "t": 0.2,
+     "film_frame": 0.0,
+     "visible_master": [
+      "32"
+     ],
+     "visible_sidecar": [
+      "32"
+     ],
+     "vis_match": true,
+     "max_vertex_err_cm_vs_intended": 0.0001,
+     "max_vertex_dev_cm_vs_film": 0.0,
+     "centroid_rel_cm_fbx": [
+      0.0,
+      60.0,
+      55.66
+     ],
+     "centroid_rel_cm_sidecar": [
+      0.0,
+      60.0,
+      55.66
+     ]
+    },
+    {
+     "key": 36,
+     "t": 0.3,
+     "film_frame": 0.0,
+     "visible_master": [
+      "32"
+     ],
+     "visible_sidecar": [
+      "32"
+     ],
+     "vis_match": true,
+     "max_vertex_err_cm_vs_intended": 0.0001,
+     "max_vertex_dev_cm_vs_film": 0.0,
+     "centroid_rel_cm_fbx": [
+      0.0,
+      60.0,
+      55.66
+     ],
+     "centroid_rel_cm_sidecar": [
+      0.0,
+      60.0,
+      55.66
+     ]
+    },
+    {
+     "key": 48,
+     "t": 0.4,
+     "film_frame": 0.0,
+     "visible_master": [
+      "32"
+     ],
+     "visible_sidecar": [
+      "32"
+     ],
+     "vis_match": true,
+     "max_vertex_err_cm_vs_intended": 0.0001,
+     "max_vertex_dev_cm_vs_film": 0.0,
+     "centroid_rel_cm_fbx": [
+      0.0,
+      60.0,
+      55.66
+     ],
+     "centroid_rel_cm_sidecar": [
+      0.0,
+      60.0,
+      55.66
+     ]
+    },
+    {
+     "key": 60,
+     "t": 0.5,
+     "film_frame": 0.0,
+     "visible_master": [
+      "32"
+     ],
+     "visible_sidecar": [
+      "32"
+     ],
+     "vis_match": true,
+     "max_vertex_err_cm_vs_intended": 0.0001,
+     "max_vertex_dev_cm_vs_film": 0.0,
+     "centroid_rel_cm_fbx": [
+      0.0,
+      60.0,
+      55.66
+     ],
+     "centroid_rel_cm_sidecar": [
+      0.0,
+      60.0,
+      55.66
+     ]
+    }
+   ],
+   "max_vertex_err_cm": 0.0001,
+   "vis_all_match": true,
+   "min_stages_visible_on_grid": 1,
+   "max_stages_visible_on_grid": 1,
+   "swap_overlaps_s": [],
+   "boundary_continuity": [],
+   "sheet": {
+    "file": "A_CarPoseOffsetY_sheet.png",
+    "size": [
+     1368,
+     780
+    ],
+    "layout": "columns = keys [0, 12, 24, 36, 48, 60]; rows top->bottom: master film (source, untouched) | re-imported FBX | overlay red=master only, cyan=FBX only, white=both"
+   },
+   "seconds": 0.2
+  }
+ },
+ "character": {
+  "fbx": {
+   "version": 7400,
+   "TimeMode": 1,
+   "CustomFrameRate": 120.0,
+   "UnitScaleFactor": 1.0,
+   "UpAxis": 2,
+   "FrontAxisSign": -1
+  },
+  "armature": "Armature",
+  "bones": 18,
+  "root_bones": [
+   "root"
+  ],
+  "meshes": [
+   "SK_ProxyCar32"
+  ],
+  "nosebend": false,
+  "slots": {
+   "SK_ProxyCar32": [
+    "MS_ProxyCar_0",
+    "MS_ProxyCar_1",
+    "MS_ProxyCar_2"
+   ]
+  },
+  "ik_deform": [
+   true,
+   true
+  ],
+  "robot_height_imported_units": 4.923487438779603,
+  "to_cm_factor": 100.00000672735335,
+  "robot_bounds_cm": {
+   "min": [
+    -132.47,
+    -92.13,
+    35.25
+   ],
+   "max": [
+    128.63,
+    154.75,
+    527.6
+   ]
+  }
+ },
+ "cross_clip_centroid_rel_cm": [],
+ "total_s": 0.8,
+ "config": "~/RobotJetWorld/Tools/blender/car/proxy_car/configs/proxy_car.json"
+}

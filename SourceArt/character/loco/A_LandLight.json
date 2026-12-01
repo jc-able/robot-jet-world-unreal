@@ -1,0 +1,175 @@
+{
+ "clip": "A_LandLight",
+ "fps": 120,
+ "duration": 0.5,
+ "frames_film": null,
+ "keys": 61,
+ "carrier_speed": 0.0,
+ "loop": false,
+ "push_foot": null,
+ "takeoff_time": null,
+ "switch_t": null,
+ "phases": [
+  {
+   "t0": 0.0,
+   "t1": 0.5,
+   "kind": "ground"
+  }
+ ],
+ "boundaries": [
+  {
+   "t": 0.0,
+   "kind": "touchdown",
+   "centroid_above_root_cm": [
+    400.0,
+    435.89
+   ],
+   "note": "from A_FallLoop / A_FallPose / any air clip (centroid 400 cm above root) into this ground clip"
+  }
+ ],
+ "end_body": null,
+ "stages": {
+  "43": [
+   [
+    0.0,
+    0.5
+   ]
+  ],
+  "41": [],
+  "42": [],
+  "34": [],
+  "32": []
+ },
+ "events": [
+  {
+   "t": 0.0,
+   "name": "touchdown"
+  }
+ ],
+ "morph": {
+  "NoseBend": [
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.5,
+    0.0
+   ]
+  ]
+ },
+ "centroid": [
+  [
+   0.0,
+   0.47,
+   -3.08,
+   435.89
+  ],
+  [
+   0.04167,
+   0.51,
+   1.31,
+   422.58
+  ],
+  [
+   0.08333,
+   0.53,
+   6.16,
+   408.8
+  ],
+  [
+   0.125,
+   0.53,
+   9.27,
+   399.06
+  ],
+  [
+   0.16667,
+   0.49,
+   8.8,
+   397.11
+  ],
+  [
+   0.20833,
+   0.44,
+   6.83,
+   398.92
+  ],
+  [
+   0.25,
+   0.4,
+   4.4,
+   402.47
+  ],
+  [
+   0.29167,
+   0.36,
+   1.79,
+   407.2
+  ],
+  [
+   0.33333,
+   0.29,
+   -1.73,
+   412.68
+  ],
+  [
+   0.375,
+   -0.21,
+   -6.5,
+   419.22
+  ],
+  [
+   0.41667,
+   -1.0,
+   -10.2,
+   423.58
+  ],
+  [
+   0.45833,
+   -1.59,
+   -11.55,
+   424.81
+  ],
+  [
+   0.5,
+   -1.72,
+   -11.69,
+   424.88
+  ]
+ ],
+ "centroid_space": "cm relative to root, UE component space (Blender x, -y, z): +Y = forward (the leader mesh has yaw -90, so actor +X)",
+ "foot_flat": {
+  "L": [
+   [
+    0.0,
+    0.5
+   ]
+  ],
+  "R": [
+   [
+    0.0,
+    0.5
+   ]
+  ]
+ },
+ "foot_contact": {
+  "L": [
+   [
+    0.0,
+    0.5
+   ]
+  ],
+  "R": [
+   [
+    0.0,
+    0.5
+   ]
+  ]
+ },
+ "foot_contact_note": "foot_flat = sole flat on the ground (lock the foot); foot_contact = heel strike -> toe-off (includes the heel rocker and the heel rise, where the foot pivots about its heel / toe)",
+ "ground_cm": 0.0,
+ "fixes": [],
+ "derived_from": "Tripo rig 91578ad7 presets + film IK (char_locomotion)",
+ "notes": "Light landing (small drops, < 6 m/s down): t 0 = touchdown on both feet (flat, idle stance), body falling at 4.0 m/s at t 0, knees absorb 0.53 m by 0.15 s, arms dip, back up and blended into A_Idle frame 0 from 0.3 s; the last frame (0.5 s) IS A_Idle's first. Into the run: crossfade to A_Run from ~0.2 s. In place (carrier 0). root is keyed identity (in place); move the actor at carrier_speed (play rate = v / carrier_speed on ground). Only stage 43 (the robot) is visible. Upper-body motion source: Tripo presets retargeted on rig task 91578ad7 (task 4198eeab: idle, walk, fall, jump)."
+}

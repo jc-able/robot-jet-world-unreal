@@ -1,0 +1,298 @@
+{
+ "clip": "A_HurtFlinch_F",
+ "char": "car",
+ "fps": 120,
+ "duration": 1.31667,
+ "frames_film": null,
+ "keys": 159,
+ "carrier_speed": 0.0,
+ "loop": false,
+ "push_foot": null,
+ "takeoff_time": null,
+ "switch_t": null,
+ "phases": [
+  {
+   "t0": 0.0,
+   "t1": 1.31667,
+   "kind": "ground"
+  }
+ ],
+ "boundaries": [],
+ "end_body": null,
+ "stages": {
+  "43": [
+   [
+    0.0,
+    1.31667
+   ]
+  ],
+  "41": [],
+  "34": [],
+  "32": []
+ },
+ "events": [
+  {
+   "t": 0.0,
+   "name": "hit"
+  },
+  {
+   "t": 0.37069,
+   "name": "flinch_peak"
+  }
+ ],
+ "morph": {},
+ "centroid": [
+  [
+   0.0,
+   8.12,
+   9.67,
+   254.26
+  ],
+  [
+   0.04167,
+   8.08,
+   9.51,
+   254.35
+  ],
+  [
+   0.08333,
+   7.24,
+   8.17,
+   254.57
+  ],
+  [
+   0.125,
+   6.06,
+   4.64,
+   253.53
+  ],
+  [
+   0.16667,
+   4.39,
+   -1.27,
+   251.47
+  ],
+  [
+   0.20833,
+   2.9,
+   -6.29,
+   249.79
+  ],
+  [
+   0.25,
+   2.17,
+   -9.0,
+   249.13
+  ],
+  [
+   0.29167,
+   1.29,
+   -10.81,
+   248.8
+  ],
+  [
+   0.33333,
+   -0.62,
+   -12.78,
+   248.66
+  ],
+  [
+   0.375,
+   -1.69,
+   -14.64,
+   248.31
+  ],
+  [
+   0.41667,
+   -3.01,
+   -15.62,
+   248.92
+  ],
+  [
+   0.45833,
+   -4.21,
+   -15.38,
+   248.85
+  ],
+  [
+   0.5,
+   -5.18,
+   -14.82,
+   249.36
+  ],
+  [
+   0.54167,
+   -6.05,
+   -13.97,
+   250.15
+  ],
+  [
+   0.58333,
+   -6.32,
+   -12.54,
+   248.95
+  ],
+  [
+   0.625,
+   -7.01,
+   -11.7,
+   248.71
+  ],
+  [
+   0.66667,
+   -7.64,
+   -11.0,
+   248.4
+  ],
+  [
+   0.70833,
+   -8.1,
+   -9.75,
+   248.5
+  ],
+  [
+   0.75,
+   -8.32,
+   -8.16,
+   249.0
+  ],
+  [
+   0.79167,
+   -8.3,
+   -6.1,
+   249.87
+  ],
+  [
+   0.83333,
+   -8.13,
+   -3.44,
+   251.1
+  ],
+  [
+   0.875,
+   -7.86,
+   -0.04,
+   252.46
+  ],
+  [
+   0.91667,
+   -7.14,
+   3.76,
+   253.51
+  ],
+  [
+   0.95833,
+   -6.05,
+   8.06,
+   254.19
+  ],
+  [
+   1.0,
+   -4.36,
+   11.63,
+   254.64
+  ],
+  [
+   1.04167,
+   -2.89,
+   14.2,
+   254.94
+  ],
+  [
+   1.08333,
+   -1.47,
+   15.95,
+   255.37
+  ],
+  [
+   1.125,
+   0.15,
+   17.02,
+   255.94
+  ],
+  [
+   1.16667,
+   2.02,
+   17.53,
+   256.57
+  ],
+  [
+   1.20833,
+   3.76,
+   17.44,
+   257.18
+  ],
+  [
+   1.25,
+   5.01,
+   16.87,
+   257.49
+  ],
+  [
+   1.29167,
+   6.3,
+   15.67,
+   256.18
+  ],
+  [
+   1.31667,
+   6.76,
+   15.13,
+   256.29
+  ]
+ ],
+ "centroid_space": "cm relative to root, UE component space (Blender x, -y, z): +Y = forward (read as is: DA_Car.bSidecarYIsUE = true)",
+ "foot_flat": {
+  "L": [
+   [
+    0.0,
+    1.31667
+   ]
+  ],
+  "R": [
+   [
+    0.0,
+    1.31667
+   ]
+  ]
+ },
+ "foot_contact": {
+  "L": [
+   [
+    0.0,
+    1.31667
+   ]
+  ],
+  "R": [
+   [
+    0.0,
+    1.31667
+   ]
+  ]
+ },
+ "ground_cm": 0.0,
+ "fixes": [],
+ "derived_from": "jet A_HurtFlinch_F (SourceArt/character/loco/A_HurtFlinch_F.fbx) via p12_retarget/retarget_groups.py (r8B), s_r 0.59177, k' 0.76699",
+ "layer": "upper",
+ "additive_ref": "frame 0 (== A_Idle frame 0)",
+ "hit_from": "front (head)",
+ "notes": "car robot A_HurtFlinch_F (P12 group-level retarget of the jet's A_HurtFlinch_F, lambo_p12 / lambo_moves; s_r 0.59177, time x k' 0.76699) on the r8B skeleton (export_loco_car.py). root is keyed identity (in place); move the actor at carrier_speed (play rate = v / carrier_speed on ground). Only stage 43 (the robot) is visible.",
+ "export": {
+  "tag": "r8B",
+  "tool": "Tools/blender/car/export/export_loco_car.py",
+  "source": "~/RobotJetWorld/SourceArt/car/p12_retarget/r8B/clips/A_HurtFlinch_F.json",
+  "source_kind": "p12",
+  "source_sha256": "afb5f945fc1c2c808a875a4b9bcf8725b1c086321e3ec09ac5a9df9cc115fe07",
+  "keys": 159,
+  "bones": 424,
+  "body_bone": "RIG_WORLD = the chain origin",
+  "nonrigid": 3.5762786865234375e-07,
+  "loc_offsets": [
+   "SHOULDER_L",
+   "SHOULDER_R",
+   "UPPERARM_L",
+   "UPPERARM_R"
+  ],
+  "pods_off": null
+ }
+}

@@ -1,0 +1,1235 @@
+{
+ "script": "clipcheck_ue_car",
+ "started": "2026-11-28 14:33:07",
+ "log": [
+  "    0.1 A_CarPose max part err 0.0001 centroid vs sidecar 0.0017",
+  "    0.1 A_WheelSpinTest max part err 0.0077 centroid vs sidecar 0.0068",
+  "    0.1 A_WheelSteerTest max part err 0.0061 centroid vs sidecar 0.0018",
+  "    0.1 A_CarPoseOffsetY max part err 0.0001 centroid vs sidecar 0.0017",
+  "    0.6 wheels RAW {'FWHEEL_L': {'circle_max_cm': 0.00016, 'angle_err_max_deg': 7e-05, 'vs_blender_max_cm': 0.00012, 'runtime_part_formula_cm': 0.00019, 'neg_no_hub_terms_cm': 6.6864, 'neg_axle_y_flipped_cm': 80.31093, 'neg_axle_bone_for_part_axle_cm': 25.18898}, 'FWHEEL_R': {'circle_max_cm': 0.00018, 'angle_err_max_deg': 5e-05, 'vs_blender_max_cm': 0.00018, 'runtime_part_formula_cm': 0.00017, 'neg_no_hub_terms_cm': 6.68636, 'neg_axle_y_flipped_cm': 48.06864, 'neg_axle_bone_for_part_axle_cm': 30.5402}, 'RWHEEL_L': {'circle_max_cm': 0.00011, 'angle_err_max_deg': 7e-05, 'vs_blender_max_cm': 0.00015, 'runtime_part_formula_cm': 0.0001, 'neg_no_hub_terms_cm': 5.91569, 'neg_axle_y_flipped_cm': 28.26873, 'neg_axle_bone_for_part_axle_cm': 24.27287}, 'RWHEEL_R': {'circle_max_cm': 9e-05, 'angle_err_max_deg': 6e-05, 'vs_blender_max_cm': 8e-05, 'runtime_part_formula_cm': 9e-05, 'neg_no_hub_terms_cm': 5.91569, 'neg_axle_y_flipped_cm': 88.10418, 'neg_axle_bone_for_part_axle_cm': 37.22533}}",
+  "    1.2 wheels COMPRESSED {'FWHEEL_L': {'circle_max_cm': 0.06105, 'angle_err_max_deg': 0.15712, 'vs_blender_max_cm': 0.07514, 'runtime_part_formula_cm': 0.11414, 'neg_no_hub_terms_cm': 6.69679, 'neg_axle_y_flipped_cm': 80.30798, 'neg_axle_bone_for_part_axle_cm': 25.19443}, 'FWHEEL_R': {'circle_max_cm': 0.097, 'angle_err_max_deg': 0.14733, 'vs_blender_max_cm': 0.1107, 'runtime_part_formula_cm': 0.11693, 'neg_no_hub_terms_cm': 6.68973, 'neg_axle_y_flipped_cm': 48.05789, 'neg_axle_bone_for_part_axle_cm': 30.56346}, 'RWHEEL_L': {'circle_max_cm': 0.09835, 'angle_err_max_deg': 0.18228, 'vs_blender_max_cm': 0.11912, 'runtime_part_formula_cm': 0.1629, 'neg_no_hub_terms_cm': 5.95594, 'neg_axle_y_flipped_cm': 28.25418, 'neg_axle_bone_for_part_axle_cm': 24.30647}, 'RWHEEL_R': {'circle_max_cm': 0.12001, 'angle_err_max_deg': 0.21112, 'vs_blender_max_cm': 0.12317, 'runtime_part_formula_cm': 0.15743, 'neg_no_hub_terms_cm': 5.96076, 'neg_axle_y_flipped_cm': 88.1103, 'neg_axle_bone_for_part_axle_cm': 37.22898}}",
+  "    1.3 steer RAW {'FWHEEL_L': {'hub_move_cm': 0.00014, 'angle_err_deg': 5e-05, 'runtime_group_formula_cm': 7e-05, 'max_angle_ue_deg': 28.00003, 'neg_no_hub_terms_cm': 9.24141, 'sign_at_max': {'ue_angle_deg': -28.0, 'front_x': 0.46947, 'positive_turns_right': True}}, 'FWHEEL_R': {'hub_move_cm': 0.00011, 'angle_err_deg': 6e-05, 'runtime_group_formula_cm': 0.0001, 'max_angle_ue_deg': 28.00003, 'neg_no_hub_terms_cm': 9.24144, 'sign_at_max': {'ue_angle_deg': -28.0, 'front_x': 0.46947, 'positive_turns_right': True}}, 'RWHEEL_L': {'hub_move_cm': 7e-05, 'angle_err_deg': 0.0, 'runtime_group_formula_cm': 0.0, 'max_angle_ue_deg': 0.0, 'neg_no_hub_terms_cm': 0.0, 'sign_at_max': None}, 'RWHEEL_R': {'hub_move_cm': 9e-05, 'angle_err_deg': 3e-05, 'runtime_group_formula_cm': 0.0, 'max_angle_ue_deg': 3e-05, 'neg_no_hub_terms_cm': 0.0, 'sign_at_max': None}}",
+  "    1.4 steer COMPRESSED {'FWHEEL_L': {'hub_move_cm': 0.01, 'angle_err_deg': 0.00699, 'runtime_group_formula_cm': 0.0157, 'max_angle_ue_deg': 28.00258, 'neg_no_hub_terms_cm': 9.24497, 'sign_at_max': {'ue_angle_deg': -28.0026, 'front_x': 0.46951, 'positive_turns_right': True}}, 'FWHEEL_R': {'hub_move_cm': 0.00766, 'angle_err_deg': 0.00749, 'runtime_group_formula_cm': 0.01392, 'max_angle_ue_deg': 28.00056, 'neg_no_hub_terms_cm': 9.24863, 'sign_at_max': {'ue_angle_deg': 28.0006, 'front_x': -0.46948, 'positive_turns_right': True}}, 'RWHEEL_L': {'hub_move_cm': 7e-05, 'angle_err_deg': 0.0, 'runtime_group_formula_cm': 0.0, 'max_angle_ue_deg': 0.0, 'neg_no_hub_terms_cm': 0.0, 'sign_at_max': None}, 'RWHEEL_R': {'hub_move_cm': 9e-05, 'angle_err_deg': 3e-05, 'runtime_group_formula_cm': 0.0, 'max_angle_ue_deg': 3e-05, 'neg_no_hub_terms_cm': 0.0, 'sign_at_max': None}}"
+ ],
+ "errors": [],
+ "checks": {
+  "bones": 18,
+  "clips": {
+   "A_CarPose": [
+    {
+     "eval": "RAW",
+     "t": 0.0,
+     "max_part_err_cm": 0.0001,
+     "worst_part": "PX_FWHEEL_L",
+     "ue_centroid": [
+      0.0,
+      0.0,
+      55.658
+     ],
+     "sidecar_centroid": [
+      0.0,
+      -0.0,
+      55.66
+     ],
+     "ue_vs_sidecar_cm": 0.0017
+    },
+    {
+     "eval": "RAW",
+     "t": 0.1,
+     "max_part_err_cm": 0.0001,
+     "worst_part": "PX_FWHEEL_L",
+     "ue_centroid": [
+      0.0,
+      0.0,
+      55.658
+     ],
+     "sidecar_centroid": [
+      0.0,
+      0.0,
+      55.66
+     ],
+     "ue_vs_sidecar_cm": 0.0017
+    },
+    {
+     "eval": "RAW",
+     "t": 0.2,
+     "max_part_err_cm": 0.0001,
+     "worst_part": "PX_FWHEEL_L",
+     "ue_centroid": [
+      0.0,
+      0.0,
+      55.658
+     ],
+     "sidecar_centroid": [
+      0.0,
+      0.0,
+      55.66
+     ],
+     "ue_vs_sidecar_cm": 0.0017
+    },
+    {
+     "eval": "RAW",
+     "t": 0.3,
+     "max_part_err_cm": 0.0001,
+     "worst_part": "PX_FWHEEL_L",
+     "ue_centroid": [
+      0.0,
+      0.0,
+      55.658
+     ],
+     "sidecar_centroid": [
+      0.0,
+      0.0,
+      55.66
+     ],
+     "ue_vs_sidecar_cm": 0.0017
+    },
+    {
+     "eval": "RAW",
+     "t": 0.4,
+     "max_part_err_cm": 0.0001,
+     "worst_part": "PX_FWHEEL_L",
+     "ue_centroid": [
+      0.0,
+      0.0,
+      55.658
+     ],
+     "sidecar_centroid": [
+      0.0,
+      0.0,
+      55.66
+     ],
+     "ue_vs_sidecar_cm": 0.0017
+    },
+    {
+     "eval": "RAW",
+     "t": 0.5,
+     "max_part_err_cm": 0.0001,
+     "worst_part": "PX_FWHEEL_L",
+     "ue_centroid": [
+      0.0,
+      0.0,
+      55.658
+     ],
+     "sidecar_centroid": [
+      0.0,
+      0.0,
+      55.66
+     ],
+     "ue_vs_sidecar_cm": 0.0017
+    },
+    {
+     "eval": "COMPRESSED",
+     "t": 0.0,
+     "max_part_err_cm": 0.0001,
+     "worst_part": "PX_FWHEEL_L",
+     "ue_centroid": [
+      0.0,
+      0.0,
+      55.658
+     ],
+     "sidecar_centroid": [
+      0.0,
+      -0.0,
+      55.66
+     ],
+     "ue_vs_sidecar_cm": 0.0017
+    },
+    {
+     "eval": "COMPRESSED",
+     "t": 0.1,
+     "max_part_err_cm": 0.0001,
+     "worst_part": "PX_FWHEEL_L",
+     "ue_centroid": [
+      0.0,
+      0.0,
+      55.658
+     ],
+     "sidecar_centroid": [
+      0.0,
+      0.0,
+      55.66
+     ],
+     "ue_vs_sidecar_cm": 0.0017
+    },
+    {
+     "eval": "COMPRESSED",
+     "t": 0.2,
+     "max_part_err_cm": 0.0001,
+     "worst_part": "PX_FWHEEL_L",
+     "ue_centroid": [
+      0.0,
+      0.0,
+      55.658
+     ],
+     "sidecar_centroid": [
+      0.0,
+      0.0,
+      55.66
+     ],
+     "ue_vs_sidecar_cm": 0.0017
+    },
+    {
+     "eval": "COMPRESSED",
+     "t": 0.3,
+     "max_part_err_cm": 0.0001,
+     "worst_part": "PX_FWHEEL_L",
+     "ue_centroid": [
+      0.0,
+      0.0,
+      55.658
+     ],
+     "sidecar_centroid": [
+      0.0,
+      0.0,
+      55.66
+     ],
+     "ue_vs_sidecar_cm": 0.0017
+    },
+    {
+     "eval": "COMPRESSED",
+     "t": 0.4,
+     "max_part_err_cm": 0.0001,
+     "worst_part": "PX_FWHEEL_L",
+     "ue_centroid": [
+      0.0,
+      0.0,
+      55.658
+     ],
+     "sidecar_centroid": [
+      0.0,
+      0.0,
+      55.66
+     ],
+     "ue_vs_sidecar_cm": 0.0017
+    },
+    {
+     "eval": "COMPRESSED",
+     "t": 0.5,
+     "max_part_err_cm": 0.0001,
+     "worst_part": "PX_FWHEEL_L",
+     "ue_centroid": [
+      0.0,
+      0.0,
+      55.658
+     ],
+     "sidecar_centroid": [
+      0.0,
+      0.0,
+      55.66
+     ],
+     "ue_vs_sidecar_cm": 0.0017
+    }
+   ],
+   "A_WheelSpinTest": [
+    {
+     "eval": "RAW",
+     "t": 0.0,
+     "max_part_err_cm": 0.0001,
+     "worst_part": "PX_FWHEEL_L",
+     "ue_centroid": [
+      0.0,
+      0.0,
+      55.658
+     ],
+     "sidecar_centroid": [
+      0.0,
+      -0.0,
+      55.66
+     ],
+     "ue_vs_sidecar_cm": 0.0017
+    },
+    {
+     "eval": "RAW",
+     "t": 0.20000000000000004,
+     "max_part_err_cm": 0.0001,
+     "worst_part": "PX_FWHEEL_L",
+     "ue_centroid": [
+      -0.0,
+      -0.464,
+      55.995
+     ],
+     "sidecar_centroid": [
+      0.0,
+      -0.46,
+      55.996
+     ],
+     "ue_vs_sidecar_cm": 0.0036
+    },
+    {
+     "eval": "RAW",
+     "t": 0.4000000000000001,
+     "max_part_err_cm": 0.0001,
+     "worst_part": "PX_FWHEEL_L",
+     "ue_centroid": [
+      0.0,
+      -0.286,
+      56.54
+     ],
+     "sidecar_centroid": [
+      0.0,
+      -0.28,
+      56.538
+     ],
+     "ue_vs_sidecar_cm": 0.0067
+    },
+    {
+     "eval": "RAW",
+     "t": 0.6,
+     "max_part_err_cm": 0.0001,
+     "worst_part": "PX_FWHEEL_R",
+     "ue_centroid": [
+      -0.0,
+      0.286,
+      56.54
+     ],
+     "sidecar_centroid": [
+      0.0,
+      0.28,
+      56.538
+     ],
+     "ue_vs_sidecar_cm": 0.0067
+    },
+    {
+     "eval": "RAW",
+     "t": 0.8000000000000002,
+     "max_part_err_cm": 0.0001,
+     "worst_part": "PX_FWHEEL_L",
+     "ue_centroid": [
+      -0.0,
+      0.464,
+      55.995
+     ],
+     "sidecar_centroid": [
+      0.0,
+      0.46,
+      55.996
+     ],
+     "ue_vs_sidecar_cm": 0.0036
+    },
+    {
+     "eval": "RAW",
+     "t": 1.0,
+     "max_part_err_cm": 0.0001,
+     "worst_part": "PX_FWHEEL_L",
+     "ue_centroid": [
+      0.0,
+      0.0,
+      55.658
+     ],
+     "sidecar_centroid": [
+      0.0,
+      0.0,
+      55.66
+     ],
+     "ue_vs_sidecar_cm": 0.0017
+    },
+    {
+     "eval": "COMPRESSED",
+     "t": 0.0,
+     "max_part_err_cm": 0.0033,
+     "worst_part": "PX_RWHEEL_L",
+     "ue_centroid": [
+      -0.0,
+      0.0,
+      55.658
+     ],
+     "sidecar_centroid": [
+      0.0,
+      -0.0,
+      55.66
+     ],
+     "ue_vs_sidecar_cm": 0.0018
+    },
+    {
+     "eval": "COMPRESSED",
+     "t": 0.20000000000000004,
+     "max_part_err_cm": 0.0067,
+     "worst_part": "PX_RWHEEL_L",
+     "ue_centroid": [
+      -0.0,
+      -0.463,
+      55.994
+     ],
+     "sidecar_centroid": [
+      0.0,
+      -0.46,
+      55.996
+     ],
+     "ue_vs_sidecar_cm": 0.0037
+    },
+    {
+     "eval": "COMPRESSED",
+     "t": 0.4000000000000001,
+     "max_part_err_cm": 0.0053,
+     "worst_part": "PX_RWHEEL_L",
+     "ue_centroid": [
+      0.0,
+      -0.287,
+      56.54
+     ],
+     "sidecar_centroid": [
+      0.0,
+      -0.28,
+      56.538
+     ],
+     "ue_vs_sidecar_cm": 0.0068
+    },
+    {
+     "eval": "COMPRESSED",
+     "t": 0.6,
+     "max_part_err_cm": 0.005,
+     "worst_part": "PX_RWHEEL_R",
+     "ue_centroid": [
+      -0.0,
+      0.286,
+      56.54
+     ],
+     "sidecar_centroid": [
+      0.0,
+      0.28,
+      56.538
+     ],
+     "ue_vs_sidecar_cm": 0.0067
+    },
+    {
+     "eval": "COMPRESSED",
+     "t": 0.8000000000000002,
+     "max_part_err_cm": 0.0077,
+     "worst_part": "PX_FWHEEL_L",
+     "ue_centroid": [
+      -0.0,
+      0.463,
+      55.995
+     ],
+     "sidecar_centroid": [
+      0.0,
+      0.46,
+      55.996
+     ],
+     "ue_vs_sidecar_cm": 0.0035
+    },
+    {
+     "eval": "COMPRESSED",
+     "t": 1.0,
+     "max_part_err_cm": 0.0033,
+     "worst_part": "PX_RWHEEL_L",
+     "ue_centroid": [
+      -0.0,
+      0.0,
+      55.658
+     ],
+     "sidecar_centroid": [
+      0.0,
+      0.0,
+      55.66
+     ],
+     "ue_vs_sidecar_cm": 0.0018
+    }
+   ],
+   "A_WheelSteerTest": [
+    {
+     "eval": "RAW",
+     "t": 0.0,
+     "max_part_err_cm": 0.0001,
+     "worst_part": "PX_FWHEEL_L",
+     "ue_centroid": [
+      0.0,
+      0.0,
+      55.658
+     ],
+     "sidecar_centroid": [
+      0.0,
+      -0.0,
+      55.66
+     ],
+     "ue_vs_sidecar_cm": 0.0017
+    },
+    {
+     "eval": "RAW",
+     "t": 0.4000000000000001,
+     "max_part_err_cm": 0.0001,
+     "worst_part": "PX_FWHEEL_L",
+     "ue_centroid": [
+      -0.0,
+      0.0,
+      55.658
+     ],
+     "sidecar_centroid": [
+      0.0,
+      0.0,
+      55.66
+     ],
+     "ue_vs_sidecar_cm": 0.0017
+    },
+    {
+     "eval": "RAW",
+     "t": 0.8000000000000002,
+     "max_part_err_cm": 0.0001,
+     "worst_part": "PX_RWHEEL_L",
+     "ue_centroid": [
+      -0.0,
+      0.0,
+      55.658
+     ],
+     "sidecar_centroid": [
+      0.0,
+      0.0,
+      55.66
+     ],
+     "ue_vs_sidecar_cm": 0.0017
+    },
+    {
+     "eval": "RAW",
+     "t": 1.2,
+     "max_part_err_cm": 0.0001,
+     "worst_part": "PX_FWHEEL_L",
+     "ue_centroid": [
+      0.0,
+      0.0,
+      55.658
+     ],
+     "sidecar_centroid": [
+      0.0,
+      0.0,
+      55.66
+     ],
+     "ue_vs_sidecar_cm": 0.0017
+    },
+    {
+     "eval": "RAW",
+     "t": 1.6000000000000003,
+     "max_part_err_cm": 0.0001,
+     "worst_part": "PX_RWHEEL_L",
+     "ue_centroid": [
+      -0.0,
+      0.0,
+      55.658
+     ],
+     "sidecar_centroid": [
+      0.0,
+      0.0,
+      55.66
+     ],
+     "ue_vs_sidecar_cm": 0.0017
+    },
+    {
+     "eval": "RAW",
+     "t": 2.0,
+     "max_part_err_cm": 0.0001,
+     "worst_part": "PX_FWHEEL_L",
+     "ue_centroid": [
+      0.0,
+      0.0,
+      55.658
+     ],
+     "sidecar_centroid": [
+      0.0,
+      0.0,
+      55.66
+     ],
+     "ue_vs_sidecar_cm": 0.0017
+    },
+    {
+     "eval": "COMPRESSED",
+     "t": 0.0,
+     "max_part_err_cm": 0.0061,
+     "worst_part": "PX_FWHEEL_L",
+     "ue_centroid": [
+      0.0,
+      -0.0,
+      55.658
+     ],
+     "sidecar_centroid": [
+      0.0,
+      -0.0,
+      55.66
+     ],
+     "ue_vs_sidecar_cm": 0.0017
+    },
+    {
+     "eval": "COMPRESSED",
+     "t": 0.4000000000000001,
+     "max_part_err_cm": 0.0011,
+     "worst_part": "PX_FWHEEL_L",
+     "ue_centroid": [
+      0.0,
+      0.0,
+      55.658
+     ],
+     "sidecar_centroid": [
+      0.0,
+      0.0,
+      55.66
+     ],
+     "ue_vs_sidecar_cm": 0.0018
+    },
+    {
+     "eval": "COMPRESSED",
+     "t": 0.8000000000000002,
+     "max_part_err_cm": 0.0036,
+     "worst_part": "PX_FWHEEL_L",
+     "ue_centroid": [
+      -0.0,
+      -0.0,
+      55.658
+     ],
+     "sidecar_centroid": [
+      0.0,
+      0.0,
+      55.66
+     ],
+     "ue_vs_sidecar_cm": 0.0018
+    },
+    {
+     "eval": "COMPRESSED",
+     "t": 1.2,
+     "max_part_err_cm": 0.0009,
+     "worst_part": "PX_FWHEEL_L",
+     "ue_centroid": [
+      0.0,
+      0.0,
+      55.658
+     ],
+     "sidecar_centroid": [
+      0.0,
+      0.0,
+      55.66
+     ],
+     "ue_vs_sidecar_cm": 0.0018
+    },
+    {
+     "eval": "COMPRESSED",
+     "t": 1.6000000000000003,
+     "max_part_err_cm": 0.0058,
+     "worst_part": "PX_FWHEEL_R",
+     "ue_centroid": [
+      -0.0,
+      -0.0,
+      55.658
+     ],
+     "sidecar_centroid": [
+      0.0,
+      0.0,
+      55.66
+     ],
+     "ue_vs_sidecar_cm": 0.0017
+    },
+    {
+     "eval": "COMPRESSED",
+     "t": 2.0,
+     "max_part_err_cm": 0.0061,
+     "worst_part": "PX_FWHEEL_L",
+     "ue_centroid": [
+      0.0,
+      -0.0,
+      55.658
+     ],
+     "sidecar_centroid": [
+      0.0,
+      0.0,
+      55.66
+     ],
+     "ue_vs_sidecar_cm": 0.0017
+    }
+   ],
+   "A_CarPoseOffsetY": [
+    {
+     "eval": "RAW",
+     "t": 0.0,
+     "max_part_err_cm": 0.0001,
+     "worst_part": "PX_FWHEEL_L",
+     "ue_centroid": [
+      -0.0,
+      60.0,
+      55.658
+     ],
+     "sidecar_centroid": [
+      0.0,
+      60.0,
+      55.66
+     ],
+     "ue_vs_sidecar_cm": 0.0017
+    },
+    {
+     "eval": "RAW",
+     "t": 0.1,
+     "max_part_err_cm": 0.0001,
+     "worst_part": "PX_FWHEEL_L",
+     "ue_centroid": [
+      -0.0,
+      60.0,
+      55.658
+     ],
+     "sidecar_centroid": [
+      0.0,
+      60.0,
+      55.66
+     ],
+     "ue_vs_sidecar_cm": 0.0017
+    },
+    {
+     "eval": "RAW",
+     "t": 0.2,
+     "max_part_err_cm": 0.0001,
+     "worst_part": "PX_FWHEEL_L",
+     "ue_centroid": [
+      -0.0,
+      60.0,
+      55.658
+     ],
+     "sidecar_centroid": [
+      0.0,
+      60.0,
+      55.66
+     ],
+     "ue_vs_sidecar_cm": 0.0017
+    },
+    {
+     "eval": "RAW",
+     "t": 0.3,
+     "max_part_err_cm": 0.0001,
+     "worst_part": "PX_FWHEEL_L",
+     "ue_centroid": [
+      -0.0,
+      60.0,
+      55.658
+     ],
+     "sidecar_centroid": [
+      0.0,
+      60.0,
+      55.66
+     ],
+     "ue_vs_sidecar_cm": 0.0017
+    },
+    {
+     "eval": "RAW",
+     "t": 0.4,
+     "max_part_err_cm": 0.0001,
+     "worst_part": "PX_FWHEEL_L",
+     "ue_centroid": [
+      -0.0,
+      60.0,
+      55.658
+     ],
+     "sidecar_centroid": [
+      0.0,
+      60.0,
+      55.66
+     ],
+     "ue_vs_sidecar_cm": 0.0017
+    },
+    {
+     "eval": "RAW",
+     "t": 0.5,
+     "max_part_err_cm": 0.0001,
+     "worst_part": "PX_FWHEEL_L",
+     "ue_centroid": [
+      -0.0,
+      60.0,
+      55.658
+     ],
+     "sidecar_centroid": [
+      0.0,
+      60.0,
+      55.66
+     ],
+     "ue_vs_sidecar_cm": 0.0017
+    },
+    {
+     "eval": "COMPRESSED",
+     "t": 0.0,
+     "max_part_err_cm": 0.0001,
+     "worst_part": "PX_FWHEEL_L",
+     "ue_centroid": [
+      -0.0,
+      60.0,
+      55.658
+     ],
+     "sidecar_centroid": [
+      0.0,
+      60.0,
+      55.66
+     ],
+     "ue_vs_sidecar_cm": 0.0017
+    },
+    {
+     "eval": "COMPRESSED",
+     "t": 0.1,
+     "max_part_err_cm": 0.0001,
+     "worst_part": "PX_FWHEEL_L",
+     "ue_centroid": [
+      -0.0,
+      60.0,
+      55.658
+     ],
+     "sidecar_centroid": [
+      0.0,
+      60.0,
+      55.66
+     ],
+     "ue_vs_sidecar_cm": 0.0017
+    },
+    {
+     "eval": "COMPRESSED",
+     "t": 0.2,
+     "max_part_err_cm": 0.0001,
+     "worst_part": "PX_FWHEEL_L",
+     "ue_centroid": [
+      -0.0,
+      60.0,
+      55.658
+     ],
+     "sidecar_centroid": [
+      0.0,
+      60.0,
+      55.66
+     ],
+     "ue_vs_sidecar_cm": 0.0017
+    },
+    {
+     "eval": "COMPRESSED",
+     "t": 0.3,
+     "max_part_err_cm": 0.0001,
+     "worst_part": "PX_FWHEEL_L",
+     "ue_centroid": [
+      -0.0,
+      60.0,
+      55.658
+     ],
+     "sidecar_centroid": [
+      0.0,
+      60.0,
+      55.66
+     ],
+     "ue_vs_sidecar_cm": 0.0017
+    },
+    {
+     "eval": "COMPRESSED",
+     "t": 0.4,
+     "max_part_err_cm": 0.0001,
+     "worst_part": "PX_FWHEEL_L",
+     "ue_centroid": [
+      -0.0,
+      60.0,
+      55.658
+     ],
+     "sidecar_centroid": [
+      0.0,
+      60.0,
+      55.66
+     ],
+     "ue_vs_sidecar_cm": 0.0017
+    },
+    {
+     "eval": "COMPRESSED",
+     "t": 0.5,
+     "max_part_err_cm": 0.0001,
+     "worst_part": "PX_FWHEEL_L",
+     "ue_centroid": [
+      -0.0,
+      60.0,
+      55.658
+     ],
+     "sidecar_centroid": [
+      0.0,
+      60.0,
+      55.66
+     ],
+     "ue_vs_sidecar_cm": 0.0017
+    }
+   ]
+  },
+  "wheel_keys": 121,
+  "wheels_spin": {
+   "RAW": {
+    "FWHEEL_L": {
+     "circle_max_cm": 0.00016,
+     "angle_err_max_deg": 7e-05,
+     "vs_blender_max_cm": 0.00012,
+     "runtime_part_formula_cm": 0.00019,
+     "neg_no_hub_terms_cm": 6.6864,
+     "neg_axle_y_flipped_cm": 80.31093,
+     "neg_axle_bone_for_part_axle_cm": 25.18898
+    },
+    "FWHEEL_R": {
+     "circle_max_cm": 0.00018,
+     "angle_err_max_deg": 5e-05,
+     "vs_blender_max_cm": 0.00018,
+     "runtime_part_formula_cm": 0.00017,
+     "neg_no_hub_terms_cm": 6.68636,
+     "neg_axle_y_flipped_cm": 48.06864,
+     "neg_axle_bone_for_part_axle_cm": 30.5402
+    },
+    "RWHEEL_L": {
+     "circle_max_cm": 0.00011,
+     "angle_err_max_deg": 7e-05,
+     "vs_blender_max_cm": 0.00015,
+     "runtime_part_formula_cm": 0.0001,
+     "neg_no_hub_terms_cm": 5.91569,
+     "neg_axle_y_flipped_cm": 28.26873,
+     "neg_axle_bone_for_part_axle_cm": 24.27287
+    },
+    "RWHEEL_R": {
+     "circle_max_cm": 9e-05,
+     "angle_err_max_deg": 6e-05,
+     "vs_blender_max_cm": 8e-05,
+     "runtime_part_formula_cm": 9e-05,
+     "neg_no_hub_terms_cm": 5.91569,
+     "neg_axle_y_flipped_cm": 88.10418,
+     "neg_axle_bone_for_part_axle_cm": 37.22533
+    }
+   },
+   "COMPRESSED": {
+    "FWHEEL_L": {
+     "circle_max_cm": 0.06105,
+     "angle_err_max_deg": 0.15712,
+     "vs_blender_max_cm": 0.07514,
+     "runtime_part_formula_cm": 0.11414,
+     "neg_no_hub_terms_cm": 6.69679,
+     "neg_axle_y_flipped_cm": 80.30798,
+     "neg_axle_bone_for_part_axle_cm": 25.19443
+    },
+    "FWHEEL_R": {
+     "circle_max_cm": 0.097,
+     "angle_err_max_deg": 0.14733,
+     "vs_blender_max_cm": 0.1107,
+     "runtime_part_formula_cm": 0.11693,
+     "neg_no_hub_terms_cm": 6.68973,
+     "neg_axle_y_flipped_cm": 48.05789,
+     "neg_axle_bone_for_part_axle_cm": 30.56346
+    },
+    "RWHEEL_L": {
+     "circle_max_cm": 0.09835,
+     "angle_err_max_deg": 0.18228,
+     "vs_blender_max_cm": 0.11912,
+     "runtime_part_formula_cm": 0.1629,
+     "neg_no_hub_terms_cm": 5.95594,
+     "neg_axle_y_flipped_cm": 28.25418,
+     "neg_axle_bone_for_part_axle_cm": 24.30647
+    },
+    "RWHEEL_R": {
+     "circle_max_cm": 0.12001,
+     "angle_err_max_deg": 0.21112,
+     "vs_blender_max_cm": 0.12317,
+     "runtime_part_formula_cm": 0.15743,
+     "neg_no_hub_terms_cm": 5.96076,
+     "neg_axle_y_flipped_cm": 88.1103,
+     "neg_axle_bone_for_part_axle_cm": 37.22898
+    }
+   }
+  },
+  "hubs_carpose": {
+   "RAW_FWHEEL_L": {
+    "hub_bone_vs_hub_cm": 0.00012,
+    "axle_bone_vs_axle_ue_deg": 4e-05,
+    "steer_axis_bone_vs_ue_deg": 3e-05,
+    "PX_FWHEEL_L_part_hub_vs_hub_cm": 0.00011,
+    "PX_FWHEEL_L_part_axle_vs_axle_ue_deg": 4e-05,
+    "PX_FWHEEL_L_head_off_hub_cm": 3.3431,
+    "hub_bone_norm_cm": 29.141,
+    "socket_vs_hub_cm": 0.00012,
+    "contact_z_cm": -0.0
+   },
+   "RAW_FWHEEL_R": {
+    "hub_bone_vs_hub_cm": 9e-05,
+    "axle_bone_vs_axle_ue_deg": 5e-05,
+    "steer_axis_bone_vs_ue_deg": 2e-05,
+    "PX_FWHEEL_R_part_hub_vs_hub_cm": 8e-05,
+    "PX_FWHEEL_R_part_axle_vs_axle_ue_deg": 1e-05,
+    "PX_FWHEEL_R_head_off_hub_cm": 3.3431,
+    "hub_bone_norm_cm": 29.142,
+    "socket_vs_hub_cm": 9e-05,
+    "contact_z_cm": -0.0
+   },
+   "RAW_RWHEEL_L": {
+    "hub_bone_vs_hub_cm": 7e-05,
+    "axle_bone_vs_axle_ue_deg": 3e-05,
+    "steer_axis_bone_vs_ue_deg": 8e-05,
+    "PX_RWHEEL_L_part_hub_vs_hub_cm": 4e-05,
+    "PX_RWHEEL_L_part_axle_vs_axle_ue_deg": 3e-05,
+    "PX_RWHEEL_L_head_off_hub_cm": 2.9579,
+    "hub_bone_norm_cm": 27.776,
+    "socket_vs_hub_cm": 7e-05,
+    "contact_z_cm": 0.0
+   },
+   "RAW_RWHEEL_R": {
+    "hub_bone_vs_hub_cm": 9e-05,
+    "axle_bone_vs_axle_ue_deg": 3e-05,
+    "steer_axis_bone_vs_ue_deg": 2e-05,
+    "PX_RWHEEL_R_part_hub_vs_hub_cm": 7e-05,
+    "PX_RWHEEL_R_part_axle_vs_axle_ue_deg": 3e-05,
+    "PX_RWHEEL_R_head_off_hub_cm": 2.9578,
+    "hub_bone_norm_cm": 27.775,
+    "socket_vs_hub_cm": 9e-05,
+    "contact_z_cm": 0.0
+   },
+   "RAW_CarGun_L": {
+    "bone": "HOOD",
+    "component_cm": [
+     44.019,
+     245.652,
+     29.688
+    ],
+    "vs_export_cm": 0.0001,
+    "rotator": [
+     67.8315,
+     152.4503,
+     47.8612
+    ],
+    "fwd_component": [
+     0.0,
+     1.0,
+     1e-06
+    ],
+    "up_component": [
+     0.0,
+     -1e-06,
+     1.0
+    ],
+    "fwd_vs_car_forward_deg": 4e-05,
+    "up_vs_component_up_deg": 5e-05,
+    "neg_fixed_yaw90_fwd_deg": 79.949
+   },
+   "RAW_CarGun_R": {
+    "bone": "HOOD",
+    "component_cm": [
+     -44.019,
+     245.652,
+     29.688
+    ],
+    "vs_export_cm": 8e-05,
+    "rotator": [
+     67.8315,
+     152.4503,
+     47.8612
+    ],
+    "fwd_component": [
+     0.0,
+     1.0,
+     1e-06
+    ],
+    "up_component": [
+     0.0,
+     -1e-06,
+     1.0
+    ],
+    "fwd_vs_car_forward_deg": 4e-05,
+    "up_vs_component_up_deg": 5e-05,
+    "neg_fixed_yaw90_fwd_deg": 79.949
+   },
+   "COMPRESSED_FWHEEL_L": {
+    "hub_bone_vs_hub_cm": 0.00012,
+    "axle_bone_vs_axle_ue_deg": 4e-05,
+    "steer_axis_bone_vs_ue_deg": 3e-05,
+    "PX_FWHEEL_L_part_hub_vs_hub_cm": 0.0001,
+    "PX_FWHEEL_L_part_axle_vs_axle_ue_deg": 4e-05,
+    "PX_FWHEEL_L_head_off_hub_cm": 3.3431,
+    "hub_bone_norm_cm": 29.141,
+    "socket_vs_hub_cm": 0.00012,
+    "contact_z_cm": -0.0
+   },
+   "COMPRESSED_FWHEEL_R": {
+    "hub_bone_vs_hub_cm": 8e-05,
+    "axle_bone_vs_axle_ue_deg": 5e-05,
+    "steer_axis_bone_vs_ue_deg": 1e-05,
+    "PX_FWHEEL_R_part_hub_vs_hub_cm": 7e-05,
+    "PX_FWHEEL_R_part_axle_vs_axle_ue_deg": 1e-05,
+    "PX_FWHEEL_R_head_off_hub_cm": 3.3431,
+    "hub_bone_norm_cm": 29.142,
+    "socket_vs_hub_cm": 8e-05,
+    "contact_z_cm": -0.0
+   },
+   "COMPRESSED_RWHEEL_L": {
+    "hub_bone_vs_hub_cm": 7e-05,
+    "axle_bone_vs_axle_ue_deg": 4e-05,
+    "steer_axis_bone_vs_ue_deg": 8e-05,
+    "PX_RWHEEL_L_part_hub_vs_hub_cm": 4e-05,
+    "PX_RWHEEL_L_part_axle_vs_axle_ue_deg": 3e-05,
+    "PX_RWHEEL_L_head_off_hub_cm": 2.9578,
+    "hub_bone_norm_cm": 27.776,
+    "socket_vs_hub_cm": 7e-05,
+    "contact_z_cm": 0.0
+   },
+   "COMPRESSED_RWHEEL_R": {
+    "hub_bone_vs_hub_cm": 9e-05,
+    "axle_bone_vs_axle_ue_deg": 3e-05,
+    "steer_axis_bone_vs_ue_deg": 3e-05,
+    "PX_RWHEEL_R_part_hub_vs_hub_cm": 6e-05,
+    "PX_RWHEEL_R_part_axle_vs_axle_ue_deg": 3e-05,
+    "PX_RWHEEL_R_head_off_hub_cm": 2.9578,
+    "hub_bone_norm_cm": 27.775,
+    "socket_vs_hub_cm": 9e-05,
+    "contact_z_cm": 0.0
+   },
+   "COMPRESSED_CarGun_L": {
+    "bone": "HOOD",
+    "component_cm": [
+     44.019,
+     245.652,
+     29.688
+    ],
+    "vs_export_cm": 9e-05,
+    "rotator": [
+     67.8315,
+     152.4503,
+     47.8612
+    ],
+    "fwd_component": [
+     0.0,
+     1.0,
+     1e-06
+    ],
+    "up_component": [
+     0.0,
+     -1e-06,
+     1.0
+    ],
+    "fwd_vs_car_forward_deg": 4e-05,
+    "up_vs_component_up_deg": 4e-05,
+    "neg_fixed_yaw90_fwd_deg": 79.949
+   },
+   "COMPRESSED_CarGun_R": {
+    "bone": "HOOD",
+    "component_cm": [
+     -44.019,
+     245.651,
+     29.688
+    ],
+    "vs_export_cm": 9e-05,
+    "rotator": [
+     67.8315,
+     152.4503,
+     47.8612
+    ],
+    "fwd_component": [
+     0.0,
+     1.0,
+     1e-06
+    ],
+    "up_component": [
+     0.0,
+     -1e-06,
+     1.0
+    ],
+    "fwd_vs_car_forward_deg": 4e-05,
+    "up_vs_component_up_deg": 4e-05,
+    "neg_fixed_yaw90_fwd_deg": 79.949
+   }
+  },
+  "steer_keys": 241,
+  "steer": {
+   "RAW": {
+    "FWHEEL_L": {
+     "hub_move_cm": 0.00014,
+     "angle_err_deg": 5e-05,
+     "runtime_group_formula_cm": 7e-05,
+     "max_angle_ue_deg": 28.00003,
+     "neg_no_hub_terms_cm": 9.24141,
+     "sign_at_max": {
+      "ue_angle_deg": -28.0,
+      "front_x": 0.46947,
+      "positive_turns_right": true
+     }
+    },
+    "FWHEEL_R": {
+     "hub_move_cm": 0.00011,
+     "angle_err_deg": 6e-05,
+     "runtime_group_formula_cm": 0.0001,
+     "max_angle_ue_deg": 28.00003,
+     "neg_no_hub_terms_cm": 9.24144,
+     "sign_at_max": {
+      "ue_angle_deg": -28.0,
+      "front_x": 0.46947,
+      "positive_turns_right": true
+     }
+    },
+    "RWHEEL_L": {
+     "hub_move_cm": 7e-05,
+     "angle_err_deg": 0.0,
+     "runtime_group_formula_cm": 0.0,
+     "max_angle_ue_deg": 0.0,
+     "neg_no_hub_terms_cm": 0.0,
+     "sign_at_max": null
+    },
+    "RWHEEL_R": {
+     "hub_move_cm": 9e-05,
+     "angle_err_deg": 3e-05,
+     "runtime_group_formula_cm": 0.0,
+     "max_angle_ue_deg": 3e-05,
+     "neg_no_hub_terms_cm": 0.0,
+     "sign_at_max": null
+    }
+   },
+   "COMPRESSED": {
+    "FWHEEL_L": {
+     "hub_move_cm": 0.01,
+     "angle_err_deg": 0.00699,
+     "runtime_group_formula_cm": 0.0157,
+     "max_angle_ue_deg": 28.00258,
+     "neg_no_hub_terms_cm": 9.24497,
+     "sign_at_max": {
+      "ue_angle_deg": -28.0026,
+      "front_x": 0.46951,
+      "positive_turns_right": true
+     }
+    },
+    "FWHEEL_R": {
+     "hub_move_cm": 0.00766,
+     "angle_err_deg": 0.00749,
+     "runtime_group_formula_cm": 0.01392,
+     "max_angle_ue_deg": 28.00056,
+     "neg_no_hub_terms_cm": 9.24863,
+     "sign_at_max": {
+      "ue_angle_deg": 28.0006,
+      "front_x": -0.46948,
+      "positive_turns_right": true
+     }
+    },
+    "RWHEEL_L": {
+     "hub_move_cm": 7e-05,
+     "angle_err_deg": 0.0,
+     "runtime_group_formula_cm": 0.0,
+     "max_angle_ue_deg": 0.0,
+     "neg_no_hub_terms_cm": 0.0,
+     "sign_at_max": null
+    },
+    "RWHEEL_R": {
+     "hub_move_cm": 9e-05,
+     "angle_err_deg": 3e-05,
+     "runtime_group_formula_cm": 0.0,
+     "max_angle_ue_deg": 3e-05,
+     "neg_no_hub_terms_cm": 0.0,
+     "sign_at_max": null
+    }
+   }
+  },
+  "worst": {
+   "part_err_cm": 0.0077,
+   "centroid_vs_sidecar_cm": 0.0068,
+   "wheel_circle_cm": 0.12001,
+   "wheel_vs_blender_cm": 0.12317,
+   "spin_angle_err_deg": 0.21112,
+   "hub_runtime_cm": 0.00011,
+   "axis_runtime_deg": 8e-05,
+   "spin_runtime_part_formula_cm": 0.1629,
+   "steer_hub_move_cm": 0.01,
+   "steer_angle_err_deg": 0.00749,
+   "steer_runtime_group_formula_cm": 0.0157,
+   "centroid_offset_clip_y_cm": 60.0,
+   "neg_spin_no_hub_terms_min_cm": 5.91569,
+   "neg_spin_axle_y_flipped_min_cm": 28.25418,
+   "neg_steer_no_hub_terms_min_cm": 9.24141,
+   "hub_socket_cm": 0.00012,
+   "cargun_cm": 0.0001,
+   "cargun_fwd_deg": 4e-05,
+   "cargun_up_deg": 5e-05,
+   "neg_cargun_fixed_yaw90_min_deg": 79.949,
+   "neg_spin_axle_bone_for_part_axle_min_cm": 24.27287,
+   "steer_positive_turns_right": true
+  },
+  "pass": true
+ },
+ "seconds": 1.4,
+ "ok": true
+}

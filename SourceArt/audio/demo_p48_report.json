@@ -1,0 +1,137 @@
+{
+ "duration_s": 56.5,
+ "master_gain_db": 0.2,
+ "limiter_max_gain_reduction_db": -1.33,
+ "I_lufs": -16.7,
+ "true_peak_dbtp": -1.2,
+ "sections": [
+  {
+   "t": [
+    0.5,
+    1.1
+   ],
+   "what": "A1 OLD arm gun: plasma shot, single",
+   "M_max_lufs": -17.7
+  },
+  {
+   "t": [
+    1.6,
+    3.0
+   ],
+   "what": "A2 NEW arm gun: high-caliber shot, single (with its outdoor echo)",
+   "M_max_lufs": -17.0
+  },
+  {
+   "t": [
+    3.5,
+    6.0
+   ],
+   "what": "A3 OLD arm gun held: 6 shots/s for 2 s",
+   "M_max_lufs": -12.8
+  },
+  {
+   "t": [
+    6.5,
+    9.5
+   ],
+   "what": "A4 NEW arm gun held: 6 shots/s for 2 s (variants rotate, pitch +-3 %)",
+   "M_max_lufs": -12.6
+  },
+  {
+   "t": [
+    10.0,
+    13.0
+   ],
+   "what": "A5 NEW enemy arm gun: 3 shots/s for 2 s, at -3 dB",
+   "M_max_lufs": -17.4
+  },
+  {
+   "t": [
+    13.5,
+    17.1
+   ],
+   "what": "B1 OLD jet guns: 2 s burst + tail",
+   "M_max_lufs": -15.3
+  },
+  {
+   "t": [
+    17.6,
+    21.8
+   ],
+   "what": "B2 NEW jet guns: 2 s burst (20 rounds/s) + tail",
+   "M_max_lufs": -15.4
+  },
+  {
+   "t": [
+    22.3,
+    26.3
+   ],
+   "what": "C1 NEW bullet on metal, single hits: plain, ricochet, plain, ricochet",
+   "M_max_lufs": -19.3
+  },
+  {
+   "t": [
+    26.8,
+    29.6
+   ],
+   "what": "C2 NEW bullet on metal at 6 hits/s (arm gun), 2 s",
+   "M_max_lufs": -14.8
+  },
+  {
+   "t": [
+    30.1,
+    32.9
+   ],
+   "what": "C3 NEW bullet on metal at 20 hits/s (jet guns, at 0.6), 2 s",
+   "M_max_lufs": -14.9
+  },
+  {
+   "t": [
+    33.4,
+    35.8
+   ],
+   "what": "D1 OLD arm-gun impact on a wall: plasma bolt, 3 singles",
+   "M_max_lufs": -19.0
+  },
+  {
+   "t": [
+    36.3,
+    39.5
+   ],
+   "what": "D2 NEW arm-gun impact on concrete / ground: 4 singles",
+   "M_max_lufs": -19.0
+  },
+  {
+   "t": [
+    40.0,
+    43.2
+   ],
+   "what": "D3 OLD jet-gun impacts on the world (at the game's 0.5): 4 singles",
+   "M_max_lufs": -27.7
+  },
+  {
+   "t": [
+    43.7,
+    46.9
+   ],
+   "what": "D4 NEW jet-gun impacts on the world, two 30 mm rounds each (at the game's 0.5): 4 singles",
+   "M_max_lufs": -26.8
+  },
+  {
+   "t": [
+    47.4,
+    50.6
+   ],
+   "what": "E1 NEW in context: arm gun 6/s for 2 s, hitting a robot 40 m away (metal hits there, 3D loss + air)",
+   "M_max_lufs": -12.2
+  },
+  {
+   "t": [
+    51.1,
+    55.5
+   ],
+   "what": "E2 NEW in context: jet guns 2 s on an enemy jet 150 m away (a metal hit every round at 0.6) + tail",
+   "M_max_lufs": -15.3
+  }
+ ]
+}

@@ -1,0 +1,239 @@
+{
+ "clip": "A_PunchHook_R",
+ "version": "r8B",
+ "pod_mode": "hinge",
+ "keys_jet": 98,
+ "keys_car": 76,
+ "dur_jet": 0.8083333333333333,
+ "dur_car": 0.625,
+ "k_eff": 0.7732,
+ "k_sqrt_sr": 0.76927,
+ "carrier_jet": 0.0,
+ "carrier_car": 0.0,
+ "loop": false,
+ "supine": false,
+ "ik_clamps": 0,
+ "ik_clamp_worst_ratio": null,
+ "ik_err_max_mm": 0.959,
+ "knee_pole": {
+  "n": 608,
+  "jet_pole": 608
+ },
+ "junction_blend": null,
+ "lift_max_cm": 0.0,
+ "lift_min_cm": 0.0,
+ "reach_drop_max_cm": 0.0,
+ "arm_dir_dev_deg": {
+  "UPPERARM_L": 18.842,
+  "FOREARM_L": 37.779,
+  "HAND_L": 36.367,
+  "UPPERARM_R": 28.241,
+  "FOREARM_R": 39.677,
+  "HAND_R": 38.351
+ },
+ "arm_dir_max_deg": 39.677,
+ "arm_dir_dev_deg_outside_hand_ground_fix": {
+  "UPPERARM_L": 18.842,
+  "FOREARM_L": 37.779,
+  "HAND_L": 36.367,
+  "UPPERARM_R": 28.241,
+  "FOREARM_R": 39.677,
+  "HAND_R": 38.351
+ },
+ "hand_ground_fix": {
+  "L": {
+   "keys": 0,
+   "max_dz_cm": 0.0
+  },
+  "R": {
+   "keys": 0,
+   "max_dz_cm": 0.0
+  }
+ },
+ "arm_dir_max_deg_outside_fix": 39.677,
+ "arm_dir_max_deg_outside_fix_and_pod_correction": 0.044,
+ "pods": {
+  "L": {
+   "hinge_max_deg": 44.0,
+   "hinge_keys_nonzero": 76,
+   "abduct_max_deg": 40.0,
+   "flex_max_abs_deg": 10.3,
+   "arm_correction_keys": 34,
+   "slide_max_cm": 25.0,
+   "slide_keys_nonzero": 76,
+   "solver_residual_max_cm": 5.41,
+   "solver_residual_worst": "SHOULDER_L in UPPERARM_L",
+   "hinge_only_residual_max_cm": 3.24,
+   "keys_unsolved_over_clear": 15,
+   "keys_no_solution": 10,
+   "repaired_key_sides": 7
+  },
+  "R": {
+   "hinge_max_deg": 44.0,
+   "hinge_keys_nonzero": 76,
+   "abduct_max_deg": 40.0,
+   "flex_max_abs_deg": 7.2,
+   "arm_correction_keys": 38,
+   "slide_max_cm": 25.0,
+   "slide_keys_nonzero": 76,
+   "solver_residual_max_cm": 2.01,
+   "solver_residual_worst": null,
+   "hinge_only_residual_max_cm": 1.5,
+   "keys_unsolved_over_clear": 2,
+   "keys_no_solution": 0,
+   "repaired_key_sides": 11
+  },
+  "seconds": 72.3,
+  "clip_options": {
+   "rot_grid_abd": [
+    0,
+    3,
+    6,
+    10,
+    15,
+    20,
+    25,
+    30,
+    40
+   ],
+   "rot_grid_flex": [
+    -30,
+    -20,
+    -15,
+    -10,
+    -5,
+    0,
+    5,
+    10,
+    15,
+    20,
+    30
+   ],
+   "c_max": 8
+  }
+ },
+ "foot_flat_car": {
+  "L": [
+   [
+    0.3,
+    0.36667
+   ]
+  ],
+  "R": []
+ },
+ "foot_slide_cm": {
+  "L": 0.008,
+  "R": 0.0
+ },
+ "foot_slide_cm_on_jet_flat_xk": {
+  "L": 0.008,
+  "R": 0.0
+ },
+ "foot_flat_car_5cm_only": {
+  "L": [
+   [
+    0.075,
+    0.1
+   ],
+   [
+    0.19167,
+    0.53333
+   ],
+   [
+    0.6,
+    0.625
+   ]
+  ],
+  "R": [
+   [
+    0.0,
+    0.1
+   ],
+   [
+    0.175,
+    0.625
+   ]
+  ]
+ },
+ "foot_slide_cm_5cm_only": {
+  "L": 35.665,
+  "R": 173.964
+ },
+ "jet_foot_slide_cm_5cm_rule": {
+  "L": 52.101,
+  "R": 88.939
+ },
+ "jet_foot_slide_cm_shipped_flat": {
+  "L": 0.014,
+  "R": 0.0
+ },
+ "lowest_sole_cm": -0.0,
+ "lowest_vertex_cm": -0.0,
+ "lowest_vertex_t": 0.3,
+ "ground_keys": 76,
+ "knee_continuity": {
+  "L": {
+   "kink_max_cm": 36.34,
+   "kink_max_key": 57,
+   "jet_kink_max_cm": 30.17,
+   "turn_rate_max_dps": 4360.0,
+   "jet_turn_rate_max_dps": 4360.0,
+   "turn_rate_max_key": 58
+  },
+  "R": {
+   "kink_max_cm": 25.61,
+   "kink_max_key": 60,
+   "jet_kink_max_cm": 18.09,
+   "turn_rate_max_dps": 3801.0,
+   "jet_turn_rate_max_dps": 3820.0,
+   "turn_rate_max_key": 61
+  }
+ },
+ "ground_contact": {
+  "jet_touch_keys": 53,
+  "car_float_max_cm": 1.8,
+  "car_float_max_t": 0.2167,
+  "keys_car_airborne_while_jet_touches": 0,
+  "keys_airborne_pm1key": 0,
+  "jet_body_contact_keys": 0
+ },
+ "air_keys": 0,
+ "air_hold": null,
+ "pods_off": null,
+ "ramp_repair": {
+  "keys": 0,
+  "raised": 0
+ },
+ "punch": {
+  "hit_reach_m_car": 1.44,
+  "hit_t_car": 0.2167,
+  "hit_reach_m_jet_sidecar": 2.205,
+  "hit_reach_m_jet_remeasured": 2.473,
+  "hit_t_jet": 0.0,
+  "expected_car_reach_m": 1.463,
+  "ratio_vs_expected": 0.984,
+  "hit_t_expected": 0.2577
+ },
+ "hand_plants": [],
+ "ankle_step_cm_per_key_max": {
+  "L": 6.69,
+  "R": 12.26
+ },
+ "foot_roll": {
+  "ramp_keys": 14,
+  "sigma_keys": 0.0,
+  "windows": {
+   "L": [
+    [
+     22,
+     36,
+     44,
+     58
+    ]
+   ],
+   "R": []
+  },
+  "xy_retimed": true
+ },
+ "seconds": 73.1
+}

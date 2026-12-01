@@ -1,0 +1,75 @@
+{
+ "script": "look_car",
+ "started": "2026-11-30 12:48:28",
+ "log": [
+  "    0.0 step lookbox"
+ ],
+ "errors": [],
+ "checks": {
+  "lookbox": {
+   "L_CarLook": {
+    "saved": true,
+    "bias": -0.28,
+    "sky": 0.15,
+    "sun": 6.283,
+    "wall": 0.45,
+    "floor": 0.12,
+    "softbox": 4.0,
+    "softbox_x": -600.0,
+    "fill": 1.5,
+    "subjects": [
+     "car_front",
+     "car_side"
+    ]
+   },
+   "L_RobotLook": {
+    "saved": true,
+    "bias": -0.28,
+    "sky": 0.15,
+    "sun": 6.283,
+    "wall": 0.45,
+    "floor": 0.12,
+    "softbox": 4.0,
+    "softbox_x": -600.0,
+    "fill": 1.5,
+    "subjects": [
+     "robot_front",
+     "robot_side"
+    ]
+   },
+   "L_MidLook": {
+    "saved": true,
+    "bias": -0.28,
+    "sky": 0.15,
+    "sun": 6.283,
+    "wall": 0.45,
+    "floor": 0.12,
+    "softbox": 4.0,
+    "softbox_x": -600.0,
+    "fill": 1.5,
+    "subjects": [
+     "mid34"
+    ]
+   },
+   "L_FadeLook": {
+    "saved": true,
+    "bias": -0.28,
+    "sky": 0.15,
+    "sun": 6.283,
+    "wall": 0.45,
+    "floor": 0.12,
+    "softbox": 4.0,
+    "softbox_x": -600.0,
+    "fill": 1.5,
+    "subjects": [
+     "fade_solid",
+     "fade_075",
+     "fade_050",
+     "fade_025"
+    ]
+   }
+  }
+ },
+ "seconds": 2.4,
+ "ok": true
+}

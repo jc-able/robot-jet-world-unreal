@@ -1,0 +1,53 @@
+memgate: granted 8 GB (budget was 49.0 GB, available 99.8, reserve 25.6)
+00:00.368  blend            | Read blend: "~/RobotJetWorld/SourceArt/car/master/fix9D_final/car_preview_p10.blend"
+MOTION BLUR True shutter 1.0 fps 120.0
+~/RobotJetWorld/Tools/blender/car/master/render_review.py:54: DeprecationWarning: 'World.use_nodes' is expected to be removed in Blender 6.0
+  w = sc.world or bpy.data.worlds.new('W'); sc.world = w; w.use_nodes = True
+~/RobotJetWorld/Tools/blender/car/master/render_review.py:82: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  gm = bpy.data.materials.new('GRID'); gm.use_nodes = True
+~/RobotJetWorld/Tools/blender/car/master/render_review.py:103: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  rm = bpy.data.materials.new('ROAD'); rm.use_nodes = True
+~/RobotJetWorld/Tools/blender/car/master/render_review.py:118: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  m = bpy.data.materials.new(name); m.use_nodes = True
+GLARE skipped off
+CAM TRACK ~/RobotJetWorld/SourceArt/car/master/fix9D_final/work/cam_track.json body z 0.48..3.84 fall windows [(212, 289), (554, 614), (968, 1028)] cam - body max 1.60 m
+00:01.651  render           | Saved: '~/RobotJetWorld/SourceArt/car/master/fix9D_final/review/_frames/landing_chase/00000.png'
+00:01.961  render           | Saved: '~/RobotJetWorld/SourceArt/car/master/fix9D_final/review/_frames/landing_chase/00001.png'
+00:02.240  render           | Saved: '~/RobotJetWorld/SourceArt/car/master/fix9D_final/review/_frames/landing_chase/00002.png'
+00:02.512  render           | Saved: '~/RobotJetWorld/SourceArt/car/master/fix9D_final/review/_frames/landing_chase/00003.png'
+00:02.768  render           | Saved: '~/RobotJetWorld/SourceArt/car/master/fix9D_final/review/_frames/landing_chase/00004.png'
+00:03.056  render           | Saved: '~/RobotJetWorld/SourceArt/car/master/fix9D_final/review/_frames/landing_chase/00005.png'
+00:03.333  render           | Saved: '~/RobotJetWorld/SourceArt/car/master/fix9D_final/review/_frames/landing_chase/00006.png'
+00:03.609  render           | Saved: '~/RobotJetWorld/SourceArt/car/master/fix9D_final/review/_frames/landing_chase/00007.png'
+00:03.880  render           | Saved: '~/RobotJetWorld/SourceArt/car/master/fix9D_final/review/_frames/landing_chase/00008.png'
+00:04.160  render           | Saved: '~/RobotJetWorld/SourceArt/car/master/fix9D_final/review/_frames/landing_chase/00009.png'
+00:04.456  render           | Saved: '~/RobotJetWorld/SourceArt/car/master/fix9D_final/review/_frames/landing_chase/00010.png'
+00:04.740  render           | Saved: '~/RobotJetWorld/SourceArt/car/master/fix9D_final/review/_frames/landing_chase/00011.png'
+00:05.026  render           | Saved: '~/RobotJetWorld/SourceArt/car/master/fix9D_final/review/_frames/landing_chase/00012.png'
+00:05.331  render           | Saved: '~/RobotJetWorld/SourceArt/car/master/fix9D_final/review/_frames/landing_chase/00013.png'
+00:05.621  render           | Saved: '~/RobotJetWorld/SourceArt/car/master/fix9D_final/review/_frames/landing_chase/00014.png'
+00:05.933  render           | Saved: '~/RobotJetWorld/SourceArt/car/master/fix9D_final/review/_frames/landing_chase/00015.png'
+00:06.241  render           | Saved: '~/RobotJetWorld/SourceArt/car/master/fix9D_final/review/_frames/landing_chase/00016.png'
+00:06.536  render           | Saved: '~/RobotJetWorld/SourceArt/car/master/fix9D_final/review/_frames/landing_chase/00017.png'
+00:06.826  render           | Saved: '~/RobotJetWorld/SourceArt/car/master/fix9D_final/review/_frames/landing_chase/00018.png'
+00:07.118  render           | Saved: '~/RobotJetWorld/SourceArt/car/master/fix9D_final/review/_frames/landing_chase/00019.png'
+00:07.405  render           | Saved: '~/RobotJetWorld/SourceArt/car/master/fix9D_final/review/_frames/landing_chase/00020.png'
+00:07.680  render           | Saved: '~/RobotJetWorld/SourceArt/car/master/fix9D_final/review/_frames/landing_chase/00021.png'
+00:07.954  render           | Saved: '~/RobotJetWorld/SourceArt/car/master/fix9D_final/review/_frames/landing_chase/00022.png'
+00:08.233  render           | Saved: '~/RobotJetWorld/SourceArt/car/master/fix9D_final/review/_frames/landing_chase/00023.png'
+00:08.520  render           | Saved: '~/RobotJetWorld/SourceArt/car/master/fix9D_final/review/_frames/landing_chase/00024.png'
+00:08.786  render           | Saved: '~/RobotJetWorld/SourceArt/car/master/fix9D_final/review/_frames/landing_chase/00025.png'
+00:09.046  render           | Saved: '~/RobotJetWorld/SourceArt/car/master/fix9D_final/review/_frames/landing_chase/00026.png'
+00:09.311  render           | Saved: '~/RobotJetWorld/SourceArt/car/master/fix9D_final/review/_frames/landing_chase/00027.png'
+00:09.594  render           | Saved: '~/RobotJetWorld/SourceArt/car/master/fix9D_final/review/_frames/landing_chase/00028.png'
+00:09.877  render           | Saved: '~/RobotJetWorld/SourceArt/car/master/fix9D_final/review/_frames/landing_chase/00029.png'
+00:10.128  render           | Saved: '~/RobotJetWorld/SourceArt/car/master/fix9D_final/review/_frames/landing_chase/00030.png'
+00:10.384  render           | Saved: '~/RobotJetWorld/SourceArt/car/master/fix9D_final/review/_frames/landing_chase/00031.png'
+00:10.655  render           | Saved: '~/RobotJetWorld/SourceArt/car/master/fix9D_final/review/_frames/landing_chase/00032.png'
+00:10.917  render           | Saved: '~/RobotJetWorld/SourceArt/car/master/fix9D_final/review/_frames/landing_chase/00033.png'
+00:11.182  render           | Saved: '~/RobotJetWorld/SourceArt/car/master/fix9D_final/review/_frames/landing_chase/00034.png'
+00:11.447  render           | Saved: '~/RobotJetWorld/SourceArt/car/master/fix9D_final/review/_frames/landing_chase/00035.png'
+RENDERED chase 36 frames
+Blender 5.2.2 LTS (hash d13f752e3b9c built 2026-09-15 01:49:19)
+
+Blender quit

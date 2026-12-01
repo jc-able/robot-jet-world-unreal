@@ -1,0 +1,210 @@
+{
+ "rj_skeleton": "1.0",
+ "bones": 691,
+ "rest_roundoff_cm": 1.1444091796875e-05,
+ "timing_s": {
+  "armature": 0.11,
+  "nosebend shape": 0.12,
+  "meshes": 1.56,
+  "fbx": 1.86,
+  "sockets": 1.93
+ },
+ "slot_from_material": {
+  "tripo_part_0_material": "MS_Robot_0",
+  "tripo_part_4_material": "MS_Robot_4",
+  "tripo_part_2_material": "MS_Robot_2",
+  "tripo_part_1_material": "MS_Robot_1",
+  "tripo_part_3_material": "MS_Robot_3",
+  "tripo_part_5_material": "MS_Robot_5",
+  "tripo_part_7_material": "MS_Robot_7",
+  "tripo_part_6_material": "MS_Robot_6",
+  "tripo_node_99fd92b4-2bed-4e57-8167-ad045f994825_material": "MS_S41",
+  "tripo_node_9a9a0ed8-d3b8-4808-830e-ed5f2d48bd27_material": "MS_S42",
+  "tripo_node_ce3b152b-c87c-43c5-b94b-c75dbe57520d_material": "MS_S34",
+  "tripo_node_52f58da8-29ea-4faf-84af-e9117fba3ac8_material": "MS_Jet32"
+ },
+ "meshes": {
+  "SK_Robot43": {
+   "parts": 169,
+   "verts": 21889,
+   "tris": 21846,
+   "vertex_groups": 169,
+   "slots": [
+    "MS_Robot_0",
+    "MS_Robot_4",
+    "MS_Robot_2",
+    "MS_Robot_1",
+    "MS_Robot_3",
+    "MS_Robot_5",
+    "MS_Robot_7",
+    "MS_Robot_6"
+   ],
+   "faces_per_slot": [
+    6044,
+    2178,
+    4106,
+    4118,
+    2282,
+    1576,
+    768,
+    774
+   ],
+   "shape_keys": [
+    "Basis",
+    "NoseBend"
+   ],
+   "custom_normals": true,
+   "bounds_cm": {
+    "min": [
+     -241.86,
+     -136.98,
+     -0.0
+    ],
+    "max": [
+     241.86,
+     136.98,
+     800.0
+    ]
+   }
+  },
+  "SK_Stage41": {
+   "parts": 117,
+   "verts": 15078,
+   "tris": 19205,
+   "vertex_groups": 117,
+   "slots": [
+    "MS_S41"
+   ],
+   "faces_per_slot": [
+    19205
+   ],
+   "shape_keys": [],
+   "custom_normals": true,
+   "bounds_cm": {
+    "min": [
+     -262.85,
+     -167.5,
+     -0.77
+    ],
+    "max": [
+     253.49,
+     184.75,
+     828.61
+    ]
+   }
+  },
+  "SK_Stage42": {
+   "parts": 134,
+   "verts": 16079,
+   "tris": 19240,
+   "vertex_groups": 134,
+   "slots": [
+    "MS_S42"
+   ],
+   "faces_per_slot": [
+    19240
+   ],
+   "shape_keys": [],
+   "custom_normals": true,
+   "bounds_cm": {
+    "min": [
+     -279.11,
+     -161.47,
+     -16.4
+    ],
+    "max": [
+     269.48,
+     204.55,
+     864.76
+    ]
+   }
+  },
+  "SK_Stage34": {
+   "parts": 127,
+   "verts": 16033,
+   "tris": 18929,
+   "vertex_groups": 127,
+   "slots": [
+    "MS_S34"
+   ],
+   "faces_per_slot": [
+    18929
+   ],
+   "shape_keys": [],
+   "custom_normals": true,
+   "bounds_cm": {
+    "min": [
+     -268.25,
+     -181.39,
+     -20.24
+    ],
+    "max": [
+     264.87,
+     204.65,
+     893.74
+    ]
+   }
+  },
+  "SK_Jet32": {
+   "parts": 123,
+   "verts": 13897,
+   "tris": 18708,
+   "vertex_groups": 123,
+   "slots": [
+    "MS_Jet32"
+   ],
+   "faces_per_slot": [
+    18708
+   ],
+   "shape_keys": [],
+   "custom_normals": true,
+   "bounds_cm": {
+    "min": [
+     -311.44,
+     -203.0,
+     -39.87
+    ],
+    "max": [
+     310.27,
+     244.44,
+     853.2
+    ]
+   }
+  }
+ },
+ "fbx": {
+  "path": "~/RobotJetWorld/SourceArt/character/RJ_Character.fbx",
+  "result": [
+   "FINISHED"
+  ],
+  "seconds": 0.3,
+  "bytes": 7694780
+ },
+ "burner_sockets": {
+  "Burner_L": [
+   "J_036",
+   [
+    -23.066,
+    -22.275,
+    19.464
+   ]
+  ],
+  "Burner_R": [
+   "J_017",
+   [
+    23.763,
+    -30.689,
+    13.784
+   ]
+  ],
+  "Burner_C": [
+   "J_001",
+   [
+    -34.977,
+    -32.447,
+    20.485
+   ]
+  ]
+ },
+ "total_s": 1.9
+}

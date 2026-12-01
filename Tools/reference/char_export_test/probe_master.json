@@ -1,0 +1,4316 @@
+{
+ "file": "~/RobotUltraBlender/master/v5_rev5/master.blend",
+ "fps": 24,
+ "frame_start": 1,
+ "frame_end": 623,
+ "blender": "5.2.2 LTS",
+ "collections": {
+  "CAMS": {
+   "n_obj": 11,
+   "children": []
+  },
+  "CITY": {
+   "n_obj": 0,
+   "children": [
+    "CITY_TOWER",
+    "CITY_BUILDINGS",
+    "CITY_STREET",
+    "CITY_TRAFFIC",
+    "CITY_SKY",
+    "CITY_PROTOS"
+   ]
+  },
+  "CITY_BUILDINGS": {
+   "n_obj": 352,
+   "children": []
+  },
+  "CITY_PROTOS": {
+   "n_obj": 0,
+   "children": [
+    "PROTO_roofprops",
+    "PROTO_tree_0",
+    "PROTO_tree_1",
+    "PROTO_tree_2",
+    "PROTO_tree_3",
+    "PROTO_streetlight",
+    "PROTO_trafficlight",
+    "PROTO_car_sedan",
+    "PROTO_car_suv",
+    "PROTO_car_taxi",
+    "PROTO_car_van",
+    "PROTO_car_bus",
+    "PROTO_furniture"
+   ]
+  },
+  "CITY_SKY": {
+   "n_obj": 1,
+   "children": []
+  },
+  "CITY_STREET": {
+   "n_obj": 909,
+   "children": []
+  },
+  "CITY_TOWER": {
+   "n_obj": 6,
+   "children": []
+  },
+  "CITY_TRAFFIC": {
+   "n_obj": 496,
+   "children": []
+  },
+  "FX": {
+   "n_obj": 0,
+   "children": [
+    "FX_FX_burner_L",
+    "FX_FX_haze_L",
+    "FX_FX_burner_R",
+    "FX_FX_haze_R",
+    "FX_FX_burner_C",
+    "FX_FX_wash0",
+    "FX_FX_wash1",
+    "FX_FX_step_000_dust",
+    "FX_FX_step_000_chips",
+    "FX_FX_step_001_dust",
+    "FX_FX_step_001_chips",
+    "FX_FX_step_002_dust",
+    "FX_FX_step_002_chips",
+    "FX_FX_step_003_dust",
+    "FX_FX_step_003_chips",
+    "FX_FX_step_004_dust",
+    "FX_FX_step_004_chips",
+    "FX_FX_push_005_ring",
+    "FX_FX_push_005_kick",
+    "FX_FX_push_005_chips",
+    "FX_FX_land_dust",
+    "FX_FX_land_crack",
+    "FX_FX_land_debris",
+    "FX_FX_land_chips",
+    "FX_FX_land_flash",
+    "FX_FX_land_sparks_R",
+    "FX_FX_step_006_dust",
+    "FX_FX_step_006_chips",
+    "FX_FX_step_007_dust",
+    "FX_FX_step_007_chips",
+    "FX_FX_step_008_dust",
+    "FX_FX_step_008_chips",
+    "FX_FX_step_009_dust",
+    "FX_FX_step_009_chips",
+    "FX_FX_step_010_dust",
+    "FX_FX_step_010_chips",
+    "FX_FX_getup_011",
+    "FX_FX_push_012_ring",
+    "FX_FX_push_012_kick",
+    "FX_FX_push_012_chips",
+    "FX_FX_push_012_crack",
+    "FX_FX_roll_sparks",
+    "FX_FX_roll_marks",
+    "FX_FX_roll_puff0",
+    "FX_FX_roll_puff1"
+   ]
+  },
+  "FX_FX_burner_C": {
+   "n_obj": 4,
+   "children": []
+  },
+  "FX_FX_burner_L": {
+   "n_obj": 4,
+   "children": []
+  },
+  "FX_FX_burner_R": {
+   "n_obj": 4,
+   "children": []
+  },
+  "FX_FX_getup_011": {
+   "n_obj": 1,
+   "children": []
+  },
+  "FX_FX_haze_L": {
+   "n_obj": 1,
+   "children": []
+  },
+  "FX_FX_haze_R": {
+   "n_obj": 1,
+   "children": []
+  },
+  "FX_FX_land_chips": {
+   "n_obj": 2,
+   "children": []
+  },
+  "FX_FX_land_crack": {
+   "n_obj": 16,
+   "children": []
+  },
+  "FX_FX_land_debris": {
+   "n_obj": 40,
+   "children": []
+  },
+  "FX_FX_land_dust": {
+   "n_obj": 2,
+   "children": []
+  },
+  "FX_FX_land_flash": {
+   "n_obj": 1,
+   "children": []
+  },
+  "FX_FX_land_sparks_R": {
+   "n_obj": 1,
+   "children": []
+  },
+  "FX_FX_push_005_chips": {
+   "n_obj": 2,
+   "children": []
+  },
+  "FX_FX_push_005_kick": {
+   "n_obj": 2,
+   "children": []
+  },
+  "FX_FX_push_005_ring": {
+   "n_obj": 1,
+   "children": []
+  },
+  "FX_FX_push_012_chips": {
+   "n_obj": 2,
+   "children": []
+  },
+  "FX_FX_push_012_crack": {
+   "n_obj": 2,
+   "children": []
+  },
+  "FX_FX_push_012_kick": {
+   "n_obj": 2,
+   "children": []
+  },
+  "FX_FX_push_012_ring": {
+   "n_obj": 1,
+   "children": []
+  },
+  "FX_FX_roll_marks": {
+   "n_obj": 1,
+   "children": []
+  },
+  "FX_FX_roll_puff0": {
+   "n_obj": 1,
+   "children": []
+  },
+  "FX_FX_roll_puff1": {
+   "n_obj": 1,
+   "children": []
+  },
+  "FX_FX_roll_sparks": {
+   "n_obj": 1,
+   "children": []
+  },
+  "FX_FX_step_000_chips": {
+   "n_obj": 2,
+   "children": []
+  },
+  "FX_FX_step_000_dust": {
+   "n_obj": 1,
+   "children": []
+  },
+  "FX_FX_step_001_chips": {
+   "n_obj": 2,
+   "children": []
+  },
+  "FX_FX_step_001_dust": {
+   "n_obj": 1,
+   "children": []
+  },
+  "FX_FX_step_002_chips": {
+   "n_obj": 2,
+   "children": []
+  },
+  "FX_FX_step_002_dust": {
+   "n_obj": 1,
+   "children": []
+  },
+  "FX_FX_step_003_chips": {
+   "n_obj": 2,
+   "children": []
+  },
+  "FX_FX_step_003_dust": {
+   "n_obj": 1,
+   "children": []
+  },
+  "FX_FX_step_004_chips": {
+   "n_obj": 2,
+   "children": []
+  },
+  "FX_FX_step_004_dust": {
+   "n_obj": 1,
+   "children": []
+  },
+  "FX_FX_step_006_chips": {
+   "n_obj": 2,
+   "children": []
+  },
+  "FX_FX_step_006_dust": {
+   "n_obj": 2,
+   "children": []
+  },
+  "FX_FX_step_007_chips": {
+   "n_obj": 2,
+   "children": []
+  },
+  "FX_FX_step_007_dust": {
+   "n_obj": 2,
+   "children": []
+  },
+  "FX_FX_step_008_chips": {
+   "n_obj": 2,
+   "children": []
+  },
+  "FX_FX_step_008_dust": {
+   "n_obj": 2,
+   "children": []
+  },
+  "FX_FX_step_009_chips": {
+   "n_obj": 2,
+   "children": []
+  },
+  "FX_FX_step_009_dust": {
+   "n_obj": 2,
+   "children": []
+  },
+  "FX_FX_step_010_chips": {
+   "n_obj": 2,
+   "children": []
+  },
+  "FX_FX_step_010_dust": {
+   "n_obj": 2,
+   "children": []
+  },
+  "FX_FX_wash0": {
+   "n_obj": 15,
+   "children": []
+  },
+  "FX_FX_wash1": {
+   "n_obj": 10,
+   "children": []
+  },
+  "Jet_Seg": {
+   "n_obj": 123,
+   "children": []
+  },
+  "Originals": {
+   "n_obj": 5,
+   "children": []
+  },
+  "PROTO_car_bus": {
+   "n_obj": 2,
+   "children": []
+  },
+  "PROTO_car_sedan": {
+   "n_obj": 2,
+   "children": []
+  },
+  "PROTO_car_suv": {
+   "n_obj": 2,
+   "children": []
+  },
+  "PROTO_car_taxi": {
+   "n_obj": 2,
+   "children": []
+  },
+  "PROTO_car_van": {
+   "n_obj": 2,
+   "children": []
+  },
+  "PROTO_furniture": {
+   "n_obj": 6,
+   "children": []
+  },
+  "PROTO_roofprops": {
+   "n_obj": 10,
+   "children": []
+  },
+  "PROTO_streetlight": {
+   "n_obj": 1,
+   "children": []
+  },
+  "PROTO_trafficlight": {
+   "n_obj": 1,
+   "children": []
+  },
+  "PROTO_tree_0": {
+   "n_obj": 3,
+   "children": []
+  },
+  "PROTO_tree_1": {
+   "n_obj": 3,
+   "children": []
+  },
+  "PROTO_tree_2": {
+   "n_obj": 3,
+   "children": []
+  },
+  "PROTO_tree_3": {
+   "n_obj": 3,
+   "children": []
+  },
+  "RIG": {
+   "n_obj": 19,
+   "children": []
+  },
+  "Robot_Seg": {
+   "n_obj": 169,
+   "children": []
+  },
+  "Stage34_Seg": {
+   "n_obj": 127,
+   "children": []
+  },
+  "Stage41_Seg": {
+   "n_obj": 117,
+   "children": []
+  },
+  "Stage42_Seg": {
+   "n_obj": 134,
+   "children": []
+  },
+  "ULTRA_robot_receivers": {
+   "n_obj": 670,
+   "children": []
+  }
+ },
+ "rig": {
+  "RIG_CANOPY": {
+   "parent": "RIG_TORSO",
+   "rot_mode": "QUATERNION",
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "loc": [
+    0.0,
+    -0.0414,
+    0.2717
+   ],
+   "paths": [
+    "location",
+    "rotation_quaternion"
+   ],
+   "n_fcurves": 7,
+   "keys_per_fc_max": 253,
+   "interp": {
+    "BEZIER": 1771
+   },
+   "key_range": [
+    1.0,
+    623.0
+   ],
+   "subframe_keys": 693,
+   "constraints": [],
+   "drivers": 0,
+   "mpi_identity": true
+  },
+  "RIG_FOOT_L": {
+   "parent": "RIG_SHIN_L",
+   "rot_mode": "QUATERNION",
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "loc": [
+    0.001,
+    -0.0254,
+    -0.3
+   ],
+   "paths": [
+    "location",
+    "rotation_quaternion"
+   ],
+   "n_fcurves": 7,
+   "keys_per_fc_max": 253,
+   "interp": {
+    "BEZIER": 1771
+   },
+   "key_range": [
+    1.0,
+    623.0
+   ],
+   "subframe_keys": 693,
+   "constraints": [],
+   "drivers": 0,
+   "mpi_identity": true
+  },
+  "RIG_FOOT_R": {
+   "parent": "RIG_SHIN_R",
+   "rot_mode": "QUATERNION",
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "loc": [
+    0.001,
+    -0.0254,
+    -0.3
+   ],
+   "paths": [
+    "location",
+    "rotation_quaternion"
+   ],
+   "n_fcurves": 7,
+   "keys_per_fc_max": 253,
+   "interp": {
+    "BEZIER": 1771
+   },
+   "key_range": [
+    1.0,
+    623.0
+   ],
+   "subframe_keys": 693,
+   "constraints": [],
+   "drivers": 0,
+   "mpi_identity": true
+  },
+  "RIG_FOREARM_L": {
+   "parent": "RIG_UPPERARM_L",
+   "rot_mode": "QUATERNION",
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "loc": [
+    0.046,
+    -0.0186,
+    -0.1003
+   ],
+   "paths": [
+    "location",
+    "rotation_quaternion"
+   ],
+   "n_fcurves": 7,
+   "keys_per_fc_max": 253,
+   "interp": {
+    "BEZIER": 1771
+   },
+   "key_range": [
+    1.0,
+    623.0
+   ],
+   "subframe_keys": 693,
+   "constraints": [],
+   "drivers": 0,
+   "mpi_identity": true
+  },
+  "RIG_FOREARM_R": {
+   "parent": "RIG_UPPERARM_R",
+   "rot_mode": "QUATERNION",
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "loc": [
+    -0.0421,
+    -0.0186,
+    -0.1002
+   ],
+   "paths": [
+    "location",
+    "rotation_quaternion"
+   ],
+   "n_fcurves": 7,
+   "keys_per_fc_max": 253,
+   "interp": {
+    "BEZIER": 1771
+   },
+   "key_range": [
+    1.0,
+    623.0
+   ],
+   "subframe_keys": 693,
+   "constraints": [],
+   "drivers": 0,
+   "mpi_identity": true
+  },
+  "RIG_HAND_L": {
+   "parent": "RIG_FOREARM_L",
+   "rot_mode": "QUATERNION",
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "loc": [
+    -0.0078,
+    -0.044,
+    -0.1154
+   ],
+   "paths": [
+    "location",
+    "rotation_quaternion"
+   ],
+   "n_fcurves": 7,
+   "keys_per_fc_max": 253,
+   "interp": {
+    "BEZIER": 1771
+   },
+   "key_range": [
+    1.0,
+    623.0
+   ],
+   "subframe_keys": 693,
+   "constraints": [],
+   "drivers": 0,
+   "mpi_identity": true
+  },
+  "RIG_HAND_R": {
+   "parent": "RIG_FOREARM_R",
+   "rot_mode": "QUATERNION",
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "loc": [
+    0.0078,
+    -0.044,
+    -0.1154
+   ],
+   "paths": [
+    "location",
+    "rotation_quaternion"
+   ],
+   "n_fcurves": 7,
+   "keys_per_fc_max": 253,
+   "interp": {
+    "BEZIER": 1771
+   },
+   "key_range": [
+    1.0,
+    623.0
+   ],
+   "subframe_keys": 693,
+   "constraints": [],
+   "drivers": 0,
+   "mpi_identity": true
+  },
+  "RIG_HEAD": {
+   "parent": "RIG_TORSO",
+   "rot_mode": "QUATERNION",
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "loc": [
+    0.0,
+    -0.0446,
+    0.247
+   ],
+   "paths": [
+    "location",
+    "rotation_quaternion"
+   ],
+   "n_fcurves": 7,
+   "keys_per_fc_max": 253,
+   "interp": {
+    "BEZIER": 1771
+   },
+   "key_range": [
+    1.0,
+    623.0
+   ],
+   "subframe_keys": 693,
+   "constraints": [],
+   "drivers": 0,
+   "mpi_identity": true
+  },
+  "RIG_NOSE_BEND": {
+   "parent": "RIG_CANOPY",
+   "rot_mode": "XYZ",
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "loc": [
+    0.001,
+    -0.0315,
+    0.005
+   ],
+   "paths": [],
+   "n_fcurves": 0,
+   "keys_per_fc_max": 0,
+   "interp": {},
+   "key_range": null,
+   "subframe_keys": 0,
+   "constraints": [],
+   "drivers": 0,
+   "mpi_identity": true
+  },
+  "RIG_SHIN_L": {
+   "parent": "RIG_THIGH_L",
+   "rot_mode": "QUATERNION",
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "loc": [
+    0.0445,
+    0.0212,
+    -0.18
+   ],
+   "paths": [
+    "location",
+    "rotation_quaternion"
+   ],
+   "n_fcurves": 7,
+   "keys_per_fc_max": 253,
+   "interp": {
+    "BEZIER": 1771
+   },
+   "key_range": [
+    1.0,
+    623.0
+   ],
+   "subframe_keys": 693,
+   "constraints": [],
+   "drivers": 0,
+   "mpi_identity": true
+  },
+  "RIG_SHIN_R": {
+   "parent": "RIG_THIGH_R",
+   "rot_mode": "QUATERNION",
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "loc": [
+    -0.0464,
+    0.0212,
+    -0.18
+   ],
+   "paths": [
+    "location",
+    "rotation_quaternion"
+   ],
+   "n_fcurves": 7,
+   "keys_per_fc_max": 253,
+   "interp": {
+    "BEZIER": 1771
+   },
+   "key_range": [
+    1.0,
+    623.0
+   ],
+   "subframe_keys": 693,
+   "constraints": [],
+   "drivers": 0,
+   "mpi_identity": true
+  },
+  "RIG_THIGH_L": {
+   "parent": "RIG_TORSO",
+   "rot_mode": "QUATERNION",
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "loc": [
+    0.07,
+    -0.01,
+    -0.02
+   ],
+   "paths": [
+    "location",
+    "rotation_quaternion"
+   ],
+   "n_fcurves": 7,
+   "keys_per_fc_max": 253,
+   "interp": {
+    "BEZIER": 1771
+   },
+   "key_range": [
+    1.0,
+    623.0
+   ],
+   "subframe_keys": 693,
+   "constraints": [],
+   "drivers": 0,
+   "mpi_identity": true
+  },
+  "RIG_THIGH_R": {
+   "parent": "RIG_TORSO",
+   "rot_mode": "QUATERNION",
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "loc": [
+    -0.07,
+    -0.01,
+    -0.02
+   ],
+   "paths": [
+    "location",
+    "rotation_quaternion"
+   ],
+   "n_fcurves": 7,
+   "keys_per_fc_max": 253,
+   "interp": {
+    "BEZIER": 1771
+   },
+   "key_range": [
+    1.0,
+    623.0
+   ],
+   "subframe_keys": 693,
+   "constraints": [],
+   "drivers": 0,
+   "mpi_identity": true
+  },
+  "RIG_TORSO": {
+   "parent": "RIG_WORLD",
+   "rot_mode": "QUATERNION",
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "loc": [
+    0.0,
+    -0.02,
+    0.1
+   ],
+   "paths": [
+    "location",
+    "rotation_quaternion"
+   ],
+   "n_fcurves": 7,
+   "keys_per_fc_max": 253,
+   "interp": {
+    "BEZIER": 1771
+   },
+   "key_range": [
+    1.0,
+    623.0
+   ],
+   "subframe_keys": 693,
+   "constraints": [],
+   "drivers": 0,
+   "mpi_identity": true
+  },
+  "RIG_UPPERARM_L": {
+   "parent": "RIG_TORSO",
+   "rot_mode": "QUATERNION",
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "loc": [
+    0.1517,
+    0.0376,
+    0.1967
+   ],
+   "paths": [
+    "location",
+    "rotation_quaternion"
+   ],
+   "n_fcurves": 7,
+   "keys_per_fc_max": 253,
+   "interp": {
+    "BEZIER": 1771
+   },
+   "key_range": [
+    1.0,
+    623.0
+   ],
+   "subframe_keys": 693,
+   "constraints": [],
+   "drivers": 0,
+   "mpi_identity": true
+  },
+  "RIG_UPPERARM_R": {
+   "parent": "RIG_TORSO",
+   "rot_mode": "QUATERNION",
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "loc": [
+    -0.1556,
+    0.0376,
+    0.1967
+   ],
+   "paths": [
+    "location",
+    "rotation_quaternion"
+   ],
+   "n_fcurves": 7,
+   "keys_per_fc_max": 253,
+   "interp": {
+    "BEZIER": 1771
+   },
+   "key_range": [
+    1.0,
+    623.0
+   ],
+   "subframe_keys": 693,
+   "constraints": [],
+   "drivers": 0,
+   "mpi_identity": true
+  },
+  "RIG_WING_L": {
+   "parent": "RIG_TORSO",
+   "rot_mode": "QUATERNION",
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "loc": [
+    0.085,
+    0.095,
+    0.23
+   ],
+   "paths": [
+    "location",
+    "rotation_quaternion"
+   ],
+   "n_fcurves": 7,
+   "keys_per_fc_max": 253,
+   "interp": {
+    "BEZIER": 1771
+   },
+   "key_range": [
+    1.0,
+    623.0
+   ],
+   "subframe_keys": 693,
+   "constraints": [],
+   "drivers": 0,
+   "mpi_identity": true
+  },
+  "RIG_WING_R": {
+   "parent": "RIG_TORSO",
+   "rot_mode": "QUATERNION",
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "loc": [
+    -0.085,
+    0.095,
+    0.23
+   ],
+   "paths": [
+    "location",
+    "rotation_quaternion"
+   ],
+   "n_fcurves": 7,
+   "keys_per_fc_max": 253,
+   "interp": {
+    "BEZIER": 1771
+   },
+   "key_range": [
+    1.0,
+    623.0
+   ],
+   "subframe_keys": 693,
+   "constraints": [],
+   "drivers": 0,
+   "mpi_identity": true
+  },
+  "RIG_WORLD": {
+   "parent": null,
+   "rot_mode": "YXZ",
+   "scale": [
+    8.0,
+    8.0,
+    8.0
+   ],
+   "loc": [
+    0.0767,
+    44.8267,
+    243.4823
+   ],
+   "paths": [
+    "location",
+    "rotation_euler"
+   ],
+   "n_fcurves": 6,
+   "keys_per_fc_max": 623,
+   "interp": {
+    "BEZIER": 3738
+   },
+   "key_range": [
+    1.0,
+    623.0
+   ],
+   "subframe_keys": 0,
+   "constraints": [],
+   "drivers": 0,
+   "mpi_identity": true
+  }
+ },
+ "stages": {
+  "Robot_Seg": {
+   "n_parts": 169,
+   "non_mesh": [],
+   "verts": 21889,
+   "tris": 21846,
+   "loops": 65538,
+   "materials": {
+    "tripo_part_0_material": 169,
+    "tripo_part_4_material": 169,
+    "tripo_part_2_material": 169,
+    "tripo_part_1_material": 169,
+    "tripo_part_3_material": 169,
+    "tripo_part_5_material": 169,
+    "tripo_part_7_material": 169,
+    "tripo_part_6_material": 169
+   },
+   "images": [
+    [
+     "a_high_poly_game_ready_humanoid_robot_f_43_tripo_part_0_0b0788d",
+     "~/Desktop/BlenderProjects/RobotTransformation_ColorMatch/final_palette_A/43/a_high-poly_game-ready_humanoid_robot_f\u2026_#43.fbm/a_high-poly_game-ready_humanoid_robot_f\u2026_#43_tripo_part_0_basecolor.jpg",
+     [
+      1024,
+      1024
+     ],
+     "sRGB"
+    ],
+    [
+     "a_high_poly_game_ready_humanoid_robot_f_43_tripo_part_0_normal",
+     "~/Desktop/BlenderProjects/RobotTransformation_ColorMatch/final_palette_A/43/a_high-poly_game-ready_humanoid_robot_f\u2026_#43.fbm/a_high-poly_game-ready_humanoid_robot_f\u2026_#43_tripo_part_0_normal.jpg",
+     [
+      1024,
+      1024
+     ],
+     "Non-Color"
+    ],
+    [
+     "a_high_poly_game_ready_humanoid_robot_f_43_tripo_part_1_afc4451",
+     "~/Desktop/BlenderProjects/RobotTransformation_ColorMatch/final_palette_A/43/a_high-poly_game-ready_humanoid_robot_f\u2026_#43.fbm/a_high-poly_game-ready_humanoid_robot_f\u2026_#43_tripo_part_1_basecolor.jpg",
+     [
+      1024,
+      1024
+     ],
+     "sRGB"
+    ],
+    [
+     "a_high_poly_game_ready_humanoid_robot_f_43_tripo_part_1_normal",
+     "~/Desktop/BlenderProjects/RobotTransformation_ColorMatch/final_palette_A/43/a_high-poly_game-ready_humanoid_robot_f\u2026_#43.fbm/a_high-poly_game-ready_humanoid_robot_f\u2026_#43_tripo_part_1_normal.jpg",
+     [
+      1024,
+      1024
+     ],
+     "Non-Color"
+    ],
+    [
+     "a_high_poly_game_ready_humanoid_robot_f_43_tripo_part_2_e2cb922",
+     "~/Desktop/BlenderProjects/RobotTransformation_ColorMatch/final_palette_A/43/a_high-poly_game-ready_humanoid_robot_f\u2026_#43.fbm/a_high-poly_game-ready_humanoid_robot_f\u2026_#43_tripo_part_2_basecolor.jpg",
+     [
+      1024,
+      1024
+     ],
+     "sRGB"
+    ],
+    [
+     "a_high_poly_game_ready_humanoid_robot_f_43_tripo_part_2_normal",
+     "~/Desktop/BlenderProjects/RobotTransformation_ColorMatch/final_palette_A/43/a_high-poly_game-ready_humanoid_robot_f\u2026_#43.fbm/a_high-poly_game-ready_humanoid_robot_f\u2026_#43_tripo_part_2_normal.jpg",
+     [
+      1024,
+      1024
+     ],
+     "Non-Color"
+    ],
+    [
+     "a_high_poly_game_ready_humanoid_robot_f_43_tripo_part_3_e4c59f8",
+     "~/Desktop/BlenderProjects/RobotTransformation_ColorMatch/final_palette_A/43/a_high-poly_game-ready_humanoid_robot_f\u2026_#43.fbm/a_high-poly_game-ready_humanoid_robot_f\u2026_#43_tripo_part_3_basecolor.jpg",
+     [
+      512,
+      512
+     ],
+     "sRGB"
+    ],
+    [
+     "a_high_poly_game_ready_humanoid_robot_f_43_tripo_part_3_normal",
+     "~/Desktop/BlenderProjects/RobotTransformation_ColorMatch/final_palette_A/43/a_high-poly_game-ready_humanoid_robot_f\u2026_#43.fbm/a_high-poly_game-ready_humanoid_robot_f\u2026_#43_tripo_part_3_normal.jpg",
+     [
+      512,
+      512
+     ],
+     "Non-Color"
+    ],
+    [
+     "a_high_poly_game_ready_humanoid_robot_f_43_tripo_part_4_2c3a9d2",
+     "~/Desktop/BlenderProjects/RobotTransformation_ColorMatch/final_palette_A/43/a_high-poly_game-ready_humanoid_robot_f\u2026_#43.fbm/a_high-poly_game-ready_humanoid_robot_f\u2026_#43_tripo_part_4_basecolor.jpg",
+     [
+      512,
+      512
+     ],
+     "sRGB"
+    ],
+    [
+     "a_high_poly_game_ready_humanoid_robot_f_43_tripo_part_4_normal",
+     "~/Desktop/BlenderProjects/RobotTransformation_ColorMatch/final_palette_A/43/a_high-poly_game-ready_humanoid_robot_f\u2026_#43.fbm/a_high-poly_game-ready_humanoid_robot_f\u2026_#43_tripo_part_4_normal.jpg",
+     [
+      512,
+      512
+     ],
+     "Non-Color"
+    ],
+    [
+     "a_high_poly_game_ready_humanoid_robot_f_43_tripo_part_5_79d1d40",
+     "~/Desktop/BlenderProjects/RobotTransformation_ColorMatch/final_palette_A/43/a_high-poly_game-ready_humanoid_robot_f\u2026_#43.fbm/a_high-poly_game-ready_humanoid_robot_f\u2026_#43_tripo_part_5_basecolor.jpg",
+     [
+      512,
+      512
+     ],
+     "sRGB"
+    ],
+    [
+     "a_high_poly_game_ready_humanoid_robot_f_43_tripo_part_5_normal",
+     "~/Desktop/BlenderProjects/RobotTransformation_ColorMatch/final_palette_A/43/a_high-poly_game-ready_humanoid_robot_f\u2026_#43.fbm/a_high-poly_game-ready_humanoid_robot_f\u2026_#43_tripo_part_5_normal.jpg",
+     [
+      512,
+      512
+     ],
+     "Non-Color"
+    ],
+    [
+     "a_high_poly_game_ready_humanoid_robot_f_43_tripo_part_6_2e2dde8",
+     "~/Desktop/BlenderProjects/RobotTransformation_ColorMatch/final_palette_A/43/a_high-poly_game-ready_humanoid_robot_f\u2026_#43.fbm/a_high-poly_game-ready_humanoid_robot_f\u2026_#43_tripo_part_6_basecolor.jpg",
+     [
+      512,
+      512
+     ],
+     "sRGB"
+    ],
+    [
+     "a_high_poly_game_ready_humanoid_robot_f_43_tripo_part_6_normal",
+     "~/Desktop/BlenderProjects/RobotTransformation_ColorMatch/final_palette_A/43/a_high-poly_game-ready_humanoid_robot_f\u2026_#43.fbm/a_high-poly_game-ready_humanoid_robot_f\u2026_#43_tripo_part_6_normal.jpg",
+     [
+      512,
+      512
+     ],
+     "Non-Color"
+    ],
+    [
+     "a_high_poly_game_ready_humanoid_robot_f_43_tripo_part_7_d57e491",
+     "~/Desktop/BlenderProjects/RobotTransformation_ColorMatch/final_palette_A/43/a_high-poly_game-ready_humanoid_robot_f\u2026_#43.fbm/a_high-poly_game-ready_humanoid_robot_f\u2026_#43_tripo_part_7_basecolor.jpg",
+     [
+      512,
+      512
+     ],
+     "sRGB"
+    ],
+    [
+     "a_high_poly_game_ready_humanoid_robot_f_43_tripo_part_7_normal",
+     "~/Desktop/BlenderProjects/RobotTransformation_ColorMatch/final_palette_A/43/a_high-poly_game-ready_humanoid_robot_f\u2026_#43.fbm/a_high-poly_game-ready_humanoid_robot_f\u2026_#43_tripo_part_7_normal.jpg",
+     [
+      512,
+      512
+     ],
+     "Non-Color"
+    ]
+   ],
+   "uv_layers": {
+    "1": 169
+   },
+   "shared_mesh_datablocks": 0,
+   "parents": {
+    "RIG_TORSO": 48,
+    "RIG_CANOPY": 1,
+    "RIG_THIGH_L": 19,
+    "RIG_SHIN_L": 9,
+    "RIG_FOOT_L": 10,
+    "RIG_FOOT_R": 5,
+    "RIG_THIGH_R": 16,
+    "RIG_SHIN_R": 8,
+    "RIG_HAND_L": 2,
+    "RIG_UPPERARM_L": 12,
+    "RIG_FOREARM_L": 3,
+    "RIG_HAND_R": 2,
+    "RIG_UPPERARM_R": 10,
+    "RIG_FOREARM_R": 2,
+    "RIG_HEAD": 14,
+    "RIG_WING_L": 3,
+    "RIG_WING_R": 5
+   },
+   "has_chain_mw": 169,
+   "fade_prop": 169
+  },
+  "Stage41_Seg": {
+   "n_parts": 117,
+   "non_mesh": [],
+   "verts": 15078,
+   "tris": 19205,
+   "loops": 57615,
+   "materials": {
+    "tripo_node_99fd92b4-2bed-4e57-8167-ad045f994825_material": 117
+   },
+   "images": [
+    [
+     "a_high_poly_game_ready_humanoid_robot_f_41_basecolor",
+     "~/Desktop/BlenderProjects/RobotTransformation_ColorMatch/final_palette_A/41/a_high-poly_game-ready_humanoid_robot_f\u2026_#41.fbm/a_high-poly_game-ready_humanoid_robot_f\u2026_#41_basecolor.jpg",
+     [
+      4096,
+      4096
+     ],
+     "sRGB"
+    ],
+    [
+     "a_high_poly_game_ready_humanoid_robot_f_41_normal",
+     "~/Desktop/BlenderProjects/RobotTransformation_ColorMatch/final_palette_A/41/a_high-poly_game-ready_humanoid_robot_f\u2026_#41.fbm/a_high-poly_game-ready_humanoid_robot_f\u2026_#41_normal.png",
+     [
+      2048,
+      2048
+     ],
+     "Non-Color"
+    ]
+   ],
+   "uv_layers": {
+    "1": 117
+   },
+   "shared_mesh_datablocks": 0,
+   "parents": {
+    "RIG_WING_L": 2,
+    "RIG_CANOPY": 7,
+    "RIG_WING_R": 3,
+    "RIG_FOOT_R": 7,
+    "RIG_FOOT_L": 4,
+    "RIG_SHIN_R": 6,
+    "RIG_TORSO": 31,
+    "RIG_HAND_L": 11,
+    "RIG_UPPERARM_L": 3,
+    "RIG_SHIN_L": 10,
+    "RIG_THIGH_R": 8,
+    "RIG_THIGH_L": 7,
+    "RIG_UPPERARM_R": 4,
+    "RIG_HAND_R": 10,
+    "RIG_FOREARM_R": 4
+   },
+   "has_chain_mw": 117,
+   "fade_prop": 117
+  },
+  "Stage42_Seg": {
+   "n_parts": 134,
+   "non_mesh": [],
+   "verts": 16079,
+   "tris": 19240,
+   "loops": 57720,
+   "materials": {
+    "tripo_node_9a9a0ed8-d3b8-4808-830e-ed5f2d48bd27_material": 134
+   },
+   "images": [
+    [
+     "a_high_poly_game_ready_humanoid_robot_f_42_basecolor",
+     "~/Desktop/BlenderProjects/RobotTransformation_ColorMatch/final_palette_A/42/a_high-poly_game-ready_humanoid_robot_f\u2026_#42.fbm/a_high-poly_game-ready_humanoid_robot_f\u2026_#42_basecolor.jpg",
+     [
+      4096,
+      4096
+     ],
+     "sRGB"
+    ],
+    [
+     "a_high_poly_game_ready_humanoid_robot_f_42_normal",
+     "~/Desktop/BlenderProjects/RobotTransformation_ColorMatch/final_palette_A/42/a_high-poly_game-ready_humanoid_robot_f\u2026_#42.fbm/a_high-poly_game-ready_humanoid_robot_f\u2026_#42_normal.png",
+     [
+      2048,
+      2048
+     ],
+     "Non-Color"
+    ]
+   ],
+   "uv_layers": {
+    "1": 134
+   },
+   "shared_mesh_datablocks": 0,
+   "parents": {
+    "RIG_TORSO": 19,
+    "RIG_CANOPY": 21,
+    "RIG_WING_L": 3,
+    "RIG_UPPERARM_L": 7,
+    "RIG_FOOT_R": 13,
+    "RIG_FOOT_L": 7,
+    "RIG_SHIN_L": 14,
+    "RIG_UPPERARM_R": 5,
+    "RIG_FOREARM_L": 1,
+    "RIG_THIGH_L": 4,
+    "RIG_SHIN_R": 9,
+    "RIG_HAND_R": 9,
+    "RIG_WING_R": 7,
+    "RIG_THIGH_R": 8,
+    "RIG_HAND_L": 6,
+    "RIG_FOREARM_R": 1
+   },
+   "has_chain_mw": 134,
+   "fade_prop": 134
+  },
+  "Stage34_Seg": {
+   "n_parts": 127,
+   "non_mesh": [],
+   "verts": 16033,
+   "tris": 18929,
+   "loops": 56787,
+   "materials": {
+    "tripo_node_ce3b152b-c87c-43c5-b94b-c75dbe57520d_material": 127
+   },
+   "images": [
+    [
+     "a_high_poly_game_ready_humanoid_robot_f_34_basecolor",
+     "~/Desktop/BlenderProjects/RobotTransformation_ColorMatch/final_palette_A/34/a_high-poly_game-ready_humanoid_robot_f\u2026_#34.fbm/a_high-poly_game-ready_humanoid_robot_f\u2026_#34_basecolor.jpg",
+     [
+      4096,
+      4096
+     ],
+     "sRGB"
+    ],
+    [
+     "a_high_poly_game_ready_humanoid_robot_f_34_normal",
+     "~/Desktop/BlenderProjects/RobotTransformation_ColorMatch/final_palette_A/34/a_high-poly_game-ready_humanoid_robot_f\u2026_#34.fbm/a_high-poly_game-ready_humanoid_robot_f\u2026_#34_normal.png",
+     [
+      2048,
+      2048
+     ],
+     "Non-Color"
+    ]
+   ],
+   "uv_layers": {
+    "1": 127
+   },
+   "shared_mesh_datablocks": 0,
+   "parents": {
+    "RIG_FOOT_R": 13,
+    "RIG_FOREARM_L": 1,
+    "RIG_SHIN_R": 8,
+    "RIG_WING_L": 7,
+    "RIG_UPPERARM_R": 2,
+    "RIG_THIGH_L": 9,
+    "RIG_CANOPY": 21,
+    "RIG_FOREARM_R": 3,
+    "RIG_SHIN_L": 13,
+    "RIG_UPPERARM_L": 1,
+    "RIG_TORSO": 30,
+    "RIG_WING_R": 9,
+    "RIG_THIGH_R": 5,
+    "RIG_FOOT_L": 4,
+    "RIG_HAND_R": 1
+   },
+   "has_chain_mw": 127,
+   "fade_prop": 127
+  },
+  "Jet_Seg": {
+   "n_parts": 123,
+   "non_mesh": [],
+   "verts": 13897,
+   "tris": 18708,
+   "loops": 56124,
+   "materials": {
+    "tripo_node_52f58da8-29ea-4faf-84af-e9117fba3ac8_material": 123
+   },
+   "images": [
+    [
+     "a_high_poly_game_ready_humanoid_robot_f_32_basecolor",
+     "~/Desktop/BlenderProjects/RobotTransformation_ColorMatch/final_palette_A/32/a_high-poly_game-ready_humanoid_robot_f\u2026_#32.fbm/a_high-poly_game-ready_humanoid_robot_f\u2026_#32_basecolor.jpg",
+     [
+      4096,
+      4096
+     ],
+     "sRGB"
+    ],
+    [
+     "a_high_poly_game_ready_humanoid_robot_f_32_normal",
+     "~/Desktop/BlenderProjects/RobotTransformation_ColorMatch/final_palette_A/32/a_high-poly_game-ready_humanoid_robot_f\u2026_#32.fbm/a_high-poly_game-ready_humanoid_robot_f\u2026_#32_normal.png",
+     [
+      2048,
+      2048
+     ],
+     "Non-Color"
+    ]
+   ],
+   "uv_layers": {
+    "1": 123
+   },
+   "shared_mesh_datablocks": 0,
+   "parents": {
+    "RIG_WING_R": 15,
+    "RIG_FOOT_L": 8,
+    "RIG_FOREARM_L": 6,
+    "RIG_TORSO": 16,
+    "RIG_FOOT_R": 11,
+    "RIG_CANOPY": 31,
+    "RIG_HAND_R": 5,
+    "RIG_WING_L": 11,
+    "RIG_SHIN_L": 8,
+    "RIG_THIGH_R": 3,
+    "RIG_SHIN_R": 5,
+    "RIG_THIGH_L": 2,
+    "RIG_FOREARM_R": 1,
+    "RIG_HAND_L": 1
+   },
+   "has_chain_mw": 123,
+   "fade_prop": 123
+  }
+ },
+ "part_paths": {
+  "Jet_Seg|[\"fade\"]": 123,
+  "Jet_Seg|hide_render": 123,
+  "Jet_Seg|location": 369,
+  "Jet_Seg|rotation_quaternion": 492,
+  "Jet_Seg|scale": 369,
+  "Robot_Seg|[\"fade\"]": 169,
+  "Robot_Seg|hide_render": 169,
+  "Robot_Seg|location": 507,
+  "Robot_Seg|modifiers[\"NoseBend\"].angle": 1,
+  "Robot_Seg|rotation_quaternion": 676,
+  "Robot_Seg|scale": 507,
+  "Stage34_Seg|[\"fade\"]": 127,
+  "Stage34_Seg|hide_render": 127,
+  "Stage34_Seg|location": 381,
+  "Stage34_Seg|rotation_quaternion": 508,
+  "Stage34_Seg|scale": 381,
+  "Stage41_Seg|[\"fade\"]": 117,
+  "Stage41_Seg|hide_render": 117,
+  "Stage41_Seg|location": 351,
+  "Stage41_Seg|rotation_quaternion": 468,
+  "Stage41_Seg|scale": 351,
+  "Stage42_Seg|[\"fade\"]": 134,
+  "Stage42_Seg|hide_render": 134,
+  "Stage42_Seg|location": 402,
+  "Stage42_Seg|rotation_quaternion": 536,
+  "Stage42_Seg|scale": 402
+ },
+ "interp_by_path": {
+  "location": {
+   "BEZIER": 25908
+  },
+  "rotation_quaternion": {
+   "BEZIER": 34544
+  },
+  "scale": {
+   "BEZIER": 25908
+  },
+  "[\"fade\"]": {
+   "CONSTANT": 3814
+  },
+  "hide_render": {
+   "CONSTANT": 3814
+  },
+  "modifiers[\"NoseBend\"].angle": {
+   "BEZIER": 7
+  }
+ },
+ "modifiers": [
+  [
+   "Robot_Seg",
+   "R_001",
+   "SIMPLE_DEFORM",
+   "NoseBend"
+  ]
+ ],
+ "scale_key_min_overall": 0.7435322999954224,
+ "nonuniform_scale_parts_at_current_frame": 0,
+ "nosebend": {
+  "R_001": {
+   "modifier": "NoseBend",
+   "method": "BEND",
+   "axis": "Z",
+   "origin": "RIG_NOSE_BEND",
+   "angle_now_deg": 0.0,
+   "limits": [
+    0.0,
+    1.0
+   ],
+   "lock": [
+    false,
+    false
+   ],
+   "keys": [
+    [
+     1.0,
+     0.0,
+     "BEZIER"
+    ],
+    [
+     73.24,
+     0.0,
+     "BEZIER"
+    ],
+    [
+     76.573,
+     -40.0,
+     "BEZIER"
+    ],
+    [
+     453.667,
+     -40.0,
+     "BEZIER"
+    ],
+    [
+     457.0,
+     0.0,
+     "BEZIER"
+    ],
+    [
+     532.24,
+     0.0,
+     "BEZIER"
+    ],
+    [
+     535.573,
+     -40.0,
+     "BEZIER"
+    ]
+   ],
+   "obj_parent": "RIG_CANOPY",
+   "verts": 468,
+   "collection": [
+    "Robot_Seg",
+    "ULTRA_robot_receivers"
+   ],
+   "origin_parent": "RIG_CANOPY",
+   "origin_matrix_basis": [
+    [
+     0.0,
+     0.0,
+     1.0,
+     0.00098
+    ],
+    [
+     0.0,
+     1.0,
+     0.0,
+     -0.03152
+    ],
+    [
+     -1.0,
+     0.0,
+     0.0,
+     0.005
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ]
+  }
+ },
+ "vis_440_500": {
+  "440": {
+   "Robot_Seg": [
+    0,
+    0.0,
+    0
+   ],
+   "Stage41_Seg": [
+    0,
+    0.0,
+    0
+   ],
+   "Stage42_Seg": [
+    0,
+    0.0,
+    0
+   ],
+   "Stage34_Seg": [
+    0,
+    0.0,
+    0
+   ],
+   "Jet_Seg": [
+    123,
+    1.0,
+    0
+   ],
+   "nose_angle_deg": -40.0,
+   "RIG_WORLD": [
+    0.01,
+    -815.31,
+    8.728
+   ]
+  },
+  "441": {
+   "Robot_Seg": [
+    0,
+    0.0,
+    0
+   ],
+   "Stage41_Seg": [
+    0,
+    0.0,
+    0
+   ],
+   "Stage42_Seg": [
+    0,
+    0.0,
+    0
+   ],
+   "Stage34_Seg": [
+    0,
+    0.0,
+    0
+   ],
+   "Jet_Seg": [
+    123,
+    1.0,
+    0
+   ],
+   "nose_angle_deg": -40.0,
+   "RIG_WORLD": [
+    0.01,
+    -816.162,
+    8.631
+   ]
+  },
+  "442": {
+   "Robot_Seg": [
+    0,
+    0.0,
+    0
+   ],
+   "Stage41_Seg": [
+    0,
+    0.0,
+    0
+   ],
+   "Stage42_Seg": [
+    0,
+    0.0,
+    0
+   ],
+   "Stage34_Seg": [
+    0,
+    0.0,
+    0
+   ],
+   "Jet_Seg": [
+    123,
+    1.0,
+    0
+   ],
+   "nose_angle_deg": -40.0,
+   "RIG_WORLD": [
+    0.01,
+    -817.013,
+    8.543
+   ]
+  },
+  "443": {
+   "Robot_Seg": [
+    0,
+    0.0,
+    0
+   ],
+   "Stage41_Seg": [
+    0,
+    0.0,
+    0
+   ],
+   "Stage42_Seg": [
+    0,
+    0.0,
+    0
+   ],
+   "Stage34_Seg": [
+    0,
+    0.0,
+    0
+   ],
+   "Jet_Seg": [
+    123,
+    1.0,
+    0
+   ],
+   "nose_angle_deg": -40.0,
+   "RIG_WORLD": [
+    0.01,
+    -817.864,
+    8.466
+   ]
+  },
+  "444": {
+   "Robot_Seg": [
+    0,
+    0.0,
+    0
+   ],
+   "Stage41_Seg": [
+    0,
+    0.0,
+    0
+   ],
+   "Stage42_Seg": [
+    0,
+    0.0,
+    0
+   ],
+   "Stage34_Seg": [
+    127,
+    0.0,
+    0
+   ],
+   "Jet_Seg": [
+    123,
+    1.0,
+    0
+   ],
+   "nose_angle_deg": -40.0,
+   "RIG_WORLD": [
+    0.01,
+    -818.714,
+    8.4
+   ]
+  },
+  "445": {
+   "Robot_Seg": [
+    0,
+    0.0,
+    0
+   ],
+   "Stage41_Seg": [
+    0,
+    0.0,
+    0
+   ],
+   "Stage42_Seg": [
+    0,
+    0.0,
+    0
+   ],
+   "Stage34_Seg": [
+    127,
+    1.0,
+    0
+   ],
+   "Jet_Seg": [
+    123,
+    1.0,
+    0
+   ],
+   "nose_angle_deg": -40.0,
+   "RIG_WORLD": [
+    0.006,
+    -819.651,
+    8.44
+   ]
+  },
+  "446": {
+   "Robot_Seg": [
+    0,
+    0.0,
+    0
+   ],
+   "Stage41_Seg": [
+    0,
+    0.0,
+    0
+   ],
+   "Stage42_Seg": [
+    0,
+    0.0,
+    0
+   ],
+   "Stage34_Seg": [
+    127,
+    1.0,
+    0
+   ],
+   "Jet_Seg": [
+    123,
+    0.0,
+    0
+   ],
+   "nose_angle_deg": -40.0,
+   "RIG_WORLD": [
+    0.003,
+    -820.482,
+    8.272
+   ]
+  },
+  "447": {
+   "Robot_Seg": [
+    0,
+    0.0,
+    0
+   ],
+   "Stage41_Seg": [
+    0,
+    0.0,
+    0
+   ],
+   "Stage42_Seg": [
+    0,
+    0.0,
+    0
+   ],
+   "Stage34_Seg": [
+    127,
+    1.0,
+    0
+   ],
+   "Jet_Seg": [
+    0,
+    0.0,
+    0
+   ],
+   "nose_angle_deg": -40.0,
+   "RIG_WORLD": [
+    0.004,
+    -821.234,
+    8.1
+   ]
+  },
+  "448": {
+   "Robot_Seg": [
+    0,
+    0.0,
+    0
+   ],
+   "Stage41_Seg": [
+    0,
+    0.0,
+    0
+   ],
+   "Stage42_Seg": [
+    134,
+    0.0,
+    0
+   ],
+   "Stage34_Seg": [
+    127,
+    1.0,
+    0
+   ],
+   "Jet_Seg": [
+    0,
+    0.0,
+    0
+   ],
+   "nose_angle_deg": -40.0,
+   "RIG_WORLD": [
+    0.006,
+    -822.003,
+    7.946
+   ]
+  },
+  "449": {
+   "Robot_Seg": [
+    0,
+    0.0,
+    0
+   ],
+   "Stage41_Seg": [
+    0,
+    0.0,
+    0
+   ],
+   "Stage42_Seg": [
+    134,
+    1.0,
+    0
+   ],
+   "Stage34_Seg": [
+    127,
+    1.0,
+    0
+   ],
+   "Jet_Seg": [
+    0,
+    0.0,
+    0
+   ],
+   "nose_angle_deg": -40.0,
+   "RIG_WORLD": [
+    0.026,
+    -822.714,
+    7.844
+   ]
+  },
+  "450": {
+   "Robot_Seg": [
+    0,
+    0.0,
+    0
+   ],
+   "Stage41_Seg": [
+    117,
+    0.0,
+    0
+   ],
+   "Stage42_Seg": [
+    134,
+    1.0,
+    0
+   ],
+   "Stage34_Seg": [
+    127,
+    0.0,
+    0
+   ],
+   "Jet_Seg": [
+    0,
+    0.0,
+    0
+   ],
+   "nose_angle_deg": -40.0,
+   "RIG_WORLD": [
+    0.046,
+    -823.393,
+    7.761
+   ]
+  },
+  "451": {
+   "Robot_Seg": [
+    0,
+    0.0,
+    0
+   ],
+   "Stage41_Seg": [
+    117,
+    1.0,
+    0
+   ],
+   "Stage42_Seg": [
+    134,
+    1.0,
+    0
+   ],
+   "Stage34_Seg": [
+    0,
+    0.0,
+    0
+   ],
+   "Jet_Seg": [
+    0,
+    0.0,
+    0
+   ],
+   "nose_angle_deg": -40.0,
+   "RIG_WORLD": [
+    0.05,
+    -824.11,
+    7.707
+   ]
+  },
+  "452": {
+   "Robot_Seg": [
+    169,
+    0.0,
+    0
+   ],
+   "Stage41_Seg": [
+    117,
+    1.0,
+    0
+   ],
+   "Stage42_Seg": [
+    134,
+    0.0,
+    0
+   ],
+   "Stage34_Seg": [
+    0,
+    0.0,
+    0
+   ],
+   "Jet_Seg": [
+    0,
+    0.0,
+    0
+   ],
+   "nose_angle_deg": -40.0,
+   "RIG_WORLD": [
+    0.049,
+    -824.848,
+    7.609
+   ]
+  },
+  "453": {
+   "Robot_Seg": [
+    169,
+    1.0,
+    0
+   ],
+   "Stage41_Seg": [
+    117,
+    1.0,
+    0
+   ],
+   "Stage42_Seg": [
+    0,
+    0.0,
+    0
+   ],
+   "Stage34_Seg": [
+    0,
+    0.0,
+    0
+   ],
+   "Jet_Seg": [
+    0,
+    0.0,
+    0
+   ],
+   "nose_angle_deg": -40.0,
+   "RIG_WORLD": [
+    0.015,
+    -825.648,
+    7.556
+   ]
+  },
+  "454": {
+   "Robot_Seg": [
+    169,
+    1.0,
+    0
+   ],
+   "Stage41_Seg": [
+    117,
+    0.0,
+    0
+   ],
+   "Stage42_Seg": [
+    0,
+    0.0,
+    0
+   ],
+   "Stage34_Seg": [
+    0,
+    0.0,
+    0
+   ],
+   "Jet_Seg": [
+    0,
+    0.0,
+    0
+   ],
+   "nose_angle_deg": -38.88,
+   "RIG_WORLD": [
+    -0.018,
+    -826.456,
+    7.443
+   ]
+  },
+  "455": {
+   "Robot_Seg": [
+    169,
+    1.0,
+    0
+   ],
+   "Stage41_Seg": [
+    0,
+    0.0,
+    0
+   ],
+   "Stage42_Seg": [
+    0,
+    0.0,
+    0
+   ],
+   "Stage34_Seg": [
+    0,
+    0.0,
+    0
+   ],
+   "Jet_Seg": [
+    0,
+    0.0,
+    0
+   ],
+   "nose_angle_deg": -25.92,
+   "RIG_WORLD": [
+    -0.014,
+    -827.225,
+    7.164
+   ]
+  },
+  "456": {
+   "Robot_Seg": [
+    169,
+    1.0,
+    0
+   ],
+   "Stage41_Seg": [
+    0,
+    0.0,
+    0
+   ],
+   "Stage42_Seg": [
+    0,
+    0.0,
+    0
+   ],
+   "Stage34_Seg": [
+    0,
+    0.0,
+    0
+   ],
+   "Jet_Seg": [
+    0,
+    0.0,
+    0
+   ],
+   "nose_angle_deg": -8.64,
+   "RIG_WORLD": [
+    -0.006,
+    -827.958,
+    6.758
+   ]
+  },
+  "457": {
+   "Robot_Seg": [
+    169,
+    1.0,
+    0
+   ],
+   "Stage41_Seg": [
+    0,
+    0.0,
+    0
+   ],
+   "Stage42_Seg": [
+    0,
+    0.0,
+    0
+   ],
+   "Stage34_Seg": [
+    0,
+    0.0,
+    0
+   ],
+   "Jet_Seg": [
+    0,
+    0.0,
+    0
+   ],
+   "nose_angle_deg": 0.0,
+   "RIG_WORLD": [
+    -0.003,
+    -828.65,
+    6.263
+   ]
+  },
+  "458": {
+   "Robot_Seg": [
+    169,
+    1.0,
+    0
+   ],
+   "Stage41_Seg": [
+    0,
+    0.0,
+    0
+   ],
+   "Stage42_Seg": [
+    0,
+    0.0,
+    0
+   ],
+   "Stage34_Seg": [
+    0,
+    0.0,
+    0
+   ],
+   "Jet_Seg": [
+    0,
+    0.0,
+    0
+   ],
+   "nose_angle_deg": 0.0,
+   "RIG_WORLD": [
+    -0.003,
+    -829.512,
+    5.979
+   ]
+  },
+  "459": {
+   "Robot_Seg": [
+    169,
+    1.0,
+    0
+   ],
+   "Stage41_Seg": [
+    0,
+    0.0,
+    0
+   ],
+   "Stage42_Seg": [
+    0,
+    0.0,
+    0
+   ],
+   "Stage34_Seg": [
+    0,
+    0.0,
+    0
+   ],
+   "Jet_Seg": [
+    0,
+    0.0,
+    0
+   ],
+   "nose_angle_deg": 0.0,
+   "RIG_WORLD": [
+    -0.002,
+    -830.354,
+    5.686
+   ]
+  },
+  "460": {
+   "Robot_Seg": [
+    169,
+    1.0,
+    0
+   ],
+   "Stage41_Seg": [
+    0,
+    0.0,
+    0
+   ],
+   "Stage42_Seg": [
+    0,
+    0.0,
+    0
+   ],
+   "Stage34_Seg": [
+    0,
+    0.0,
+    0
+   ],
+   "Jet_Seg": [
+    0,
+    0.0,
+    0
+   ],
+   "nose_angle_deg": 0.0,
+   "RIG_WORLD": [
+    -0.002,
+    -831.185,
+    5.391
+   ]
+  },
+  "461": {
+   "Robot_Seg": [
+    169,
+    1.0,
+    0
+   ],
+   "Stage41_Seg": [
+    0,
+    0.0,
+    0
+   ],
+   "Stage42_Seg": [
+    0,
+    0.0,
+    0
+   ],
+   "Stage34_Seg": [
+    0,
+    0.0,
+    0
+   ],
+   "Jet_Seg": [
+    0,
+    0.0,
+    0
+   ],
+   "nose_angle_deg": 0.0,
+   "RIG_WORLD": [
+    -0.001,
+    -832.012,
+    5.097
+   ]
+  },
+  "462": {
+   "Robot_Seg": [
+    169,
+    1.0,
+    0
+   ],
+   "Stage41_Seg": [
+    0,
+    0.0,
+    0
+   ],
+   "Stage42_Seg": [
+    0,
+    0.0,
+    0
+   ],
+   "Stage34_Seg": [
+    0,
+    0.0,
+    0
+   ],
+   "Jet_Seg": [
+    0,
+    0.0,
+    0
+   ],
+   "nose_angle_deg": 0.0,
+   "RIG_WORLD": [
+    -0.001,
+    -832.841,
+    4.803
+   ]
+  },
+  "463": {
+   "Robot_Seg": [
+    169,
+    1.0,
+    0
+   ],
+   "Stage41_Seg": [
+    0,
+    0.0,
+    0
+   ],
+   "Stage42_Seg": [
+    0,
+    0.0,
+    0
+   ],
+   "Stage34_Seg": [
+    0,
+    0.0,
+    0
+   ],
+   "Jet_Seg": [
+    0,
+    0.0,
+    0
+   ],
+   "nose_angle_deg": 0.0,
+   "RIG_WORLD": [
+    -0.0,
+    -833.677,
+    4.51
+   ]
+  },
+  "464": {
+   "Robot_Seg": [
+    169,
+    1.0,
+    0
+   ],
+   "Stage41_Seg": [
+    0,
+    0.0,
+    0
+   ],
+   "Stage42_Seg": [
+    0,
+    0.0,
+    0
+   ],
+   "Stage34_Seg": [
+    0,
+    0.0,
+    0
+   ],
+   "Jet_Seg": [
+    0,
+    0.0,
+    0
+   ],
+   "nose_angle_deg": 0.0,
+   "RIG_WORLD": [
+    -0.0,
+    -834.524,
+    4.218
+   ]
+  },
+  "465": {
+   "Robot_Seg": [
+    169,
+    1.0,
+    0
+   ],
+   "Stage41_Seg": [
+    0,
+    0.0,
+    0
+   ],
+   "Stage42_Seg": [
+    0,
+    0.0,
+    0
+   ],
+   "Stage34_Seg": [
+    0,
+    0.0,
+    0
+   ],
+   "Jet_Seg": [
+    0,
+    0.0,
+    0
+   ],
+   "nose_angle_deg": 0.0,
+   "RIG_WORLD": [
+    -0.0,
+    -835.376,
+    3.919
+   ]
+  },
+  "466": {
+   "Robot_Seg": [
+    169,
+    1.0,
+    0
+   ],
+   "Stage41_Seg": [
+    0,
+    0.0,
+    0
+   ],
+   "Stage42_Seg": [
+    0,
+    0.0,
+    0
+   ],
+   "Stage34_Seg": [
+    0,
+    0.0,
+    0
+   ],
+   "Jet_Seg": [
+    0,
+    0.0,
+    0
+   ],
+   "nose_angle_deg": 0.0,
+   "RIG_WORLD": [
+    0.009,
+    -836.252,
+    3.603
+   ]
+  },
+  "467": {
+   "Robot_Seg": [
+    169,
+    1.0,
+    0
+   ],
+   "Stage41_Seg": [
+    0,
+    0.0,
+    0
+   ],
+   "Stage42_Seg": [
+    0,
+    0.0,
+    0
+   ],
+   "Stage34_Seg": [
+    0,
+    0.0,
+    0
+   ],
+   "Jet_Seg": [
+    0,
+    0.0,
+    0
+   ],
+   "nose_angle_deg": 0.0,
+   "RIG_WORLD": [
+    0.015,
+    -837.017,
+    3.333
+   ]
+  },
+  "468": {
+   "Robot_Seg": [
+    169,
+    1.0,
+    0
+   ],
+   "Stage41_Seg": [
+    0,
+    0.0,
+    0
+   ],
+   "Stage42_Seg": [
+    0,
+    0.0,
+    0
+   ],
+   "Stage34_Seg": [
+    0,
+    0.0,
+    0
+   ],
+   "Jet_Seg": [
+    0,
+    0.0,
+    0
+   ],
+   "nose_angle_deg": 0.0,
+   "RIG_WORLD": [
+    0.022,
+    -837.751,
+    3.137
+   ]
+  },
+  "469": {
+   "Robot_Seg": [
+    169,
+    1.0,
+    0
+   ],
+   "Stage41_Seg": [
+    0,
+    0.0,
+    0
+   ],
+   "Stage42_Seg": [
+    0,
+    0.0,
+    0
+   ],
+   "Stage34_Seg": [
+    0,
+    0.0,
+    0
+   ],
+   "Jet_Seg": [
+    0,
+    0.0,
+    0
+   ],
+   "nose_angle_deg": 0.0,
+   "RIG_WORLD": [
+    0.03,
+    -838.497,
+    2.945
+   ]
+  },
+  "470": {
+   "Robot_Seg": [
+    169,
+    1.0,
+    0
+   ],
+   "Stage41_Seg": [
+    0,
+    0.0,
+    0
+   ],
+   "Stage42_Seg": [
+    0,
+    0.0,
+    0
+   ],
+   "Stage34_Seg": [
+    0,
+    0.0,
+    0
+   ],
+   "Jet_Seg": [
+    0,
+    0.0,
+    0
+   ],
+   "nose_angle_deg": 0.0,
+   "RIG_WORLD": [
+    0.031,
+    -839.385,
+    2.755
+   ]
+  },
+  "471": {
+   "Robot_Seg": [
+    169,
+    1.0,
+    0
+   ],
+   "Stage41_Seg": [
+    0,
+    0.0,
+    0
+   ],
+   "Stage42_Seg": [
+    0,
+    0.0,
+    0
+   ],
+   "Stage34_Seg": [
+    0,
+    0.0,
+    0
+   ],
+   "Jet_Seg": [
+    0,
+    0.0,
+    0
+   ],
+   "nose_angle_deg": 0.0,
+   "RIG_WORLD": [
+    0.049,
+    -840.213,
+    2.697
+   ]
+  },
+  "472": {
+   "Robot_Seg": [
+    169,
+    1.0,
+    0
+   ],
+   "Stage41_Seg": [
+    0,
+    0.0,
+    0
+   ],
+   "Stage42_Seg": [
+    0,
+    0.0,
+    0
+   ],
+   "Stage34_Seg": [
+    0,
+    0.0,
+    0
+   ],
+   "Jet_Seg": [
+    0,
+    0.0,
+    0
+   ],
+   "nose_angle_deg": 0.0,
+   "RIG_WORLD": [
+    0.174,
+    -841.058,
+    2.609
+   ]
+  },
+  "473": {
+   "Robot_Seg": [
+    169,
+    1.0,
+    0
+   ],
+   "Stage41_Seg": [
+    0,
+    0.0,
+    0
+   ],
+   "Stage42_Seg": [
+    0,
+    0.0,
+    0
+   ],
+   "Stage34_Seg": [
+    0,
+    0.0,
+    0
+   ],
+   "Jet_Seg": [
+    0,
+    0.0,
+    0
+   ],
+   "nose_angle_deg": 0.0,
+   "RIG_WORLD": [
+    0.33,
+    -841.863,
+    2.623
+   ]
+  },
+  "474": {
+   "Robot_Seg": [
+    169,
+    1.0,
+    0
+   ],
+   "Stage41_Seg": [
+    0,
+    0.0,
+    0
+   ],
+   "Stage42_Seg": [
+    0,
+    0.0,
+    0
+   ],
+   "Stage34_Seg": [
+    0,
+    0.0,
+    0
+   ],
+   "Jet_Seg": [
+    0,
+    0.0,
+    0
+   ],
+   "nose_angle_deg": 0.0,
+   "RIG_WORLD": [
+    0.478,
+    -842.716,
+    2.576
+   ]
+  },
+  "475": {
+   "Robot_Seg": [
+    169,
+    1.0,
+    0
+   ],
+   "Stage41_Seg": [
+    0,
+    0.0,
+    0
+   ],
+   "Stage42_Seg": [
+    0,
+    0.0,
+    0
+   ],
+   "Stage34_Seg": [
+    0,
+    0.0,
+    0
+   ],
+   "Jet_Seg": [
+    0,
+    0.0,
+    0
+   ],
+   "nose_angle_deg": 0.0,
+   "RIG_WORLD": [
+    0.591,
+    -843.786,
+    2.442
+   ]
+  },
+  "476": {
+   "Robot_Seg": [
+    169,
+    1.0,
+    0
+   ],
+   "Stage41_Seg": [
+    0,
+    0.0,
+    0
+   ],
+   "Stage42_Seg": [
+    0,
+    0.0,
+    0
+   ],
+   "Stage34_Seg": [
+    0,
+    0.0,
+    0
+   ],
+   "Jet_Seg": [
+    0,
+    0.0,
+    0
+   ],
+   "nose_angle_deg": 0.0,
+   "RIG_WORLD": [
+    0.658,
+    -844.944,
+    2.066
+   ]
+  },
+  "477": {
+   "Robot_Seg": [
+    169,
+    1.0,
+    0
+   ],
+   "Stage41_Seg": [
+    0,
+    0.0,
+    0
+   ],
+   "Stage42_Seg": [
+    0,
+    0.0,
+    0
+   ],
+   "Stage34_Seg": [
+    0,
+    0.0,
+    0
+   ],
+   "Jet_Seg": [
+    0,
+    0.0,
+    0
+   ],
+   "nose_angle_deg": 0.0,
+   "RIG_WORLD": [
+    0.682,
+    -845.992,
+    1.746
+   ]
+  },
+  "478": {
+   "Robot_Seg": [
+    169,
+    1.0,
+    0
+   ],
+   "Stage41_Seg": [
+    0,
+    0.0,
+    0
+   ],
+   "Stage42_Seg": [
+    0,
+    0.0,
+    0
+   ],
+   "Stage34_Seg": [
+    0,
+    0.0,
+    0
+   ],
+   "Jet_Seg": [
+    0,
+    0.0,
+    0
+   ],
+   "nose_angle_deg": 0.0,
+   "RIG_WORLD": [
+    0.706,
+    -846.932,
+    1.762
+   ]
+  },
+  "479": {
+   "Robot_Seg": [
+    169,
+    1.0,
+    0
+   ],
+   "Stage41_Seg": [
+    0,
+    0.0,
+    0
+   ],
+   "Stage42_Seg": [
+    0,
+    0.0,
+    0
+   ],
+   "Stage34_Seg": [
+    0,
+    0.0,
+    0
+   ],
+   "Jet_Seg": [
+    0,
+    0.0,
+    0
+   ],
+   "nose_angle_deg": 0.0,
+   "RIG_WORLD": [
+    0.724,
+    -847.721,
+    1.245
+   ]
+  },
+  "480": {
+   "Robot_Seg": [
+    169,
+    1.0,
+    0
+   ],
+   "Stage41_Seg": [
+    0,
+    0.0,
+    0
+   ],
+   "Stage42_Seg": [
+    0,
+    0.0,
+    0
+   ],
+   "Stage34_Seg": [
+    0,
+    0.0,
+    0
+   ],
+   "Jet_Seg": [
+    0,
+    0.0,
+    0
+   ],
+   "nose_angle_deg": 0.0,
+   "RIG_WORLD": [
+    0.731,
+    -848.38,
+    0.65
+   ]
+  },
+  "481": {
+   "Robot_Seg": [
+    169,
+    1.0,
+    0
+   ],
+   "Stage41_Seg": [
+    0,
+    0.0,
+    0
+   ],
+   "Stage42_Seg": [
+    0,
+    0.0,
+    0
+   ],
+   "Stage34_Seg": [
+    0,
+    0.0,
+    0
+   ],
+   "Jet_Seg": [
+    0,
+    0.0,
+    0
+   ],
+   "nose_angle_deg": 0.0,
+   "RIG_WORLD": [
+    0.673,
+    -848.989,
+    0.682
+   ]
+  },
+  "482": {
+   "Robot_Seg": [
+    169,
+    1.0,
+    0
+   ],
+   "Stage41_Seg": [
+    0,
+    0.0,
+    0
+   ],
+   "Stage42_Seg": [
+    0,
+    0.0,
+    0
+   ],
+   "Stage34_Seg": [
+    0,
+    0.0,
+    0
+   ],
+   "Jet_Seg": [
+    0,
+    0.0,
+    0
+   ],
+   "nose_angle_deg": 0.0,
+   "RIG_WORLD": [
+    0.556,
+    -849.94,
+    0.851
+   ]
+  },
+  "483": {
+   "Robot_Seg": [
+    169,
+    1.0,
+    0
+   ],
+   "Stage41_Seg": [
+    0,
+    0.0,
+    0
+   ],
+   "Stage42_Seg": [
+    0,
+    0.0,
+    0
+   ],
+   "Stage34_Seg": [
+    0,
+    0.0,
+    0
+   ],
+   "Jet_Seg": [
+    0,
+    0.0,
+    0
+   ],
+   "nose_angle_deg": 0.0,
+   "RIG_WORLD": [
+    0.453,
+    -850.72,
+    1.025
+   ]
+  },
+  "484": {
+   "Robot_Seg": [
+    169,
+    1.0,
+    0
+   ],
+   "Stage41_Seg": [
+    0,
+    0.0,
+    0
+   ],
+   "Stage42_Seg": [
+    0,
+    0.0,
+    0
+   ],
+   "Stage34_Seg": [
+    0,
+    0.0,
+    0
+   ],
+   "Jet_Seg": [
+    0,
+    0.0,
+    0
+   ],
+   "nose_angle_deg": 0.0,
+   "RIG_WORLD": [
+    0.372,
+    -851.556,
+    1.185
+   ]
+  },
+  "485": {
+   "Robot_Seg": [
+    169,
+    1.0,
+    0
+   ],
+   "Stage41_Seg": [
+    0,
+    0.0,
+    0
+   ],
+   "Stage42_Seg": [
+    0,
+    0.0,
+    0
+   ],
+   "Stage34_Seg": [
+    0,
+    0.0,
+    0
+   ],
+   "Jet_Seg": [
+    0,
+    0.0,
+    0
+   ],
+   "nose_angle_deg": 0.0,
+   "RIG_WORLD": [
+    0.311,
+    -852.409,
+    1.33
+   ]
+  },
+  "486": {
+   "Robot_Seg": [
+    169,
+    1.0,
+    0
+   ],
+   "Stage41_Seg": [
+    0,
+    0.0,
+    0
+   ],
+   "Stage42_Seg": [
+    0,
+    0.0,
+    0
+   ],
+   "Stage34_Seg": [
+    0,
+    0.0,
+    0
+   ],
+   "Jet_Seg": [
+    0,
+    0.0,
+    0
+   ],
+   "nose_angle_deg": 0.0,
+   "RIG_WORLD": [
+    0.259,
+    -853.188,
+    1.461
+   ]
+  },
+  "487": {
+   "Robot_Seg": [
+    169,
+    1.0,
+    0
+   ],
+   "Stage41_Seg": [
+    0,
+    0.0,
+    0
+   ],
+   "Stage42_Seg": [
+    0,
+    0.0,
+    0
+   ],
+   "Stage34_Seg": [
+    0,
+    0.0,
+    0
+   ],
+   "Jet_Seg": [
+    0,
+    0.0,
+    0
+   ],
+   "nose_angle_deg": 0.0,
+   "RIG_WORLD": [
+    0.198,
+    -853.923,
+    1.575
+   ]
+  },
+  "488": {
+   "Robot_Seg": [
+    169,
+    1.0,
+    0
+   ],
+   "Stage41_Seg": [
+    0,
+    0.0,
+    0
+   ],
+   "Stage42_Seg": [
+    0,
+    0.0,
+    0
+   ],
+   "Stage34_Seg": [
+    0,
+    0.0,
+    0
+   ],
+   "Jet_Seg": [
+    0,
+    0.0,
+    0
+   ],
+   "nose_angle_deg": 0.0,
+   "RIG_WORLD": [
+    0.116,
+    -854.623,
+    1.673
+   ]
+  },
+  "489": {
+   "Robot_Seg": [
+    169,
+    1.0,
+    0
+   ],
+   "Stage41_Seg": [
+    0,
+    0.0,
+    0
+   ],
+   "Stage42_Seg": [
+    0,
+    0.0,
+    0
+   ],
+   "Stage34_Seg": [
+    0,
+    0.0,
+    0
+   ],
+   "Jet_Seg": [
+    0,
+    0.0,
+    0
+   ],
+   "nose_angle_deg": 0.0,
+   "RIG_WORLD": [
+    0.015,
+    -855.393,
+    1.758
+   ]
+  },
+  "490": {
+   "Robot_Seg": [
+    169,
+    1.0,
+    0
+   ],
+   "Stage41_Seg": [
+    0,
+    0.0,
+    0
+   ],
+   "Stage42_Seg": [
+    0,
+    0.0,
+    0
+   ],
+   "Stage34_Seg": [
+    0,
+    0.0,
+    0
+   ],
+   "Jet_Seg": [
+    0,
+    0.0,
+    0
+   ],
+   "nose_angle_deg": 0.0,
+   "RIG_WORLD": [
+    -0.085,
+    -856.265,
+    1.858
+   ]
+  },
+  "491": {
+   "Robot_Seg": [
+    169,
+    1.0,
+    0
+   ],
+   "Stage41_Seg": [
+    0,
+    0.0,
+    0
+   ],
+   "Stage42_Seg": [
+    0,
+    0.0,
+    0
+   ],
+   "Stage34_Seg": [
+    0,
+    0.0,
+    0
+   ],
+   "Jet_Seg": [
+    0,
+    0.0,
+    0
+   ],
+   "nose_angle_deg": 0.0,
+   "RIG_WORLD": [
+    -0.163,
+    -857.162,
+    1.993
+   ]
+  },
+  "492": {
+   "Robot_Seg": [
+    169,
+    1.0,
+    0
+   ],
+   "Stage41_Seg": [
+    0,
+    0.0,
+    0
+   ],
+   "Stage42_Seg": [
+    0,
+    0.0,
+    0
+   ],
+   "Stage34_Seg": [
+    0,
+    0.0,
+    0
+   ],
+   "Jet_Seg": [
+    0,
+    0.0,
+    0
+   ],
+   "nose_angle_deg": 0.0,
+   "RIG_WORLD": [
+    -0.207,
+    -858.046,
+    2.164
+   ]
+  },
+  "493": {
+   "Robot_Seg": [
+    169,
+    1.0,
+    0
+   ],
+   "Stage41_Seg": [
+    0,
+    0.0,
+    0
+   ],
+   "Stage42_Seg": [
+    0,
+    0.0,
+    0
+   ],
+   "Stage34_Seg": [
+    0,
+    0.0,
+    0
+   ],
+   "Jet_Seg": [
+    0,
+    0.0,
+    0
+   ],
+   "nose_angle_deg": 0.0,
+   "RIG_WORLD": [
+    -0.22,
+    -858.977,
+    2.355
+   ]
+  },
+  "494": {
+   "Robot_Seg": [
+    169,
+    1.0,
+    0
+   ],
+   "Stage41_Seg": [
+    0,
+    0.0,
+    0
+   ],
+   "Stage42_Seg": [
+    0,
+    0.0,
+    0
+   ],
+   "Stage34_Seg": [
+    0,
+    0.0,
+    0
+   ],
+   "Jet_Seg": [
+    0,
+    0.0,
+    0
+   ],
+   "nose_angle_deg": 0.0,
+   "RIG_WORLD": [
+    -0.206,
+    -859.928,
+    2.536
+   ]
+  },
+  "495": {
+   "Robot_Seg": [
+    169,
+    1.0,
+    0
+   ],
+   "Stage41_Seg": [
+    0,
+    0.0,
+    0
+   ],
+   "Stage42_Seg": [
+    0,
+    0.0,
+    0
+   ],
+   "Stage34_Seg": [
+    0,
+    0.0,
+    0
+   ],
+   "Jet_Seg": [
+    0,
+    0.0,
+    0
+   ],
+   "nose_angle_deg": 0.0,
+   "RIG_WORLD": [
+    -0.168,
+    -860.8,
+    2.693
+   ]
+  },
+  "496": {
+   "Robot_Seg": [
+    169,
+    1.0,
+    0
+   ],
+   "Stage41_Seg": [
+    0,
+    0.0,
+    0
+   ],
+   "Stage42_Seg": [
+    0,
+    0.0,
+    0
+   ],
+   "Stage34_Seg": [
+    0,
+    0.0,
+    0
+   ],
+   "Jet_Seg": [
+    0,
+    0.0,
+    0
+   ],
+   "nose_angle_deg": 0.0,
+   "RIG_WORLD": [
+    -0.109,
+    -861.612,
+    2.826
+   ]
+  },
+  "497": {
+   "Robot_Seg": [
+    169,
+    1.0,
+    0
+   ],
+   "Stage41_Seg": [
+    0,
+    0.0,
+    0
+   ],
+   "Stage42_Seg": [
+    0,
+    0.0,
+    0
+   ],
+   "Stage34_Seg": [
+    0,
+    0.0,
+    0
+   ],
+   "Jet_Seg": [
+    0,
+    0.0,
+    0
+   ],
+   "nose_angle_deg": 0.0,
+   "RIG_WORLD": [
+    -0.037,
+    -862.405,
+    2.934
+   ]
+  },
+  "498": {
+   "Robot_Seg": [
+    169,
+    1.0,
+    0
+   ],
+   "Stage41_Seg": [
+    0,
+    0.0,
+    0
+   ],
+   "Stage42_Seg": [
+    0,
+    0.0,
+    0
+   ],
+   "Stage34_Seg": [
+    0,
+    0.0,
+    0
+   ],
+   "Jet_Seg": [
+    0,
+    0.0,
+    0
+   ],
+   "nose_angle_deg": 0.0,
+   "RIG_WORLD": [
+    0.04,
+    -863.214,
+    3.016
+   ]
+  },
+  "499": {
+   "Robot_Seg": [
+    169,
+    1.0,
+    0
+   ],
+   "Stage41_Seg": [
+    0,
+    0.0,
+    0
+   ],
+   "Stage42_Seg": [
+    0,
+    0.0,
+    0
+   ],
+   "Stage34_Seg": [
+    0,
+    0.0,
+    0
+   ],
+   "Jet_Seg": [
+    0,
+    0.0,
+    0
+   ],
+   "nose_angle_deg": 0.0,
+   "RIG_WORLD": [
+    0.111,
+    -864.036,
+    3.07
+   ]
+  },
+  "500": {
+   "Robot_Seg": [
+    169,
+    1.0,
+    0
+   ],
+   "Stage41_Seg": [
+    0,
+    0.0,
+    0
+   ],
+   "Stage42_Seg": [
+    0,
+    0.0,
+    0
+   ],
+   "Stage34_Seg": [
+    0,
+    0.0,
+    0
+   ],
+   "Jet_Seg": [
+    0,
+    0.0,
+    0
+   ],
+   "nose_angle_deg": 0.0,
+   "RIG_WORLD": [
+    0.17,
+    -864.88,
+    3.097
+   ]
+  }
+ },
+ "stage_hide_render_keys": {
+  "Robot_Seg": [
+   [
+    1.0,
+    0.0
+   ],
+   [
+    79.0,
+    1.0
+   ],
+   [
+    452.0,
+    0.0
+   ],
+   [
+    538.0,
+    1.0
+   ]
+  ],
+  "Stage41_Seg": [
+   [
+    1.0,
+    1.0
+   ],
+   [
+    76.0,
+    0.0
+   ],
+   [
+    81.0,
+    1.0
+   ],
+   [
+    450.0,
+    0.0
+   ],
+   [
+    455.0,
+    1.0
+   ],
+   [
+    535.0,
+    0.0
+   ],
+   [
+    540.0,
+    1.0
+   ]
+  ],
+  "Stage42_Seg": [
+   [
+    1.0,
+    1.0
+   ],
+   [
+    78.0,
+    0.0
+   ],
+   [
+    83.0,
+    1.0
+   ],
+   [
+    448.0,
+    0.0
+   ],
+   [
+    453.0,
+    1.0
+   ],
+   [
+    537.0,
+    0.0
+   ],
+   [
+    542.0,
+    1.0
+   ]
+  ],
+  "Stage34_Seg": [
+   [
+    1.0,
+    1.0
+   ],
+   [
+    80.0,
+    0.0
+   ],
+   [
+    87.0,
+    1.0
+   ],
+   [
+    444.0,
+    0.0
+   ],
+   [
+    451.0,
+    1.0
+   ],
+   [
+    539.0,
+    0.0
+   ],
+   [
+    546.0,
+    1.0
+   ]
+  ],
+  "Jet_Seg": [
+   [
+    1.0,
+    1.0
+   ],
+   [
+    84.0,
+    0.0
+   ],
+   [
+    447.0,
+    1.0
+   ],
+   [
+    543.0,
+    0.0
+   ]
+  ]
+ },
+ "stage_fade_keys": {
+  "Robot_Seg": [
+   [
+    1.0,
+    1.0
+   ],
+   [
+    77.74,
+    0.0
+   ],
+   [
+    452.5,
+    1.0
+   ],
+   [
+    536.74,
+    0.0
+   ]
+  ],
+  "Stage41_Seg": [
+   [
+    1.0,
+    0.0
+   ],
+   [
+    76.74,
+    1.0
+   ],
+   [
+    79.74,
+    0.0
+   ],
+   [
+    450.5,
+    1.0
+   ],
+   [
+    453.5,
+    0.0
+   ],
+   [
+    535.74,
+    1.0
+   ],
+   [
+    538.74,
+    0.0
+   ]
+  ],
+  "Stage42_Seg": [
+   [
+    1.0,
+    0.0
+   ],
+   [
+    78.74,
+    1.0
+   ],
+   [
+    81.74,
+    0.0
+   ],
+   [
+    448.5,
+    1.0
+   ],
+   [
+    451.5,
+    0.0
+   ],
+   [
+    537.74,
+    1.0
+   ],
+   [
+    540.74,
+    0.0
+   ]
+  ],
+  "Stage34_Seg": [
+   [
+    1.0,
+    0.0
+   ],
+   [
+    80.74,
+    1.0
+   ],
+   [
+    85.74,
+    0.0
+   ],
+   [
+    444.5,
+    1.0
+   ],
+   [
+    449.5,
+    0.0
+   ],
+   [
+    539.74,
+    1.0
+   ],
+   [
+    544.74,
+    0.0
+   ]
+  ],
+  "Jet_Seg": [
+   [
+    1.0,
+    0.0
+   ],
+   [
+    84.74,
+    1.0
+   ],
+   [
+    445.5,
+    0.0
+   ],
+   [
+    543.74,
+    1.0
+   ]
+  ]
+ },
+ "distinct_visibility_signatures_per_stage": {
+  "Robot_Seg": 1,
+  "Stage41_Seg": 1,
+  "Stage42_Seg": 1,
+  "Stage34_Seg": 1,
+  "Jet_Seg": 1
+ },
+ "fx_burners": {
+  "FX_burner_C_disc": {
+   "type": "MESH",
+   "parent": "FX_burner_C_root",
+   "loc": [
+    0.0,
+    0.0,
+    -0.01422
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "dims": [
+    0.2843,
+    0.2843,
+    0.0
+   ],
+   "hide_keys": [
+    [
+     83.0,
+     1.0
+    ],
+    [
+     86.0,
+     0.0
+    ],
+    [
+     337.0,
+     1.0
+    ],
+    [
+     543.0,
+     0.0
+    ],
+    [
+     630.0,
+     1.0
+    ]
+   ]
+  },
+  "FX_burner_C_light": {
+   "type": "LIGHT",
+   "parent": "FX_burner_C_root",
+   "loc": [
+    0.0,
+    0.0,
+    0.05775
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "dims": null,
+   "hide_keys": [],
+   "light": {
+    "type": "POINT",
+    "color": [
+     1.0,
+     0.5799999833106995,
+     0.2800000011920929
+    ],
+    "radius": 0.17058269679546356
+   }
+  },
+  "FX_burner_C_plume": {
+   "type": "MESH",
+   "parent": "FX_burner_C_root",
+   "loc": [
+    0.0,
+    0.0,
+    -0.00888
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    0.05
+   ],
+   "dims": [
+    0.5117,
+    0.5117,
+    0.0924
+   ],
+   "hide_keys": [
+    [
+     83.0,
+     1.0
+    ],
+    [
+     86.0,
+     0.0
+    ],
+    [
+     337.0,
+     1.0
+    ],
+    [
+     543.0,
+     0.0
+    ],
+    [
+     630.0,
+     1.0
+    ]
+   ]
+  },
+  "FX_burner_C_root": {
+   "type": "EMPTY",
+   "parent": "RIG_WORLD",
+   "loc": [
+    0.0008,
+    0.49596,
+    -0.04399
+   ],
+   "rot": [
+    90.0,
+    0.0,
+    180.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "dims": null,
+   "hide_keys": []
+  },
+  "FX_burner_L_disc": {
+   "type": "MESH",
+   "parent": "FX_burner_L_root",
+   "loc": [
+    0.0,
+    0.0,
+    -0.02139
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "dims": [
+    0.4279,
+    0.4279,
+    0.0
+   ],
+   "hide_keys": [
+    [
+     83.0,
+     1.0
+    ],
+    [
+     86.0,
+     0.0
+    ],
+    [
+     337.0,
+     1.0
+    ],
+    [
+     543.0,
+     0.0
+    ],
+    [
+     630.0,
+     1.0
+    ]
+   ]
+  },
+  "FX_burner_L_light": {
+   "type": "LIGHT",
+   "parent": "FX_burner_L_root",
+   "loc": [
+    0.0,
+    0.0,
+    0.08691
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "dims": null,
+   "hide_keys": [],
+   "light": {
+    "type": "POINT",
+    "color": [
+     1.0,
+     0.5799999833106995,
+     0.2800000011920929
+    ],
+    "radius": 0.256719708442688
+   }
+  },
+  "FX_burner_L_plume": {
+   "type": "MESH",
+   "parent": "FX_burner_L_root",
+   "loc": [
+    0.0,
+    0.0,
+    -0.01337
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    0.05
+   ],
+   "dims": [
+    0.7702,
+    0.7702,
+    0.1391
+   ],
+   "hide_keys": [
+    [
+     83.0,
+     1.0
+    ],
+    [
+     86.0,
+     0.0
+    ],
+    [
+     337.0,
+     1.0
+    ],
+    [
+     543.0,
+     0.0
+    ],
+    [
+     630.0,
+     1.0
+    ]
+   ]
+  },
+  "FX_burner_L_root": {
+   "type": "EMPTY",
+   "parent": "RIG_WORLD",
+   "loc": [
+    0.06023,
+    0.49067,
+    -0.059
+   ],
+   "rot": [
+    90.0,
+    0.0,
+    180.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "dims": null,
+   "hide_keys": []
+  },
+  "FX_burner_R_disc": {
+   "type": "MESH",
+   "parent": "FX_burner_R_root",
+   "loc": [
+    0.0,
+    0.0,
+    -0.02089
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "dims": [
+    0.4179,
+    0.4179,
+    0.0
+   ],
+   "hide_keys": [
+    [
+     83.0,
+     1.0
+    ],
+    [
+     86.0,
+     0.0
+    ],
+    [
+     337.0,
+     1.0
+    ],
+    [
+     543.0,
+     0.0
+    ],
+    [
+     630.0,
+     1.0
+    ]
+   ]
+  },
+  "FX_burner_R_light": {
+   "type": "LIGHT",
+   "parent": "FX_burner_R_root",
+   "loc": [
+    0.0,
+    0.0,
+    0.08489
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "dims": null,
+   "hide_keys": [],
+   "light": {
+    "type": "POINT",
+    "color": [
+     1.0,
+     0.5799999833106995,
+     0.2800000011920929
+    ],
+    "radius": 0.2507382929325104
+   }
+  },
+  "FX_burner_R_plume": {
+   "type": "MESH",
+   "parent": "FX_burner_R_root",
+   "loc": [
+    0.0,
+    0.0,
+    -0.01306
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    0.05
+   ],
+   "dims": [
+    0.7522,
+    0.7522,
+    0.1358
+   ],
+   "hide_keys": [
+    [
+     83.0,
+     1.0
+    ],
+    [
+     86.0,
+     0.0
+    ],
+    [
+     337.0,
+     1.0
+    ],
+    [
+     543.0,
+     0.0
+    ],
+    [
+     630.0,
+     1.0
+    ]
+   ]
+  },
+  "FX_burner_R_root": {
+   "type": "EMPTY",
+   "parent": "RIG_WORLD",
+   "loc": [
+    -0.0603,
+    0.49096,
+    -0.03669
+   ],
+   "rot": [
+    90.0,
+    0.0,
+    180.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "dims": null,
+   "hide_keys": []
+  },
+  "FX_haze_L": {
+   "type": "MESH",
+   "parent": "RIG_WORLD",
+   "loc": [
+    0.06023,
+    0.49067,
+    -0.059
+   ],
+   "rot": [
+    90.0,
+    0.0,
+    180.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "dims": [
+    0.2781,
+    0.2781,
+    0.7488
+   ],
+   "hide_keys": [
+    [
+     88.0,
+     1.0
+    ],
+    [
+     89.0,
+     0.0
+    ],
+    [
+     334.0,
+     1.0
+    ],
+    [
+     545.0,
+     1.0
+    ],
+    [
+     546.0,
+     0.0
+    ],
+    [
+     627.0,
+     1.0
+    ]
+   ]
+  },
+  "FX_haze_R": {
+   "type": "MESH",
+   "parent": "RIG_WORLD",
+   "loc": [
+    -0.0603,
+    0.49096,
+    -0.03669
+   ],
+   "rot": [
+    90.0,
+    0.0,
+    180.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "dims": [
+    0.2716,
+    0.2716,
+    0.7313
+   ],
+   "hide_keys": [
+    [
+     88.0,
+     1.0
+    ],
+    [
+     89.0,
+     0.0
+    ],
+    [
+     334.0,
+     1.0
+    ],
+    [
+     545.0,
+     1.0
+    ],
+    [
+     546.0,
+     0.0
+    ],
+    [
+     627.0,
+     1.0
+    ]
+   ]
+  }
+ },
+ "seconds": 0.9
+}

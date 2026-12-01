@@ -1,0 +1,247 @@
+{
+ "duration_s": 71.96,
+ "master_gain_db": 3.9,
+ "limiter_max_gain_reduction_db": -4.34,
+ "m4a": {
+  "I_lufs": -16.1,
+  "true_peak_dbtp": -1.1,
+  "LRA": 7.0,
+  "bytes": 1743186
+ },
+ "sections": [
+  {
+   "t": [
+    0.6,
+    6.6
+   ],
+   "what": "1 IDLE: the V12 at 1,000 rpm, two throttle blips (played +6 dB here so a phone speaker shows it; in the game the idle sits about 10 dB under full throttle)",
+   "M_max_lufs": -16.7
+  },
+  {
+   "t": [
+    7.2,
+    23.2
+   ],
+   "what": "2 LAUNCH: full throttle from a standstill, 1st -> 6th gear (0 -> 75 m/s, 16 s of the car model)",
+   "M_max_lufs": -12.7
+  },
+  {
+   "t": [
+    23.6,
+    28.6
+   ],
+   "what": "2b TOP SPEED: the same launch at 36-41 s, 7th gear, 92 -> 97 m/s (the hard cap)",
+   "M_max_lufs": -14.6
+  },
+  {
+   "t": [
+    28.6,
+    37.2
+   ],
+   "what": "3 LIFT-OFF at 97 m/s: throttle released, 4 s coasting; then 3b BRAKE hard 4.6 s (93 -> 45 m/s) with the downshifts",
+   "M_max_lufs": -16.2
+  },
+  {
+   "t": [
+    38.0,
+    42.8
+   ],
+   "what": "3c REVERSE at full pedal: 0 -> 8.3 m/s, the rpm hits 8,500: the rev limiter, then the pedal lifts",
+   "M_max_lufs": -16.7
+  },
+  {
+   "t": [
+    43.6,
+    49.0
+   ],
+   "what": "4 DRIFT: 35 m/s in 2nd, handbrake + full steer for 2 s, released on the throttle (squeal while slip > 8 deg)",
+   "M_max_lufs": -14.8
+  },
+  {
+   "t": [
+    49.8,
+    53.8
+   ],
+   "what": "4b RAMP JUMP: 40 m/s, 1.1 s airborne, the ramp landing (car_land_heavy), drives on",
+   "M_max_lufs": -10.0
+  },
+  {
+   "t": [
+    54.6,
+    61.04
+   ],
+   "what": "5 FOLD: robot run (16 m/s) -> jump -> fold in the air -> lock -> the car falls ~3 m, lands with sparks -> engine, rolls on",
+   "M_max_lufs": -8.7
+  },
+  {
+   "t": [
+    61.84,
+    66.26
+   ],
+   "what": "6 UNFOLD: Drive at 15 m/s, transform: the car unfolds, the robot lands running",
+   "M_max_lufs": -9.2
+  },
+  {
+   "t": [
+    66.86,
+    71.46
+   ],
+   "what": "7 CAR GUNS: driving at 30 m/s in 2nd, a 2 s burst of the guns (P48 30 mm, 20 rounds/s) + its tail, metal hits on a robot 40 m away",
+   "M_max_lufs": -10.6
+  }
+ ],
+ "events": [
+  [
+   7.2,
+   "launch: wheelspin chirp + squeal"
+  ],
+  [
+   7.22,
+   "tyre_chirp"
+  ],
+  [
+   9.78,
+   "gear_shift 1 -> 2"
+  ],
+  [
+   11.12,
+   "gear_shift 2 -> 3"
+  ],
+  [
+   12.87,
+   "gear_shift 3 -> 4"
+  ],
+  [
+   15.23,
+   "gear_shift 4 -> 5"
+  ],
+  [
+   18.5,
+   "gear_shift 5 -> 6"
+  ],
+  [
+   32.6,
+   "brake pedal"
+  ],
+  [
+   35.03,
+   "gear_shift (down to 6)"
+  ],
+  [
+   35.54,
+   "gear_shift (down to 5)"
+  ],
+  [
+   36.03,
+   "gear_shift (down to 4)"
+  ],
+  [
+   36.53,
+   "gear_shift (down to 3)"
+  ],
+  [
+   37.05,
+   "gear_shift (down to 2)"
+  ],
+  [
+   38.25,
+   "reverse engaged (pedal held 0.25 s)"
+  ],
+  [
+   40.38,
+   "rev limiter (car_limiter)"
+  ],
+  [
+   44.12,
+   "gear_shift"
+  ],
+  [
+   44.4,
+   "drift: handbrake on, max slip 25 deg"
+  ],
+  [
+   51.7,
+   "car_land_heavy (ramp landing, volume 0.9)"
+  ],
+  [
+   54.85,
+   "footstep_hard (robot run)"
+  ],
+  [
+   55.23,
+   "footstep_hard (robot run)"
+  ],
+  [
+   55.61,
+   "footstep_hard (robot run)"
+  ],
+  [
+   55.99,
+   "footstep_hard (robot run)"
+  ],
+  [
+   56.23,
+   "transform pressed (F / Y)"
+  ],
+  [
+   56.37,
+   "footstep_hard (fold clip)"
+  ],
+  [
+   56.54,
+   "fold_ground (car: fold_start)"
+  ],
+  [
+   56.54,
+   "pushoff_ground (take-off)"
+  ],
+  [
+   57.12,
+   "lock_ground (car: lock, the car is whole, in the air)"
+  ],
+  [
+   57.84,
+   "car_fold_land (touchdown: impact, thump, slam, sparks, chirp, V12 blip)"
+  ],
+  [
+   58.4,
+   "gear_shift"
+  ],
+  [
+   59.74,
+   "gear_shift"
+  ],
+  [
+   63.34,
+   "transform pressed (F / Y) in Drive"
+  ],
+  [
+   63.38,
+   "unfold (car: unfold_start)"
+  ],
+  [
+   64.73,
+   "footstep_hard (robot running)"
+  ],
+  [
+   65.11,
+   "footstep_hard (robot running)"
+  ],
+  [
+   65.49,
+   "footstep_hard (robot running)"
+  ],
+  [
+   65.87,
+   "footstep_hard (robot running)"
+  ],
+  [
+   67.78,
+   "jet_guns burst 2 s (20 rounds/s) + bullet_hit_metal x40 at 40 m"
+  ],
+  [
+   69.78,
+   "jet_guns_tail"
+  ]
+ ]
+}

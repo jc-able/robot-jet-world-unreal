@@ -1,0 +1,15 @@
+{
+ "parts": {
+  "char": {
+   "ok": true,
+   "errors": 0,
+   "seconds": 1.3
+  }
+ },
+ "started": "11:34:38",
+ "env": {
+  "RJ_STEPS": "mat",
+  "RJ_CLIPS": "changed"
+ },
+ "finished": "11:34:40"
+}

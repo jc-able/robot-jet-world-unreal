@@ -1,0 +1,132 @@
+{
+ "units": "UE metres; loc_m = feet (roof / street) or body (air); actor_loc_m = PlayerStart location (+4.05 m on the ground)",
+ "made_by": "Tools/ue/content/enemy_starts_bl.py",
+ "starts": [
+  {
+   "tag": "EnemyRoof",
+   "label": "PlayerStart_EnemyRoof_1",
+   "loc_m": [
+    -60.0,
+    1045.0,
+    62.22
+   ],
+   "actor_loc_m": [
+    -60.0,
+    1045.0,
+    66.27
+   ],
+   "yaw_deg": -88.3,
+   "dist_spawn_km": 2.05,
+   "tier": [
+    9.0,
+    11.0
+   ]
+  },
+  {
+   "tag": "EnemyRoof",
+   "label": "PlayerStart_EnemyRoof_2",
+   "loc_m": [
+    -15.0,
+    -2865.0,
+    57.679
+   ],
+   "actor_loc_m": [
+    -15.0,
+    -2865.0,
+    61.729
+   ],
+   "yaw_deg": 89.5,
+   "dist_spawn_km": 1.87,
+   "tier": [
+    12.0,
+    16.0
+   ]
+  },
+  {
+   "tag": "EnemyStreet",
+   "label": "PlayerStart_EnemyStreet_1",
+   "loc_m": [
+    10.0,
+    910.0,
+    0.0
+   ],
+   "actor_loc_m": [
+    10.0,
+    910.0,
+    4.05
+   ],
+   "yaw_deg": -90.3,
+   "dist_spawn_km": 1.91,
+   "tier": null
+  },
+  {
+   "tag": "EnemyStreet",
+   "label": "PlayerStart_EnemyStreet_2",
+   "loc_m": [
+    0.0,
+    -2800.0,
+    0.0
+   ],
+   "actor_loc_m": [
+    0.0,
+    -2800.0,
+    4.05
+   ],
+   "yaw_deg": 90.0,
+   "dist_spawn_km": 1.8,
+   "tier": null
+  },
+  {
+   "tag": "EnemyAir",
+   "label": "PlayerStart_EnemyAir_1",
+   "loc_m": [
+    250.0,
+    1300.0,
+    503.05
+   ],
+   "actor_loc_m": [
+    250.0,
+    1300.0,
+    503.05
+   ],
+   "yaw_deg": -96.2,
+   "below_top_m": 53.05,
+   "dist_spawn_km": 2.31
+  },
+  {
+   "tag": "EnemyAir",
+   "label": "PlayerStart_EnemyAir_2",
+   "loc_m": [
+    -250.0,
+    -3000.0,
+    488.08
+   ],
+   "actor_loc_m": [
+    -250.0,
+    -3000.0,
+    488.08
+   ],
+   "yaw_deg": 82.9,
+   "below_top_m": 38.08,
+   "dist_spawn_km": 2.02
+  }
+ ],
+ "calibration": {
+  "tower_roof_ray_z": [
+   240.0,
+   1.0
+  ],
+  "street_start_ray_z": null
+ },
+ "log": [
+  "importing 68 of 415",
+  "bvh verts 83386 polys 51340",
+  "tower blender centre y 983.0 -> UE y = -1 * blender y top z 285.0",
+  "instances 32915",
+  "roof (0, 1000) 12.0 16.0 tested 54529 -> none",
+  "roof (0, 1000) 9.0 11.0 tested 700 -> (-60.0, 1045.0, 62.22)",
+  "roof (0, -2900) 12.0 16.0 tested 181 -> (-15.0, -2865.0, 57.68)",
+  "street (0, 900) 10.0 12.0 tested 25 -> (10.0, 910.0, 0.0)",
+  "street (0, -2800) 10.0 12.0 tested 1 -> (0.0, -2800.0, 0.0)"
+ ]
+}

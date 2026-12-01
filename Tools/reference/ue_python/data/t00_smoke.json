@@ -1,0 +1,44 @@
+{
+ "engine": {
+  "ok": true,
+  "sec": 0.0,
+  "result": {
+   "engine": "5.9.0-60351404+++UE5+Release-5.9",
+   "python": "3.11.8 (main, Feb 13 2024, 20:13:17) [Clang 15.0.0 (clang-1500.1.0.2.5)]",
+   "is_cmdlet": true
+  }
+ },
+ "api_dump": {
+  "ok": true,
+  "sec": 0.002,
+  "result": {
+   "missing": [
+    "WorldPartitionEditorLoaderAdapter"
+   ],
+   "found": 60
+  }
+ },
+ "cvars": {
+  "ok": true,
+  "sec": 0.0,
+  "result": {
+   "r.DynamicGlobalIlluminationMethod": 1,
+   "r.ReflectionMethod": 1,
+   "r.Shadow.Virtual.Enable": 1,
+   "r.AntiAliasingMethod": 4,
+   "r.GenerateMeshDistanceFields": 1,
+   "r.Nanite.ProjectEnabled": 1,
+   "r.AllowStaticLighting": 0,
+   "r.Lumen.HardwareRayTracing": 1,
+   "r.RayTracing": 0
+  }
+ },
+ "toolset_registry": {
+  "ok": true,
+  "sec": 0.0,
+  "result": {
+   "available": true,
+   "niagara_registered": true
+  }
+ }
+}

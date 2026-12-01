@@ -1,0 +1,17 @@
+[
+ {"name": "01_punch_hood_R_0208", "clip": "A_PunchCross_R", "t": 0.2083, "focus": "chest", "side": "R", "label": "Punch 0.208 s (hit): R upper arm 19.6 cm inside the HOOD (chest)"},
+ {"name": "02_punch_wheel_R_0092", "clip": "A_PunchCross_R", "t": 0.0917, "focus": "shoulder", "side": "R", "label": "Punch 0.092 s: R pod wheel 15.6 cm inside the R upper arm"},
+ {"name": "03_punch_wheel_L_0417", "clip": "A_PunchCross_R", "t": 0.4167, "focus": "shoulder", "side": "L", "label": "Punch 0.417 s: L pod wheel 16.2 cm inside the L upper arm"},
+ {"name": "04_walk_wheel_L_0858", "clip": "A_Walk", "t": 0.8583, "focus": "shoulder", "side": "L", "label": "Walk 0.858 s: L pod wheel 15.9 cm inside the L upper arm"},
+ {"name": "05_run_wheel_L_0217", "clip": "A_Run", "t": 0.2167, "focus": "shoulder", "side": "L", "label": "Run 0.217 s: L pod wheel 14.0 cm inside the L upper arm"},
+ {"name": "06_run_hood_R_0608", "clip": "A_Run", "t": 0.6083, "focus": "chest", "side": "R", "label": "Run 0.608 s: R upper arm 12.2 cm inside the HOOD"},
+ {"name": "07_roll_wheel_R_0300", "clip": "A_LandRoll", "t": 0.3, "focus": "shoulder", "side": "R", "label": "LandRoll 0.300 s: R pod wheel 15.5 cm inside the R upper arm"},
+ {"name": "08_roll_knee_L_0717", "clip": "A_LandRoll", "t": 0.7167, "focus": "knee", "side": "L", "label": "LandRoll 0.717 s (was a 40 cm knee pop 86->87): L knee, fixed pole"},
+ {"name": "09_roll_knee_L_0725", "clip": "A_LandRoll", "t": 0.725, "focus": "knee", "side": "L", "label": "LandRoll 0.725 s: the next key, the leg plane holds"},
+ {"name": "10_roll_knee_R_1508", "clip": "A_LandRoll", "t": 1.5083, "focus": "knee", "side": "R", "label": "LandRoll 1.508 s (was a 45 cm knee pop 181->182): R knee"},
+ {"name": "11_roll_knee_R_1517", "clip": "A_LandRoll", "t": 1.5167, "focus": "knee", "side": "R", "label": "LandRoll 1.517 s: the next key"},
+ {"name": "12_roll_contact_0408", "clip": "A_LandRoll", "t": 0.4083, "focus": "roll", "side": "R", "label": "LandRoll 0.408 s: shoulder-wheel contact (was 17 cm airborne)"},
+ {"name": "13_roll_contact_0475", "clip": "A_LandRoll", "t": 0.475, "focus": "roll", "side": "R", "label": "LandRoll 0.475 s: worst hand-off key, lowest vertex 5.4 cm"},
+ {"name": "14_punch_foot_L_0092", "clip": "A_PunchCross_R", "t": 0.0917, "focus": "foot", "side": "L", "label": "Punch 0.092 s: L foot before its skate (inherited from the jet)"},
+ {"name": "15_punch_foot_L_0133", "clip": "A_PunchCross_R", "t": 0.1333, "focus": "foot", "side": "L", "label": "Punch 0.133 s: L foot 41 cm further, sole <= 1 cm off the ground"}
+]

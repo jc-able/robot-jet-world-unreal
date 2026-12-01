@@ -1,0 +1,44 @@
+memgate: granted 6 GB (budget was 74.5 GB, available 115.2, reserve 25.6)
+00:00.284  blend            | Read blend: "~/RobotUltraBlender/master/v5_rev5/master.blend"
+[    0.1s] rig + armature
+[    0.6s] run reference
+
+FBX export starting... '~/RobotJetWorld/SourceArt/character/clips/A_Run.fbx'
+export finished in 1.4466 sec.
+[    3.4s] A_Run: 121 keys, 1.0000 s, fbx 9230076 B
+
+FBX export starting... '~/RobotJetWorld/SourceArt/character/clips/A_FoldLevel_L.fbx'
+export finished in 1.4321 sec.
+[    6.3s] A_FoldLevel_L: 116 keys, 0.9583 s, fbx 9453356 B
+
+FBX export starting... '~/RobotJetWorld/SourceArt/character/clips/A_JetPose.fbx'
+export finished in 0.8006 sec.
+[    7.8s] A_JetPose: 61 keys, 0.5000 s, fbx 6130316 B
+
+FBX export starting... '~/RobotJetWorld/SourceArt/character/clips/A_UnfoldFall.fbx'
+export finished in 1.1632 sec.
+[   10.1s] A_UnfoldFall: 96 keys, 0.7917 s, fbx 8548284 B
+
+FBX export starting... '~/RobotJetWorld/SourceArt/character/clips/A_FallPose.fbx'
+export finished in 0.8145 sec.
+[   11.7s] A_FallPose: 61 keys, 0.5000 s, fbx 6128748 B
+
+FBX export starting... '~/RobotJetWorld/SourceArt/character/clips/A_LandRoll.fbx'
+export finished in 2.8647 sec.
+[   16.9s] A_LandRoll: 286 keys, 2.3750 s, fbx 15867580 B
+
+FBX export starting... '~/RobotJetWorld/SourceArt/character/clips/A_FoldDive_R.fbx'
+export finished in 1.4785 sec.
+[   19.8s] A_FoldDive_R: 131 keys, 1.0833 s, fbx 9973628 B
+
+FBX export starting... '~/RobotJetWorld/SourceArt/character/clips/A_FoldLevel_R.fbx'
+export finished in 1.3353 sec.
+[   23.0s] A_FoldLevel_R: 131 keys, 1.0833 s, fbx 9978668 B
+
+FBX export starting... '~/RobotJetWorld/SourceArt/character/clips/A_FoldDive_L.fbx'
+export finished in 1.3498 sec.
+[   26.2s] A_FoldDive_L: 121 keys, 1.0000 s, fbx 9642300 B
+CLIPS_DONE 26.2
+Blender 5.2.2 LTS (hash d13f752e3b9c built 2026-09-15 01:49:19)
+
+Blender quit

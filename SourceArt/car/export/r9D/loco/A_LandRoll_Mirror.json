@@ -1,0 +1,460 @@
+{
+ "clip": "A_LandRoll_Mirror",
+ "char": "car",
+ "fps": 120,
+ "duration": 1.825,
+ "frames_film": null,
+ "keys": 220,
+ "carrier_speed": 15.8014,
+ "loop": false,
+ "push_foot": null,
+ "takeoff_time": null,
+ "switch_t": null,
+ "phases": [
+  {
+   "t0": 0.0,
+   "t1": 1.825,
+   "kind": "ground"
+  }
+ ],
+ "boundaries": [
+  {
+   "t": 0.0,
+   "kind": "touchdown",
+   "centroid_above_root_cm": [
+    244.55,
+    292.5
+   ],
+   "note": "from an air clip (the car's air centroid AirCentroidZ above root) into this ground clip (jet: [400.0, 489.62])"
+  }
+ ],
+ "end_body": null,
+ "stages": {
+  "43": [
+   [
+    0.0,
+    1.825
+   ]
+  ],
+  "34": [],
+  "32": []
+ },
+ "events": [
+  {
+   "t": 0.0,
+   "name": "touchdown",
+   "side": "L"
+  },
+  {
+   "t": 0.23053,
+   "name": "chain_in"
+  },
+  {
+   "t": 0.32018,
+   "name": "hand_plant",
+   "side": "L"
+  },
+  {
+   "t": 0.38421,
+   "name": "shoulder_hit",
+   "side": "L"
+  },
+  {
+   "t": 0.41623,
+   "name": "roll_contact",
+   "side": "L"
+  },
+  {
+   "t": 0.53021,
+   "name": "chain_out"
+  },
+  {
+   "t": 0.5443,
+   "name": "getup",
+   "side": "R"
+  },
+  {
+   "t": 0.5443,
+   "name": "plant",
+   "side": "R"
+  },
+  {
+   "t": 0.80044,
+   "name": "footstep",
+   "side": "L"
+  },
+  {
+   "t": 1.12061,
+   "name": "footstep",
+   "side": "R"
+  },
+  {
+   "t": 1.50482,
+   "name": "footstep",
+   "side": "L"
+  }
+ ],
+ "morph": {},
+ "centroid": [
+  [
+   0.0,
+   1.13,
+   -5.8,
+   292.5
+  ],
+  [
+   0.04167,
+   0.68,
+   -0.78,
+   275.94
+  ],
+  [
+   0.08333,
+   0.16,
+   0.88,
+   262.77
+  ],
+  [
+   0.125,
+   -0.24,
+   4.1,
+   252.25
+  ],
+  [
+   0.16667,
+   -0.37,
+   3.09,
+   239.21
+  ],
+  [
+   0.20833,
+   -7.6,
+   4.06,
+   225.41
+  ],
+  [
+   0.25,
+   -18.54,
+   5.91,
+   196.76
+  ],
+  [
+   0.29167,
+   -29.87,
+   2.91,
+   173.5
+  ],
+  [
+   0.33333,
+   -41.23,
+   -3.35,
+   183.29
+  ],
+  [
+   0.375,
+   -48.29,
+   -5.95,
+   180.37
+  ],
+  [
+   0.41667,
+   -51.58,
+   -8.19,
+   175.92
+  ],
+  [
+   0.45833,
+   -50.03,
+   -4.26,
+   111.39
+  ],
+  [
+   0.5,
+   -53.0,
+   -1.6,
+   122.16
+  ],
+  [
+   0.54167,
+   -38.77,
+   -1.37,
+   141.39
+  ],
+  [
+   0.58333,
+   -24.68,
+   0.77,
+   154.16
+  ],
+  [
+   0.625,
+   -11.55,
+   -2.25,
+   163.57
+  ],
+  [
+   0.66667,
+   -5.41,
+   -0.59,
+   170.35
+  ],
+  [
+   0.70833,
+   -3.46,
+   -1.13,
+   175.95
+  ],
+  [
+   0.75,
+   -0.55,
+   -2.82,
+   177.52
+  ],
+  [
+   0.79167,
+   5.89,
+   -1.09,
+   181.17
+  ],
+  [
+   0.83333,
+   12.54,
+   -1.52,
+   189.09
+  ],
+  [
+   0.875,
+   15.4,
+   -3.08,
+   196.95
+  ],
+  [
+   0.91667,
+   15.56,
+   -0.38,
+   207.52
+  ],
+  [
+   0.95833,
+   17.05,
+   1.51,
+   221.68
+  ],
+  [
+   1.0,
+   14.83,
+   -2.61,
+   227.85
+  ],
+  [
+   1.04167,
+   9.33,
+   -0.42,
+   229.15
+  ],
+  [
+   1.08333,
+   1.57,
+   0.38,
+   228.39
+  ],
+  [
+   1.125,
+   -6.81,
+   -1.39,
+   228.94
+  ],
+  [
+   1.16667,
+   -8.73,
+   -0.1,
+   232.08
+  ],
+  [
+   1.20833,
+   -10.18,
+   0.43,
+   237.05
+  ],
+  [
+   1.25,
+   -11.96,
+   1.21,
+   247.68
+  ],
+  [
+   1.29167,
+   -13.45,
+   -0.66,
+   257.11
+  ],
+  [
+   1.33333,
+   -13.35,
+   0.11,
+   257.64
+  ],
+  [
+   1.375,
+   -10.3,
+   -0.82,
+   252.03
+  ],
+  [
+   1.41667,
+   -5.74,
+   -2.03,
+   244.44
+  ],
+  [
+   1.45833,
+   -0.83,
+   -1.51,
+   237.41
+  ],
+  [
+   1.5,
+   4.13,
+   0.52,
+   230.6
+  ],
+  [
+   1.54167,
+   6.68,
+   1.06,
+   233.05
+  ],
+  [
+   1.58333,
+   9.86,
+   1.75,
+   238.66
+  ],
+  [
+   1.625,
+   12.35,
+   -0.38,
+   246.1
+  ],
+  [
+   1.66667,
+   13.34,
+   -5.41,
+   252.62
+  ],
+  [
+   1.70833,
+   13.04,
+   -6.78,
+   255.61
+  ],
+  [
+   1.75,
+   10.4,
+   -3.67,
+   257.93
+  ],
+  [
+   1.79167,
+   6.4,
+   -2.78,
+   257.03
+  ],
+  [
+   1.825,
+   2.41,
+   -0.97,
+   254.26
+  ]
+ ],
+ "centroid_space": "cm relative to root, UE component space (Blender x, -y, z): +Y = forward (read as is: DA_Car.bSidecarYIsUE = true)",
+ "foot_flat": {
+  "L": [
+   [
+    0.0,
+    0.16667
+   ],
+   [
+    0.48333,
+    0.50833
+   ],
+   [
+    0.8,
+    0.96667
+   ],
+   [
+    1.5,
+    1.66667
+   ]
+  ],
+  "R": [
+   [
+    0.525,
+    0.70833
+   ],
+   [
+    1.11667,
+    1.28333
+   ]
+  ]
+ },
+ "foot_contact": {
+  "L": [
+   [
+    0.0,
+    0.17289
+   ],
+   [
+    0.48026,
+    0.51228
+   ],
+   [
+    0.79403,
+    0.97334
+   ],
+   [
+    1.49842,
+    1.67132
+   ]
+  ],
+  "R": [
+   [
+    0.51868,
+    0.71079
+   ],
+   [
+    1.11421,
+    1.28711
+   ]
+  ]
+ },
+ "ground_cm": 0.0,
+ "fixes": [],
+ "derived_from": "jet A_LandRoll_Mirror (SourceArt/character/loco/A_LandRoll_Mirror.fbx) via p12_retarget/retarget_groups.py (r8B), s_r 0.59177, k' 0.76842",
+ "roll_type": 2,
+ "end_run_phase": "mirror of A_LandRoll's get-up: the run is entered on the OTHER foot (A_Run phase + 0.5 of its cycle vs A_LandRoll's end)",
+ "chain": {
+  "chain_in": 0.23053,
+  "chain_out": 0.53021,
+  "note": "same chain window as A_LandRoll (RollChainLoopStart/End 0.30/0.69) (car: the jet's times x k' 0.76842)"
+ },
+ "notes": "car robot A_LandRoll_Mirror (P12 group-level retarget of the jet's A_LandRoll_Mirror, lambo_p12 / lambo_moves; s_r 0.59177, time x k' 0.76842) on the r9D skeleton (export_loco_car.py). root is keyed identity (in place); move the actor at carrier_speed (play rate = v / carrier_speed on ground). Only stage 43 (the robot) is visible.",
+ "export": {
+  "tag": "r9D",
+  "tool": "Tools/blender/car/export/export_loco_car.py",
+  "source": "~/RobotJetWorld/SourceArt/car/p12_retarget/r8B/clips/A_LandRoll_Mirror.json",
+  "source_kind": "p12",
+  "source_sha256": "e5d0984dabc2fca1f60688873389bb57c30b36830b3201ab470a49ebb23e93c8",
+  "keys": 220,
+  "bones": 351,
+  "body_bone": "RIG_WORLD = the chain origin",
+  "nonrigid": 4.76837158203125e-07,
+  "loc_offsets": [
+   "SHOULDER_L",
+   "SHOULDER_R",
+   "UPPERARM_L",
+   "UPPERARM_R"
+  ],
+  "pods_off": null
+ }
+}

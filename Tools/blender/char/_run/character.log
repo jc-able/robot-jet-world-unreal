@@ -1,0 +1,14 @@
+memgate: granted 6 GB (budget was 86.3 GB, available 115.2, reserve 25.6)
+00:00.273  blend            | Read blend: "~/RobotUltraBlender/master/v5_rev5/master.blend"
+[    0.1s] armature
+[    0.1s] nosebend shape
+[    1.6s] meshes
+
+FBX export starting... '~/RobotJetWorld/SourceArt/character/RJ_Character.fbx'
+export finished in 0.2689 sec.
+[    1.9s] fbx
+[    1.9s] sockets
+CHARACTER_DONE {"path": "~/RobotJetWorld/SourceArt/character/RJ_Character.fbx", "result": ["FINISHED"], "seconds": 0.3, "bytes": 7694780} 691
+Blender 5.2.2 LTS (hash d13f752e3b9c built 2026-09-15 01:49:19)
+
+Blender quit

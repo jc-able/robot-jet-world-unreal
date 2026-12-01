@@ -1,0 +1,141 @@
+{
+ "clip": "A_PunchCross_R",
+ "version": "r8B",
+ "pod_mode": "rest",
+ "keys_jet": 74,
+ "keys_car": 57,
+ "dur_jet": 0.6083333333333333,
+ "dur_car": 0.46667,
+ "k_eff": 0.76712,
+ "k_sqrt_sr": 0.76927,
+ "carrier_jet": 0.0,
+ "carrier_car": 0.0,
+ "loop": false,
+ "supine": false,
+ "ik_clamps": 0,
+ "ik_clamp_worst_ratio": null,
+ "ik_err_max_mm": 0.969,
+ "knee_pole": {
+  "n": 228,
+  "jet_pole": 228
+ },
+ "junction_blend": null,
+ "lift_max_cm": 0.0,
+ "lift_min_cm": 0.0,
+ "reach_drop_max_cm": 0.0,
+ "arm_dir_dev_deg": {
+  "UPPERARM_L": 0.0,
+  "FOREARM_L": 0.0,
+  "HAND_L": 0.0,
+  "UPPERARM_R": 0.0,
+  "FOREARM_R": 0.0,
+  "HAND_R": 0.0
+ },
+ "arm_dir_max_deg": 0.0,
+ "arm_dir_dev_deg_outside_hand_ground_fix": {
+  "UPPERARM_L": 0.0,
+  "FOREARM_L": 0.0,
+  "HAND_L": 0.0,
+  "UPPERARM_R": 0.0,
+  "FOREARM_R": 0.0,
+  "HAND_R": 0.0
+ },
+ "hand_ground_fix": {
+  "L": {
+   "keys": 0,
+   "max_dz_cm": 0.0
+  },
+  "R": {
+   "keys": 0,
+   "max_dz_cm": 0.0
+  }
+ },
+ "arm_dir_max_deg_outside_fix": 0.0,
+ "arm_dir_max_deg_outside_fix_and_pod_correction": 0.0,
+ "pods": null,
+ "foot_flat_car": {
+  "L": [
+   [
+    0.14167,
+    0.2
+   ]
+  ],
+  "R": []
+ },
+ "foot_slide_cm": {
+  "L": 0.007,
+  "R": 0.0
+ },
+ "foot_slide_cm_on_jet_flat_xk": {
+  "L": 0.008,
+  "R": 0.0
+ },
+ "foot_flat_car_5cm_only": {
+  "L": [
+   [
+    0.0,
+    0.45833
+   ]
+  ],
+  "R": [
+   [
+    0.0,
+    0.45833
+   ]
+  ]
+ },
+ "foot_slide_cm_5cm_only": {
+  "L": 35.963,
+  "R": 54.122
+ },
+ "jet_foot_slide_cm_5cm_rule": {
+  "L": 44.437,
+  "R": 89.251
+ },
+ "jet_foot_slide_cm_shipped_flat": {
+  "L": 0.007,
+  "R": 0.0
+ },
+ "lowest_sole_cm": -0.0,
+ "lowest_vertex_cm": 0.07,
+ "lowest_vertex_t": 0.3333,
+ "ground_keys": 56,
+ "knee_continuity": {
+  "L": {
+   "kink_max_cm": 35.58,
+   "kink_max_key": 7,
+   "jet_kink_max_cm": 29.7,
+   "turn_rate_max_dps": 3956.0,
+   "jet_turn_rate_max_dps": 3958.0,
+   "turn_rate_max_key": 7
+  },
+  "R": {
+   "kink_max_cm": 5.55,
+   "kink_max_key": 54,
+   "jet_kink_max_cm": 3.78,
+   "turn_rate_max_dps": 1086.0,
+   "jet_turn_rate_max_dps": 1098.0,
+   "turn_rate_max_key": 54
+  }
+ },
+ "ground_contact": {
+  "jet_touch_keys": 55,
+  "car_float_max_cm": 0.99,
+  "car_float_max_t": 0.45,
+  "keys_car_airborne_while_jet_touches": 0,
+  "keys_airborne_pm1key": 0,
+  "jet_body_contact_keys": 0
+ },
+ "punch": {
+  "hit_reach_m_car": 1.726,
+  "hit_t_car": 0.2,
+  "hit_reach_m_jet_sidecar": 2.96,
+  "hit_reach_m_jet_remeasured": 2.958,
+  "hit_t_jet": 0.2607,
+  "expected_car_reach_m": 1.75,
+  "ratio_vs_expected": 0.986,
+  "hit_t_expected": 0.1981
+ },
+ "hand_plants": [],
+ "seconds": 0.2
+}

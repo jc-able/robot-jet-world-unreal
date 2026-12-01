@@ -1,0 +1,86 @@
+{
+ "verts": 378554,
+ "faces_quads": 373620,
+ "tris": 747240,
+ "half_size_m": 40000.0,
+ "z_range_m": [
+  -65.8,
+  1569.8
+ ],
+ "ring_peak_m": 1569.8,
+ "ring_peaks_over_1000m_frac": 0.164,
+ "seam_edge_minus_landscape_m": [
+  -3.3,
+  -0.3
+ ],
+ "land_below_water_outside_sea": 238,
+ "land_below_water_where": [
+  [
+   -10000,
+   4000
+  ],
+  [
+   -2000,
+   -10000
+  ],
+  [
+   0,
+   -10000
+  ]
+ ],
+ "rd_p50_p99": [
+  0.564,
+  0.897
+ ],
+ "colours": "LINEAR vertex colours: landscape layer mix at the edge -> slope/height layers -> 45 % haze at 22 km",
+ "chunk_m": 10000.0,
+ "chunks_tris": {
+  "SM_FarTerrain_0_0": 2312,
+  "SM_FarTerrain_0_1": 2244,
+  "SM_FarTerrain_0_2": 2244,
+  "SM_FarTerrain_0_3": 35768,
+  "SM_FarTerrain_0_4": 20962,
+  "SM_FarTerrain_1_0": 2244,
+  "SM_FarTerrain_1_1": 2178,
+  "SM_FarTerrain_1_2": 2178,
+  "SM_FarTerrain_1_3": 34716,
+  "SM_FarTerrain_1_4": 19840,
+  "SM_FarTerrain_2_0": 2244,
+  "SM_FarTerrain_2_1": 2178,
+  "SM_FarTerrain_2_2": 2178,
+  "SM_FarTerrain_2_3": 34716,
+  "SM_FarTerrain_2_4": 20368,
+  "SM_FarTerrain_3_0": 35768,
+  "SM_FarTerrain_3_1": 34716,
+  "SM_FarTerrain_3_2": 34716,
+  "SM_FarTerrain_3_3": 39254,
+  "SM_FarTerrain_3_4": 39252,
+  "SM_FarTerrain_3_5": 2088,
+  "SM_FarTerrain_4_0": 35768,
+  "SM_FarTerrain_4_1": 34716,
+  "SM_FarTerrain_4_2": 34716,
+  "SM_FarTerrain_4_3": 39254,
+  "SM_FarTerrain_4_4": 39252,
+  "SM_FarTerrain_4_5": 2088,
+  "SM_FarTerrain_5_0": 2244,
+  "SM_FarTerrain_5_1": 2178,
+  "SM_FarTerrain_5_2": 2178,
+  "SM_FarTerrain_5_3": 34716,
+  "SM_FarTerrain_5_4": 21586,
+  "SM_FarTerrain_6_0": 2244,
+  "SM_FarTerrain_6_1": 2178,
+  "SM_FarTerrain_6_2": 2178,
+  "SM_FarTerrain_6_3": 34716,
+  "SM_FarTerrain_6_4": 21680,
+  "SM_FarTerrain_7_0": 2312,
+  "SM_FarTerrain_7_1": 2244,
+  "SM_FarTerrain_7_2": 2244,
+  "SM_FarTerrain_7_3": 35768,
+  "SM_FarTerrain_7_4": 20816
+ },
+ "fbx": "far/<chunk>.fbx",
+ "collision": "None",
+ "nanite": true,
+ "distance_field": false,
+ "notes": "file (x, y, z) = UE (x, -y, z) m; pivot at the origin; always loaded, no collision"
+}

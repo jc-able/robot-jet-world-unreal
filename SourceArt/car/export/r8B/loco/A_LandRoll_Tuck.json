@@ -1,0 +1,499 @@
+{
+ "clip": "A_LandRoll_Tuck",
+ "char": "car",
+ "fps": 120,
+ "duration": 2.1,
+ "frames_film": null,
+ "keys": 253,
+ "carrier_speed": 15.804,
+ "loop": false,
+ "push_foot": null,
+ "takeoff_time": null,
+ "switch_t": null,
+ "phases": [
+  {
+   "t0": 0.0,
+   "t1": 2.1,
+   "kind": "ground"
+  }
+ ],
+ "boundaries": [
+  {
+   "t": 0.0,
+   "kind": "touchdown",
+   "centroid_above_root_cm": [
+    244.55,
+    298.19
+   ],
+   "note": "from an air clip (the car's air centroid AirCentroidZ above root) into this ground clip (jet: [400.0, 489.67])"
+  }
+ ],
+ "end_body": null,
+ "stages": {
+  "43": [
+   [
+    0.0,
+    2.1
+   ]
+  ],
+  "41": [],
+  "34": [],
+  "32": []
+ },
+ "events": [
+  {
+   "t": 0.0,
+   "name": "touchdown",
+   "side": "R"
+  },
+  {
+   "t": 0.23049,
+   "name": "chain_in"
+  },
+  {
+   "t": 0.27659,
+   "name": "hand_plant",
+   "side": "L"
+  },
+  {
+   "t": 0.27659,
+   "name": "hand_plant",
+   "side": "R"
+  },
+  {
+   "t": 0.46098,
+   "name": "roll_contact",
+   "side": "B"
+  },
+  {
+   "t": 0.64537,
+   "name": "roll_contact",
+   "side": "B"
+  },
+  {
+   "t": 0.80671,
+   "name": "chain_out"
+  },
+  {
+   "t": 0.82079,
+   "name": "getup",
+   "side": "L"
+  },
+  {
+   "t": 0.82079,
+   "name": "plant",
+   "side": "L"
+  },
+  {
+   "t": 1.07689,
+   "name": "footstep",
+   "side": "R"
+  },
+  {
+   "t": 1.39701,
+   "name": "footstep",
+   "side": "L"
+  },
+  {
+   "t": 1.78116,
+   "name": "footstep",
+   "side": "R"
+  }
+ ],
+ "morph": {},
+ "centroid": [
+  [
+   0.0,
+   -0.5,
+   -7.0,
+   298.19
+  ],
+  [
+   0.04167,
+   -0.04,
+   -1.95,
+   282.88
+  ],
+  [
+   0.08333,
+   0.04,
+   0.22,
+   271.49
+  ],
+  [
+   0.125,
+   0.04,
+   4.34,
+   261.95
+  ],
+  [
+   0.16667,
+   -0.12,
+   3.59,
+   248.62
+  ],
+  [
+   0.20833,
+   7.23,
+   4.75,
+   233.84
+  ],
+  [
+   0.25,
+   13.24,
+   6.12,
+   194.11
+  ],
+  [
+   0.29167,
+   11.85,
+   6.51,
+   122.17
+  ],
+  [
+   0.33333,
+   12.43,
+   4.49,
+   107.72
+  ],
+  [
+   0.375,
+   13.64,
+   1.27,
+   122.62
+  ],
+  [
+   0.41667,
+   15.8,
+   -1.99,
+   164.15
+  ],
+  [
+   0.45833,
+   19.72,
+   -3.05,
+   192.15
+  ],
+  [
+   0.5,
+   24.08,
+   -5.1,
+   213.87
+  ],
+  [
+   0.54167,
+   27.53,
+   -7.44,
+   221.14
+  ],
+  [
+   0.58333,
+   30.61,
+   -9.54,
+   196.89
+  ],
+  [
+   0.625,
+   33.69,
+   -10.64,
+   148.49
+  ],
+  [
+   0.66667,
+   36.69,
+   -8.71,
+   93.33
+  ],
+  [
+   0.70833,
+   38.56,
+   -6.85,
+   118.43
+  ],
+  [
+   0.75,
+   40.17,
+   -4.41,
+   139.11
+  ],
+  [
+   0.79167,
+   42.75,
+   -1.27,
+   138.85
+  ],
+  [
+   0.83333,
+   33.32,
+   2.06,
+   147.01
+  ],
+  [
+   0.875,
+   19.74,
+   -1.46,
+   156.68
+  ],
+  [
+   0.91667,
+   8.37,
+   -2.18,
+   165.88
+  ],
+  [
+   0.95833,
+   4.29,
+   -0.02,
+   172.76
+  ],
+  [
+   1.0,
+   3.19,
+   -4.43,
+   177.77
+  ],
+  [
+   1.04167,
+   -1.32,
+   -1.12,
+   178.67
+  ],
+  [
+   1.08333,
+   -7.71,
+   -1.11,
+   184.23
+  ],
+  [
+   1.125,
+   -13.66,
+   -2.09,
+   192.17
+  ],
+  [
+   1.16667,
+   -15.61,
+   -3.39,
+   199.79
+  ],
+  [
+   1.20833,
+   -16.11,
+   0.93,
+   213.12
+  ],
+  [
+   1.25,
+   -16.18,
+   -1.22,
+   226.1
+  ],
+  [
+   1.29167,
+   -12.76,
+   -0.14,
+   231.15
+  ],
+  [
+   1.33333,
+   -6.33,
+   -0.71,
+   231.65
+  ],
+  [
+   1.375,
+   1.62,
+   -0.37,
+   230.8
+  ],
+  [
+   1.41667,
+   8.1,
+   -0.93,
+   233.29
+  ],
+  [
+   1.45833,
+   9.2,
+   0.37,
+   235.83
+  ],
+  [
+   1.5,
+   10.54,
+   1.26,
+   242.25
+  ],
+  [
+   1.54167,
+   12.41,
+   1.86,
+   253.2
+  ],
+  [
+   1.58333,
+   14.01,
+   -2.0,
+   259.83
+  ],
+  [
+   1.625,
+   13.24,
+   0.53,
+   259.71
+  ],
+  [
+   1.66667,
+   9.57,
+   -0.81,
+   252.83
+  ],
+  [
+   1.70833,
+   4.57,
+   -1.88,
+   245.54
+  ],
+  [
+   1.75,
+   0.09,
+   -0.67,
+   238.15
+  ],
+  [
+   1.79167,
+   -5.53,
+   0.82,
+   234.47
+  ],
+  [
+   1.83333,
+   -8.38,
+   1.94,
+   237.24
+  ],
+  [
+   1.875,
+   -11.54,
+   1.34,
+   240.94
+  ],
+  [
+   1.91667,
+   -13.07,
+   -2.52,
+   248.54
+  ],
+  [
+   1.95833,
+   -13.05,
+   -8.38,
+   254.19
+  ],
+  [
+   2.0,
+   -11.99,
+   -4.92,
+   257.12
+  ],
+  [
+   2.04167,
+   -9.0,
+   -3.39,
+   258.39
+  ],
+  [
+   2.08333,
+   -4.81,
+   -1.85,
+   256.62
+  ],
+  [
+   2.1,
+   -2.71,
+   -0.84,
+   255.04
+  ]
+ ],
+ "centroid_space": "cm relative to root, UE component space (Blender x, -y, z): +Y = forward (read as is: DA_Car.bSidecarYIsUE = true)",
+ "foot_flat": {
+  "L": [
+   [
+    0.80833,
+    0.99167
+   ],
+   [
+    1.4,
+    1.55833
+   ]
+  ],
+  "R": [
+   [
+    0.0,
+    0.16667
+   ],
+   [
+    1.08333,
+    1.24167
+   ],
+   [
+    1.78333,
+    1.95
+   ]
+  ]
+ },
+ "foot_contact": {
+  "L": [
+   [
+    0.80671,
+    0.99238
+   ],
+   [
+    1.39573,
+    1.56219
+   ]
+  ],
+  "R": [
+   [
+    0.0,
+    0.17287
+   ],
+   [
+    1.07561,
+    1.24848
+   ],
+   [
+    1.77988,
+    1.95275
+   ]
+  ]
+ },
+ "ground_cm": 0.0,
+ "fixes": [],
+ "derived_from": "jet A_LandRoll_Tuck (SourceArt/character/loco/A_LandRoll_Tuck.fbx) via p12_retarget/retarget_groups.py (r8B), s_r 0.59177, k' 0.76829",
+ "roll_type": 3,
+ "chain": {
+  "chain_in": 0.23049,
+  "chain_out": 0.80671,
+  "note": "crossfade INTO chain_in from the previous roll's chain_out; the roll itself is 0.75 s (R1's is 0.39 s) (car: the jet's times x k' 0.76829)"
+ },
+ "notes": "car robot A_LandRoll_Tuck (P12 group-level retarget of the jet's A_LandRoll_Tuck, lambo_p12 / lambo_moves; s_r 0.59177, time x k' 0.76829) on the r8B skeleton (export_loco_car.py). root is keyed identity (in place); move the actor at carrier_speed (play rate = v / carrier_speed on ground). Only stage 43 (the robot) is visible.",
+ "export": {
+  "tag": "r8B",
+  "tool": "Tools/blender/car/export/export_loco_car.py",
+  "source": "~/RobotJetWorld/SourceArt/car/p12_retarget/r8B/clips/A_LandRoll_Tuck.json",
+  "source_kind": "p12",
+  "source_sha256": "bd5749feeb90f556a4a3b031f211e2a873e69673a5b44168389e48ab605e605d",
+  "keys": 253,
+  "bones": 424,
+  "body_bone": "RIG_WORLD = the chain origin",
+  "nonrigid": 3.5762786865234375e-07,
+  "loc_offsets": [
+   "SHOULDER_L",
+   "SHOULDER_R",
+   "UPPERARM_L",
+   "UPPERARM_R"
+  ],
+  "pods_off": null
+ }
+}

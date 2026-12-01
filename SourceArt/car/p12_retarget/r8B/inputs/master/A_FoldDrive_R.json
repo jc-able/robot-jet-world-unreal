@@ -1,0 +1,380 @@
+{
+ "clip": "A_FoldDrive_R",
+ "char": "car",
+ "fps": 120,
+ "duration": 1.0,
+ "keys": 121,
+ "carrier_speed": 14.2796,
+ "loop": false,
+ "push_foot": "R",
+ "takeoff_time": 0.35,
+ "switch_t": 1.0,
+ "phases": [
+  {
+   "t0": 0.0,
+   "t1": 0.35,
+   "kind": "ground"
+  },
+  {
+   "t0": 0.35,
+   "t1": 1.0,
+   "kind": "air"
+  }
+ ],
+ "boundaries": [
+  {
+   "t": 0.35,
+   "kind": "takeoff",
+   "centroid_above_root_cm": [
+    262.84,
+    244.55
+   ]
+  }
+ ],
+ "end_body": {
+  "pitch_deg": -0.0,
+  "roll_deg": 0.0,
+  "yaw_deg": 0.0,
+  "convention": "UE FRotator of the actor (forward +X, + pitch = nose up), from the four tyre bottoms"
+ },
+ "stages": {
+  "43": [
+   [
+    0.0,
+    0.62917
+   ]
+  ],
+  "41": [
+   [
+    0.5875,
+    0.7625
+   ]
+  ],
+  "34": [
+   [
+    0.72083,
+    0.9125
+   ]
+  ],
+  "32": [
+   [
+    0.87083,
+    1.0
+   ]
+  ]
+ },
+ "stage_fade": {
+  "ramps": {
+   "41": [
+    [
+     0.58333,
+     0.0,
+     0.60833,
+     1.0
+    ],
+    [
+     0.74167,
+     1.0,
+     0.76667,
+     0.0
+    ]
+   ],
+   "43": [
+    [
+     0.60833,
+     1.0,
+     0.63333,
+     0.0
+    ]
+   ],
+   "34": [
+    [
+     0.71667,
+     0.0,
+     0.74167,
+     1.0
+    ],
+    [
+     0.89167,
+     1.0,
+     0.91667,
+     0.0
+    ]
+   ],
+   "32": [
+    [
+     0.86667,
+     0.0,
+     0.89167,
+     1.0
+    ]
+   ]
+  },
+  "solid_keys_t": {
+   "43>41": [
+    0.60833
+   ],
+   "41>34": [
+    0.74167
+   ],
+   "34>32": [
+    0.89167
+   ]
+  },
+  "blend": "dithered opacity (UE: masked material, DitherTemporalAA on a per-stage scalar parameter)",
+  "note": "round 8 (recheck7_b, ghost frames): hand-over fade. Over each swap overlap the incoming stage fades 0 -> 1 while the outgoing one stays opaque; both are opaque on exactly one key (solid_keys_t); then the outgoing one fades 1 -> 0 under it. The two opacities add up to >= 1 at every time, so the model never goes see-through"
+ },
+ "events": [
+  {
+   "t": 0.15833,
+   "name": "footstep",
+   "side": "R"
+  },
+  {
+   "t": 0.35,
+   "name": "pushoff",
+   "side": "R"
+  },
+  {
+   "t": 0.35,
+   "name": "takeoff"
+  },
+  {
+   "t": 0.35,
+   "name": "tuck"
+  },
+  {
+   "t": 0.35,
+   "name": "fold_start"
+  },
+  {
+   "t": 0.475,
+   "name": "tuck_done"
+  },
+  {
+   "t": 0.57,
+   "name": "legs_unfold"
+  },
+  {
+   "t": 0.57,
+   "name": "arms_unfold"
+  },
+  {
+   "t": 1.0,
+   "name": "lock"
+  },
+  {
+   "t": 1.0,
+   "name": "switch_t"
+  }
+ ],
+ "morph": {},
+ "centroid": [
+  [
+   0.0,
+   12.67,
+   -3.34,
+   263.98
+  ],
+  [
+   0.04167,
+   9.44,
+   -2.33,
+   260.01
+  ],
+  [
+   0.08333,
+   4.9,
+   -1.84,
+   252.93
+  ],
+  [
+   0.125,
+   0.46,
+   1.03,
+   244.47
+  ],
+  [
+   0.16667,
+   -4.88,
+   1.59,
+   237.07
+  ],
+  [
+   0.20833,
+   -7.29,
+   1.42,
+   233.02
+  ],
+  [
+   0.25,
+   -5.81,
+   0.95,
+   232.04
+  ],
+  [
+   0.29167,
+   -2.72,
+   0.4,
+   238.9
+  ],
+  [
+   0.33333,
+   -0.28,
+   0.04,
+   254.93
+  ],
+  [
+   0.375,
+   -0.0,
+   0.0,
+   244.55
+  ],
+  [
+   0.41667,
+   0.0,
+   -0.0,
+   244.55
+  ],
+  [
+   0.45833,
+   -0.0,
+   -0.0,
+   244.55
+  ],
+  [
+   0.5,
+   -0.0,
+   0.0,
+   244.55
+  ],
+  [
+   0.54167,
+   -0.0,
+   0.0,
+   244.55
+  ],
+  [
+   0.58333,
+   -0.0,
+   -0.0,
+   244.55
+  ],
+  [
+   0.625,
+   -0.0,
+   -0.0,
+   244.55
+  ],
+  [
+   0.66667,
+   -0.0,
+   -0.0,
+   244.55
+  ],
+  [
+   0.70833,
+   -0.0,
+   -0.0,
+   244.55
+  ],
+  [
+   0.75,
+   -0.0,
+   -0.0,
+   244.55
+  ],
+  [
+   0.79167,
+   -0.0,
+   -0.0,
+   244.55
+  ],
+  [
+   0.83333,
+   -0.0,
+   -0.0,
+   244.55
+  ],
+  [
+   0.875,
+   -0.0,
+   -0.0,
+   244.55
+  ],
+  [
+   0.91667,
+   0.0,
+   -0.0,
+   244.55
+  ],
+  [
+   0.95833,
+   -0.0,
+   -0.0,
+   244.55
+  ],
+  [
+   1.0,
+   -0.0,
+   -0.0,
+   244.55
+  ]
+ ],
+ "centroid_space": "cm relative to root, UE component space (Blender x, -y, z); D46 bridged visible-surface centroid, anchored at the car end",
+ "foot_flat": {
+  "R": [
+   [
+    0.15833,
+    0.35
+   ]
+  ],
+  "L": []
+ },
+ "ground_cm": 0.0,
+ "takeoff_vz_cms": 476.12,
+ "air": {
+  "airtime_s": 1.293,
+  "apex_above_takeoff_m": 1.155,
+  "drop_apex_to_landing_m": 3.2,
+  "landing_vz_ms": 7.924,
+  "touchdown_t": 1.64305,
+  "switch_margin_s": 0.643,
+  "car_centroid_on_wheels_cm": 58.38,
+  "camera": {
+   "fall_t0": 1.0,
+   "fall_t1": 1.64305,
+   "height": "hold",
+   "leash_m": 1.6,
+   "after_omega": 4.0,
+   "note": "round 7 (recheck7: the 10 ft fall barely read in the chase): from switch_t to touchdown_t the chase camera HOLDS its height (it follows the car down only once the car is leash_m below it) while its look target stays on the body, so the car drops through the frame and the ground rises; after touchdown a softer spring (after_omega rad/s) settles it back"
+  },
+  "fold_end_after_takeoff_s": 0.65,
+  "car_fall_s": 0.643,
+  "note": "D57: after take-off the actor flies ballistic (g, horizontal speed constant); the fold (tug + chain) is complete at switch_t, fold_end_after_takeoff_s after take-off (around the apex); the clip ends there and the complete car (A_CarPose, level) falls the rest of the airtime (car_fall_s) in the Drive state and lands at touchdown_t (vz = landing_vz_ms) with the landing sparks"
+ },
+ "swap_steps_cm": [
+  [
+   2.25,
+   -2.38,
+   2.93
+  ],
+  [
+   -1.33,
+   10.37,
+   -4.87
+  ],
+  [
+   -0.2,
+   -8.11,
+   -5.31
+  ]
+ ],
+ "fixes": [],
+ "derived_from": null,
+ "notes": "JC P61 (D53): take-off at the push foot's toe-off; the game must give the car's FoldTakeoff the vertical speed takeoff_vz_cms (the jet's TakeoffVzLevel is 452); root keyed identity in the FBX; air phase root z = centroid - 244.6 cm (AIRZ_CM = 50 x H).",
+ "rules": {
+  "failed": [],
+  "pass": true
+ }
+}

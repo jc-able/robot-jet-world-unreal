@@ -1,0 +1,4 @@
+rj_skeleton VERSION 1.0
+module: Tools/blender/char/rj_skeleton.py (import, never edit; API documented at its top)
+bones: 691 (root, body, 17 groups, 670 parts, ik_foot_l, ik_foot_r)
+self-test: Tools/blender/char/_run/selftest.json (rest round-off 1.1e-5 cm, centroid vs tracks.json body <= 5.4 mm)
